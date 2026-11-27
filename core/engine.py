@@ -1129,13 +1129,24 @@ class JarvisEngine:
         except Exception as e:
             log.warning("Ollama not reachable: %s. Will try Groq fallback.", e)
 
-        # Pre-load STT model in background
+        # Pre-load only when the ResourceManager says it is safe. A wake-word
+        # request still loads STT on demand, so this preserves capability.
         def _preload_stt():
             try:
+                from core.resource_manager import get_resource_manager
+                admitted, reason = get_resource_manager().try_acquire_heavy_work("stt-preload")
+                if not admitted:
+                    log.info("STT preload skipped: %s", reason)
+                    return
                 from core.stt import _get_model
                 _get_model()
             except Exception as e:
                 log.warning("STT preload failed: %s", e)
+            finally:
+                try:
+                    get_resource_manager().release_heavy_work("stt-preload")
+                except Exception:
+                    pass
 
         threading.Thread(target=_preload_stt, daemon=True).start()
 
