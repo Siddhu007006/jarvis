@@ -1,0 +1,33 @@
+{
+  "status": "API_PLAYBACK_COMPLETED",
+  "source": "installed WinRT",
+  "rows": [
+    {
+      "baseline_private": 20652032,
+      "synth_ms": 916.83,
+      "device_open_ms": 338.35,
+      "playback_started_ms": 1263.89,
+      "total_ms": 4662.49,
+      "root_cpu_seconds": 0.0938,
+      "ending_private": 20754432
+    },
+    {
+      "baseline_private": 20754432,
+      "synth_ms": 524.52,
+      "device_open_ms": 220.06,
+      "playback_started_ms": 748.27,
+      "total_ms": 4125.68,
+      "root_cpu_seconds": 0.0625,
+      "ending_private": 20754432
+    },
+    {
+      "baseline_private": 20754432,
+      "synth_ms": 739.27,
+      "device_open_ms": 288.09,
+      "playback_started_ms": 1032.26,
+      "total_ms": 4408.03,
+      "root_cpu_seconds": 0.0469,
+      "ending_private": 20754432
+    }
+  ]
+}

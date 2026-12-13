@@ -1,0 +1,92 @@
+{
+  "native": true,
+  "checks": {
+    "Disposable Lab hash and independent reopen": true,
+    "Open facial review": true,
+    "Other modes cannot write": true,
+    "Three close-up views": true,
+    "Optional brow inspection": true,
+    "Reject unobserved PASS": true,
+    "Start brow_raise": true,
+    "Native deformation brow_raise": true,
+    "Reached brow_raise": true,
+    "Immediate verdict brow_raise": true,
+    "Saved trace brow_raise": true,
+    "Start brow_lower": true,
+    "Native deformation brow_lower": true,
+    "Reached brow_lower": true,
+    "Immediate verdict brow_lower": true,
+    "Saved trace brow_lower": true,
+    "Start orbital": true,
+    "Native deformation orbital": true,
+    "Reached orbital": true,
+    "Immediate verdict orbital": true,
+    "Saved trace orbital": true,
+    "Start midface": true,
+    "Native deformation midface": true,
+    "Reached midface": true,
+    "Immediate verdict midface": true,
+    "Saved trace midface": true,
+    "Start ocular": true,
+    "Native deformation ocular": true,
+    "Reached ocular": true,
+    "Same-pose correction toggle": true,
+    "Immediate verdict ocular": true,
+    "Saved trace ocular": true,
+    "Start head": true,
+    "Native deformation head": true,
+    "Reached head": true,
+    "Immediate verdict head": true,
+    "Saved trace head": true,
+    "Exact neutral restoration": true,
+    "Individual slider motion starts": true,
+    "Pause holds active move": true,
+    "No native revision while paused": true,
+    "Resume slider motion": true,
+    "Independent slider honored": true,
+    "Close restores prior modes and removes scratch shape": true
+  },
+  "cases": {
+    "brow_raise": {
+      "peak_evaluated_mesh_m": 0.0029265445191413164,
+      "local_face_peak_mm": 2.926556348800659,
+      "updates": 61,
+      "revisions": 21
+    },
+    "brow_lower": {
+      "peak_evaluated_mesh_m": 0.003500045510008931,
+      "local_face_peak_mm": 3.5,
+      "updates": 52,
+      "revisions": 19
+    },
+    "orbital": {
+      "peak_evaluated_mesh_m": 0.003208000212907791,
+      "local_face_peak_mm": 3.2079765796661377,
+      "updates": 58,
+      "revisions": 19
+    },
+    "midface": {
+      "peak_evaluated_mesh_m": 0.002513621933758259,
+      "local_face_peak_mm": 2.5136327743530273,
+      "updates": 42,
+      "revisions": 15
+    },
+    "ocular": {
+      "peak_evaluated_mesh_m": 0.02665725350379944,
+      "local_face_peak_mm": 2.773308038711548,
+      "updates": 42,
+      "revisions": 15
+    },
+    "head": {
+      "peak_evaluated_mesh_m": 0.04755976423621178,
+      "local_face_peak_mm": 2.9773151874542236,
+      "updates": 44,
+      "revisions": 15
+    }
+  },
+  "error": null,
+  "run_id": "0f1f27071bf44c46aeb9d965b37c7a5f",
+  "scratch": "C:\\Users\\Siddharth Reddy\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ded07179-4869-43fa-bc35-ab8a82cf93d5}\\Temp\\blackprince-ues26-1qf4xd7g",
+  "publication_sha256": "1eae58ddf4c368225f0d3f708cd07a4ed52358010858d1173cd6bb2b2a719286",
+  "automated_verdict_file": "ues26-606add2ddc7d47fc8699aed7907e3fc3.json"
+}

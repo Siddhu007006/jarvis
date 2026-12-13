@@ -1,0 +1,3711 @@
+{
+  "executable": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+  "argv": [
+    "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\benchmarks\\isolated_worker_acceptance\\run_acceptance.py",
+    "--mode",
+    "owner",
+    "--expected-sources",
+    ".\\jarvis_evidence\\B2B_1A\\codex\\20261201T161005Z-f186ca8a\\source-manifest.json"
+  ],
+  "cwd": "C:\\Users\\Siddharth Reddy\\projects\\jarvis",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "base_executable": "C:\\Program Files\\Python312\\python.exe",
+  "windows": "Windows-11-10.0.26300-SP0",
+  "mode": "owner",
+  "git_before": {
+    "head": "0a50a7190935f73447c1b46bc03173501e92e429",
+    "branch": "codex/mk37-phase0-audit",
+    "index": [
+      "100644 fe3b57b9f04060856f84b8ec598f8872135f4979 0\t.env.example",
+      "100644 eb46b7c793f8c5bf5eb1856c82bdb0725c52ce36 0\t.gitignore",
+      "100644 3b8c7e25864963fdaef9558c1cd7f292026ff7d7 0\t.orchids/orchids.json",
+      "100644 2200867e85f5e02aeaa6110ca9e809f1926c95a1 0\tARCHITECTURE.md",
+      "100644 6f1f0d6d4aa4ea67900a24710e4966e51fbc86bb 0\tLICENSE",
+      "100644 3eeb7dd0e9b85b3e1c69c36b587d286be0aafa4a 0\tNOTICE",
+      "100644 686f742d8909a4a0930532433625a366b3cc03ac 0\tREADME.md",
+      "100644 283c1d3e9ea5c6cec959f72bec40b06c1a540e20 0\tSETUP.md",
+      "100644 65e8dcdbbc180450f73831d01b28866f1d8862b7 0\tTECH_STACK.md",
+      "100644 dc10f5dafcc7e8e9a6b95d55a33734a6c47d9129 0\tactions/__init__.py",
+      "100644 6e332908646658b28a55f95c4a31f0299444dc75 0\tactions/app_launcher.py",
+      "100644 a2eb08ef5541a18791f67182d767d23839d70952 0\tactions/clipboard.py",
+      "100644 923c50da368e568aa77dd1f7022341434f573b47 0\tactions/command_runner.py",
+      "100644 3cc276f06ad14b4e03ad38ecd9c2221f50c67291 0\tactions/computer_control.py",
+      "100644 661677dc27dc1c33119159ba289af4c5980b027f 0\tactions/file_manager.py",
+      "100644 a1209d367ce7a4d706820cfe7711189fce8186d2 0\tactions/keyboard.py",
+      "100644 f52283608adbb4846776dabf74806c7bfe624ef0 0\tactions/screen_vision.py",
+      "100644 723e19350ef00d4645d465d8b091ec153637194e 0\tactions/system_control.py",
+      "100644 1ef5f66e07c624f24c96fd5eafc85b02125a95c1 0\tactions/ui_reader.py",
+      "100644 1c54deb040cce2ff1952332af8c875a18ce7162f 0\tactions/web_search.py",
+      "100644 4a8e7d4b874d74d0ec558615201fcda9395c1564 0\tactions/window_manager.py",
+      "100644 feea622bec8407fa11aabd2c65bb76f5fdc77a88 0\tbenchmarks/__init__.py",
+      "100644 8fcf7bbe31cd3e4e454e0692ed7e641c5ceacd06 0\tbenchmarks/navigation_benchmark.py",
+      "100644 33139bd4ca84929760f352f2ef4666f3686589a4 0\tconfig/Modelfile.jarvis",
+      "100644 580323af4366f5b3577a1cc7b1dab4b4b5c28ee1 0\tconfig/Modelfile.jarvis-finetuned",
+      "100644 68e56cacd00f79019d427375104b5da5ddf301a8 0\tconfig/__init__.py",
+      "100644 cb1ac8a3d99d78c6b4dd83634fb50bdf95cef276 0\tconfig/settings.template.json",
+      "100644 c766f9cfe261debce2c03298e8215e27535f7add 0\tcore/__init__.py",
+      "100644 0813182c8cc6a5ac710843d21ab00feaa0b1aadf 0\tcore/accessibility_observer.py",
+      "100644 99de0f9ca47c5540a55ef71ae5e5c81fb61fa7df 0\tcore/app_profiles.py",
+      "100644 d1e0483f5fa9819b6c4c8aaf871a6941f1380916 0\tcore/automation.py",
+      "100644 f7d5a13c089c91ed164376ff01c42c298e11c064 0\tcore/context_manager.py",
+      "100644 4a12fa0f239947add1fb75690e4adc216f31841c 0\tcore/engine.py",
+      "100644 55627c335e6859bdae441e861fb1bc5d855c2ce7 0\tcore/events.py",
+      "100644 d040bc5a389e3c7fcd7c8377c8822a568b9b5bfd 0\tcore/execution_graph.py",
+      "100644 05819151a65992ebbba02d2d40c35a3cb470edf4 0\tcore/executor.py",
+      "100644 a3e80ca763b8674cae9f37d9006e149419442733 0\tcore/failure_logger.py",
+      "100644 c48fefc2050ff92ac9b4a676c22e9f032c49613a 0\tcore/intent_router.py",
+      "100644 8d8756e2d3aea74b97f23334b4adfa0328cc4750 0\tcore/llm_router.py",
+      "100644 c84ca833d798a48cfe9c6d0bb81349155248c8ce 0\tcore/logger.py",
+      "100644 69bca07a96fdaa360dc4c178c4f1199092fb2989 0\tcore/memory.py",
+      "100644 08ce3d509f51b953e46e11c9c746a824b4facdb5 0\tcore/planner.py",
+      "100644 204e087c00f8a6a6ffd4d148ceaf6c5d7cd754d3 0\tcore/process_monitor.py",
+      "100644 e68213892bc87c2bfc59cc0bbff646a49a1854cf 0\tcore/prompt.txt",
+      "100644 df88d71637bd3d197e3ecec51d8a3e05cf4fc02b 0\tcore/providers.py",
+      "100644 8211939777c1b2fcbca1b7bbacb2aaa1510d545d 0\tcore/resource_manager.py",
+      "100644 6fcc0a426f17f498010b94596a270111cfad583c 0\tcore/state.py",
+      "100644 9f06131768f88c7f3c585f1fdd1bdbd443094b9b 0\tcore/stream_tts.py",
+      "100644 c8fc0ceff65cbfad1a15ab4fa8d30531626df243 0\tcore/stt.py",
+      "100644 23cb9ee55bea53a5a027717ddf3760809fe90c8a 0\tcore/terminal_observer.py",
+      "100644 484443f19f32bedf13f0287d274fb35c2ab02d78 0\tcore/tools.py",
+      "100644 2f0fc4453fd07315ff49f00a13b5c14e4a40ea4a 0\tcore/tts.py",
+      "100644 9409212d76be36aa24fe3490374a15eddff9d9e8 0\tcore/validator.py",
+      "100644 94c693871b9807039168a4db75cbd1d1464f20dd 0\tcore/verification.py",
+      "100644 f9b61794d7c278a45a24ad500b50b3fce3289a7a 0\tcore/wake_word.py",
+      "100644 0981518bc9b916ad711010331ee477c380581deb 0\tcore/world_state.py",
+      "100644 3b3145006f0a523af16013dbd7557cdb566cc767 0\tdocs/01_PRD.md",
+      "100644 15aa22d45d77e9539a9773fc7dffdfb39825e78d 0\tdocs/02_TRD.md",
+      "100644 b070b9e27d7d6792a63b6165eab859e03ebfca42 0\tdocs/03_App_Flow.md",
+      "100644 4e4b7c15bdee68bcfe724ee11e573d5eed237a04 0\tdocs/04_FINE_TUNING.md",
+      "100644 04d4f34c415dc82dc1bb8e9902162a1a2e5158d4 0\tdocs/05_ROBUST_CONTROL_PLAN.md",
+      "100644 4a79583b2272ec15a0d5328b7515a32b8a0c9a8d 0\tdocs/ARCHITECTURE.md",
+      "100644 e81212ffaa3ff29b5281d679cc1c8de777c4ad53 0\tdocs/RESOURCE_BASELINE.md",
+      "100644 9459972a8f548e4fa54541b2bb2f864edc6699a7 0\tdocs/STABILITY_ROADMAP.md",
+      "100644 8b7d01bea76ebf6b8ff7b076cc581d85fae0b3f8 0\tdocs/TEST_RESULTS.md",
+      "100644 a832ef0b2d2fad2f0026150a752eb632ef907167 0\tinstall.py",
+      "100644 7a90f1d98cce70879c50628f50cd1a5a3089f03c 0\tmain.py",
+      "100644 c7edbfd3351dd86319eee9a9b53b808ccf3e4bee 0\tmemory/__init__.py",
+      "100644 64759011c142b2f76c03677c3ad6d7ecd8e839c8 0\tmemory/manager.py",
+      "100644 daf0e96112d14f1a68329323a3c3adb6a92e41b3 0\trequirements.txt",
+      "100644 371c95d5f76de02e66f2b692719eee5d66d292f5 0\tscreen/__init__.py",
+      "100644 6722f37a6aae0c6b4183845d3e1fb9863ffd3fb2 0\tscreen/proactive.py",
+      "100644 8e862cb3cc16eb029119a18c2b0824ac7c87092f 0\tscreen/vision.py",
+      "100644 282fac9f46dd9aedead6951179c80956a019b44f 0\tscreen/watcher.py",
+      "100644 2c23552b2315a81b3cb939670df326ac87698a65 0\tscripts/benchmark_jarvis.py",
+      "100644 2582df5ec1a47d676048beb7a973b5561405fb36 0\tscripts/create_jarvis_model.ps1",
+      "100644 d8910a171dce8f530d8322e7cad6b922eff57bc1 0\tscripts/generate_training_data.py",
+      "100644 a0453fe173bd03d0b88b013f58091e3391df083e 0\tscripts/jarvis_launcher.vbs",
+      "100644 16b5accee5150535769b9358afbb705fb792c140 0\tsystem/__init__.py",
+      "100644 d3d15393876d9167499803785430f5820ad043a4 0\tsystem/single_instance.py",
+      "100644 091b9c767fde329a66f45da6417896135dbf7e97 0\tsystem/startup.py",
+      "100644 b5e411f78fcb07cf8ed10bab8c6c47fa92e04f04 0\ttests/test_vision_lifecycle.py",
+      "100644 0ace243df67f4b52d0ed3a3584d59e87a51eb6e0 0\ttools/__init__.py",
+      "100644 635875716b3b997561c89e20c56d70bef079cbd3 0\ttools/ui_controller.py",
+      "100644 c8713873431563d491c02ca84e8b0ebff147f7a0 0\ttools/win_automation.py",
+      "100644 d1c6decb17fbac3e898a5465ea57e2d2b1701dbe 0\tui/__init__.py",
+      "100644 37f8d7d5887c26b2afcf1c09ab56899a9964eb0d 0\tui/animations.py",
+      "100644 ea1d6a7c77ea9de1968280edb8ec59e10ce20906 0\tui/dynamic_island.py",
+      "100644 0ef3fe0ec876f64bdc4d8ea7ff6a69a1d0c79542 0\tverifications.md",
+      "100644 c7240fd97ebad9e20288e68ce304d2bd5ec9fe9c 0\tverify_local.py"
+    ],
+    "status": [
+      " D .orchids/orchids.json",
+      "MM config/settings.template.json",
+      " M core/accessibility_observer.py",
+      " M core/automation.py",
+      " M core/engine.py",
+      " M core/events.py",
+      " M core/execution_graph.py",
+      " M core/executor.py",
+      " M core/providers.py",
+      " M core/resource_manager.py",
+      " M core/stt.py",
+      " M core/terminal_observer.py",
+      " M core/verification.py",
+      " M core/world_state.py",
+      " M docs/RESOURCE_BASELINE.md",
+      "MM docs/TEST_RESULTS.md",
+      " M main.py",
+      " M requirements.txt",
+      "MM screen/vision.py",
+      "AM tests/test_vision_lifecycle.py",
+      " M ui/dynamic_island.py",
+      " M verify_local.py",
+      "?? benchmarks/RESOURCE_BASELINE_STAGE1B_V2.md",
+      "?? benchmarks/RESOURCE_BENCHMARK_STAGE1B.md",
+      "?? benchmarks/isolated_worker_acceptance/run_acceptance.py",
+      "?? benchmarks/resource_benchmark.py",
+      "?? benchmarks/resource_telemetry.schema.json",
+      "?? benchmarks/results/stage1b_v2_stopped_1.jsonl",
+      "?? benchmarks/results/stage1b_v2_stopped_2.jsonl",
+      "?? benchmarks/results/stage1b_v2_stopped_3.jsonl",
+      "?? benchmarks/results/stopped_run_1.jsonl",
+      "?? benchmarks/results/stopped_run_2.jsonl",
+      "?? benchmarks/results/stopped_run_3.jsonl",
+      "?? config/settings.json.20261126_192951.bak",
+      "?? core/action_gateway.py",
+      "?? core/approval.py",
+      "?? core/execution_outcome.py",
+      "?? core/file_cleanup.py",
+      "?? core/groq_stt.py",
+      "?? core/isolated_worker/__init__.py",
+      "?? core/isolated_worker/containment.py",
+      "?? core/isolated_worker/lifecycle.py",
+      "?? core/isolated_worker/protocol.py",
+      "?? core/isolated_worker/worker.py",
+      "?? core/providers.py.20261126_192951.bak",
+      "?? core/runtime.py",
+      "?? core/task_contract.py",
+      "?? core/task_lifecycle_adapter.py",
+      "?? core/task_store.py",
+      "?? core/telemetry.py",
+      "?? core/voice_approval.py",
+      "?? docs/ACTION_EXECUTION_GATEWAY.md",
+      "?? docs/B2B_CHECKPOINT_1A.md",
+      "?? docs/PROJECT_PORTFOLIO.md",
+      "?? docs/RESOURCE_MEASUREMENT_PROTOCOL.md",
+      "?? docs/TASK_STORE_PROTOCOL.md",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/results.json",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/source-manifest.json",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/sources/benchmarks/isolated_worker_acceptance/run_acceptance.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/sources/core/isolated_worker/__init__.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/sources/core/isolated_worker/containment.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/sources/core/isolated_worker/lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/sources/core/isolated_worker/protocol.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/sources/core/isolated_worker/worker.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/sources/docs/B2B_CHECKPOINT_1A.md",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/sources/tests/test_isolated_worker_containment.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/sources/tests/test_isolated_worker_lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/sources/tests/test_isolated_worker_protocol.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/stderr.txt",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/stdout.txt",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/results.json",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/source-manifest.json",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/sources/benchmarks/isolated_worker_acceptance/run_acceptance.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/sources/core/isolated_worker/__init__.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/sources/core/isolated_worker/containment.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/sources/core/isolated_worker/lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/sources/core/isolated_worker/protocol.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/sources/core/isolated_worker/worker.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/sources/docs/B2B_CHECKPOINT_1A.md",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/sources/tests/test_isolated_worker_containment.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/sources/tests/test_isolated_worker_lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/sources/tests/test_isolated_worker_protocol.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/stderr.txt",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/stdout.txt",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/results.json",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/source-manifest.json",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/sources/benchmarks/isolated_worker_acceptance/run_acceptance.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/sources/core/isolated_worker/__init__.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/sources/core/isolated_worker/containment.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/sources/core/isolated_worker/lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/sources/core/isolated_worker/protocol.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/sources/core/isolated_worker/worker.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/sources/docs/B2B_CHECKPOINT_1A.md",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/sources/tests/test_isolated_worker_containment.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/sources/tests/test_isolated_worker_lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/sources/tests/test_isolated_worker_protocol.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/stderr.txt",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/stdout.txt",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/results.json",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/source-manifest.json",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/sources/benchmarks/isolated_worker_acceptance/run_acceptance.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/sources/core/isolated_worker/__init__.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/sources/core/isolated_worker/containment.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/sources/core/isolated_worker/lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/sources/core/isolated_worker/protocol.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/sources/core/isolated_worker/worker.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/sources/docs/B2B_CHECKPOINT_1A.md",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/sources/tests/test_isolated_worker_containment.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/sources/tests/test_isolated_worker_lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/sources/tests/test_isolated_worker_protocol.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/stderr.txt",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/stdout.txt",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/results.json",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/source-manifest.json",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/sources/benchmarks/isolated_worker_acceptance/run_acceptance.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/sources/core/isolated_worker/__init__.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/sources/core/isolated_worker/containment.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/sources/core/isolated_worker/lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/sources/core/isolated_worker/protocol.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/sources/core/isolated_worker/worker.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/sources/docs/B2B_CHECKPOINT_1A.md",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/sources/tests/test_isolated_worker_containment.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/sources/tests/test_isolated_worker_lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/sources/tests/test_isolated_worker_protocol.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/stderr.txt",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/stdout.txt",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/results.json",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/source-manifest.json",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/sources/benchmarks/isolated_worker_acceptance/run_acceptance.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/sources/core/isolated_worker/__init__.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/sources/core/isolated_worker/containment.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/sources/core/isolated_worker/lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/sources/core/isolated_worker/protocol.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/sources/core/isolated_worker/worker.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/sources/docs/B2B_CHECKPOINT_1A.md",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/sources/tests/test_isolated_worker_containment.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/sources/tests/test_isolated_worker_lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/sources/tests/test_isolated_worker_protocol.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/stderr.txt",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/stdout.txt",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/results.json",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/source-manifest.json",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/sources/benchmarks/isolated_worker_acceptance/run_acceptance.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/sources/core/isolated_worker/__init__.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/sources/core/isolated_worker/containment.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/sources/core/isolated_worker/lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/sources/core/isolated_worker/protocol.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/sources/core/isolated_worker/worker.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/sources/docs/B2B_CHECKPOINT_1A.md",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/sources/tests/test_isolated_worker_containment.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/sources/tests/test_isolated_worker_lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/sources/tests/test_isolated_worker_protocol.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/stderr.txt",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/stdout.txt",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/results.json",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/source-manifest.json",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/sources/benchmarks/isolated_worker_acceptance/run_acceptance.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/sources/core/isolated_worker/__init__.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/sources/core/isolated_worker/containment.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/sources/core/isolated_worker/lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/sources/core/isolated_worker/protocol.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/sources/core/isolated_worker/worker.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/sources/docs/B2B_CHECKPOINT_1A.md",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/sources/tests/test_isolated_worker_containment.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/sources/tests/test_isolated_worker_lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/sources/tests/test_isolated_worker_protocol.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/stderr.txt",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/stdout.txt",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/results.json",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/source-manifest.json",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/sources/benchmarks/isolated_worker_acceptance/run_acceptance.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/sources/core/isolated_worker/__init__.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/sources/core/isolated_worker/containment.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/sources/core/isolated_worker/lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/sources/core/isolated_worker/protocol.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/sources/core/isolated_worker/worker.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/sources/docs/B2B_CHECKPOINT_1A.md",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/sources/tests/test_isolated_worker_containment.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/sources/tests/test_isolated_worker_lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/sources/tests/test_isolated_worker_protocol.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/stderr.txt",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/stdout.txt",
+      "?? requirements.txt.20261126_192951.bak",
+      "?? tests/test_action_gateway.py",
+      "?? tests/test_approval_core.py",
+      "?? tests/test_event_bus.py",
+      "?? tests/test_execution_outcome.py",
+      "?? tests/test_file_cleanup_proposal.py",
+      "?? tests/test_groq_stt.py",
+      "?? tests/test_isolated_worker_containment.py",
+      "?? tests/test_isolated_worker_lifecycle.py",
+      "?? tests/test_isolated_worker_protocol.py",
+      "?? tests/test_main_event_bus_lifecycle.py",
+      "?? tests/test_resource_admission.py",
+      "?? tests/test_runtime.py",
+      "?? tests/test_runtime_dependency_shutdown.py",
+      "?? tests/test_stt_lifecycle.py",
+      "?? tests/test_task_contract.py",
+      "?? tests/test_task_store.py",
+      "?? tests/test_telemetry.py",
+      "?? tests/test_terminal_observer_lifecycle.py",
+      "?? tests/test_voice_approval.py"
+    ],
+    "refs": [
+      "refs/agents/ff3efbf3-85ba-4755-be8d-52139b58e373/checkpoints/turn/0 dc625d32a10e72a774051c9c70dfcf6805f12808",
+      "refs/agents/ff3efbf3-85ba-4755-be8d-52139b58e373/checkpoints/turn/1 5cbae31ea1c942b8f89aba97055b7f24d763369e",
+      "refs/agents/ff3efbf3-85ba-4755-be8d-52139b58e373/checkpoints/turn/2 d4e9661b0595bf1d5d63c29d6cb37bc6dce5b60e",
+      "refs/agents/ff3efbf3-85ba-4755-be8d-52139b58e373/checkpoints/turn/3 7759861e1aeab22e67fd16f752459a353a16fedd",
+      "refs/agents/ff3efbf3-85ba-4755-be8d-52139b58e373/checkpoints/turn/4 e771b84594af87a652cbfdd56113777578e61df5",
+      "refs/agents/ff3efbf3-85ba-4755-be8d-52139b58e373/checkpoints/turn/5 7c7e84d12eda689f29f687a4b8292660d301f80d",
+      "refs/agents/ff3efbf3-85ba-4755-be8d-52139b58e373/checkpoints/turn/6 776b3bc1f7c330145b4d090e99be256ea2d3134d",
+      "refs/agents/ff3efbf3-85ba-4755-be8d-52139b58e373/checkpoints/turn/7 2a7530ab6093b9312d5c6cdc880321853d9b7e89",
+      "refs/agents/ff3efbf3-85ba-4755-be8d-52139b58e373/checkpoints/turn/8 831c8d24c5adddb7c374990b06f0d4707ed9cc45",
+      "refs/codex/turn-diffs/checkpoints/f36b726e6d1365858ffb138771e77fbf/24fcf98755902478ebe9c84fa89b2757/1796139268435/63e05843-0707-4a0c-864d-60d34e9b973a 1342a3bb7b95faa55a91ea23f391a62078fa338f",
+      "refs/heads/codex/mk37-phase0-audit 0a50a7190935f73447c1b46bc03173501e92e429",
+      "refs/heads/master 54c17bccec3278af10c0501702a1323598d2df24",
+      "refs/remotes/origin/master 54c17bccec3278af10c0501702a1323598d2df24"
+    ]
+  },
+  "cases": {
+    "A1": {
+      "expected": "record Windows, Python, token and ambient job evidence",
+      "classification": "PASS",
+      "elapsed_s": 0.031000000002677552,
+      "observed": {
+        "pid": 30856,
+        "image": "C:\\Program Files\\Python312\\python.exe",
+        "created_filetime": 134406154561997913,
+        "parent_pid": 34540,
+        "in_ambient_job": true,
+        "ambient_job_inventory": [
+          30856
+        ],
+        "elevated": false,
+        "integrity_rid": 8192,
+        "route": {
+          "executable": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+          "base_executable": "C:\\Program Files\\Python312\\python.exe",
+          "argv_before_handle_list": [
+            "-I",
+            "-B",
+            "-u",
+            "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\core\\isolated_worker\\worker.py"
+          ],
+          "cwd": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\core\\isolated_worker",
+          "native_command_line": null
+        },
+        "job_list_api_export_present": true
+      }
+    },
+    "A2": {
+      "expected": "primary suspended JOB_LIST launch completes echo and graceful cleanup",
+      "classification": "PASS",
+      "elapsed_s": 0.4850000000005821,
+      "observed": {
+        "topology": {
+          "mode": "job_list",
+          "launcher_pid": 29264,
+          "worker_pid": 9116,
+          "job_flags": 8192,
+          "assigned": 3,
+          "returned": 3,
+          "processes": [
+            {
+              "pid": 29264,
+              "image": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+              "created_filetime": 134406154571051119,
+              "parent_pid": 30856,
+              "is_member": true,
+              "alive": true
+            },
+            {
+              "pid": 34368,
+              "image": "C:\\Windows\\System32\\conhost.exe",
+              "created_filetime": 134406154571229264,
+              "parent_pid": 29264,
+              "is_member": true,
+              "alive": true
+            },
+            {
+              "pid": 9116,
+              "image": "C:\\Program Files\\Python312\\python.exe",
+              "created_filetime": 134406154571545538,
+              "parent_pid": 29264,
+              "is_member": true,
+              "alive": true
+            }
+          ]
+        },
+        "launch": {
+          "executable": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+          "base_executable": "C:\\Program Files\\Python312\\python.exe",
+          "argv_before_handle_list": [
+            "-I",
+            "-B",
+            "-u",
+            "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\core\\isolated_worker\\worker.py"
+          ],
+          "cwd": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\core\\isolated_worker",
+          "native_command_line": "\"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe\" -I -B -u \"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\core\\isolated_worker\\worker.py\" --pipe-handles 992 808 828"
+        },
+        "apis": [
+          {
+            "api": "CreateJobObjectW",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "SetInformationJobObject",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "InitializeProcThreadAttributeList",
+            "ok": false,
+            "win32": 122,
+            "injected": false
+          },
+          {
+            "api": "InitializeProcThreadAttributeList",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "UpdateProcThreadAttribute",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "UpdateProcThreadAttribute",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "CreateProcessW",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "QueryInformationJobObject",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "ResumeThread",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "QueryInformationJobObject",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "QueryInformationJobObject",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "CancelSynchronousIo",
+            "ok": false,
+            "win32": 1168,
+            "injected": false
+          }
+        ],
+        "cleanup": {
+          "state": "STOPPED",
+          "failure": null,
+          "shutdown_error": null,
+          "cleanup_verified": true,
+          "cleanup_errors": [],
+          "stop_mode": "graceful",
+          "close_monotonic": 37040.0,
+          "exits": {
+            "29264": {
+              "exit_code": 0,
+              "observed_monotonic": 37040.0
+            },
+            "9116": {
+              "exit_code": 0,
+              "observed_monotonic": 37040.0
+            },
+            "34368": {
+              "exit_code": 0,
+              "observed_monotonic": 37040.0
+            }
+          },
+          "diagnostics": "",
+          "diagnostic_bytes": 0,
+          "io_threads_alive": 0
+        }
+      }
+    },
+    "A3": {
+      "expected": "forced test-only fallback succeeds; injected failures never execute worker",
+      "classification": "PASS",
+      "elapsed_s": 0.5,
+      "observed": {
+        "launch": {
+          "topology": {
+            "mode": "suspended_assignment",
+            "launcher_pid": 29956,
+            "worker_pid": 2716,
+            "job_flags": 8192,
+            "assigned": 3,
+            "returned": 3,
+            "processes": [
+              {
+                "pid": 29956,
+                "image": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+                "created_filetime": 134406154575903264,
+                "parent_pid": 30856,
+                "is_member": true,
+                "alive": true
+              },
+              {
+                "pid": 40332,
+                "image": "C:\\Windows\\System32\\conhost.exe",
+                "created_filetime": 134406154576061497,
+                "parent_pid": 29956,
+                "is_member": true,
+                "alive": true
+              },
+              {
+                "pid": 2716,
+                "image": "C:\\Program Files\\Python312\\python.exe",
+                "created_filetime": 134406154576456067,
+                "parent_pid": 29956,
+                "is_member": true,
+                "alive": true
+              }
+            ]
+          },
+          "launch": {
+            "executable": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+            "base_executable": "C:\\Program Files\\Python312\\python.exe",
+            "argv_before_handle_list": [
+              "-I",
+              "-B",
+              "-u",
+              "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\core\\isolated_worker\\worker.py"
+            ],
+            "cwd": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\core\\isolated_worker",
+            "native_command_line": "\"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe\" -I -B -u \"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\core\\isolated_worker\\worker.py\" --pipe-handles 564 632 996"
+          },
+          "apis": [
+            {
+              "api": "CreateJobObjectW",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "SetInformationJobObject",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "InitializeProcThreadAttributeList",
+              "ok": false,
+              "win32": 122,
+              "injected": false
+            },
+            {
+              "api": "InitializeProcThreadAttributeList",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "UpdateProcThreadAttribute",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "CreateProcessW",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "AssignProcessToJobObject",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "IsProcessInJob",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "QueryInformationJobObject",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "ResumeThread",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "IsProcessInJob",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "QueryInformationJobObject",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "IsProcessInJob",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "IsProcessInJob",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "IsProcessInJob",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "IsProcessInJob",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "QueryInformationJobObject",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "CancelSynchronousIo",
+              "ok": false,
+              "win32": 1168,
+              "injected": false
+            }
+          ],
+          "cleanup": {
+            "state": "STOPPED",
+            "failure": null,
+            "shutdown_error": null,
+            "cleanup_verified": true,
+            "cleanup_errors": [],
+            "stop_mode": "graceful",
+            "close_monotonic": 37040.437,
+            "exits": {
+              "29956": {
+                "exit_code": 0,
+                "observed_monotonic": 37040.437
+              },
+              "2716": {
+                "exit_code": 0,
+                "observed_monotonic": 37040.437
+              },
+              "40332": {
+                "exit_code": 0,
+                "observed_monotonic": 37040.437
+              }
+            },
+            "diagnostics": "",
+            "diagnostic_bytes": 0,
+            "io_threads_alive": 0
+          }
+        },
+        "injection": [
+          {
+            "apis": [
+              {
+                "api": "CreateJobObjectW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "SetInformationJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": false,
+                "win32": 122,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "CreateProcessW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "AssignProcessToJobObject",
+                "ok": false,
+                "win32": 87,
+                "injected": true
+              },
+              {
+                "api": "TerminateProcess",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              }
+            ],
+            "mode": "fallback",
+            "stage": "AssignProcessToJobObject",
+            "cleanup": {
+              "state": "FAILED",
+              "failure": "AssignProcessToJobObject failed (Win32 87)",
+              "shutdown_error": null,
+              "cleanup_verified": true,
+              "cleanup_errors": [],
+              "stop_mode": null,
+              "close_monotonic": null,
+              "exits": {},
+              "diagnostics": "",
+              "diagnostic_bytes": 0,
+              "io_threads_alive": 0
+            },
+            "retained_roots": [
+              {
+                "pid": 31612,
+                "exit_code": 91
+              }
+            ]
+          },
+          {
+            "apis": [
+              {
+                "api": "CreateJobObjectW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "SetInformationJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": false,
+                "win32": 122,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "CreateProcessW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "AssignProcessToJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "IsProcessInJob",
+                "ok": false,
+                "win32": 87,
+                "injected": true
+              }
+            ],
+            "mode": "fallback",
+            "stage": "IsProcessInJob",
+            "cleanup": {
+              "state": "FAILED",
+              "failure": "IsProcessInJob failed (Win32 87)",
+              "shutdown_error": null,
+              "cleanup_verified": true,
+              "cleanup_errors": [],
+              "stop_mode": null,
+              "close_monotonic": null,
+              "exits": {},
+              "diagnostics": "",
+              "diagnostic_bytes": 0,
+              "io_threads_alive": 0
+            },
+            "retained_roots": [
+              {
+                "pid": 38324,
+                "exit_code": 0
+              }
+            ]
+          },
+          {
+            "apis": [
+              {
+                "api": "CreateJobObjectW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "SetInformationJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": false,
+                "win32": 122,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "CreateProcessW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "AssignProcessToJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "IsProcessInJob",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "QueryInformationJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "ResumeThread",
+                "ok": false,
+                "win32": 87,
+                "injected": true
+              }
+            ],
+            "mode": "fallback",
+            "stage": "ResumeThread",
+            "cleanup": {
+              "state": "FAILED",
+              "failure": "ResumeThread failed (Win32 87)",
+              "shutdown_error": null,
+              "cleanup_verified": true,
+              "cleanup_errors": [],
+              "stop_mode": null,
+              "close_monotonic": null,
+              "exits": {},
+              "diagnostics": "",
+              "diagnostic_bytes": 0,
+              "io_threads_alive": 0
+            },
+            "retained_roots": [
+              {
+                "pid": 40708,
+                "exit_code": 0
+              }
+            ]
+          },
+          {
+            "apis": [
+              {
+                "api": "CreateJobObjectW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "SetInformationJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": false,
+                "win32": 122,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "CreateProcessW",
+                "ok": false,
+                "win32": 87,
+                "injected": true
+              }
+            ],
+            "mode": "primary",
+            "stage": "CreateProcessW",
+            "cleanup": {
+              "state": "FAILED",
+              "failure": "CreateProcessW failed (Win32 87)",
+              "shutdown_error": null,
+              "cleanup_verified": true,
+              "cleanup_errors": [],
+              "stop_mode": null,
+              "close_monotonic": null,
+              "exits": {},
+              "diagnostics": "",
+              "diagnostic_bytes": 0,
+              "io_threads_alive": 0
+            },
+            "retained_roots": []
+          }
+        ]
+      }
+    },
+    "A4": {
+      "expected": "complete live tree is contained and no unrelated process inherits a private endpoint",
+      "classification": "PASS",
+      "elapsed_s": 1.4219999999986612,
+      "observed": {
+        "topology": {
+          "mode": "job_list",
+          "launcher_pid": 38316,
+          "worker_pid": 38544,
+          "job_flags": 8192,
+          "assigned": 5,
+          "returned": 5,
+          "processes": [
+            {
+              "pid": 38316,
+              "image": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+              "created_filetime": 134406154586852533,
+              "parent_pid": 30856,
+              "is_member": true,
+              "alive": true
+            },
+            {
+              "pid": 7352,
+              "image": "C:\\Windows\\System32\\conhost.exe",
+              "created_filetime": 134406154586988483,
+              "parent_pid": 38316,
+              "is_member": true,
+              "alive": true
+            },
+            {
+              "pid": 28380,
+              "image": "C:\\Program Files\\Python312\\python.exe",
+              "created_filetime": 134406154590413181,
+              "parent_pid": 38544,
+              "is_member": true,
+              "alive": true
+            },
+            {
+              "pid": 36388,
+              "image": "C:\\Program Files\\Python312\\python.exe",
+              "created_filetime": 134406154592680106,
+              "parent_pid": 28380,
+              "is_member": true,
+              "alive": true
+            },
+            {
+              "pid": 38544,
+              "image": "C:\\Program Files\\Python312\\python.exe",
+              "created_filetime": 134406154587310092,
+              "parent_pid": 38316,
+              "is_member": true,
+              "alive": true
+            }
+          ],
+          "child": {
+            "pid": 28380,
+            "inherited_pipe_candidates": [],
+            "probes": [
+              {
+                "handle": 1364,
+                "result": 0,
+                "win32": 6
+              },
+              {
+                "handle": 1384,
+                "result": 0,
+                "win32": 6
+              },
+              {
+                "handle": 1400,
+                "result": 0,
+                "win32": 6
+              },
+              {
+                "handle": 192,
+                "result": 0,
+                "win32": 6
+              },
+              {
+                "handle": 196,
+                "result": 0,
+                "win32": 6
+              },
+              {
+                "handle": 200,
+                "result": 0,
+                "win32": 6
+              }
+            ]
+          },
+          "grandchild": {
+            "pid": 36388,
+            "inherited_pipe_candidates": [],
+            "probes": [
+              {
+                "handle": 1364,
+                "result": 0,
+                "win32": 6
+              },
+              {
+                "handle": 1384,
+                "result": 0,
+                "win32": 6
+              },
+              {
+                "handle": 1400,
+                "result": 0,
+                "win32": 6
+              },
+              {
+                "handle": 192,
+                "result": 0,
+                "win32": 6
+              },
+              {
+                "handle": 196,
+                "result": 0,
+                "win32": 6
+              },
+              {
+                "handle": 200,
+                "result": 0,
+                "win32": 6
+              }
+            ]
+          },
+          "console_hosts": [
+            {
+              "pid": 7352,
+              "image": "C:\\Windows\\System32\\conhost.exe",
+              "created_filetime": 134406154586988483,
+              "parent_pid": 38316,
+              "is_member": true,
+              "alive": true
+            }
+          ]
+        },
+        "concurrent_sibling": {
+          "pid": 37968,
+          "pipe_candidates": [],
+          "probes": [
+            {
+              "handle": 1364,
+              "result": 0,
+              "win32": 6
+            },
+            {
+              "handle": 1384,
+              "result": 0,
+              "win32": 6
+            },
+            {
+              "handle": 1400,
+              "result": 0,
+              "win32": 6
+            }
+          ]
+        },
+        "sentinel_signaled": false,
+        "launch": {
+          "executable": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+          "base_executable": "C:\\Program Files\\Python312\\python.exe",
+          "argv_before_handle_list": [
+            "-I",
+            "-B",
+            "-u",
+            "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\core\\isolated_worker\\worker.py",
+            "--fixture",
+            "tree",
+            "--scratch",
+            "C:\\Users\\SIDDHA~1\\AppData\\Local\\Temp\\mk37-1a-tree-ar6bhco0",
+            "--sentinel",
+            "1224"
+          ],
+          "cwd": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\core\\isolated_worker",
+          "native_command_line": "\"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe\" -I -B -u \"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\core\\isolated_worker\\worker.py\" --fixture tree --scratch C:\\Users\\SIDDHA~1\\AppData\\Local\\Temp\\mk37-1a-tree-ar6bhco0 --sentinel 1224 --pipe-handles 1364 1384 1400"
+        },
+        "apis": [
+          {
+            "api": "CreateJobObjectW",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "SetInformationJobObject",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "InitializeProcThreadAttributeList",
+            "ok": false,
+            "win32": 122,
+            "injected": false
+          },
+          {
+            "api": "InitializeProcThreadAttributeList",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "UpdateProcThreadAttribute",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "UpdateProcThreadAttribute",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "CreateProcessW",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "QueryInformationJobObject",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "ResumeThread",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "QueryInformationJobObject",
+            "ok": false,
+            "win32": 234,
+            "injected": false
+          },
+          {
+            "api": "QueryInformationJobObject",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "QueryInformationJobObject",
+            "ok": false,
+            "win32": 234,
+            "injected": false
+          },
+          {
+            "api": "QueryInformationJobObject",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "CancelSynchronousIo",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "CancelSynchronousIo",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          }
+        ],
+        "cleanup": {
+          "state": "STOPPED",
+          "failure": null,
+          "shutdown_error": null,
+          "cleanup_verified": true,
+          "cleanup_errors": [],
+          "stop_mode": "forced",
+          "close_monotonic": 37041.937,
+          "exits": {
+            "38316": {
+              "exit_code": 0,
+              "observed_monotonic": 37041.937
+            },
+            "38544": {
+              "exit_code": 0,
+              "observed_monotonic": 37041.937
+            },
+            "7352": {
+              "exit_code": 0,
+              "observed_monotonic": 37041.937
+            },
+            "28380": {
+              "exit_code": 0,
+              "observed_monotonic": 37041.937
+            },
+            "36388": {
+              "exit_code": 0,
+              "observed_monotonic": 37041.937
+            }
+          },
+          "diagnostics": "sentinel-call=0 {\"result\": 0, \"win32\": 6}\n",
+          "diagnostic_bytes": 42,
+          "io_threads_alive": 0
+        }
+      }
+    },
+    "A5": {
+      "expected": "bounded framing, version handling and correlation reject invalid input",
+      "classification": "PASS",
+      "elapsed_s": 1.1880000000019209,
+      "observed": {
+        "codec_tests": {
+          "run": 5,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "output": "test_fragmentation_and_combined_frames (test_isolated_worker_protocol.ProtocolTests.test_fragmentation_and_combined_frames) ... ok\ntest_malformed_or_truncated_input (test_isolated_worker_protocol.ProtocolTests.test_malformed_or_truncated_input) ... ok\ntest_oversize_is_rejected_from_prefix_alone (test_isolated_worker_protocol.ProtocolTests.test_oversize_is_rejected_from_prefix_alone) ... ok\ntest_payload_limit_and_serialized_limit_are_independent (test_isolated_worker_protocol.ProtocolTests.test_payload_limit_and_serialized_limit_are_independent) ... ok\ntest_schema_errors_and_unsupported_version_are_distinct (test_isolated_worker_protocol.ProtocolTests.test_schema_errors_and_unsupported_version_are_distinct) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.003s\n\nOK\n"
+        },
+        "recoverable_error": "UNSUPPORTED_OPERATION",
+        "cleanup": {
+          "state": "STOPPED",
+          "failure": null,
+          "shutdown_error": null,
+          "cleanup_verified": true,
+          "cleanup_errors": [],
+          "stop_mode": "graceful",
+          "close_monotonic": 37042.296,
+          "exits": {
+            "36612": {
+              "exit_code": 0,
+              "observed_monotonic": 37042.296
+            },
+            "19424": {
+              "exit_code": 0,
+              "observed_monotonic": 37042.296
+            },
+            "39020": {
+              "exit_code": 0,
+              "observed_monotonic": 37042.296
+            }
+          },
+          "diagnostics": "",
+          "diagnostic_bytes": 0,
+          "io_threads_alive": 0
+        },
+        "worker_rejected_unsupported_hello": {
+          "state": "FAILED",
+          "failure": "UNSUPPORTED_VERSION",
+          "shutdown_error": null,
+          "cleanup_verified": true,
+          "cleanup_errors": [],
+          "stop_mode": "forced",
+          "close_monotonic": 37042.609,
+          "exits": {
+            "15120": {
+              "exit_code": 0,
+              "observed_monotonic": 37042.609
+            },
+            "35344": {
+              "exit_code": 0,
+              "observed_monotonic": 37042.609
+            },
+            "39084": {
+              "exit_code": 0,
+              "observed_monotonic": 37042.609
+            }
+          },
+          "diagnostics": "",
+          "diagnostic_bytes": 0,
+          "io_threads_alive": 0
+        },
+        "version_mismatch": {
+          "fixture": "version-mismatch",
+          "elapsed_s": 0.25,
+          "outcome": [
+            "ProtocolError",
+            "response has unsupported protocol version"
+          ],
+          "cleanup": {
+            "state": "FAILED",
+            "failure": "response has unsupported protocol version",
+            "shutdown_error": null,
+            "cleanup_verified": true,
+            "cleanup_errors": [],
+            "stop_mode": "forced",
+            "close_monotonic": 37042.875,
+            "exits": {
+              "34608": {
+                "exit_code": 0,
+                "observed_monotonic": 37042.875
+              },
+              "37792": {
+                "exit_code": 0,
+                "observed_monotonic": 37042.875
+              },
+              "13068": {
+                "exit_code": 0,
+                "observed_monotonic": 37042.875
+              }
+            },
+            "diagnostics": "",
+            "diagnostic_bytes": 0,
+            "io_threads_alive": 0
+          }
+        },
+        "wrong_request_id": {
+          "fixture": "bad-id",
+          "elapsed_s": 0.0,
+          "outcome": [
+            "ProtocolError",
+            "unexpected, duplicate or stale response"
+          ],
+          "cleanup": {
+            "state": "FAILED",
+            "failure": "unexpected, duplicate or stale response",
+            "shutdown_error": null,
+            "cleanup_verified": true,
+            "cleanup_errors": [],
+            "stop_mode": "forced",
+            "close_monotonic": 37043.125,
+            "exits": {
+              "37540": {
+                "exit_code": 0,
+                "observed_monotonic": 37043.125
+              },
+              "36464": {
+                "exit_code": 0,
+                "observed_monotonic": 37043.125
+              },
+              "31468": {
+                "exit_code": 0,
+                "observed_monotonic": 37043.125
+              }
+            },
+            "diagnostics": "",
+            "diagnostic_bytes": 0,
+            "io_threads_alive": 0
+          }
+        }
+      }
+    },
+    "A6": {
+      "expected": "blocked I/O, stalled handshake and ACK, and a real late response respect deadlines",
+      "classification": "PASS",
+      "elapsed_s": 30.406000000002678,
+      "observed": {
+        "startup": {
+          "fixture": "startup-hang",
+          "elapsed_s": 15.0,
+          "outcome": [
+            "TimeoutError",
+            "startup deadline"
+          ],
+          "cleanup": {
+            "state": "FAILED",
+            "failure": "startup deadline",
+            "shutdown_error": null,
+            "cleanup_verified": true,
+            "cleanup_errors": [],
+            "stop_mode": "forced",
+            "close_monotonic": 37058.14,
+            "exits": {
+              "25164": {
+                "exit_code": 0,
+                "observed_monotonic": 37058.14
+              },
+              "40576": {
+                "exit_code": 0,
+                "observed_monotonic": 37058.14
+              },
+              "39328": {
+                "exit_code": 0,
+                "observed_monotonic": 37058.14
+              }
+            },
+            "diagnostics": "startup-stalled\n",
+            "diagnostic_bytes": 16,
+            "io_threads_alive": 0
+          }
+        },
+        "blocked_write": {
+          "fixture": "no-read",
+          "elapsed_s": 5.0,
+          "outcome": [
+            "TimeoutError",
+            "request deadline"
+          ],
+          "cleanup": {
+            "state": "FAILED",
+            "failure": "request deadline",
+            "shutdown_error": null,
+            "cleanup_verified": true,
+            "cleanup_errors": [],
+            "stop_mode": "forced",
+            "close_monotonic": 37063.359,
+            "exits": {
+              "29700": {
+                "exit_code": 0,
+                "observed_monotonic": 37063.359
+              },
+              "25932": {
+                "exit_code": 0,
+                "observed_monotonic": 37063.359
+              },
+              "39500": {
+                "exit_code": 0,
+                "observed_monotonic": 37063.359
+              }
+            },
+            "diagnostics": "reader-paused\n",
+            "diagnostic_bytes": 14,
+            "io_threads_alive": 0
+          },
+          "native_write": {
+            "size_bytes": 131125,
+            "elapsed_s": 5.0,
+            "success": false,
+            "win32": 995
+          }
+        },
+        "partial_read": {
+          "fixture": "partial",
+          "elapsed_s": 5.01600000000326,
+          "outcome": [
+            "TimeoutError",
+            "request deadline"
+          ],
+          "cleanup": {
+            "state": "FAILED",
+            "failure": "request deadline",
+            "shutdown_error": null,
+            "cleanup_verified": true,
+            "cleanup_errors": [],
+            "stop_mode": "forced",
+            "close_monotonic": 37068.656,
+            "exits": {
+              "31164": {
+                "exit_code": 0,
+                "observed_monotonic": 37068.656
+              },
+              "38720": {
+                "exit_code": 0,
+                "observed_monotonic": 37068.656
+              },
+              "35520": {
+                "exit_code": 0,
+                "observed_monotonic": 37068.656
+              }
+            },
+            "diagnostics": "partial-response\n",
+            "diagnostic_bytes": 17,
+            "io_threads_alive": 0
+          }
+        },
+        "flood": {
+          "state": "STOPPED",
+          "failure": null,
+          "shutdown_error": null,
+          "cleanup_verified": true,
+          "cleanup_errors": [],
+          "stop_mode": "graceful",
+          "close_monotonic": 37069.031,
+          "exits": {
+            "34080": {
+              "exit_code": 0,
+              "observed_monotonic": 37069.031
+            },
+            "37968": {
+              "exit_code": 0,
+              "observed_monotonic": 37069.031
+            },
+            "38112": {
+              "exit_code": 0,
+              "observed_monotonic": 37069.031
+            }
+          },
+          "diagnostics": "<repeated synthetic bytes>",
+          "diagnostic_bytes": 262144,
+          "io_threads_alive": 0
+        },
+        "ack_hung": {
+          "elapsed_s": 3.0159999999959837,
+          "cleanup": {
+            "state": "STOPPED",
+            "failure": null,
+            "shutdown_error": "graceful shutdown deadline",
+            "cleanup_verified": true,
+            "cleanup_errors": [],
+            "stop_mode": "forced",
+            "close_monotonic": 37072.312,
+            "exits": {
+              "29036": {
+                "exit_code": 0,
+                "observed_monotonic": 37072.312
+              },
+              "30944": {
+                "exit_code": 0,
+                "observed_monotonic": 37072.312
+              },
+              "35576": {
+                "exit_code": 0,
+                "observed_monotonic": 37072.312
+              }
+            },
+            "diagnostics": "ack-sent\n",
+            "diagnostic_bytes": 9,
+            "io_threads_alive": 0
+          }
+        },
+        "late": {
+          "state": "FAILED",
+          "failure": "request deadline",
+          "shutdown_error": null,
+          "cleanup_verified": true,
+          "cleanup_errors": [],
+          "stop_mode": "forced",
+          "close_monotonic": 37072.843,
+          "exits": {
+            "37084": {
+              "exit_code": 0,
+              "observed_monotonic": 37073.531
+            },
+            "38544": {
+              "exit_code": 0,
+              "observed_monotonic": 37073.531
+            },
+            "12556": {
+              "exit_code": 0,
+              "observed_monotonic": 37073.531
+            }
+          },
+          "diagnostics": "request-received\nlate-sent\n",
+          "diagnostic_bytes": 27,
+          "io_threads_alive": 0
+        }
+      }
+    },
+    "A7": {
+      "expected": "synchronized startup/request/shutdown races and repeated cleanup are safe",
+      "classification": "PASS",
+      "elapsed_s": 5.531999999999243,
+      "observed": {
+        "run": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "output": "test_ack_without_process_exit_forces_cleanup (test_isolated_worker_lifecycle.LifecycleTests.test_ack_without_process_exit_forces_cleanup) ... ok\ntest_active_request_cancellation_is_delivered_once (test_isolated_worker_lifecycle.LifecycleTests.test_active_request_cancellation_is_delivered_once) ... ok\ntest_delayed_native_return_after_start_timeout_cannot_resume (test_isolated_worker_lifecycle.LifecycleTests.test_delayed_native_return_after_start_timeout_cannot_resume) ... ok\ntest_late_create_return_reaps_new_handles_without_resume (test_isolated_worker_lifecycle.LifecycleTests.test_late_create_return_reaps_new_handles_without_resume) ... ok\ntest_outstanding_resume_is_contained_when_cancelled (test_isolated_worker_lifecycle.LifecycleTests.test_outstanding_resume_is_contained_when_cancelled) ... ok\ntest_real_handshake_request_ping_and_repeated_stop (test_isolated_worker_lifecycle.LifecycleTests.test_real_handshake_request_ping_and_repeated_stop) ... ok\ntest_request_timeout_cannot_be_completed_by_a_later_response (test_isolated_worker_lifecycle.LifecycleTests.test_request_timeout_cannot_be_completed_by_a_later_response) ... ok\ntest_stop_racing_startup_prevents_resume (test_isolated_worker_lifecycle.LifecycleTests.test_stop_racing_startup_prevents_resume) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 5.532s\n\nOK\n"
+      }
+    },
+    "A8": {
+      "expected": "native and channel failures surface and release owned resources",
+      "classification": "PASS",
+      "elapsed_s": 0.6719999999986612,
+      "observed": {
+        "native_failures": [
+          {
+            "apis": [
+              {
+                "api": "CreateJobObjectW",
+                "ok": false,
+                "win32": 87,
+                "injected": true
+              }
+            ],
+            "mode": "primary",
+            "stage": "CreateJobObjectW",
+            "cleanup": {
+              "state": "FAILED",
+              "failure": "CreateJobObjectW failed (Win32 87)",
+              "shutdown_error": null,
+              "cleanup_verified": true,
+              "cleanup_errors": [],
+              "stop_mode": null,
+              "close_monotonic": null,
+              "exits": {},
+              "diagnostics": "",
+              "diagnostic_bytes": 0,
+              "io_threads_alive": 0
+            },
+            "retained_roots": []
+          },
+          {
+            "apis": [
+              {
+                "api": "CreateJobObjectW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "SetInformationJobObject",
+                "ok": false,
+                "win32": 87,
+                "injected": true
+              }
+            ],
+            "mode": "primary",
+            "stage": "SetInformationJobObject",
+            "cleanup": {
+              "state": "FAILED",
+              "failure": "SetInformationJobObject failed (Win32 87)",
+              "shutdown_error": null,
+              "cleanup_verified": true,
+              "cleanup_errors": [],
+              "stop_mode": null,
+              "close_monotonic": null,
+              "exits": {},
+              "diagnostics": "",
+              "diagnostic_bytes": 0,
+              "io_threads_alive": 0
+            },
+            "retained_roots": []
+          },
+          {
+            "apis": [
+              {
+                "api": "CreateJobObjectW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "SetInformationJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": false,
+                "win32": 122,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "CreateProcessW",
+                "ok": false,
+                "win32": 87,
+                "injected": true
+              }
+            ],
+            "mode": "primary",
+            "stage": "CreateProcessW",
+            "cleanup": {
+              "state": "FAILED",
+              "failure": "CreateProcessW failed (Win32 87)",
+              "shutdown_error": null,
+              "cleanup_verified": true,
+              "cleanup_errors": [],
+              "stop_mode": null,
+              "close_monotonic": null,
+              "exits": {},
+              "diagnostics": "",
+              "diagnostic_bytes": 0,
+              "io_threads_alive": 0
+            },
+            "retained_roots": []
+          },
+          {
+            "apis": [
+              {
+                "api": "CreateJobObjectW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "SetInformationJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": false,
+                "win32": 122,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "CreateProcessW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "IsProcessInJob",
+                "ok": false,
+                "win32": 87,
+                "injected": true
+              }
+            ],
+            "mode": "primary",
+            "stage": "IsProcessInJob",
+            "cleanup": {
+              "state": "FAILED",
+              "failure": "IsProcessInJob failed (Win32 87)",
+              "shutdown_error": null,
+              "cleanup_verified": true,
+              "cleanup_errors": [],
+              "stop_mode": null,
+              "close_monotonic": null,
+              "exits": {},
+              "diagnostics": "",
+              "diagnostic_bytes": 0,
+              "io_threads_alive": 0
+            },
+            "retained_roots": [
+              {
+                "pid": 37020,
+                "exit_code": 0
+              }
+            ]
+          },
+          {
+            "apis": [
+              {
+                "api": "CreateJobObjectW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "SetInformationJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": false,
+                "win32": 122,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "CreateProcessW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "IsProcessInJob",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "QueryInformationJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "ResumeThread",
+                "ok": false,
+                "win32": 87,
+                "injected": true
+              }
+            ],
+            "mode": "primary",
+            "stage": "ResumeThread",
+            "cleanup": {
+              "state": "FAILED",
+              "failure": "ResumeThread failed (Win32 87)",
+              "shutdown_error": null,
+              "cleanup_verified": true,
+              "cleanup_errors": [],
+              "stop_mode": null,
+              "close_monotonic": null,
+              "exits": {},
+              "diagnostics": "",
+              "diagnostic_bytes": 0,
+              "io_threads_alive": 0
+            },
+            "retained_roots": [
+              {
+                "pid": 22848,
+                "exit_code": 0
+              }
+            ]
+          },
+          {
+            "apis": [
+              {
+                "api": "CreateJobObjectW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "SetInformationJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": false,
+                "win32": 122,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "CreateProcessW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "AssignProcessToJobObject",
+                "ok": false,
+                "win32": 87,
+                "injected": true
+              },
+              {
+                "api": "TerminateProcess",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              }
+            ],
+            "mode": "fallback",
+            "stage": "AssignProcessToJobObject",
+            "cleanup": {
+              "state": "FAILED",
+              "failure": "AssignProcessToJobObject failed (Win32 87)",
+              "shutdown_error": null,
+              "cleanup_verified": true,
+              "cleanup_errors": [],
+              "stop_mode": null,
+              "close_monotonic": null,
+              "exits": {},
+              "diagnostics": "",
+              "diagnostic_bytes": 0,
+              "io_threads_alive": 0
+            },
+            "retained_roots": [
+              {
+                "pid": 30704,
+                "exit_code": 91
+              }
+            ]
+          }
+        ],
+        "injected_broken_pipe": {
+          "state": "FAILED",
+          "failure": "WriteFile failed (Win32 109)",
+          "shutdown_error": null,
+          "cleanup_verified": true,
+          "cleanup_errors": [],
+          "stop_mode": "forced",
+          "close_monotonic": 37079.296,
+          "exits": {
+            "36604": {
+              "exit_code": 0,
+              "observed_monotonic": 37079.296
+            },
+            "36224": {
+              "exit_code": 0,
+              "observed_monotonic": 37079.296
+            },
+            "33392": {
+              "exit_code": 0,
+              "observed_monotonic": 37079.296
+            }
+          },
+          "diagnostics": "",
+          "diagnostic_bytes": 0,
+          "io_threads_alive": 0
+        },
+        "unexpected_eof": {
+          "fixture": "eof",
+          "elapsed_s": 0.0,
+          "outcome": [
+            "EOFError",
+            "protocol pipe closed"
+          ],
+          "cleanup": {
+            "state": "FAILED",
+            "failure": "protocol pipe closed",
+            "shutdown_error": null,
+            "cleanup_verified": true,
+            "cleanup_errors": [],
+            "stop_mode": "forced",
+            "close_monotonic": 37079.75,
+            "exits": {
+              "24824": {
+                "exit_code": 0,
+                "observed_monotonic": 37079.75
+              },
+              "37580": {
+                "exit_code": 0,
+                "observed_monotonic": 37079.75
+              },
+              "31752": {
+                "exit_code": 0,
+                "observed_monotonic": 37079.75
+              }
+            },
+            "diagnostics": "",
+            "diagnostic_bytes": 0,
+            "io_threads_alive": 0
+          }
+        },
+        "crash": {
+          "fixture": "crash",
+          "elapsed_s": 0.0,
+          "outcome": [
+            "EOFError",
+            "protocol pipe closed"
+          ],
+          "cleanup": {
+            "state": "FAILED",
+            "failure": "protocol pipe closed",
+            "shutdown_error": null,
+            "cleanup_verified": true,
+            "cleanup_errors": [],
+            "stop_mode": "forced",
+            "close_monotonic": 37079.5,
+            "exits": {
+              "37360": {
+                "exit_code": 71,
+                "observed_monotonic": 37079.5
+              },
+              "2608": {
+                "exit_code": 71,
+                "observed_monotonic": 37079.5
+              },
+              "24136": {
+                "exit_code": 0,
+                "observed_monotonic": 37079.5
+              }
+            },
+            "diagnostics": "",
+            "diagnostic_bytes": 0,
+            "io_threads_alive": 0
+          }
+        }
+      }
+    },
+    "A9": {
+      "expected": "explicit breakaway denies creation or produces an exactly contained suspended process",
+      "classification": "PASS",
+      "elapsed_s": 0.6399999999994179,
+      "observed": {
+        "attempt": {
+          "created": false,
+          "win32": 5,
+          "pid": 0,
+          "resumed": false,
+          "probe_pid": 18176
+        },
+        "probe_topology": {
+          "mode": "job_list",
+          "launcher_pid": 2652,
+          "worker_pid": 32732,
+          "job_flags": 8192,
+          "assigned": 4,
+          "returned": 4,
+          "processes": [
+            {
+              "pid": 2652,
+              "image": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+              "created_filetime": 134406154973501314,
+              "parent_pid": 30856,
+              "is_member": true,
+              "alive": true
+            },
+            {
+              "pid": 1204,
+              "image": "C:\\Windows\\System32\\conhost.exe",
+              "created_filetime": 134406154973613524,
+              "parent_pid": 2652,
+              "is_member": true,
+              "alive": true
+            },
+            {
+              "pid": 18176,
+              "image": "C:\\Program Files\\Python312\\python.exe",
+              "created_filetime": 134406154975667419,
+              "parent_pid": 32732,
+              "is_member": true,
+              "alive": true
+            },
+            {
+              "pid": 32732,
+              "image": "C:\\Program Files\\Python312\\python.exe",
+              "created_filetime": 134406154973842818,
+              "parent_pid": 2652,
+              "is_member": true,
+              "alive": true
+            }
+          ]
+        },
+        "probe_cleanup": {
+          "verified": true,
+          "pid": 0
+        },
+        "cleanup": {
+          "state": "STOPPED",
+          "failure": null,
+          "shutdown_error": null,
+          "cleanup_verified": true,
+          "cleanup_errors": [],
+          "stop_mode": "forced",
+          "close_monotonic": 37080.39,
+          "exits": {
+            "2652": {
+              "exit_code": 0,
+              "observed_monotonic": 37080.39
+            },
+            "32732": {
+              "exit_code": 0,
+              "observed_monotonic": 37080.39
+            },
+            "1204": {
+              "exit_code": 0,
+              "observed_monotonic": 37080.39
+            },
+            "18176": {
+              "exit_code": 0,
+              "observed_monotonic": 37080.39
+            }
+          },
+          "diagnostics": "",
+          "diagnostic_bytes": 0,
+          "io_threads_alive": 0
+        }
+      }
+    },
+    "A10": {
+      "expected": "both causal tests observe target exits and survival of a separate live control",
+      "classification": "PASS",
+      "elapsed_s": 1.860000000000582,
+      "observed": {
+        "final_handle": {
+          "target": {
+            "mode": "job_list",
+            "launcher_pid": 38752,
+            "worker_pid": 36952,
+            "job_flags": 8192,
+            "assigned": 5,
+            "returned": 5,
+            "processes": [
+              {
+                "pid": 38752,
+                "image": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+                "created_filetime": 134406154979909894,
+                "parent_pid": 30856,
+                "is_member": true,
+                "alive": true
+              },
+              {
+                "pid": 30440,
+                "image": "C:\\Windows\\System32\\conhost.exe",
+                "created_filetime": 134406154980044301,
+                "parent_pid": 38752,
+                "is_member": true,
+                "alive": true
+              },
+              {
+                "pid": 32868,
+                "image": "C:\\Program Files\\Python312\\python.exe",
+                "created_filetime": 134406154981967495,
+                "parent_pid": 36952,
+                "is_member": true,
+                "alive": true
+              },
+              {
+                "pid": 31464,
+                "image": "C:\\Program Files\\Python312\\python.exe",
+                "created_filetime": 134406154983633802,
+                "parent_pid": 32868,
+                "is_member": true,
+                "alive": true
+              },
+              {
+                "pid": 36952,
+                "image": "C:\\Program Files\\Python312\\python.exe",
+                "created_filetime": 134406154980297606,
+                "parent_pid": 38752,
+                "is_member": true,
+                "alive": true
+              }
+            ],
+            "child": {
+              "pid": 32868,
+              "inherited_pipe_candidates": [],
+              "probes": [
+                {
+                  "handle": 1312,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 756,
+                  "result": 1,
+                  "win32": 0
+                },
+                {
+                  "handle": 968,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 192,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 196,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 200,
+                  "result": 0,
+                  "win32": 6
+                }
+              ]
+            },
+            "grandchild": {
+              "pid": 31464,
+              "inherited_pipe_candidates": [],
+              "probes": [
+                {
+                  "handle": 1312,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 756,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 968,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 192,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 196,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 200,
+                  "result": 0,
+                  "win32": 6
+                }
+              ]
+            },
+            "console_hosts": [
+              {
+                "pid": 30440,
+                "image": "C:\\Windows\\System32\\conhost.exe",
+                "created_filetime": 134406154980044301,
+                "parent_pid": 38752,
+                "is_member": true,
+                "alive": true
+              }
+            ]
+          },
+          "control": {
+            "mode": "job_list",
+            "launcher_pid": 33080,
+            "worker_pid": 39808,
+            "job_flags": 8192,
+            "assigned": 5,
+            "returned": 5,
+            "processes": [
+              {
+                "pid": 33080,
+                "image": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+                "created_filetime": 134406154982189393,
+                "parent_pid": 30856,
+                "is_member": true,
+                "alive": true
+              },
+              {
+                "pid": 38456,
+                "image": "C:\\Windows\\System32\\conhost.exe",
+                "created_filetime": 134406154982303248,
+                "parent_pid": 33080,
+                "is_member": true,
+                "alive": true
+              },
+              {
+                "pid": 35944,
+                "image": "C:\\Program Files\\Python312\\python.exe",
+                "created_filetime": 134406154984250731,
+                "parent_pid": 39808,
+                "is_member": true,
+                "alive": true
+              },
+              {
+                "pid": 10356,
+                "image": "C:\\Program Files\\Python312\\python.exe",
+                "created_filetime": 134406154985991533,
+                "parent_pid": 35944,
+                "is_member": true,
+                "alive": true
+              },
+              {
+                "pid": 39808,
+                "image": "C:\\Program Files\\Python312\\python.exe",
+                "created_filetime": 134406154982541323,
+                "parent_pid": 33080,
+                "is_member": true,
+                "alive": true
+              }
+            ],
+            "child": {
+              "pid": 35944,
+              "inherited_pipe_candidates": [],
+              "probes": [
+                {
+                  "handle": 1116,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 1788,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 1692,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 184,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 188,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 192,
+                  "result": 0,
+                  "win32": 6
+                }
+              ]
+            },
+            "grandchild": {
+              "pid": 10356,
+              "inherited_pipe_candidates": [],
+              "probes": [
+                {
+                  "handle": 1116,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 1788,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 1692,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 184,
+                  "result": 1,
+                  "win32": 0
+                },
+                {
+                  "handle": 188,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 192,
+                  "result": 0,
+                  "win32": 6
+                }
+              ]
+            },
+            "console_hosts": [
+              {
+                "pid": 38456,
+                "image": "C:\\Windows\\System32\\conhost.exe",
+                "created_filetime": 134406154982303248,
+                "parent_pid": 33080,
+                "is_member": true,
+                "alive": true
+              }
+            ]
+          },
+          "target_exits": {
+            "38752": {
+              "elapsed_s": 0.0,
+              "exit_code": 0
+            },
+            "30440": {
+              "elapsed_s": 0.0,
+              "exit_code": 0
+            },
+            "32868": {
+              "elapsed_s": 0.0,
+              "exit_code": 0
+            },
+            "31464": {
+              "elapsed_s": 0.0,
+              "exit_code": 0
+            },
+            "36952": {
+              "elapsed_s": 0.0,
+              "exit_code": 0
+            }
+          },
+          "control_alive_before_and_after": true,
+          "target_cleanup": {
+            "state": "STOPPED",
+            "failure": null,
+            "shutdown_error": null,
+            "cleanup_verified": true,
+            "cleanup_errors": [],
+            "stop_mode": "forced",
+            "close_monotonic": 37081.25,
+            "exits": {
+              "38752": {
+                "exit_code": 0,
+                "observed_monotonic": 37081.25
+              },
+              "36952": {
+                "exit_code": 0,
+                "observed_monotonic": 37081.25
+              },
+              "30440": {
+                "exit_code": 0,
+                "observed_monotonic": 37081.25
+              },
+              "32868": {
+                "exit_code": 0,
+                "observed_monotonic": 37081.25
+              },
+              "31464": {
+                "exit_code": 0,
+                "observed_monotonic": 37081.25
+              }
+            },
+            "diagnostics": "",
+            "diagnostic_bytes": 0,
+            "io_threads_alive": 0
+          },
+          "control_cleanup": {
+            "state": "STOPPED",
+            "failure": null,
+            "shutdown_error": null,
+            "cleanup_verified": true,
+            "cleanup_errors": [],
+            "stop_mode": "forced",
+            "close_monotonic": 37081.25,
+            "exits": {
+              "33080": {
+                "exit_code": 0,
+                "observed_monotonic": 37081.25
+              },
+              "39808": {
+                "exit_code": 0,
+                "observed_monotonic": 37081.25
+              },
+              "38456": {
+                "exit_code": 0,
+                "observed_monotonic": 37081.25
+              },
+              "35944": {
+                "exit_code": 0,
+                "observed_monotonic": 37081.25
+              },
+              "10356": {
+                "exit_code": 0,
+                "observed_monotonic": 37081.25
+              }
+            },
+            "diagnostics": "",
+            "diagnostic_bytes": 0,
+            "io_threads_alive": 0
+          }
+        },
+        "supervisor_termination": {
+          "target": {
+            "owner": {
+              "pid": 28048,
+              "image": "C:\\Program Files\\Python312\\python.exe",
+              "created_filetime": 134406154988457118,
+              "parent_pid": 30856,
+              "in_ambient_job": true,
+              "ambient_job_inventory": [
+                18120,
+                28276,
+                6692,
+                25648,
+                34148,
+                3112,
+                31680,
+                944,
+                22108,
+                20096,
+                26748,
+                34540,
+                28048,
+                35004,
+                32960,
+                26868,
+                17852,
+                33008,
+                31280,
+                22716,
+                33224,
+                32936,
+                8268,
+                32796,
+                31560,
+                14084,
+                30924,
+                17080,
+                21612,
+                10484,
+                30768,
+                30856,
+                37564,
+                23696,
+                32644,
+                9460,
+                29680,
+                38328,
+                35932,
+                38780
+              ],
+              "elevated": false,
+              "integrity_rid": 8192
+            },
+            "tree": {
+              "mode": "job_list",
+              "launcher_pid": 37564,
+              "worker_pid": 9460,
+              "job_flags": 8192,
+              "assigned": 5,
+              "returned": 5,
+              "processes": [
+                {
+                  "pid": 37564,
+                  "image": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+                  "created_filetime": 134406154991516554,
+                  "parent_pid": 28048,
+                  "is_member": true,
+                  "alive": true
+                },
+                {
+                  "pid": 23696,
+                  "image": "C:\\Windows\\System32\\conhost.exe",
+                  "created_filetime": 134406154991639579,
+                  "parent_pid": 37564,
+                  "is_member": true,
+                  "alive": true
+                },
+                {
+                  "pid": 32644,
+                  "image": "C:\\Program Files\\Python312\\python.exe",
+                  "created_filetime": 134406154993436502,
+                  "parent_pid": 9460,
+                  "is_member": true,
+                  "alive": true
+                },
+                {
+                  "pid": 35580,
+                  "image": "C:\\Program Files\\Python312\\python.exe",
+                  "created_filetime": 134406154995129607,
+                  "parent_pid": 32644,
+                  "is_member": true,
+                  "alive": true
+                },
+                {
+                  "pid": 9460,
+                  "image": "C:\\Program Files\\Python312\\python.exe",
+                  "created_filetime": 134406154991856325,
+                  "parent_pid": 37564,
+                  "is_member": true,
+                  "alive": true
+                }
+              ],
+              "child": {
+                "pid": 32644,
+                "inherited_pipe_candidates": [],
+                "probes": [
+                  {
+                    "handle": 412,
+                    "result": 0,
+                    "win32": 6
+                  },
+                  {
+                    "handle": 408,
+                    "result": 1,
+                    "win32": 0
+                  },
+                  {
+                    "handle": 608,
+                    "result": 2,
+                    "win32": 0
+                  },
+                  {
+                    "handle": 180,
+                    "result": 0,
+                    "win32": 6
+                  },
+                  {
+                    "handle": 184,
+                    "result": 0,
+                    "win32": 6
+                  },
+                  {
+                    "handle": 188,
+                    "result": 0,
+                    "win32": 6
+                  }
+                ]
+              },
+              "grandchild": {
+                "pid": 35580,
+                "inherited_pipe_candidates": [],
+                "probes": [
+                  {
+                    "handle": 412,
+                    "result": 0,
+                    "win32": 6
+                  },
+                  {
+                    "handle": 408,
+                    "result": 0,
+                    "win32": 6
+                  },
+                  {
+                    "handle": 608,
+                    "result": 0,
+                    "win32": 6
+                  },
+                  {
+                    "handle": 180,
+                    "result": 0,
+                    "win32": 6
+                  },
+                  {
+                    "handle": 184,
+                    "result": 0,
+                    "win32": 6
+                  },
+                  {
+                    "handle": 188,
+                    "result": 0,
+                    "win32": 0
+                  }
+                ]
+              },
+              "console_hosts": [
+                {
+                  "pid": 23696,
+                  "image": "C:\\Windows\\System32\\conhost.exe",
+                  "created_filetime": 134406154991639579,
+                  "parent_pid": 37564,
+                  "is_member": true,
+                  "alive": true
+                }
+              ]
+            }
+          },
+          "control": {
+            "owner": {
+              "pid": 35004,
+              "image": "C:\\Program Files\\Python312\\python.exe",
+              "created_filetime": 134406154988532750,
+              "parent_pid": 30856,
+              "in_ambient_job": true,
+              "ambient_job_inventory": [
+                18120,
+                28276,
+                6692,
+                25648,
+                34148,
+                3112,
+                31680,
+                944,
+                22108,
+                20096,
+                26748,
+                34540,
+                28048,
+                35004,
+                32960,
+                26868,
+                17852,
+                33008,
+                31280,
+                22716,
+                33224,
+                32936,
+                8268,
+                32796,
+                31560,
+                14084,
+                30924,
+                17080,
+                21612,
+                10484,
+                30768,
+                30856,
+                37564,
+                23696,
+                32644,
+                9460,
+                29680,
+                38328,
+                35932,
+                38780
+              ],
+              "elevated": false,
+              "integrity_rid": 8192
+            },
+            "tree": {
+              "mode": "job_list",
+              "launcher_pid": 29680,
+              "worker_pid": 38780,
+              "job_flags": 8192,
+              "assigned": 5,
+              "returned": 5,
+              "processes": [
+                {
+                  "pid": 29680,
+                  "image": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+                  "created_filetime": 134406154991620117,
+                  "parent_pid": 35004,
+                  "is_member": true,
+                  "alive": true
+                },
+                {
+                  "pid": 38328,
+                  "image": "C:\\Windows\\System32\\conhost.exe",
+                  "created_filetime": 134406154991748992,
+                  "parent_pid": 29680,
+                  "is_member": true,
+                  "alive": true
+                },
+                {
+                  "pid": 35932,
+                  "image": "C:\\Program Files\\Python312\\python.exe",
+                  "created_filetime": 134406154993525480,
+                  "parent_pid": 38780,
+                  "is_member": true,
+                  "alive": true
+                },
+                {
+                  "pid": 40616,
+                  "image": "C:\\Program Files\\Python312\\python.exe",
+                  "created_filetime": 134406154995225643,
+                  "parent_pid": 35932,
+                  "is_member": true,
+                  "alive": true
+                },
+                {
+                  "pid": 38780,
+                  "image": "C:\\Program Files\\Python312\\python.exe",
+                  "created_filetime": 134406154991980954,
+                  "parent_pid": 29680,
+                  "is_member": true,
+                  "alive": true
+                }
+              ],
+              "child": {
+                "pid": 35932,
+                "inherited_pipe_candidates": [],
+                "probes": [
+                  {
+                    "handle": 744,
+                    "result": 0,
+                    "win32": 6
+                  },
+                  {
+                    "handle": 768,
+                    "result": 0,
+                    "win32": 6
+                  },
+                  {
+                    "handle": 784,
+                    "result": 0,
+                    "win32": 6
+                  },
+                  {
+                    "handle": 188,
+                    "result": 0,
+                    "win32": 6
+                  },
+                  {
+                    "handle": 192,
+                    "result": 1,
+                    "win32": 0
+                  },
+                  {
+                    "handle": 196,
+                    "result": 0,
+                    "win32": 6
+                  }
+                ]
+              },
+              "grandchild": {
+                "pid": 40616,
+                "inherited_pipe_candidates": [],
+                "probes": [
+                  {
+                    "handle": 744,
+                    "result": 0,
+                    "win32": 6
+                  },
+                  {
+                    "handle": 768,
+                    "result": 0,
+                    "win32": 6
+                  },
+                  {
+                    "handle": 784,
+                    "result": 0,
+                    "win32": 6
+                  },
+                  {
+                    "handle": 188,
+                    "result": 0,
+                    "win32": 6
+                  },
+                  {
+                    "handle": 192,
+                    "result": 0,
+                    "win32": 6
+                  },
+                  {
+                    "handle": 196,
+                    "result": 0,
+                    "win32": 6
+                  }
+                ]
+              },
+              "console_hosts": [
+                {
+                  "pid": 38328,
+                  "image": "C:\\Windows\\System32\\conhost.exe",
+                  "created_filetime": 134406154991748992,
+                  "parent_pid": 29680,
+                  "is_member": true,
+                  "alive": true
+                }
+              ]
+            }
+          },
+          "supervisor_exit_code": 1,
+          "supervisor_elapsed_s": 0.0,
+          "target_exits": {
+            "37564": {
+              "elapsed_s": 0.0,
+              "exit_code": 0
+            },
+            "23696": {
+              "elapsed_s": 0.0,
+              "exit_code": 0
+            },
+            "32644": {
+              "elapsed_s": 0.0,
+              "exit_code": 0
+            },
+            "35580": {
+              "elapsed_s": 0.0,
+              "exit_code": 0
+            },
+            "9460": {
+              "elapsed_s": 0.0,
+              "exit_code": 0
+            }
+          },
+          "control_exits": {
+            "29680": {
+              "elapsed_s": 0.0,
+              "exit_code": 0
+            },
+            "38328": {
+              "elapsed_s": 0.0,
+              "exit_code": 0
+            },
+            "35932": {
+              "elapsed_s": 0.0,
+              "exit_code": 0
+            },
+            "40616": {
+              "elapsed_s": 0.0,
+              "exit_code": 0
+            },
+            "38780": {
+              "elapsed_s": 0.0,
+              "exit_code": 0
+            }
+          },
+          "control_alive_before_and_after": true,
+          "observer_kept_only_process_handles": true
+        }
+      }
+    },
+    "A11": {
+      "expected": "25 successful and 25 failed cycles return to post-warm-up counts",
+      "classification": "PASS",
+      "elapsed_s": 7.985000000000582,
+      "observed": {
+        "command": [
+          "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+          "-I",
+          "-B",
+          "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\benchmarks\\isolated_worker_acceptance\\run_acceptance.py",
+          "--leaks",
+          "C:\\Users\\SIDDHA~1\\AppData\\Local\\Temp\\mk37-1a-leaks-03skyj9g\\leaks.json"
+        ],
+        "exit_code": 0,
+        "warmup": 3,
+        "successful": 25,
+        "injected_failure": 25,
+        "baseline": {
+          "native_handles": 183,
+          "native_threads": 4,
+          "owned_python_threads": 0
+        },
+        "counts": [
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          }
+        ]
+      }
+    },
+    "A12": {
+      "expected": "Git and source checks pass; owner independently verifies protected content and registry",
+      "classification": "BLOCKED",
+      "elapsed_s": 0.0,
+      "observed": {
+        "git_ref_added": [],
+        "git_ref_removed": [],
+        "status_added": [
+          "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/results.json",
+          "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/source-manifest.json",
+          "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/sources/benchmarks/isolated_worker_acceptance/run_acceptance.py",
+          "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/sources/core/isolated_worker/__init__.py",
+          "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/sources/core/isolated_worker/containment.py",
+          "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/sources/core/isolated_worker/lifecycle.py",
+          "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/sources/core/isolated_worker/protocol.py",
+          "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/sources/core/isolated_worker/worker.py",
+          "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/sources/docs/B2B_CHECKPOINT_1A.md",
+          "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/sources/tests/test_isolated_worker_containment.py",
+          "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/sources/tests/test_isolated_worker_lifecycle.py",
+          "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/sources/tests/test_isolated_worker_protocol.py",
+          "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/stderr.txt",
+          "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/stdout.txt"
+        ],
+        "status_removed": [],
+        "sources_match": true,
+        "owner_preflight": "PENDING",
+        "owner_registry_comparison": "PENDING"
+      }
+    }
+  },
+  "git_after": {
+    "head": "0a50a7190935f73447c1b46bc03173501e92e429",
+    "branch": "codex/mk37-phase0-audit",
+    "index": [
+      "100644 fe3b57b9f04060856f84b8ec598f8872135f4979 0\t.env.example",
+      "100644 eb46b7c793f8c5bf5eb1856c82bdb0725c52ce36 0\t.gitignore",
+      "100644 3b8c7e25864963fdaef9558c1cd7f292026ff7d7 0\t.orchids/orchids.json",
+      "100644 2200867e85f5e02aeaa6110ca9e809f1926c95a1 0\tARCHITECTURE.md",
+      "100644 6f1f0d6d4aa4ea67900a24710e4966e51fbc86bb 0\tLICENSE",
+      "100644 3eeb7dd0e9b85b3e1c69c36b587d286be0aafa4a 0\tNOTICE",
+      "100644 686f742d8909a4a0930532433625a366b3cc03ac 0\tREADME.md",
+      "100644 283c1d3e9ea5c6cec959f72bec40b06c1a540e20 0\tSETUP.md",
+      "100644 65e8dcdbbc180450f73831d01b28866f1d8862b7 0\tTECH_STACK.md",
+      "100644 dc10f5dafcc7e8e9a6b95d55a33734a6c47d9129 0\tactions/__init__.py",
+      "100644 6e332908646658b28a55f95c4a31f0299444dc75 0\tactions/app_launcher.py",
+      "100644 a2eb08ef5541a18791f67182d767d23839d70952 0\tactions/clipboard.py",
+      "100644 923c50da368e568aa77dd1f7022341434f573b47 0\tactions/command_runner.py",
+      "100644 3cc276f06ad14b4e03ad38ecd9c2221f50c67291 0\tactions/computer_control.py",
+      "100644 661677dc27dc1c33119159ba289af4c5980b027f 0\tactions/file_manager.py",
+      "100644 a1209d367ce7a4d706820cfe7711189fce8186d2 0\tactions/keyboard.py",
+      "100644 f52283608adbb4846776dabf74806c7bfe624ef0 0\tactions/screen_vision.py",
+      "100644 723e19350ef00d4645d465d8b091ec153637194e 0\tactions/system_control.py",
+      "100644 1ef5f66e07c624f24c96fd5eafc85b02125a95c1 0\tactions/ui_reader.py",
+      "100644 1c54deb040cce2ff1952332af8c875a18ce7162f 0\tactions/web_search.py",
+      "100644 4a8e7d4b874d74d0ec558615201fcda9395c1564 0\tactions/window_manager.py",
+      "100644 feea622bec8407fa11aabd2c65bb76f5fdc77a88 0\tbenchmarks/__init__.py",
+      "100644 8fcf7bbe31cd3e4e454e0692ed7e641c5ceacd06 0\tbenchmarks/navigation_benchmark.py",
+      "100644 33139bd4ca84929760f352f2ef4666f3686589a4 0\tconfig/Modelfile.jarvis",
+      "100644 580323af4366f5b3577a1cc7b1dab4b4b5c28ee1 0\tconfig/Modelfile.jarvis-finetuned",
+      "100644 68e56cacd00f79019d427375104b5da5ddf301a8 0\tconfig/__init__.py",
+      "100644 cb1ac8a3d99d78c6b4dd83634fb50bdf95cef276 0\tconfig/settings.template.json",
+      "100644 c766f9cfe261debce2c03298e8215e27535f7add 0\tcore/__init__.py",
+      "100644 0813182c8cc6a5ac710843d21ab00feaa0b1aadf 0\tcore/accessibility_observer.py",
+      "100644 99de0f9ca47c5540a55ef71ae5e5c81fb61fa7df 0\tcore/app_profiles.py",
+      "100644 d1e0483f5fa9819b6c4c8aaf871a6941f1380916 0\tcore/automation.py",
+      "100644 f7d5a13c089c91ed164376ff01c42c298e11c064 0\tcore/context_manager.py",
+      "100644 4a12fa0f239947add1fb75690e4adc216f31841c 0\tcore/engine.py",
+      "100644 55627c335e6859bdae441e861fb1bc5d855c2ce7 0\tcore/events.py",
+      "100644 d040bc5a389e3c7fcd7c8377c8822a568b9b5bfd 0\tcore/execution_graph.py",
+      "100644 05819151a65992ebbba02d2d40c35a3cb470edf4 0\tcore/executor.py",
+      "100644 a3e80ca763b8674cae9f37d9006e149419442733 0\tcore/failure_logger.py",
+      "100644 c48fefc2050ff92ac9b4a676c22e9f032c49613a 0\tcore/intent_router.py",
+      "100644 8d8756e2d3aea74b97f23334b4adfa0328cc4750 0\tcore/llm_router.py",
+      "100644 c84ca833d798a48cfe9c6d0bb81349155248c8ce 0\tcore/logger.py",
+      "100644 69bca07a96fdaa360dc4c178c4f1199092fb2989 0\tcore/memory.py",
+      "100644 08ce3d509f51b953e46e11c9c746a824b4facdb5 0\tcore/planner.py",
+      "100644 204e087c00f8a6a6ffd4d148ceaf6c5d7cd754d3 0\tcore/process_monitor.py",
+      "100644 e68213892bc87c2bfc59cc0bbff646a49a1854cf 0\tcore/prompt.txt",
+      "100644 df88d71637bd3d197e3ecec51d8a3e05cf4fc02b 0\tcore/providers.py",
+      "100644 8211939777c1b2fcbca1b7bbacb2aaa1510d545d 0\tcore/resource_manager.py",
+      "100644 6fcc0a426f17f498010b94596a270111cfad583c 0\tcore/state.py",
+      "100644 9f06131768f88c7f3c585f1fdd1bdbd443094b9b 0\tcore/stream_tts.py",
+      "100644 c8fc0ceff65cbfad1a15ab4fa8d30531626df243 0\tcore/stt.py",
+      "100644 23cb9ee55bea53a5a027717ddf3760809fe90c8a 0\tcore/terminal_observer.py",
+      "100644 484443f19f32bedf13f0287d274fb35c2ab02d78 0\tcore/tools.py",
+      "100644 2f0fc4453fd07315ff49f00a13b5c14e4a40ea4a 0\tcore/tts.py",
+      "100644 9409212d76be36aa24fe3490374a15eddff9d9e8 0\tcore/validator.py",
+      "100644 94c693871b9807039168a4db75cbd1d1464f20dd 0\tcore/verification.py",
+      "100644 f9b61794d7c278a45a24ad500b50b3fce3289a7a 0\tcore/wake_word.py",
+      "100644 0981518bc9b916ad711010331ee477c380581deb 0\tcore/world_state.py",
+      "100644 3b3145006f0a523af16013dbd7557cdb566cc767 0\tdocs/01_PRD.md",
+      "100644 15aa22d45d77e9539a9773fc7dffdfb39825e78d 0\tdocs/02_TRD.md",
+      "100644 b070b9e27d7d6792a63b6165eab859e03ebfca42 0\tdocs/03_App_Flow.md",
+      "100644 4e4b7c15bdee68bcfe724ee11e573d5eed237a04 0\tdocs/04_FINE_TUNING.md",
+      "100644 04d4f34c415dc82dc1bb8e9902162a1a2e5158d4 0\tdocs/05_ROBUST_CONTROL_PLAN.md",
+      "100644 4a79583b2272ec15a0d5328b7515a32b8a0c9a8d 0\tdocs/ARCHITECTURE.md",
+      "100644 e81212ffaa3ff29b5281d679cc1c8de777c4ad53 0\tdocs/RESOURCE_BASELINE.md",
+      "100644 9459972a8f548e4fa54541b2bb2f864edc6699a7 0\tdocs/STABILITY_ROADMAP.md",
+      "100644 8b7d01bea76ebf6b8ff7b076cc581d85fae0b3f8 0\tdocs/TEST_RESULTS.md",
+      "100644 a832ef0b2d2fad2f0026150a752eb632ef907167 0\tinstall.py",
+      "100644 7a90f1d98cce70879c50628f50cd1a5a3089f03c 0\tmain.py",
+      "100644 c7edbfd3351dd86319eee9a9b53b808ccf3e4bee 0\tmemory/__init__.py",
+      "100644 64759011c142b2f76c03677c3ad6d7ecd8e839c8 0\tmemory/manager.py",
+      "100644 daf0e96112d14f1a68329323a3c3adb6a92e41b3 0\trequirements.txt",
+      "100644 371c95d5f76de02e66f2b692719eee5d66d292f5 0\tscreen/__init__.py",
+      "100644 6722f37a6aae0c6b4183845d3e1fb9863ffd3fb2 0\tscreen/proactive.py",
+      "100644 8e862cb3cc16eb029119a18c2b0824ac7c87092f 0\tscreen/vision.py",
+      "100644 282fac9f46dd9aedead6951179c80956a019b44f 0\tscreen/watcher.py",
+      "100644 2c23552b2315a81b3cb939670df326ac87698a65 0\tscripts/benchmark_jarvis.py",
+      "100644 2582df5ec1a47d676048beb7a973b5561405fb36 0\tscripts/create_jarvis_model.ps1",
+      "100644 d8910a171dce8f530d8322e7cad6b922eff57bc1 0\tscripts/generate_training_data.py",
+      "100644 a0453fe173bd03d0b88b013f58091e3391df083e 0\tscripts/jarvis_launcher.vbs",
+      "100644 16b5accee5150535769b9358afbb705fb792c140 0\tsystem/__init__.py",
+      "100644 d3d15393876d9167499803785430f5820ad043a4 0\tsystem/single_instance.py",
+      "100644 091b9c767fde329a66f45da6417896135dbf7e97 0\tsystem/startup.py",
+      "100644 b5e411f78fcb07cf8ed10bab8c6c47fa92e04f04 0\ttests/test_vision_lifecycle.py",
+      "100644 0ace243df67f4b52d0ed3a3584d59e87a51eb6e0 0\ttools/__init__.py",
+      "100644 635875716b3b997561c89e20c56d70bef079cbd3 0\ttools/ui_controller.py",
+      "100644 c8713873431563d491c02ca84e8b0ebff147f7a0 0\ttools/win_automation.py",
+      "100644 d1c6decb17fbac3e898a5465ea57e2d2b1701dbe 0\tui/__init__.py",
+      "100644 37f8d7d5887c26b2afcf1c09ab56899a9964eb0d 0\tui/animations.py",
+      "100644 ea1d6a7c77ea9de1968280edb8ec59e10ce20906 0\tui/dynamic_island.py",
+      "100644 0ef3fe0ec876f64bdc4d8ea7ff6a69a1d0c79542 0\tverifications.md",
+      "100644 c7240fd97ebad9e20288e68ce304d2bd5ec9fe9c 0\tverify_local.py"
+    ],
+    "status": [
+      " D .orchids/orchids.json",
+      "MM config/settings.template.json",
+      " M core/accessibility_observer.py",
+      " M core/automation.py",
+      " M core/engine.py",
+      " M core/events.py",
+      " M core/execution_graph.py",
+      " M core/executor.py",
+      " M core/providers.py",
+      " M core/resource_manager.py",
+      " M core/stt.py",
+      " M core/terminal_observer.py",
+      " M core/verification.py",
+      " M core/world_state.py",
+      " M docs/RESOURCE_BASELINE.md",
+      "MM docs/TEST_RESULTS.md",
+      " M main.py",
+      " M requirements.txt",
+      "MM screen/vision.py",
+      "AM tests/test_vision_lifecycle.py",
+      " M ui/dynamic_island.py",
+      " M verify_local.py",
+      "?? benchmarks/RESOURCE_BASELINE_STAGE1B_V2.md",
+      "?? benchmarks/RESOURCE_BENCHMARK_STAGE1B.md",
+      "?? benchmarks/isolated_worker_acceptance/run_acceptance.py",
+      "?? benchmarks/resource_benchmark.py",
+      "?? benchmarks/resource_telemetry.schema.json",
+      "?? benchmarks/results/stage1b_v2_stopped_1.jsonl",
+      "?? benchmarks/results/stage1b_v2_stopped_2.jsonl",
+      "?? benchmarks/results/stage1b_v2_stopped_3.jsonl",
+      "?? benchmarks/results/stopped_run_1.jsonl",
+      "?? benchmarks/results/stopped_run_2.jsonl",
+      "?? benchmarks/results/stopped_run_3.jsonl",
+      "?? config/settings.json.20261126_192951.bak",
+      "?? core/action_gateway.py",
+      "?? core/approval.py",
+      "?? core/execution_outcome.py",
+      "?? core/file_cleanup.py",
+      "?? core/groq_stt.py",
+      "?? core/isolated_worker/__init__.py",
+      "?? core/isolated_worker/containment.py",
+      "?? core/isolated_worker/lifecycle.py",
+      "?? core/isolated_worker/protocol.py",
+      "?? core/isolated_worker/worker.py",
+      "?? core/providers.py.20261126_192951.bak",
+      "?? core/runtime.py",
+      "?? core/task_contract.py",
+      "?? core/task_lifecycle_adapter.py",
+      "?? core/task_store.py",
+      "?? core/telemetry.py",
+      "?? core/voice_approval.py",
+      "?? docs/ACTION_EXECUTION_GATEWAY.md",
+      "?? docs/B2B_CHECKPOINT_1A.md",
+      "?? docs/PROJECT_PORTFOLIO.md",
+      "?? docs/RESOURCE_MEASUREMENT_PROTOCOL.md",
+      "?? docs/TASK_STORE_PROTOCOL.md",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/results.json",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/source-manifest.json",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/sources/benchmarks/isolated_worker_acceptance/run_acceptance.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/sources/core/isolated_worker/__init__.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/sources/core/isolated_worker/containment.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/sources/core/isolated_worker/lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/sources/core/isolated_worker/protocol.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/sources/core/isolated_worker/worker.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/sources/docs/B2B_CHECKPOINT_1A.md",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/sources/tests/test_isolated_worker_containment.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/sources/tests/test_isolated_worker_lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/sources/tests/test_isolated_worker_protocol.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/stderr.txt",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160257Z-d9a533d7/stdout.txt",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/results.json",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/source-manifest.json",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/sources/benchmarks/isolated_worker_acceptance/run_acceptance.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/sources/core/isolated_worker/__init__.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/sources/core/isolated_worker/containment.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/sources/core/isolated_worker/lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/sources/core/isolated_worker/protocol.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/sources/core/isolated_worker/worker.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/sources/docs/B2B_CHECKPOINT_1A.md",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/sources/tests/test_isolated_worker_containment.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/sources/tests/test_isolated_worker_lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/sources/tests/test_isolated_worker_protocol.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/stderr.txt",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160508Z-75b14d2a/stdout.txt",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/results.json",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/source-manifest.json",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/sources/benchmarks/isolated_worker_acceptance/run_acceptance.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/sources/core/isolated_worker/__init__.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/sources/core/isolated_worker/containment.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/sources/core/isolated_worker/lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/sources/core/isolated_worker/protocol.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/sources/core/isolated_worker/worker.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/sources/docs/B2B_CHECKPOINT_1A.md",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/sources/tests/test_isolated_worker_containment.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/sources/tests/test_isolated_worker_lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/sources/tests/test_isolated_worker_protocol.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/stderr.txt",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T160759Z-5793d249/stdout.txt",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/results.json",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/source-manifest.json",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/sources/benchmarks/isolated_worker_acceptance/run_acceptance.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/sources/core/isolated_worker/__init__.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/sources/core/isolated_worker/containment.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/sources/core/isolated_worker/lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/sources/core/isolated_worker/protocol.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/sources/core/isolated_worker/worker.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/sources/docs/B2B_CHECKPOINT_1A.md",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/sources/tests/test_isolated_worker_containment.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/sources/tests/test_isolated_worker_lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/sources/tests/test_isolated_worker_protocol.py",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/stderr.txt",
+      "?? jarvis_evidence/B2B_1A/codex/20261201T161005Z-f186ca8a/stdout.txt",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/results.json",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/source-manifest.json",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/sources/benchmarks/isolated_worker_acceptance/run_acceptance.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/sources/core/isolated_worker/__init__.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/sources/core/isolated_worker/containment.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/sources/core/isolated_worker/lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/sources/core/isolated_worker/protocol.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/sources/core/isolated_worker/worker.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/sources/docs/B2B_CHECKPOINT_1A.md",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/sources/tests/test_isolated_worker_containment.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/sources/tests/test_isolated_worker_lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/sources/tests/test_isolated_worker_protocol.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/stderr.txt",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160226Z-ffeecf88/stdout.txt",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/results.json",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/source-manifest.json",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/sources/benchmarks/isolated_worker_acceptance/run_acceptance.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/sources/core/isolated_worker/__init__.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/sources/core/isolated_worker/containment.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/sources/core/isolated_worker/lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/sources/core/isolated_worker/protocol.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/sources/core/isolated_worker/worker.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/sources/docs/B2B_CHECKPOINT_1A.md",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/sources/tests/test_isolated_worker_containment.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/sources/tests/test_isolated_worker_lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/sources/tests/test_isolated_worker_protocol.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/stderr.txt",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160246Z-ec4c0e3e/stdout.txt",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/results.json",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/source-manifest.json",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/sources/benchmarks/isolated_worker_acceptance/run_acceptance.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/sources/core/isolated_worker/__init__.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/sources/core/isolated_worker/containment.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/sources/core/isolated_worker/lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/sources/core/isolated_worker/protocol.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/sources/core/isolated_worker/worker.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/sources/docs/B2B_CHECKPOINT_1A.md",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/sources/tests/test_isolated_worker_containment.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/sources/tests/test_isolated_worker_lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/sources/tests/test_isolated_worker_protocol.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/stderr.txt",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160501Z-3a5fba11/stdout.txt",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/results.json",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/source-manifest.json",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/sources/benchmarks/isolated_worker_acceptance/run_acceptance.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/sources/core/isolated_worker/__init__.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/sources/core/isolated_worker/containment.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/sources/core/isolated_worker/lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/sources/core/isolated_worker/protocol.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/sources/core/isolated_worker/worker.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/sources/docs/B2B_CHECKPOINT_1A.md",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/sources/tests/test_isolated_worker_containment.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/sources/tests/test_isolated_worker_lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/sources/tests/test_isolated_worker_protocol.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/stderr.txt",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160750Z-c5bb21d5/stdout.txt",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/results.json",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/source-manifest.json",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/sources/benchmarks/isolated_worker_acceptance/run_acceptance.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/sources/core/isolated_worker/__init__.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/sources/core/isolated_worker/containment.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/sources/core/isolated_worker/lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/sources/core/isolated_worker/protocol.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/sources/core/isolated_worker/worker.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/sources/docs/B2B_CHECKPOINT_1A.md",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/sources/tests/test_isolated_worker_containment.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/sources/tests/test_isolated_worker_lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/sources/tests/test_isolated_worker_protocol.py",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/stderr.txt",
+      "?? jarvis_evidence/B2B_1A/focused/20261201T160957Z-3e07da63/stdout.txt",
+      "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/results.json",
+      "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/source-manifest.json",
+      "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/sources/benchmarks/isolated_worker_acceptance/run_acceptance.py",
+      "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/sources/core/isolated_worker/__init__.py",
+      "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/sources/core/isolated_worker/containment.py",
+      "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/sources/core/isolated_worker/lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/sources/core/isolated_worker/protocol.py",
+      "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/sources/core/isolated_worker/worker.py",
+      "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/sources/docs/B2B_CHECKPOINT_1A.md",
+      "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/sources/tests/test_isolated_worker_containment.py",
+      "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/sources/tests/test_isolated_worker_lifecycle.py",
+      "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/sources/tests/test_isolated_worker_protocol.py",
+      "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/stderr.txt",
+      "?? jarvis_evidence/B2B_1A/owner/20261201T161736Z-db036817/stdout.txt",
+      "?? requirements.txt.20261126_192951.bak",
+      "?? tests/test_action_gateway.py",
+      "?? tests/test_approval_core.py",
+      "?? tests/test_event_bus.py",
+      "?? tests/test_execution_outcome.py",
+      "?? tests/test_file_cleanup_proposal.py",
+      "?? tests/test_groq_stt.py",
+      "?? tests/test_isolated_worker_containment.py",
+      "?? tests/test_isolated_worker_lifecycle.py",
+      "?? tests/test_isolated_worker_protocol.py",
+      "?? tests/test_main_event_bus_lifecycle.py",
+      "?? tests/test_resource_admission.py",
+      "?? tests/test_runtime.py",
+      "?? tests/test_runtime_dependency_shutdown.py",
+      "?? tests/test_stt_lifecycle.py",
+      "?? tests/test_task_contract.py",
+      "?? tests/test_task_store.py",
+      "?? tests/test_telemetry.py",
+      "?? tests/test_terminal_observer_lifecycle.py",
+      "?? tests/test_voice_approval.py"
+    ],
+    "refs": [
+      "refs/agents/ff3efbf3-85ba-4755-be8d-52139b58e373/checkpoints/turn/0 dc625d32a10e72a774051c9c70dfcf6805f12808",
+      "refs/agents/ff3efbf3-85ba-4755-be8d-52139b58e373/checkpoints/turn/1 5cbae31ea1c942b8f89aba97055b7f24d763369e",
+      "refs/agents/ff3efbf3-85ba-4755-be8d-52139b58e373/checkpoints/turn/2 d4e9661b0595bf1d5d63c29d6cb37bc6dce5b60e",
+      "refs/agents/ff3efbf3-85ba-4755-be8d-52139b58e373/checkpoints/turn/3 7759861e1aeab22e67fd16f752459a353a16fedd",
+      "refs/agents/ff3efbf3-85ba-4755-be8d-52139b58e373/checkpoints/turn/4 e771b84594af87a652cbfdd56113777578e61df5",
+      "refs/agents/ff3efbf3-85ba-4755-be8d-52139b58e373/checkpoints/turn/5 7c7e84d12eda689f29f687a4b8292660d301f80d",
+      "refs/agents/ff3efbf3-85ba-4755-be8d-52139b58e373/checkpoints/turn/6 776b3bc1f7c330145b4d090e99be256ea2d3134d",
+      "refs/agents/ff3efbf3-85ba-4755-be8d-52139b58e373/checkpoints/turn/7 2a7530ab6093b9312d5c6cdc880321853d9b7e89",
+      "refs/agents/ff3efbf3-85ba-4755-be8d-52139b58e373/checkpoints/turn/8 831c8d24c5adddb7c374990b06f0d4707ed9cc45",
+      "refs/codex/turn-diffs/checkpoints/f36b726e6d1365858ffb138771e77fbf/24fcf98755902478ebe9c84fa89b2757/1796139268435/63e05843-0707-4a0c-864d-60d34e9b973a 1342a3bb7b95faa55a91ea23f391a62078fa338f",
+      "refs/heads/codex/mk37-phase0-audit 0a50a7190935f73447c1b46bc03173501e92e429",
+      "refs/heads/master 54c17bccec3278af10c0501702a1323598d2df24",
+      "refs/remotes/origin/master 54c17bccec3278af10c0501702a1323598d2df24"
+    ]
+  },
+  "exit_code": 0
+}

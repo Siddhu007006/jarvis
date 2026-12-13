@@ -1,0 +1,702 @@
+{
+  "specimen": "evaluated skin vertices",
+  "cases": [
+    {
+      "side": "L",
+      "elbow": 25,
+      "command_deg": -75,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": -0.19857871532440186,
+          "median_radius_ratio": 0.9970410466194153,
+          "fifth_percentile_radius_ratio": 0.973568856716156,
+          "sample_vertices": 37,
+          "clinical_delta_deg": -5.221323596864261
+        },
+        "mid": {
+          "angle_radians": -1.3438630104064941,
+          "median_radius_ratio": 0.9104505777359009,
+          "fifth_percentile_radius_ratio": 0.8882070779800415,
+          "sample_vertices": 26,
+          "clinical_delta_deg": -36.183859448964256
+        },
+        "distal": {
+          "angle_radians": -2.7702879905700684,
+          "median_radius_ratio": 0.9495898485183716,
+          "fifth_percentile_radius_ratio": 0.9289731979370117,
+          "sample_vertices": 59,
+          "clinical_delta_deg": -73.18777190024775
+        }
+      }
+    },
+    {
+      "side": "L",
+      "elbow": 25,
+      "command_deg": -37,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": -0.1524268239736557,
+          "median_radius_ratio": 0.998253583908081,
+          "fifth_percentile_radius_ratio": 0.9842557907104492,
+          "sample_vertices": 37,
+          "clinical_delta_deg": -2.5770150059201784
+        },
+        "mid": {
+          "angle_radians": -1.0190021991729736,
+          "median_radius_ratio": 0.9434026479721069,
+          "fifth_percentile_radius_ratio": 0.9272233247756958,
+          "sample_vertices": 26,
+          "clinical_delta_deg": -17.570706036087408
+        },
+        "distal": {
+          "angle_radians": -2.120589256286621,
+          "median_radius_ratio": 0.9688993692398071,
+          "fifth_percentile_radius_ratio": 0.9563835263252258,
+          "sample_vertices": 59,
+          "clinical_delta_deg": -35.962776470814696
+        }
+      }
+    },
+    {
+      "side": "L",
+      "elbow": 25,
+      "command_deg": 37,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": -0.06244784593582153,
+          "median_radius_ratio": 0.9997106790542603,
+          "fifth_percentile_radius_ratio": 0.9973069429397583,
+          "sample_vertices": 37,
+          "clinical_delta_deg": 2.5784006805480444
+        },
+        "mid": {
+          "angle_radians": -0.4125650227069855,
+          "median_radius_ratio": 0.9896516799926758,
+          "fifth_percentile_radius_ratio": 0.9862788319587708,
+          "sample_vertices": 26,
+          "clinical_delta_deg": 17.175584715244042
+        },
+        "distal": {
+          "angle_radians": -0.8687267303466797,
+          "median_radius_ratio": 0.994456946849823,
+          "fifth_percentile_radius_ratio": 0.9922789931297302,
+          "sample_vertices": 59,
+          "clinical_delta_deg": 35.76366279613048
+        }
+      }
+    },
+    {
+      "side": "L",
+      "elbow": 25,
+      "command_deg": 75,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": -0.016218239441514015,
+          "median_radius_ratio": 0.9999816417694092,
+          "fifth_percentile_radius_ratio": 0.9998091459274292,
+          "sample_vertices": 37,
+          "clinical_delta_deg": 5.227162021222447
+        },
+        "mid": {
+          "angle_radians": -0.10887153446674347,
+          "median_radius_ratio": 0.9992636442184448,
+          "fifth_percentile_radius_ratio": 0.9990198612213135,
+          "sample_vertices": 26,
+          "clinical_delta_deg": 34.57593985701581
+        },
+        "distal": {
+          "angle_radians": -0.2297663688659668,
+          "median_radius_ratio": 0.999606728553772,
+          "fifth_percentile_radius_ratio": 0.9994518160820007,
+          "sample_vertices": 59,
+          "clinical_delta_deg": 72.3733947851288
+        }
+      }
+    },
+    {
+      "side": "L",
+      "elbow": 70,
+      "command_deg": -75,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": -0.2007594108581543,
+          "median_radius_ratio": 0.9920873045921326,
+          "fifth_percentile_radius_ratio": 0.9735684990882874,
+          "sample_vertices": 37,
+          "clinical_delta_deg": -5.239431282127611
+        },
+        "mid": {
+          "angle_radians": -1.3438631296157837,
+          "median_radius_ratio": 0.9104553461074829,
+          "fifth_percentile_radius_ratio": 0.8882080912590027,
+          "sample_vertices": 26,
+          "clinical_delta_deg": -36.18386969424801
+        },
+        "distal": {
+          "angle_radians": -2.770289421081543,
+          "median_radius_ratio": 0.949592113494873,
+          "fifth_percentile_radius_ratio": 0.928966760635376,
+          "sample_vertices": 59,
+          "clinical_delta_deg": -73.18774457949107
+        }
+      }
+    },
+    {
+      "side": "L",
+      "elbow": 70,
+      "command_deg": -37,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": -0.15445448458194733,
+          "median_radius_ratio": 0.9937731623649597,
+          "fifth_percentile_radius_ratio": 0.9842618107795715,
+          "sample_vertices": 37,
+          "clinical_delta_deg": -2.5863544358365242
+        },
+        "mid": {
+          "angle_radians": -1.019001841545105,
+          "median_radius_ratio": 0.9434010982513428,
+          "fifth_percentile_radius_ratio": 0.9272269010543823,
+          "sample_vertices": 26,
+          "clinical_delta_deg": -17.570688960614483
+        },
+        "distal": {
+          "angle_radians": -2.1205902099609375,
+          "median_radius_ratio": 0.9688995480537415,
+          "fifth_percentile_radius_ratio": 0.9563864469528198,
+          "sample_vertices": 59,
+          "clinical_delta_deg": -35.962721829301344
+        }
+      }
+    },
+    {
+      "side": "L",
+      "elbow": 70,
+      "command_deg": 37,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": -0.0641372799873352,
+          "median_radius_ratio": 0.9988252520561218,
+          "fifth_percentile_radius_ratio": 0.9940537810325623,
+          "sample_vertices": 37,
+          "clinical_delta_deg": 2.5884402048543174
+        },
+        "mid": {
+          "angle_radians": -0.41256454586982727,
+          "median_radius_ratio": 0.9896529912948608,
+          "fifth_percentile_radius_ratio": 0.9862768650054932,
+          "sample_vertices": 26,
+          "clinical_delta_deg": 17.175608620906143
+        },
+        "distal": {
+          "angle_radians": -0.8687268495559692,
+          "median_radius_ratio": 0.9944543838500977,
+          "fifth_percentile_radius_ratio": 0.9922845363616943,
+          "sample_vertices": 59,
+          "clinical_delta_deg": 35.763765248968035
+        }
+      }
+    },
+    {
+      "side": "L",
+      "elbow": 70,
+      "command_deg": 75,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": -0.017718393355607986,
+          "median_radius_ratio": 0.9999150037765503,
+          "fifth_percentile_radius_ratio": 0.9946451187133789,
+          "sample_vertices": 37,
+          "clinical_delta_deg": 5.248046498548524
+        },
+        "mid": {
+          "angle_radians": -0.10887134820222855,
+          "median_radius_ratio": 0.9992652535438538,
+          "fifth_percentile_radius_ratio": 0.9990179538726807,
+          "sample_vertices": 26,
+          "clinical_delta_deg": 34.575947114091804
+        },
+        "distal": {
+          "angle_radians": -0.2297668308019638,
+          "median_radius_ratio": 0.9996083378791809,
+          "fifth_percentile_radius_ratio": 0.999451756477356,
+          "sample_vertices": 59,
+          "clinical_delta_deg": 72.37347760117248
+        }
+      }
+    },
+    {
+      "side": "L",
+      "elbow": 110,
+      "command_deg": -75,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": -0.2071686089038849,
+          "median_radius_ratio": 0.9883295297622681,
+          "fifth_percentile_radius_ratio": 0.9664427042007446,
+          "sample_vertices": 37,
+          "clinical_delta_deg": -5.3113587236165465
+        },
+        "mid": {
+          "angle_radians": -1.343862771987915,
+          "median_radius_ratio": 0.9104562997817993,
+          "fifth_percentile_radius_ratio": 0.8881999850273132,
+          "sample_vertices": 26,
+          "clinical_delta_deg": -36.18381163764006
+        },
+        "distal": {
+          "angle_radians": -2.77028751373291,
+          "median_radius_ratio": 0.9495882391929626,
+          "fifth_percentile_radius_ratio": 0.9289714694023132,
+          "sample_vertices": 59,
+          "clinical_delta_deg": -73.18764212665351
+        }
+      }
+    },
+    {
+      "side": "L",
+      "elbow": 110,
+      "command_deg": -37,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": -0.160256028175354,
+          "median_radius_ratio": 0.9930907487869263,
+          "fifth_percentile_radius_ratio": 0.9705983996391296,
+          "sample_vertices": 37,
+          "clinical_delta_deg": -2.6234658418049657
+        },
+        "mid": {
+          "angle_radians": -1.0190021991729736,
+          "median_radius_ratio": 0.9434059858322144,
+          "fifth_percentile_radius_ratio": 0.9272235631942749,
+          "sample_vertices": 26,
+          "clinical_delta_deg": -17.570671885141557
+        },
+        "distal": {
+          "angle_radians": -2.1205880641937256,
+          "median_radius_ratio": 0.9689002633094788,
+          "fifth_percentile_radius_ratio": 0.9563942551612854,
+          "sample_vertices": 59,
+          "clinical_delta_deg": -35.96260571608545
+        }
+      }
+    },
+    {
+      "side": "L",
+      "elbow": 110,
+      "command_deg": 37,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": -0.06859872490167618,
+          "median_radius_ratio": 0.9988224506378174,
+          "fifth_percentile_radius_ratio": 0.9785195589065552,
+          "sample_vertices": 37,
+          "clinical_delta_deg": 2.6281107973273974
+        },
+        "mid": {
+          "angle_radians": -0.41256383061408997,
+          "median_radius_ratio": 0.9896494150161743,
+          "fifth_percentile_radius_ratio": 0.9862824082374573,
+          "sample_vertices": 26,
+          "clinical_delta_deg": 17.1756871680816
+        },
+        "distal": {
+          "angle_radians": -0.8687265515327454,
+          "median_radius_ratio": 0.9944559335708618,
+          "fifth_percentile_radius_ratio": 0.992280900478363,
+          "sample_vertices": 59,
+          "clinical_delta_deg": 35.76377549425179
+        }
+      }
+    },
+    {
+      "side": "L",
+      "elbow": 110,
+      "command_deg": 75,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": -0.021426625549793243,
+          "median_radius_ratio": 0.9999184608459473,
+          "fifth_percentile_radius_ratio": 0.9817255139350891,
+          "sample_vertices": 37,
+          "clinical_delta_deg": 5.330873000962096
+        },
+        "mid": {
+          "angle_radians": -0.10887231677770615,
+          "median_radius_ratio": 0.999265193939209,
+          "fifth_percentile_radius_ratio": 0.9990195035934448,
+          "sample_vertices": 26,
+          "clinical_delta_deg": 34.575929184845236
+        },
+        "distal": {
+          "angle_radians": -0.22976811230182648,
+          "median_radius_ratio": 0.9996074438095093,
+          "fifth_percentile_radius_ratio": 0.9994494318962097,
+          "sample_vertices": 59,
+          "clinical_delta_deg": 72.37339734644974
+        }
+      }
+    },
+    {
+      "side": "R",
+      "elbow": 25,
+      "command_deg": -75,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": 0.19857896864414215,
+          "median_radius_ratio": 0.9970363974571228,
+          "fifth_percentile_radius_ratio": 0.973564624786377,
+          "sample_vertices": 37,
+          "clinical_delta_deg": -5.2212954223339345
+        },
+        "mid": {
+          "angle_radians": 1.3438618183135986,
+          "median_radius_ratio": 0.9104604125022888,
+          "fifth_percentile_radius_ratio": 0.8882032036781311,
+          "sample_vertices": 26,
+          "clinical_delta_deg": -36.18373992065378
+        },
+        "distal": {
+          "angle_radians": 2.758636236190796,
+          "median_radius_ratio": 0.9394043684005737,
+          "fifth_percentile_radius_ratio": 0.9289188385009766,
+          "sample_vertices": 26,
+          "clinical_delta_deg": -72.91961184324389
+        }
+      }
+    },
+    {
+      "side": "R",
+      "elbow": 25,
+      "command_deg": -37,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": 0.1524280607700348,
+          "median_radius_ratio": 0.998253583908081,
+          "fifth_percentile_radius_ratio": 0.9842604398727417,
+          "sample_vertices": 37,
+          "clinical_delta_deg": -2.577043180450505
+        },
+        "mid": {
+          "angle_radians": 1.0190024375915527,
+          "median_radius_ratio": 0.9434016942977905,
+          "fifth_percentile_radius_ratio": 0.9272233843803406,
+          "sample_vertices": 26,
+          "clinical_delta_deg": -17.57066847004697
+        },
+        "distal": {
+          "angle_radians": 2.111083507537842,
+          "median_radius_ratio": 0.9627130031585693,
+          "fifth_percentile_radius_ratio": 0.9563464522361755,
+          "sample_vertices": 26,
+          "clinical_delta_deg": -35.8175734792494
+        }
+      }
+    },
+    {
+      "side": "R",
+      "elbow": 25,
+      "command_deg": 37,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": 0.0624496191740036,
+          "median_radius_ratio": 0.9997090697288513,
+          "fifth_percentile_radius_ratio": 0.9973041415214539,
+          "sample_vertices": 37,
+          "clinical_delta_deg": 2.5783417701664533
+        },
+        "mid": {
+          "angle_radians": 0.41256317496299744,
+          "median_radius_ratio": 0.9896475076675415,
+          "fifth_percentile_radius_ratio": 0.986274242401123,
+          "sample_vertices": 26,
+          "clinical_delta_deg": 17.175741809594957
+        },
+        "distal": {
+          "angle_radians": 0.8645672798156738,
+          "median_radius_ratio": 0.993375301361084,
+          "fifth_percentile_radius_ratio": 0.9922789335250854,
+          "sample_vertices": 26,
+          "clinical_delta_deg": 35.60254546379905
+        }
+      }
+    },
+    {
+      "side": "R",
+      "elbow": 25,
+      "command_deg": 75,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": 0.016219835728406906,
+          "median_radius_ratio": 0.9999831318855286,
+          "fifth_percentile_radius_ratio": 0.9998074173927307,
+          "sample_vertices": 37,
+          "clinical_delta_deg": 5.227113249402905
+        },
+        "mid": {
+          "angle_radians": 0.10887053608894348,
+          "median_radius_ratio": 0.9992621541023254,
+          "fifth_percentile_radius_ratio": 0.9990188479423523,
+          "sample_vertices": 26,
+          "clinical_delta_deg": 34.576048286268886
+        },
+        "distal": {
+          "angle_radians": 0.22865314781665802,
+          "median_radius_ratio": 0.9995328187942505,
+          "fifth_percentile_radius_ratio": 0.9994515180587769,
+          "sample_vertices": 26,
+          "clinical_delta_deg": 72.0377413600678
+        }
+      }
+    },
+    {
+      "side": "R",
+      "elbow": 70,
+      "command_deg": -75,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": 0.20077794790267944,
+          "median_radius_ratio": 0.9920943379402161,
+          "fifth_percentile_radius_ratio": 0.9735701680183411,
+          "sample_vertices": 37,
+          "clinical_delta_deg": -5.239628930726718
+        },
+        "mid": {
+          "angle_radians": 1.343862533569336,
+          "median_radius_ratio": 0.9104533195495605,
+          "fifth_percentile_radius_ratio": 0.8882008194923401,
+          "sample_vertices": 26,
+          "clinical_delta_deg": -36.183770656505054
+        },
+        "distal": {
+          "angle_radians": 2.7586352825164795,
+          "median_radius_ratio": 0.9394128322601318,
+          "fifth_percentile_radius_ratio": 0.9289202094078064,
+          "sample_vertices": 26,
+          "clinical_delta_deg": -72.91947523946048
+        }
+      }
+    },
+    {
+      "side": "R",
+      "elbow": 70,
+      "command_deg": -37,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": 0.15447112917900085,
+          "median_radius_ratio": 0.9937792420387268,
+          "fifth_percentile_radius_ratio": 0.9842533469200134,
+          "sample_vertices": 37,
+          "clinical_delta_deg": -2.586443655182558
+        },
+        "mid": {
+          "angle_radians": 1.0190019607543945,
+          "median_radius_ratio": 0.9434064626693726,
+          "fifth_percentile_radius_ratio": 0.9272165894508362,
+          "sample_vertices": 26,
+          "clinical_delta_deg": -17.57063090400654
+        },
+        "distal": {
+          "angle_radians": 2.111081600189209,
+          "median_radius_ratio": 0.96272212266922,
+          "fifth_percentile_radius_ratio": 0.9563449025154114,
+          "sample_vertices": 26,
+          "clinical_delta_deg": -35.817382233952635
+        }
+      }
+    },
+    {
+      "side": "R",
+      "elbow": 70,
+      "command_deg": 37,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": 0.06415189802646637,
+          "median_radius_ratio": 0.9988276362419128,
+          "fifth_percentile_radius_ratio": 0.9939237833023071,
+          "sample_vertices": 37,
+          "clinical_delta_deg": 2.5884670987241742
+        },
+        "mid": {
+          "angle_radians": 0.4125649929046631,
+          "median_radius_ratio": 0.9896568059921265,
+          "fifth_percentile_radius_ratio": 0.9862779378890991,
+          "sample_vertices": 26,
+          "clinical_delta_deg": 17.17564789449387
+        },
+        "distal": {
+          "angle_radians": 0.864565908908844,
+          "median_radius_ratio": 0.9933780431747437,
+          "fifth_percentile_radius_ratio": 0.9922680854797363,
+          "sample_vertices": 26,
+          "clinical_delta_deg": 35.60270597324455
+        }
+      }
+    },
+    {
+      "side": "R",
+      "elbow": 70,
+      "command_deg": 75,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": 0.017733894288539886,
+          "median_radius_ratio": 0.9999067187309265,
+          "fifth_percentile_radius_ratio": 0.9945215582847595,
+          "sample_vertices": 37,
+          "clinical_delta_deg": 5.248022806329841
+        },
+        "mid": {
+          "angle_radians": 0.10887224972248077,
+          "median_radius_ratio": 0.9992657899856567,
+          "fifth_percentile_radius_ratio": 0.9990196824073792,
+          "sample_vertices": 26,
+          "clinical_delta_deg": 34.57596034758332
+        },
+        "distal": {
+          "angle_radians": 0.2286546379327774,
+          "median_radius_ratio": 0.9995326995849609,
+          "fifth_percentile_radius_ratio": 0.9994474649429321,
+          "sample_vertices": 26,
+          "clinical_delta_deg": 72.0377379449732
+        }
+      }
+    },
+    {
+      "side": "R",
+      "elbow": 110,
+      "command_deg": -75,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": 0.20727895200252533,
+          "median_radius_ratio": 0.988329291343689,
+          "fifth_percentile_radius_ratio": 0.9652245044708252,
+          "sample_vertices": 37,
+          "clinical_delta_deg": -5.311151256620507
+        },
+        "mid": {
+          "angle_radians": 1.3438637256622314,
+          "median_radius_ratio": 0.9104560613632202,
+          "fifth_percentile_radius_ratio": 0.8881976008415222,
+          "sample_vertices": 26,
+          "clinical_delta_deg": -36.18383554330216
+        },
+        "distal": {
+          "angle_radians": 2.7586352825164795,
+          "median_radius_ratio": 0.9394091367721558,
+          "fifth_percentile_radius_ratio": 0.9289153814315796,
+          "sample_vertices": 26,
+          "clinical_delta_deg": -72.91967331494641
+        }
+      }
+    },
+    {
+      "side": "R",
+      "elbow": 110,
+      "command_deg": -37,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": 0.16036616265773773,
+          "median_radius_ratio": 0.9930875301361084,
+          "fifth_percentile_radius_ratio": 0.9693368077278137,
+          "sample_vertices": 37,
+          "clinical_delta_deg": -2.623246421977879
+        },
+        "mid": {
+          "angle_radians": 1.019002079963684,
+          "median_radius_ratio": 0.9434072971343994,
+          "fifth_percentile_radius_ratio": 0.9272171258926392,
+          "sample_vertices": 26,
+          "clinical_delta_deg": -17.570634319101117
+        },
+        "distal": {
+          "angle_radians": 2.111083507537842,
+          "median_radius_ratio": 0.9627217650413513,
+          "fifth_percentile_radius_ratio": 0.9563459157943726,
+          "sample_vertices": 26,
+          "clinical_delta_deg": -35.81768959246528
+        }
+      }
+    },
+    {
+      "side": "R",
+      "elbow": 110,
+      "command_deg": 37,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": 0.06871447712182999,
+          "median_radius_ratio": 0.998826265335083,
+          "fifth_percentile_radius_ratio": 0.977335512638092,
+          "sample_vertices": 37,
+          "clinical_delta_deg": 2.628008344489847
+        },
+        "mid": {
+          "angle_radians": 0.41256412863731384,
+          "median_radius_ratio": 0.9896520376205444,
+          "fifth_percentile_radius_ratio": 0.9862791895866394,
+          "sample_vertices": 26,
+          "clinical_delta_deg": 17.17570082845994
+        },
+        "distal": {
+          "angle_radians": 0.8645678162574768,
+          "median_radius_ratio": 0.9933783411979675,
+          "fifth_percentile_radius_ratio": 0.9922670125961304,
+          "sample_vertices": 26,
+          "clinical_delta_deg": 35.6023986147319
+        }
+      }
+    },
+    {
+      "side": "R",
+      "elbow": 110,
+      "command_deg": 75,
+      "profile_monotonic": true,
+      "rings": {
+        "proximal": {
+          "angle_radians": 0.02154708094894886,
+          "median_radius_ratio": 0.9999189376831055,
+          "fifth_percentile_radius_ratio": 0.9804339408874512,
+          "sample_vertices": 37,
+          "clinical_delta_deg": 5.330501075817448
+        },
+        "mid": {
+          "angle_radians": 0.1088707372546196,
+          "median_radius_ratio": 0.9992679357528687,
+          "fifth_percentile_radius_ratio": 0.9990212917327881,
+          "sample_vertices": 26,
+          "clinical_delta_deg": 34.576050420703
+        },
+        "distal": {
+          "angle_radians": 0.22865429520606995,
+          "median_radius_ratio": 0.9995293617248535,
+          "fifth_percentile_radius_ratio": 0.9994441866874695,
+          "sample_vertices": 26,
+          "clinical_delta_deg": 72.03755950628114
+        }
+      }
+    }
+  ],
+  "monotonic_checks": 24
+}

@@ -1,0 +1,28 @@
+{
+  "results": {
+    "B_forward": {
+      "verdict": "FAIL",
+      "observation": "Isolated native verification only",
+      "requested": {
+        "L": [
+          175.0,
+          0.0,
+          0.0
+        ],
+        "R": [
+          175.0,
+          0.0,
+          0.0
+        ]
+      },
+      "measured_elevation": {
+        "L": 175.00051879882812,
+        "R": 175.00051879882812
+      },
+      "skin_only": false,
+      "view_side": "B"
+    }
+  },
+  "master": "59e5227699b74249f3e63768c70e740fcc906dad25c98483d68542da606adc23",
+  "lab": "032b2746cf72027976ff3e9c3174ecd3c5e8cf7704498302d831d95e64563e41"
+}

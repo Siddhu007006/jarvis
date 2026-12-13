@@ -1,0 +1,213 @@
+{
+  "comparison_status": "PASS",
+  "r6_frames_exact": 337,
+  "r6_independent_assets": 2,
+  "bp8": {
+    "clips": 294,
+    "frames": 11593,
+    "max_baked_channel_error": 9.518017805021373e-07
+  },
+  "assets": {
+    "BlackPrince_Master.blend": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+    "BlackPrince_MovementLab.blend": "9567eab587fe19b60b15c80e0893d24d457a3eacdb53a002cf03cd89fe177271"
+  },
+  "blender": "5.3.0",
+  "ues1_source": {
+    "schema": "mk37.ues1.publication/1",
+    "foundation": {
+      "schema": "mk37.ues.publication/1",
+      "assets": {
+        "BlackPrince_Master.blend": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+        "BlackPrince_MovementLab.blend": "9567eab587fe19b60b15c80e0893d24d457a3eacdb53a002cf03cd89fe177271"
+      },
+      "files": {
+        "capabilities/ues_body_v1.json": "d531e3f0e6b2b12a5f8851819cee65d31eec49e069d8ca2b421676b4adeb557b",
+        "movement_lab/binding.json": "aaf80837998b21b4824bc33e0328b365ae5d189dce563ec7896dfb67f1f0e70f",
+        "movement_lab/black_prince_movement_lab/__init__.py": "246383a963b2cbc58972d29d65daf02ae96f20f8c0bed91141294d9ddd4d533a",
+        "movement_lab/black_prince_movement_lab/motion.py": "7f8dc93ce3adec557d5434a1ade0adb8bd45bcd4794a6d2547d2764d941a366f",
+        "movement_lab/clips.json": "d5aaf878a2a0781d5585ae086ad21ae5118110b4cc7cb4501306b7d07ec11503",
+        "movement_lab/regions.json": "7ae2d9e78c715c27fc12eb19ddf43b215a36e03492e05ff588c365e3b7748cf4",
+        "ues/__init__.py": "478e18e303d09a81212a064f133f247bb572132a1174bfcacb65d61e1fdb35cc",
+        "ues/anatomy.py": "2bcbd77a7c97ea2fb80c4a83e9a5747bac32a7ff08c2c126768ed46914e27fd8",
+        "ues/motor.py": "06fb605e9ea351613cb5e23dc51da2248d56a77a1655a062ec73322dccd72376",
+        "ues/preview.py": "4ccca3286bc9b2e5b11c93e91dd94220ffcf17c632b6ce44dfc86bfe5bc04d47",
+        "ues/publication.py": "e3ebf557c7ebdfc7f0b0a43f3fe086b2006c543dad086206fd6a25105f018882",
+        "ues/schemas/command.v1.json": "5cfda6dd367f69598a1240365959049193eb9e8825b2f9de74c5d0f541a3416a",
+        "ues/schemas/execution.v1.json": "87cc09efed7ad7ec1c66dab690704f87f4b9ee6754732dbdaed7ea7bf098ffc7",
+        "ues/schemas/state.v1.json": "bb67dfca2aef59c870e1cbbf2223cb1eb968ecd41d184b28fa29f08ed15efd58",
+        "verification/owner/automated_qualification.json": "c7d69828340598bf99f8566166eb218aca217fabde2e6ec71af8915b373bcf2e"
+      },
+      "poses": {
+        "bind": "source rest matrices",
+        "retarget_calibration": null,
+        "runtime_idle": null,
+        "legacy_playback": "original action slots"
+      },
+      "uses_disposable_preview": true
+    },
+    "files": {
+      "ues1/__init__.py": "93172dc7c3056eaa7775b0eb40a392f68d837e6bb229f12a593f57096d7f0a16",
+      "ues1/kinematics.py": "f09be7fa5f00f9f40694d4c56cb88e1f24fea6fb472dc7ea780daaba7dc76093",
+      "ues1/motion.py": "0b7ae63e11a5bdf5ae868fcf06c4cc639cc085a0049beb36719e8e78dbf2e04c",
+      "ues1/lab.py": "0bb2b936413b17681f3c5ee684202b5ff237828448ffec0287098105ce5e833c",
+      "ues1/publication.py": "52c630bb4b2b6a5c3782c270a445eefcb745d759de04cbb2670a46320ca39511",
+      "ues1/verify_blender.py": "2c28da47855fd12e308332cf556020cc1e97d934bb28be7e0590945d3102ebc0",
+      "ues1/native_smoke.py": "2f4c9f621ed92fb29089ac58b97d03ede7608248bee453625d2ad6c96ad64e75",
+      "ues1/review.py": "a7d52efa12c75d4c97b1927a62c24d6df6c8303e1a18f8fc5854c29ec549b78b",
+      "ues1/native_review_smoke.py": "a89aade8704a9025bda34e1f3e084a0cfc8bb7a9a7a11af3147e231b6449b8d9"
+    }
+  },
+  "continuous_native_pose": {
+    "status": "PASS",
+    "cases": [
+      {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "0",
+        "status": "reached",
+        "pose_revision": 20,
+        "timestamp_ns": 6069829601000,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.left_hand",
+            "position_m": 7.062085193576635e-07,
+            "orientation_rad": 6.27215644612648e-06
+          },
+          {
+            "segment": "joint.right_foot",
+            "position_m": null,
+            "orientation_rad": 7.53835948271602e-07
+          },
+          {
+            "segment": "joint.head",
+            "position_m": null,
+            "orientation_rad": 9.424438680780486e-07
+          }
+        ],
+        "clearance": [
+          {
+            "label": "environment plane",
+            "distance_m": 0.081091486378156
+          }
+        ],
+        "reason": ""
+      },
+      {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "1",
+        "status": "reached",
+        "pose_revision": 46,
+        "timestamp_ns": 6070056234400,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.left_hand",
+            "position_m": 3.144320022821618e-05,
+            "orientation_rad": 7.156890048025845e-05
+          },
+          {
+            "segment": "joint.right_foot",
+            "position_m": null,
+            "orientation_rad": 1.3511546882350055e-06
+          },
+          {
+            "segment": "joint.head",
+            "position_m": null,
+            "orientation_rad": 6.282619852710744e-07
+          }
+        ],
+        "clearance": [
+          {
+            "label": "environment plane",
+            "distance_m": 0.04415896314924628
+          }
+        ],
+        "reason": ""
+      },
+      {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "2",
+        "status": "reached",
+        "pose_revision": 75,
+        "timestamp_ns": 6070314193600,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.left_hand",
+            "position_m": 3.256129617842552e-06,
+            "orientation_rad": 1.4096312493551918e-05
+          },
+          {
+            "segment": "joint.right_foot",
+            "position_m": null,
+            "orientation_rad": 6.285504238777096e-08
+          },
+          {
+            "segment": "joint.head",
+            "position_m": null,
+            "orientation_rad": 6.28318528695531e-07
+          }
+        ],
+        "clearance": [
+          {
+            "label": "environment plane",
+            "distance_m": 0.09771781487219333
+          }
+        ],
+        "reason": ""
+      },
+      {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "3",
+        "status": "reached",
+        "pose_revision": 98,
+        "timestamp_ns": 6070519320700,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.left_hand",
+            "position_m": 5.980346879530577e-07,
+            "orientation_rad": 2.836474943800629e-06
+          },
+          {
+            "segment": "joint.right_foot",
+            "position_m": null,
+            "orientation_rad": 1.6021822857889715e-06
+          },
+          {
+            "segment": "joint.head",
+            "position_m": null,
+            "orientation_rad": 6.283185307320966e-07
+          }
+        ],
+        "clearance": [
+          {
+            "label": "environment plane",
+            "distance_m": 0.054287888564289455
+          }
+        ],
+        "reason": ""
+      }
+    ],
+    "frames": 98,
+    "checked_bones_per_frame": 166,
+    "maximum_position_error_m": 6.158896461769357e-07,
+    "maximum_orientation_coefficient_error": 1.5497207641601562e-06,
+    "tick_and_blender_update": {
+      "samples": 98,
+      "median_ms": 6.5881,
+      "p95_ms": 7.5437,
+      "max_ms": 8.222
+    }
+  },
+  "inherited_warnings": {
+    "rig": [],
+    "body_object": [
+      "modifiers[\"BP4 Shoulder contour L\"].factor",
+      "modifiers[\"BP4 Shoulder contour R\"].factor",
+      "modifiers[\"BP4 Shoulder flesh L\"].strength",
+      "modifiers[\"BP4 Shoulder flesh R\"].strength"
+    ],
+    "shape_keys": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": "WORKER_FAILED",
+  "engine": "sherpa",
+  "exit": 1,
+  "diagnostics": "\u001b[1;31m2026-12-12 19:38:16.9927179 [E:onnxruntime:, sequential_executor.cc:671 onnxruntime::ExecuteKernel] Non-zero status code returned while running Reshape node. Name:'/downsample/Reshape_1' Status Message: <local path>\r\n\u001b[m\r\nTraceback (most recent call last):\r\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"<local path>\", line 449, in <module>\r\n    raise SystemExit(main())\r\n                     ^^^^^^\r\n  File \"<local path>\", line 397, in main\r\n    output.write_text(json.dumps(evaluate(corpus, sys.argv[6], model)), encoding=\"utf-8\")\r\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<local path>\", line 248, in evaluate\r\n    activations = replay(probe, pcm, continuous=spec[\"variant\"] in CONTINUOUS_NEGATIVES)\r\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<local path>\", line 213, in replay\r\n    if probe.accept(pcm[offset:offset + BLOCK * 2]):\r\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<local path>\", line 201, in accept\r\n    self.spotter.decode_stream(self.stream)\r\n  File \"<local path>\", line 226, in decode_stream\r\n    self.keyword_spotter.decode_stream(s)\r\nRuntimeError: Non-zero status code returned while running Reshape node. Name:'/downsample/Reshap",
+  "containment": {
+    "mode": "job_list",
+    "commit_cap_bytes": 134217728,
+    "verified_worker": true,
+    "native_peak_job_commit_bytes": 62763008,
+    "all_owned_processes_exited": true
+  },
+  "starting_headroom": {
+    "available_mib": 1864.99609375,
+    "commit_headroom_bytes": 5210361856
+  }
+}

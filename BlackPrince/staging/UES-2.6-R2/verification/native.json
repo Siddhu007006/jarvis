@@ -1,0 +1,124 @@
+{
+  "native": true,
+  "checks": {
+    "Independently reopened pinned Lab": true,
+    "Native R2 opens": true,
+    "Default ocular parity path": true,
+    "Exclusive physical authority": true,
+    "Three observation angles": true,
+    "Hair control": true,
+    "Wire control": true,
+    "Unsampled verdict refused": true,
+    "Start brow_raise": true,
+    "Four levels reached brow_raise": true,
+    "Evaluated mesh travel brow_raise": true,
+    "Peak stays held brow_raise": true,
+    "Same-view neutral comparison": true,
+    "Immediate save brow_raise": true,
+    "Trace matches brow_raise": true,
+    "Start brow_lower": true,
+    "Four levels reached brow_lower": true,
+    "Evaluated mesh travel brow_lower": true,
+    "Peak stays held brow_lower": true,
+    "Immediate save brow_lower": true,
+    "Trace matches brow_lower": true,
+    "Start brow_draw": true,
+    "Four levels reached brow_draw": true,
+    "Evaluated mesh travel brow_draw": true,
+    "Peak stays held brow_draw": true,
+    "Immediate save brow_draw": true,
+    "Trace matches brow_draw": true,
+    "Start cheek_raise": true,
+    "Four levels reached cheek_raise": true,
+    "Evaluated mesh travel cheek_raise": true,
+    "Peak stays held cheek_raise": true,
+    "Immediate save cheek_raise": true,
+    "Trace matches cheek_raise": true,
+    "Start cheek_compress": true,
+    "Four levels reached cheek_compress": true,
+    "Evaluated mesh travel cheek_compress": true,
+    "Peak stays held cheek_compress": true,
+    "Immediate save cheek_compress": true,
+    "Trace matches cheek_compress": true,
+    "Start orbital_tighten": true,
+    "Four levels reached orbital_tighten": true,
+    "Evaluated mesh travel orbital_tighten": true,
+    "Peak stays held orbital_tighten": true,
+    "Immediate save orbital_tighten": true,
+    "Trace matches orbital_tighten": true,
+    "Start lids": true,
+    "Four levels reached lids": true,
+    "Evaluated mesh travel lids": true,
+    "Peak stays held lids": true,
+    "Immediate save lids": true,
+    "Trace matches lids": true,
+    "Start ocular": true,
+    "Four levels reached ocular": true,
+    "Evaluated mesh travel ocular": true,
+    "Peak stays held ocular": true,
+    "Compare experimental lid at exact pose": true,
+    "Restore inherited path": true,
+    "Immediate save ocular": true,
+    "Trace matches ocular": true,
+    "Start head": true,
+    "Four levels reached head": true,
+    "Evaluated mesh travel head": true,
+    "Peak stays held head": true,
+    "Immediate save head": true,
+    "Trace matches head": true,
+    "Neutral reset": true,
+    "Close restores original controls": true
+  },
+  "cases": {
+    "brow_raise": {
+      "observed_motion_m": 0.006999969482421875,
+      "segments": 8,
+      "revisions": 36
+    },
+    "brow_lower": {
+      "observed_motion_m": 0.006600022315979004,
+      "segments": 4,
+      "revisions": 17
+    },
+    "brow_draw": {
+      "observed_motion_m": 0.006000000983476639,
+      "segments": 4,
+      "revisions": 17
+    },
+    "cheek_raise": {
+      "observed_motion_m": 0.005259156227111816,
+      "segments": 4,
+      "revisions": 17
+    },
+    "cheek_compress": {
+      "observed_motion_m": 0.004880040884017944,
+      "segments": 4,
+      "revisions": 17
+    },
+    "orbital_tighten": {
+      "observed_motion_m": 0.002405524253845215,
+      "segments": 4,
+      "revisions": 17
+    },
+    "lids": {
+      "observed_motion_m": 0.03763902187347412,
+      "segments": 4,
+      "revisions": 17
+    },
+    "ocular": {
+      "observed_motion_m": 0.02597355842590332,
+      "segments": 4,
+      "revisions": 17
+    },
+    "head": {
+      "observed_motion_m": 0.0434151217341423,
+      "segments": 4,
+      "revisions": 17
+    }
+  },
+  "error": null,
+  "run_id": "c0bc4dd129d94e30a830aa37b58c6b14",
+  "scratch": "C:\\Users\\Siddharth Reddy\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{34fe7970-cd24-4b76-bdf6-496e57b7c0ba}\\Temp\\blackprince-ues26r2-9i53n3k6",
+  "publication_sha256": "f306ac88f83d3a9880c533364eba110b964f040b8b669eb4c0ddafe770414f05",
+  "automated_verdict_file": "ues26r2-898b5de8d05648e28159761eb0698318.json"
+}

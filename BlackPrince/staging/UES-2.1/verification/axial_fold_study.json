@@ -1,0 +1,740 @@
+{
+  "-15.0": {
+    "front_rim_gaps_m": {
+      "left": [
+        0.00039995243423618376,
+        0.0003999368054792285,
+        0.0004001310153398663
+      ],
+      "right": [
+        0.000399991637095809,
+        0.0003999821492470801,
+        0.00040000618901103735
+      ]
+    },
+    "regions": {
+      "left": {
+        "skin_triangles": 790,
+        "cloth_triangles": 4106,
+        "skin_area_ratio_p05": 0.6629462838172913,
+        "skin_area_ratio_min": 0.11590930819511414,
+        "skin_area_under_half_count": 23,
+        "skin_self_surface_candidate_pairs": 2,
+        "skin_cloth_surface_candidate_pairs": 238,
+        "compressed_vertex_faces": [
+          {
+            "vertices": [
+              4167,
+              9872,
+              9902
+            ],
+            "area_ratio": 0.11590930819511414,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          },
+          {
+            "vertices": [
+              9790,
+              9902,
+              9877
+            ],
+            "area_ratio": 0.12570491433143616,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          },
+          {
+            "vertices": [
+              4167,
+              9891,
+              9872
+            ],
+            "area_ratio": 0.1921810805797577,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          },
+          {
+            "vertices": [
+              9856,
+              9877,
+              9894
+            ],
+            "area_ratio": 0.2119230329990387,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          },
+          {
+            "vertices": [
+              9888,
+              9915,
+              9905
+            ],
+            "area_ratio": 0.21223381161689758,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          },
+          {
+            "vertices": [
+              9915,
+              9879,
+              9905
+            ],
+            "area_ratio": 0.21804653108119965,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          },
+          {
+            "vertices": [
+              9888,
+              9905,
+              9881
+            ],
+            "area_ratio": 0.22231927514076233,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          },
+          {
+            "vertices": [
+              9881,
+              9850,
+              9888
+            ],
+            "area_ratio": 0.26312145590782166,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          }
+        ]
+      },
+      "right": {
+        "skin_triangles": 789,
+        "cloth_triangles": 4106,
+        "skin_area_ratio_p05": 0.6529623866081238,
+        "skin_area_ratio_min": 0.12043081969022751,
+        "skin_area_under_half_count": 23,
+        "skin_self_surface_candidate_pairs": 2,
+        "skin_cloth_surface_candidate_pairs": 237,
+        "compressed_vertex_faces": [
+          {
+            "vertices": [
+              9917,
+              9969,
+              9939
+            ],
+            "area_ratio": 0.12043081969022751,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          },
+          {
+            "vertices": [
+              9929,
+              9944,
+              9969
+            ],
+            "area_ratio": 0.12701427936553955,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          },
+          {
+            "vertices": [
+              9917,
+              9939,
+              9958
+            ],
+            "area_ratio": 0.19296054542064667,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          },
+          {
+            "vertices": [
+              9955,
+              9972,
+              9983
+            ],
+            "area_ratio": 0.21234966814517975,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          },
+          {
+            "vertices": [
+              9961,
+              9944,
+              9804
+            ],
+            "area_ratio": 0.21363121271133423,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          },
+          {
+            "vertices": [
+              9983,
+              9972,
+              9946
+            ],
+            "area_ratio": 0.21815617382526398,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          },
+          {
+            "vertices": [
+              9955,
+              9948,
+              9972
+            ],
+            "area_ratio": 0.22242498397827148,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          },
+          {
+            "vertices": [
+              9948,
+              9955,
+              9803
+            ],
+            "area_ratio": 0.26321688294410706,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "0.0": {
+    "front_rim_gaps_m": {
+      "left": [
+        0.00040001876186579466,
+        0.00040000767330639064,
+        0.0004000942572019994
+      ],
+      "right": [
+        0.0003999554319307208,
+        0.00040004588663578033,
+        0.0004000055487267673
+      ]
+    },
+    "regions": {
+      "left": {
+        "skin_triangles": 790,
+        "cloth_triangles": 4106,
+        "skin_area_ratio_p05": 0.6411827802658081,
+        "skin_area_ratio_min": 0.06417975574731827,
+        "skin_area_under_half_count": 24,
+        "skin_self_surface_candidate_pairs": 1,
+        "skin_cloth_surface_candidate_pairs": 245,
+        "compressed_vertex_faces": [
+          {
+            "vertices": [
+              9790,
+              9902,
+              9877
+            ],
+            "area_ratio": 0.06417975574731827,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          },
+          {
+            "vertices": [
+              9856,
+              9877,
+              9894
+            ],
+            "area_ratio": 0.14053669571876526,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          },
+          {
+            "vertices": [
+              4167,
+              9872,
+              9902
+            ],
+            "area_ratio": 0.15680330991744995,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          },
+          {
+            "vertices": [
+              9915,
+              9879,
+              9905
+            ],
+            "area_ratio": 0.1993512213230133,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          },
+          {
+            "vertices": [
+              9888,
+              9915,
+              9905
+            ],
+            "area_ratio": 0.2063203752040863,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          },
+          {
+            "vertices": [
+              9891,
+              9864,
+              9885
+            ],
+            "area_ratio": 0.20847851037979126,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          },
+          {
+            "vertices": [
+              4167,
+              9891,
+              9872
+            ],
+            "area_ratio": 0.2605435848236084,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          },
+          {
+            "vertices": [
+              9888,
+              9905,
+              9881
+            ],
+            "area_ratio": 0.26435601711273193,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          }
+        ]
+      },
+      "right": {
+        "skin_triangles": 789,
+        "cloth_triangles": 4106,
+        "skin_area_ratio_p05": 0.640180230140686,
+        "skin_area_ratio_min": 0.0826248750090599,
+        "skin_area_under_half_count": 24,
+        "skin_self_surface_candidate_pairs": 1,
+        "skin_cloth_surface_candidate_pairs": 245,
+        "compressed_vertex_faces": [
+          {
+            "vertices": [
+              9929,
+              9944,
+              9969
+            ],
+            "area_ratio": 0.0826248750090599,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          },
+          {
+            "vertices": [
+              9917,
+              9969,
+              9939
+            ],
+            "area_ratio": 0.15615898370742798,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          },
+          {
+            "vertices": [
+              9961,
+              9944,
+              9804
+            ],
+            "area_ratio": 0.18418928980827332,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          },
+          {
+            "vertices": [
+              9983,
+              9972,
+              9946
+            ],
+            "area_ratio": 0.19947604835033417,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          },
+          {
+            "vertices": [
+              9955,
+              9972,
+              9983
+            ],
+            "area_ratio": 0.20643949508666992,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          },
+          {
+            "vertices": [
+              9958,
+              9952,
+              4393
+            ],
+            "area_ratio": 0.2095266580581665,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          },
+          {
+            "vertices": [
+              9917,
+              9939,
+              9958
+            ],
+            "area_ratio": 0.25808122754096985,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          },
+          {
+            "vertices": [
+              9955,
+              9948,
+              9972
+            ],
+            "area_ratio": 0.26446035504341125,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "15.0": {
+    "front_rim_gaps_m": {
+      "left": [
+        0.00039993287646211684,
+        0.00040000388980843127,
+        0.00040011611417867243
+      ],
+      "right": [
+        0.0003998685861006379,
+        0.00040000685839913785,
+        0.0004000100598204881
+      ]
+    },
+    "regions": {
+      "left": {
+        "skin_triangles": 790,
+        "cloth_triangles": 4106,
+        "skin_area_ratio_p05": 0.629001259803772,
+        "skin_area_ratio_min": 0.03882047161459923,
+        "skin_area_under_half_count": 27,
+        "skin_self_surface_candidate_pairs": 2,
+        "skin_cloth_surface_candidate_pairs": 238,
+        "compressed_vertex_faces": [
+          {
+            "vertices": [
+              9790,
+              9902,
+              9877
+            ],
+            "area_ratio": 0.03882047161459923,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          },
+          {
+            "vertices": [
+              9856,
+              9877,
+              9894
+            ],
+            "area_ratio": 0.0855863094329834,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          },
+          {
+            "vertices": [
+              9891,
+              9864,
+              9885
+            ],
+            "area_ratio": 0.14553342759609222,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          },
+          {
+            "vertices": [
+              9878,
+              9908,
+              9885
+            ],
+            "area_ratio": 0.15106022357940674,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          },
+          {
+            "vertices": [
+              9915,
+              9879,
+              9905
+            ],
+            "area_ratio": 0.19307748973369598,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          },
+          {
+            "vertices": [
+              9888,
+              9915,
+              9905
+            ],
+            "area_ratio": 0.21169550716876984,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          },
+          {
+            "vertices": [
+              4167,
+              9872,
+              9902
+            ],
+            "area_ratio": 0.21209628880023956,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          },
+          {
+            "vertices": [
+              9911,
+              9891,
+              9885
+            ],
+            "area_ratio": 0.21327853202819824,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L",
+              "BP4_ShoulderVolume_L"
+            ]
+          }
+        ]
+      },
+      "right": {
+        "skin_triangles": 789,
+        "cloth_triangles": 4106,
+        "skin_area_ratio_p05": 0.6279414296150208,
+        "skin_area_ratio_min": 0.0709308311343193,
+        "skin_area_under_half_count": 27,
+        "skin_self_surface_candidate_pairs": 2,
+        "skin_cloth_surface_candidate_pairs": 237,
+        "compressed_vertex_faces": [
+          {
+            "vertices": [
+              9929,
+              9944,
+              9969
+            ],
+            "area_ratio": 0.0709308311343193,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          },
+          {
+            "vertices": [
+              9958,
+              9952,
+              4393
+            ],
+            "area_ratio": 0.1443001925945282,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          },
+          {
+            "vertices": [
+              9945,
+              9952,
+              9976
+            ],
+            "area_ratio": 0.15201112627983093,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          },
+          {
+            "vertices": [
+              9961,
+              9944,
+              9804
+            ],
+            "area_ratio": 0.1744057536125183,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          },
+          {
+            "vertices": [
+              9983,
+              9972,
+              9946
+            ],
+            "area_ratio": 0.19318944215774536,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          },
+          {
+            "vertices": [
+              9917,
+              9969,
+              9939
+            ],
+            "area_ratio": 0.20650723576545715,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          },
+          {
+            "vertices": [
+              9955,
+              9972,
+              9983
+            ],
+            "area_ratio": 0.21179047226905823,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          },
+          {
+            "vertices": [
+              9979,
+              9952,
+              9958
+            ],
+            "area_ratio": 0.21251444518566132,
+            "dominant_skin_groups": [
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R",
+              "BP4_ShoulderVolume_R"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

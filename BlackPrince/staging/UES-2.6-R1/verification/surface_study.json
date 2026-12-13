@@ -1,0 +1,3324 @@
+{
+  "master": {
+    "file_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+    "materials": {
+      "body": {
+        "materials": {
+          "skin": {
+            "images": [
+              {
+                "name": "blackprince_skin.png",
+                "size": [
+                  2048,
+                  2048
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              },
+              {
+                "name": "blackprince_skin.png",
+                "size": [
+                  2048,
+                  2048
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              }
+            ],
+            "links": [
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "OUTPUT_MATERIAL",
+                "Surface"
+              ],
+              [
+                "NORMAL_MAP",
+                "Normal",
+                "BSDF_PRINCIPLED",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "EMISSION",
+                "Emission",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "MATH",
+                "Value",
+                "MATH",
+                "Value"
+              ],
+              [
+                "MIX_SHADER",
+                "Shader",
+                "GROUP",
+                "Unaffected Link To Active Output"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Alpha",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Color"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "BSDF_PRINCIPLED",
+                "Base Color"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Alpha"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Shade Color Texture"
+              ]
+            ],
+            "surface_method": "DITHERED",
+            "polygon_count": 15288
+          },
+          "skinskell": {
+            "images": [
+              {
+                "name": "blackprince_skin.png",
+                "size": [
+                  2048,
+                  2048
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              },
+              {
+                "name": "blackprince_skin.png",
+                "size": [
+                  2048,
+                  2048
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              }
+            ],
+            "links": [
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "OUTPUT_MATERIAL",
+                "Surface"
+              ],
+              [
+                "NORMAL_MAP",
+                "Normal",
+                "BSDF_PRINCIPLED",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "EMISSION",
+                "Emission",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "MATH",
+                "Value",
+                "MATH",
+                "Value"
+              ],
+              [
+                "MIX_SHADER",
+                "Shader",
+                "GROUP",
+                "Unaffected Link To Active Output"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Alpha",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Color"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "BSDF_PRINCIPLED",
+                "Base Color"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Alpha"
+              ],
+              [
+                "TEX_IMAGE",
+                "Alpha",
+                "MATH",
+                "Value"
+              ],
+              [
+                "MATH",
+                "Value",
+                "BSDF_PRINCIPLED",
+                "Alpha"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Shade Color Texture"
+              ]
+            ],
+            "surface_method": "DITHERED",
+            "polygon_count": 48
+          }
+        },
+        "colors": [
+          "Color",
+          "Color.001"
+        ],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "corner_normals": 46008,
+        "modifiers": [
+          "ARMATURE"
+        ]
+      },
+      "cloth1": {
+        "materials": {
+          "cloth1": {
+            "images": [
+              {
+                "name": "blackprince_cloth1.png",
+                "size": [
+                  2048,
+                  2048
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              },
+              {
+                "name": "blackprince_cloth1.png",
+                "size": [
+                  2048,
+                  2048
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              }
+            ],
+            "links": [
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "OUTPUT_MATERIAL",
+                "Surface"
+              ],
+              [
+                "NORMAL_MAP",
+                "Normal",
+                "BSDF_PRINCIPLED",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "EMISSION",
+                "Emission",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "MATH",
+                "Value",
+                "MATH",
+                "Value"
+              ],
+              [
+                "MIX_SHADER",
+                "Shader",
+                "GROUP",
+                "Unaffected Link To Active Output"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Alpha",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Color"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "BSDF_PRINCIPLED",
+                "Base Color"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Alpha"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Shade Color Texture"
+              ]
+            ],
+            "surface_method": "DITHERED",
+            "polygon_count": 19878
+          }
+        },
+        "colors": [
+          "Color",
+          "Color.001"
+        ],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "corner_normals": 59634,
+        "modifiers": [
+          "ARMATURE"
+        ]
+      },
+      "hair": {
+        "materials": {
+          "hair": {
+            "images": [
+              {
+                "name": "blackprince_hair.png",
+                "size": [
+                  2048,
+                  2048
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              },
+              {
+                "name": "blackprince_hair.png",
+                "size": [
+                  2048,
+                  2048
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              }
+            ],
+            "links": [
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "OUTPUT_MATERIAL",
+                "Surface"
+              ],
+              [
+                "NORMAL_MAP",
+                "Normal",
+                "BSDF_PRINCIPLED",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "EMISSION",
+                "Emission",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "MATH",
+                "Value",
+                "MATH",
+                "Value"
+              ],
+              [
+                "MIX_SHADER",
+                "Shader",
+                "GROUP",
+                "Unaffected Link To Active Output"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Alpha",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Color"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "BSDF_PRINCIPLED",
+                "Base Color"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Alpha"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Shade Color Texture"
+              ]
+            ],
+            "surface_method": "DITHERED",
+            "polygon_count": 4928
+          }
+        },
+        "colors": [
+          "Color",
+          "Color.001"
+        ],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "corner_normals": 14784,
+        "modifiers": [
+          "ARMATURE"
+        ]
+      },
+      "metal": {
+        "materials": {
+          "cloth1": {
+            "images": [
+              {
+                "name": "blackprince_cloth1.png",
+                "size": [
+                  2048,
+                  2048
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              },
+              {
+                "name": "blackprince_cloth1.png",
+                "size": [
+                  2048,
+                  2048
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              }
+            ],
+            "links": [
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "OUTPUT_MATERIAL",
+                "Surface"
+              ],
+              [
+                "NORMAL_MAP",
+                "Normal",
+                "BSDF_PRINCIPLED",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "EMISSION",
+                "Emission",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "MATH",
+                "Value",
+                "MATH",
+                "Value"
+              ],
+              [
+                "MIX_SHADER",
+                "Shader",
+                "GROUP",
+                "Unaffected Link To Active Output"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Alpha",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Color"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "BSDF_PRINCIPLED",
+                "Base Color"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Alpha"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Shade Color Texture"
+              ]
+            ],
+            "surface_method": "DITHERED",
+            "polygon_count": 8074
+          }
+        },
+        "colors": [
+          "Color",
+          "Color.001"
+        ],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "corner_normals": 24222,
+        "modifiers": [
+          "ARMATURE"
+        ]
+      },
+      "emote": {
+        "materials": {
+          "emote": {
+            "images": [
+              {
+                "name": "emote.png",
+                "size": [
+                  1024,
+                  1024
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              },
+              {
+                "name": "emote.png",
+                "size": [
+                  1024,
+                  1024
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              }
+            ],
+            "links": [
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "OUTPUT_MATERIAL",
+                "Surface"
+              ],
+              [
+                "NORMAL_MAP",
+                "Normal",
+                "BSDF_PRINCIPLED",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "EMISSION",
+                "Emission",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "MATH",
+                "Value",
+                "MATH",
+                "Value"
+              ],
+              [
+                "MIX_SHADER",
+                "Shader",
+                "GROUP",
+                "Unaffected Link To Active Output"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Alpha",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Color"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "BSDF_PRINCIPLED",
+                "Base Color"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Alpha"
+              ],
+              [
+                "TEX_IMAGE",
+                "Alpha",
+                "MATH",
+                "Value"
+              ],
+              [
+                "MATH",
+                "Value",
+                "BSDF_PRINCIPLED",
+                "Alpha"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Shade Color Texture"
+              ]
+            ],
+            "surface_method": "DITHERED",
+            "polygon_count": 206
+          }
+        },
+        "colors": [
+          "Color",
+          "Color.001"
+        ],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "corner_normals": 618,
+        "modifiers": [
+          "ARMATURE"
+        ]
+      }
+    },
+    "neutral_body_cloth_overlap_candidates": {
+      "collar": 224,
+      "right_lateral": 5,
+      "left_lateral": 8
+    }
+  },
+  "pinned_lab": {
+    "file_sha256": "9567eab587fe19b60b15c80e0893d24d457a3eacdb53a002cf03cd89fe177271",
+    "materials": {
+      "body": {
+        "materials": {
+          "skin": {
+            "images": [
+              {
+                "name": "blackprince_skin.png",
+                "size": [
+                  2048,
+                  2048
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              },
+              {
+                "name": "blackprince_skin.png",
+                "size": [
+                  2048,
+                  2048
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              }
+            ],
+            "links": [
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "OUTPUT_MATERIAL",
+                "Surface"
+              ],
+              [
+                "NORMAL_MAP",
+                "Normal",
+                "BSDF_PRINCIPLED",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "EMISSION",
+                "Emission",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "MATH",
+                "Value",
+                "MATH",
+                "Value"
+              ],
+              [
+                "MIX_SHADER",
+                "Shader",
+                "GROUP",
+                "Unaffected Link To Active Output"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Alpha",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Color"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "BSDF_PRINCIPLED",
+                "Base Color"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Alpha"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Shade Color Texture"
+              ]
+            ],
+            "surface_method": "DITHERED",
+            "polygon_count": 15288
+          },
+          "skinskell": {
+            "images": [
+              {
+                "name": "blackprince_skin.png",
+                "size": [
+                  2048,
+                  2048
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              },
+              {
+                "name": "blackprince_skin.png",
+                "size": [
+                  2048,
+                  2048
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              }
+            ],
+            "links": [
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "OUTPUT_MATERIAL",
+                "Surface"
+              ],
+              [
+                "NORMAL_MAP",
+                "Normal",
+                "BSDF_PRINCIPLED",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "EMISSION",
+                "Emission",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "MATH",
+                "Value",
+                "MATH",
+                "Value"
+              ],
+              [
+                "MIX_SHADER",
+                "Shader",
+                "GROUP",
+                "Unaffected Link To Active Output"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Alpha",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Color"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "BSDF_PRINCIPLED",
+                "Base Color"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Alpha"
+              ],
+              [
+                "TEX_IMAGE",
+                "Alpha",
+                "MATH",
+                "Value"
+              ],
+              [
+                "MATH",
+                "Value",
+                "BSDF_PRINCIPLED",
+                "Alpha"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Shade Color Texture"
+              ]
+            ],
+            "surface_method": "DITHERED",
+            "polygon_count": 48
+          }
+        },
+        "colors": [
+          "Color",
+          "Color.001"
+        ],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "corner_normals": 46008,
+        "modifiers": [
+          "ARMATURE"
+        ]
+      },
+      "cloth1": {
+        "materials": {
+          "cloth1": {
+            "images": [
+              {
+                "name": "blackprince_cloth1.png",
+                "size": [
+                  2048,
+                  2048
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              },
+              {
+                "name": "blackprince_cloth1.png",
+                "size": [
+                  2048,
+                  2048
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              }
+            ],
+            "links": [
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "OUTPUT_MATERIAL",
+                "Surface"
+              ],
+              [
+                "NORMAL_MAP",
+                "Normal",
+                "BSDF_PRINCIPLED",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "EMISSION",
+                "Emission",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "MATH",
+                "Value",
+                "MATH",
+                "Value"
+              ],
+              [
+                "MIX_SHADER",
+                "Shader",
+                "GROUP",
+                "Unaffected Link To Active Output"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Alpha",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Color"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "BSDF_PRINCIPLED",
+                "Base Color"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Alpha"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Shade Color Texture"
+              ]
+            ],
+            "surface_method": "DITHERED",
+            "polygon_count": 19878
+          }
+        },
+        "colors": [
+          "Color",
+          "Color.001"
+        ],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "corner_normals": 59634,
+        "modifiers": [
+          "ARMATURE"
+        ]
+      },
+      "hair": {
+        "materials": {
+          "hair": {
+            "images": [
+              {
+                "name": "blackprince_hair.png",
+                "size": [
+                  2048,
+                  2048
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              },
+              {
+                "name": "blackprince_hair.png",
+                "size": [
+                  2048,
+                  2048
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              }
+            ],
+            "links": [
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "OUTPUT_MATERIAL",
+                "Surface"
+              ],
+              [
+                "NORMAL_MAP",
+                "Normal",
+                "BSDF_PRINCIPLED",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "EMISSION",
+                "Emission",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "MATH",
+                "Value",
+                "MATH",
+                "Value"
+              ],
+              [
+                "MIX_SHADER",
+                "Shader",
+                "GROUP",
+                "Unaffected Link To Active Output"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Alpha",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Color"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "BSDF_PRINCIPLED",
+                "Base Color"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Alpha"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Shade Color Texture"
+              ]
+            ],
+            "surface_method": "DITHERED",
+            "polygon_count": 4928
+          }
+        },
+        "colors": [
+          "Color",
+          "Color.001"
+        ],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "corner_normals": 14784,
+        "modifiers": [
+          "ARMATURE"
+        ]
+      },
+      "metal": {
+        "materials": {
+          "cloth1": {
+            "images": [
+              {
+                "name": "blackprince_cloth1.png",
+                "size": [
+                  2048,
+                  2048
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              },
+              {
+                "name": "blackprince_cloth1.png",
+                "size": [
+                  2048,
+                  2048
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              }
+            ],
+            "links": [
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "OUTPUT_MATERIAL",
+                "Surface"
+              ],
+              [
+                "NORMAL_MAP",
+                "Normal",
+                "BSDF_PRINCIPLED",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "EMISSION",
+                "Emission",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "MATH",
+                "Value",
+                "MATH",
+                "Value"
+              ],
+              [
+                "MIX_SHADER",
+                "Shader",
+                "GROUP",
+                "Unaffected Link To Active Output"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Alpha",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Color"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "BSDF_PRINCIPLED",
+                "Base Color"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Alpha"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Shade Color Texture"
+              ]
+            ],
+            "surface_method": "DITHERED",
+            "polygon_count": 8074
+          }
+        },
+        "colors": [
+          "Color",
+          "Color.001"
+        ],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "corner_normals": 24222,
+        "modifiers": [
+          "ARMATURE"
+        ]
+      },
+      "emote": {
+        "materials": {
+          "emote": {
+            "images": [
+              {
+                "name": "emote.png",
+                "size": [
+                  1024,
+                  1024
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              },
+              {
+                "name": "emote.png",
+                "size": [
+                  1024,
+                  1024
+                ],
+                "packed": true,
+                "color_space": "sRGB"
+              }
+            ],
+            "links": [
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "GROUP",
+                "UV Vector"
+              ],
+              [
+                "GROUP",
+                "UV Vector",
+                "TEX_IMAGE",
+                "Vector"
+              ],
+              [
+                "GROUP",
+                "Vector",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "OUTPUT_MATERIAL",
+                "Surface"
+              ],
+              [
+                "NORMAL_MAP",
+                "Normal",
+                "BSDF_PRINCIPLED",
+                "Normal"
+              ],
+              [
+                "BSDF_PRINCIPLED",
+                "BSDF",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "EMISSION",
+                "Emission",
+                "MIX_SHADER",
+                "Shader"
+              ],
+              [
+                "MATH",
+                "Value",
+                "MATH",
+                "Value"
+              ],
+              [
+                "MIX_SHADER",
+                "Shader",
+                "GROUP",
+                "Unaffected Link To Active Output"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Alpha",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "REROUTE",
+                "Input"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Color"
+              ],
+              [
+                "TEX_IMAGE",
+                "Color",
+                "BSDF_PRINCIPLED",
+                "Base Color"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Lit Color Texture Alpha"
+              ],
+              [
+                "TEX_IMAGE",
+                "Alpha",
+                "MATH",
+                "Value"
+              ],
+              [
+                "MATH",
+                "Value",
+                "BSDF_PRINCIPLED",
+                "Alpha"
+              ],
+              [
+                "REROUTE",
+                "Output",
+                "GROUP",
+                "Shade Color Texture"
+              ]
+            ],
+            "surface_method": "DITHERED",
+            "polygon_count": 206
+          }
+        },
+        "colors": [
+          "Color",
+          "Color.001"
+        ],
+        "uv_layers": [
+          "UVMap"
+        ],
+        "corner_normals": 618,
+        "modifiers": [
+          "ARMATURE"
+        ]
+      }
+    },
+    "neutral_body_cloth_overlap_candidates": {
+      "collar": 224,
+      "right_lateral": 5,
+      "left_lateral": 8
+    }
+  },
+  "earlier": {
+    "lower_pose_delta": {
+      "body": {
+        "tested_vertices": 6194,
+        "peak_delta_mm": 0.0
+      },
+      "cloth1": {
+        "tested_vertices": 13631,
+        "peak_delta_mm": 0.0
+      },
+      "metal": {
+        "tested_vertices": 7466,
+        "peak_delta_mm": 0.0
+      }
+    },
+    "body_cloth_overlap_candidates": {
+      "collar": 224,
+      "right_lateral": 5,
+      "left_lateral": 8
+    }
+  },
+  "ues26": {
+    "lower_pose_delta": {
+      "body": {
+        "tested_vertices": 6194,
+        "peak_delta_mm": 0.0
+      },
+      "cloth1": {
+        "tested_vertices": 13631,
+        "peak_delta_mm": 0.0
+      },
+      "metal": {
+        "tested_vertices": 7466,
+        "peak_delta_mm": 0.0
+      }
+    },
+    "body_cloth_overlap_candidates": {
+      "collar": 224,
+      "right_lateral": 5,
+      "left_lateral": 8
+    },
+    "lower_pose_delta_corrective_off": {
+      "body": {
+        "tested_vertices": 6194,
+        "peak_delta_mm": 0.0
+      },
+      "cloth1": {
+        "tested_vertices": 13631,
+        "peak_delta_mm": 0.0
+      },
+      "metal": {
+        "tested_vertices": 7466,
+        "peak_delta_mm": 0.0
+      }
+    }
+  }
+}

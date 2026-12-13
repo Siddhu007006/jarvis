@@ -22,6 +22,20 @@ from typing import Optional
 
 log = logging.getLogger(__name__)
 
+def configured_wake_phrases():
+    from core.assistant_identity import get_identity
+    return get_identity().wake_phrases
+
+
+WAKE_PHRASES = configured_wake_phrases()
+
+
+def keyword_recognizer(model, phrases):
+    """Build an offline, grammar-limited recognizer from an already loaded model."""
+    from vosk import KaldiRecognizer
+
+    return KaldiRecognizer(model, 16000, json.dumps([*phrases, "[unk]"]))
+
 
 class WakeWordDetector:
     """
@@ -44,24 +58,28 @@ class WakeWordDetector:
         detector.stop()    # stops background listening
     """
 
-    # Phrases that put Jarvis to sleep (matched as substrings in transcript)
+    # Generic phrases; identity-addressed phrases are added from configuration.
     DEACTIVATION_PHRASES = [
         "deactivate",
         "go to sleep",
         "stop listening",
         "shut down",
         "sleep mode",
-        "goodnight jarvis",
-        "good night jarvis",
-        "bye jarvis",
-        "jarvis stop",
-        "jarvis sleep",
-        "jarvis deactivate",
     ]
 
-    def __init__(self, bus, wake_phrase: str = "jarvis", sensitivity: float = 0.5):
+    def __init__(self, bus, wake_phrase: str | None = None, sensitivity: float = 0.5):
         self._bus = bus
-        self._wake_phrase = wake_phrase.lower()
+        from core.assistant_identity import get_identity
+        self._identity = get_identity()
+        self._wake_phrase = (wake_phrase or self._identity.wake_word).casefold()
+        self._wake_phrases = (self._wake_phrase, *self._identity.wake_aliases)
+        self._deactivation_phrases = tuple(self.DEACTIVATION_PHRASES) + tuple(
+            phrase for name in (self._wake_phrase, *self._identity.wake_aliases,
+                                self._identity.display_name.casefold(),
+                                *(alias.casefold() for alias in self._identity.name_aliases))
+            for phrase in (f"goodnight {name}", f"good night {name}", f"bye {name}",
+                           f"{name} stop", f"{name} sleep", f"{name} deactivate")
+        )
         self._sensitivity = sensitivity
         self._running = False
         self._thread: Optional[threading.Thread] = None
@@ -152,15 +170,15 @@ class WakeWordDetector:
           after detection to clear the audio buffer.
         """
         import sounddevice as sd
-        from vosk import Model, KaldiRecognizer
+        from core.assistant_identity import load_vosk_model
 
         # Use small model for low CPU
-        model = Model(lang="en-us")
-        rec = KaldiRecognizer(model, 16000)
+        model, self._identity = load_vosk_model(allow_legacy_default_fallback=True)
+        self._wake_phrases = (self._wake_phrase, *self._identity.wake_aliases)
+        rec = keyword_recognizer(model, self._wake_phrases)
 
         # Restrict Vosk to only wake word vocabulary (instead of full STT)
         # This is the single biggest accuracy improvement — eliminates false triggers
-        rec.SetGrammar('["jarvis", "hey jarvis", "okay jarvis", "[unk]"]')
 
         # Track last detected text to prevent repeat-triggers from partials
         last_text = ""
@@ -181,13 +199,13 @@ class WakeWordDetector:
                     last_text = text
                     self._process_transcript(text)
                     # Reset after final result to avoid stale buffer
-                    if self._wake_phrase in text:
+                    if any(phrase in text for phrase in self._wake_phrases):
                         rec.Reset()
             else:
                 partial = json.loads(rec.PartialResult())
                 text = partial.get("partial", "").lower()
                 # Dedup: only process if this is a NEW partial (not a repeat)
-                if text and text != last_text and self._wake_phrase in text:
+                if text and text != last_text and any(phrase in text for phrase in self._wake_phrases):
                     last_text = text
                     self._process_transcript(text)
                     rec.Reset()  # Clear buffer so wake word doesn't repeat-trigger
@@ -246,13 +264,13 @@ class WakeWordDetector:
 
         if self._active:
             # Check deactivation phrases first (they take priority)
-            for phrase in self.DEACTIVATION_PHRASES:
+            for phrase in self._deactivation_phrases:
                 if phrase in text:
                     self._trigger_deactivate(phrase)
                     return
 
         # Always check wake word (works in both active and dormant states)
-        if self._wake_phrase in text:
+        if any(phrase in text for phrase in self._wake_phrases):
             self._trigger_wake()
 
     def _trigger_wake(self) -> None:

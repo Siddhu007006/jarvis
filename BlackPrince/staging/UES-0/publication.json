@@ -1,0 +1,31 @@
+{
+  "schema": "mk37.ues.publication/1",
+  "assets": {
+    "BlackPrince_Master.blend": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+    "BlackPrince_MovementLab.blend": "9567eab587fe19b60b15c80e0893d24d457a3eacdb53a002cf03cd89fe177271"
+  },
+  "files": {
+    "capabilities/ues_body_v1.json": "d531e3f0e6b2b12a5f8851819cee65d31eec49e069d8ca2b421676b4adeb557b",
+    "movement_lab/binding.json": "aaf80837998b21b4824bc33e0328b365ae5d189dce563ec7896dfb67f1f0e70f",
+    "movement_lab/black_prince_movement_lab/__init__.py": "246383a963b2cbc58972d29d65daf02ae96f20f8c0bed91141294d9ddd4d533a",
+    "movement_lab/black_prince_movement_lab/motion.py": "7f8dc93ce3adec557d5434a1ade0adb8bd45bcd4794a6d2547d2764d941a366f",
+    "movement_lab/clips.json": "d5aaf878a2a0781d5585ae086ad21ae5118110b4cc7cb4501306b7d07ec11503",
+    "movement_lab/regions.json": "7ae2d9e78c715c27fc12eb19ddf43b215a36e03492e05ff588c365e3b7748cf4",
+    "ues/__init__.py": "478e18e303d09a81212a064f133f247bb572132a1174bfcacb65d61e1fdb35cc",
+    "ues/anatomy.py": "2bcbd77a7c97ea2fb80c4a83e9a5747bac32a7ff08c2c126768ed46914e27fd8",
+    "ues/motor.py": "06fb605e9ea351613cb5e23dc51da2248d56a77a1655a062ec73322dccd72376",
+    "ues/preview.py": "4ccca3286bc9b2e5b11c93e91dd94220ffcf17c632b6ce44dfc86bfe5bc04d47",
+    "ues/publication.py": "e3ebf557c7ebdfc7f0b0a43f3fe086b2006c543dad086206fd6a25105f018882",
+    "ues/schemas/command.v1.json": "5cfda6dd367f69598a1240365959049193eb9e8825b2f9de74c5d0f541a3416a",
+    "ues/schemas/execution.v1.json": "87cc09efed7ad7ec1c66dab690704f87f4b9ee6754732dbdaed7ea7bf098ffc7",
+    "ues/schemas/state.v1.json": "bb67dfca2aef59c870e1cbbf2223cb1eb968ecd41d184b28fa29f08ed15efd58",
+    "verification/owner/automated_qualification.json": "c7d69828340598bf99f8566166eb218aca217fabde2e6ec71af8915b373bcf2e"
+  },
+  "poses": {
+    "bind": "source rest matrices",
+    "retarget_calibration": null,
+    "runtime_idle": null,
+    "legacy_playback": "original action slots"
+  },
+  "uses_disposable_preview": true
+}

@@ -1,0 +1,2911 @@
+{
+  "status": "AUTOMATED MOTION CHECKS EXECUTED",
+  "cases": {
+    "elbow:L": {
+      "samples": 81,
+      "max_angle_error_deg": 2.8692846257172278e-05,
+      "largest_adjacent_step_mm": 17.021148681640625,
+      "controller_median_ms": 13.987600003019907,
+      "geometry_screen": "REVIEW",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          9,
+          10,
+          2
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          0,
+          0
+        ],
+        "R:elbow": [
+          0,
+          0,
+          0
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "elbow:R": {
+      "samples": 81,
+      "max_angle_error_deg": 3.48344945706458e-05,
+      "largest_adjacent_step_mm": 17.02112579345703,
+      "controller_median_ms": 13.941299999714829,
+      "geometry_screen": "REVIEW",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          0,
+          0,
+          0
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          0,
+          0
+        ],
+        "R:elbow": [
+          14,
+          13,
+          6
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "elbow:B": {
+      "samples": 81,
+      "max_angle_error_deg": 3.48344945706458e-05,
+      "largest_adjacent_step_mm": 17.021148681640625,
+      "controller_median_ms": 16.84409999870695,
+      "geometry_screen": "REVIEW",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          9,
+          10,
+          2
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          0,
+          0
+        ],
+        "R:elbow": [
+          14,
+          13,
+          6
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "repeat:L": {
+      "samples": 81,
+      "max_angle_error_deg": 2.5096066408991646e-05,
+      "largest_adjacent_step_mm": 59.00356674194336,
+      "controller_median_ms": 13.201599998865277,
+      "geometry_screen": "REVIEW",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          9,
+          10,
+          3
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          0,
+          0
+        ],
+        "R:elbow": [
+          0,
+          0,
+          0
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "repeat:R": {
+      "samples": 81,
+      "max_angle_error_deg": 2.4991769507209938e-05,
+      "largest_adjacent_step_mm": 59.003623962402344,
+      "controller_median_ms": 13.637199997901917,
+      "geometry_screen": "REVIEW",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          0,
+          0,
+          0
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          0,
+          0
+        ],
+        "R:elbow": [
+          14,
+          13,
+          2
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "repeat:B": {
+      "samples": 81,
+      "max_angle_error_deg": 2.5096066408991646e-05,
+      "largest_adjacent_step_mm": 59.003623962402344,
+      "controller_median_ms": 16.61710000189487,
+      "geometry_screen": "REVIEW",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          9,
+          10,
+          3
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          0,
+          0
+        ],
+        "R:elbow": [
+          14,
+          13,
+          2
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "twist_25:L": {
+      "samples": 81,
+      "max_angle_error_deg": 2.158759684789402e-05,
+      "largest_adjacent_step_mm": 3.5821051597595215,
+      "controller_median_ms": 10.233799999696203,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          0,
+          0,
+          0
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          0,
+          0
+        ],
+        "R:elbow": [
+          0,
+          0,
+          0
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "twist_25:R": {
+      "samples": 81,
+      "max_angle_error_deg": 3.349286181730804e-05,
+      "largest_adjacent_step_mm": 3.5819172859191895,
+      "controller_median_ms": 10.148900000785943,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          0,
+          0,
+          0
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          0,
+          0
+        ],
+        "R:elbow": [
+          0,
+          0,
+          0
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "twist_25:B": {
+      "samples": 81,
+      "max_angle_error_deg": 3.349286181730804e-05,
+      "largest_adjacent_step_mm": 3.5821051597595215,
+      "controller_median_ms": 10.177099997235928,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          0,
+          0,
+          0
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          0,
+          0
+        ],
+        "R:elbow": [
+          0,
+          0,
+          0
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "twist_70:L": {
+      "samples": 81,
+      "max_angle_error_deg": 2.8705525082273198e-05,
+      "largest_adjacent_step_mm": 3.5821473598480225,
+      "controller_median_ms": 14.107399998465553,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          6,
+          2,
+          0
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          0,
+          0
+        ],
+        "R:elbow": [
+          0,
+          0,
+          0
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "twist_70:R": {
+      "samples": 81,
+      "max_angle_error_deg": 3.0416529099852596e-05,
+      "largest_adjacent_step_mm": 3.5819969177246094,
+      "controller_median_ms": 13.97980000183452,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          0,
+          0,
+          0
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          0,
+          0
+        ],
+        "R:elbow": [
+          6,
+          2,
+          0
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "twist_70:B": {
+      "samples": 81,
+      "max_angle_error_deg": 3.0416529099852596e-05,
+      "largest_adjacent_step_mm": 3.5821473598480225,
+      "controller_median_ms": 17.67410000320524,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          6,
+          2,
+          0
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          0,
+          0
+        ],
+        "R:elbow": [
+          6,
+          2,
+          0
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "twist_110:L": {
+      "samples": 81,
+      "max_angle_error_deg": 2.817399171561874e-05,
+      "largest_adjacent_step_mm": 3.5819239616394043,
+      "controller_median_ms": 14.31610000145156,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          9,
+          10,
+          1
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          0,
+          0
+        ],
+        "R:elbow": [
+          0,
+          0,
+          0
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "twist_110:R": {
+      "samples": 81,
+      "max_angle_error_deg": 3.1184388355143255e-05,
+      "largest_adjacent_step_mm": 3.581956386566162,
+      "controller_median_ms": 14.277400005084928,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          0,
+          0,
+          0
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          0,
+          0
+        ],
+        "R:elbow": [
+          14,
+          13,
+          0
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "twist_110:B": {
+      "samples": 81,
+      "max_angle_error_deg": 3.1184388355143255e-05,
+      "largest_adjacent_step_mm": 3.581956386566162,
+      "controller_median_ms": 17.49280000512954,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          9,
+          10,
+          1
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          0,
+          0
+        ],
+        "R:elbow": [
+          14,
+          13,
+          0
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "flex:L": {
+      "samples": 81,
+      "max_angle_error_deg": 3.672590602671476e-05,
+      "largest_adjacent_step_mm": 4.528814792633057,
+      "controller_median_ms": 15.895500000624452,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          2,
+          0,
+          0
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          11,
+          3,
+          3
+        ],
+        "R:elbow": [
+          0,
+          0,
+          0
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "flex:R": {
+      "samples": 81,
+      "max_angle_error_deg": 5.512070711977255e-05,
+      "largest_adjacent_step_mm": 4.528542995452881,
+      "controller_median_ms": 14.176799995766487,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          0,
+          0,
+          0
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          0,
+          0
+        ],
+        "R:elbow": [
+          2,
+          0,
+          0
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          9,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "flex:B": {
+      "samples": 81,
+      "max_angle_error_deg": 5.512070711977255e-05,
+      "largest_adjacent_step_mm": 4.528814792633057,
+      "controller_median_ms": 18.14870000089286,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          2,
+          0,
+          0
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          11,
+          3,
+          3
+        ],
+        "R:elbow": [
+          2,
+          0,
+          0
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          9,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "dev:L": {
+      "samples": 81,
+      "max_angle_error_deg": 2.9815531894946766e-05,
+      "largest_adjacent_step_mm": 2.549283504486084,
+      "controller_median_ms": 13.73520000197459,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          2,
+          0,
+          0
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          1,
+          1
+        ],
+        "R:elbow": [
+          0,
+          0,
+          0
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "dev:R": {
+      "samples": 81,
+      "max_angle_error_deg": 2.047940096813067e-05,
+      "largest_adjacent_step_mm": 2.549187421798706,
+      "controller_median_ms": 13.867900001059752,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          0,
+          0,
+          0
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          0,
+          0
+        ],
+        "R:elbow": [
+          2,
+          0,
+          0
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "dev:B": {
+      "samples": 81,
+      "max_angle_error_deg": 2.9815531894946766e-05,
+      "largest_adjacent_step_mm": 2.549283504486084,
+      "controller_median_ms": 17.969199994695373,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          2,
+          0,
+          0
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          1,
+          1
+        ],
+        "R:elbow": [
+          2,
+          0,
+          0
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "circle:L": {
+      "samples": 81,
+      "max_angle_error_deg": 3.469688728063858e-05,
+      "largest_adjacent_step_mm": 3.072953939437866,
+      "controller_median_ms": 14.769499997782987,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          2,
+          2,
+          0
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          9,
+          4,
+          4
+        ],
+        "R:elbow": [
+          0,
+          0,
+          0
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "circle:R": {
+      "samples": 81,
+      "max_angle_error_deg": 3.056919700483718e-05,
+      "largest_adjacent_step_mm": 3.07307505607605,
+      "controller_median_ms": 14.306099998066202,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          0,
+          0,
+          0
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          0,
+          0
+        ],
+        "R:elbow": [
+          2,
+          2,
+          0
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          7,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "circle:B": {
+      "samples": 81,
+      "max_angle_error_deg": 3.469688728063858e-05,
+      "largest_adjacent_step_mm": 3.07307505607605,
+      "controller_median_ms": 17.989600004511885,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          2,
+          2,
+          0
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          9,
+          4,
+          4
+        ],
+        "R:elbow": [
+          2,
+          2,
+          0
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          7,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "combined:L": {
+      "samples": 81,
+      "max_angle_error_deg": 2.8174731198760128e-05,
+      "largest_adjacent_step_mm": 14.350529670715332,
+      "controller_median_ms": 14.142599997285288,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          9,
+          9,
+          2
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          8,
+          3,
+          3
+        ],
+        "R:elbow": [
+          0,
+          0,
+          0
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "combined:R": {
+      "samples": 81,
+      "max_angle_error_deg": 5.4118143879122727e-05,
+      "largest_adjacent_step_mm": 14.350582122802734,
+      "controller_median_ms": 13.96769999701064,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          0,
+          0,
+          0
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          0,
+          0
+        ],
+        "R:elbow": [
+          13,
+          13,
+          2
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          4,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "combined:B": {
+      "samples": 81,
+      "max_angle_error_deg": 5.4118143879122727e-05,
+      "largest_adjacent_step_mm": 14.350582122802734,
+      "controller_median_ms": 18.078199995215982,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          9,
+          9,
+          2
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          8,
+          3,
+          3
+        ],
+        "R:elbow": [
+          13,
+          13,
+          2
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          4,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "asymmetric:L": {
+      "samples": 81,
+      "max_angle_error_deg": 3.1256281843639044e-05,
+      "largest_adjacent_step_mm": 15.288019180297852,
+      "controller_median_ms": 14.57479999953648,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          9,
+          10,
+          3
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          1,
+          1
+        ],
+        "R:elbow": [
+          0,
+          0,
+          0
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "asymmetric:R": {
+      "samples": 81,
+      "max_angle_error_deg": 4.0694013620168334e-05,
+      "largest_adjacent_step_mm": 9.181516647338867,
+      "controller_median_ms": 15.97139999648789,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          0,
+          0,
+          0
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          0,
+          0
+        ],
+        "R:elbow": [
+          14,
+          13,
+          3
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    },
+    "asymmetric:B": {
+      "samples": 81,
+      "max_angle_error_deg": 4.0694013620168334e-05,
+      "largest_adjacent_step_mm": 15.288019180297852,
+      "controller_median_ms": 21.013500001572538,
+      "geometry_screen": "SCREEN_PASS",
+      "regional_strain_worst_counts": {
+        "L:elbow": [
+          9,
+          10,
+          3
+        ],
+        "L:forearm": [
+          0,
+          0,
+          0
+        ],
+        "L:wrist": [
+          0,
+          1,
+          1
+        ],
+        "R:elbow": [
+          14,
+          13,
+          3
+        ],
+        "R:forearm": [
+          0,
+          0,
+          0
+        ],
+        "R:wrist": [
+          0,
+          0,
+          0
+        ]
+      },
+      " strain_fields": [
+        "raw max",
+        "corrected max",
+        "largest increase at same sample"
+      ]
+    }
+  },
+  "continuous_pose_count": 2430,
+  "novel_seed": 742106,
+  "novel": [
+    {
+      "sample": 0,
+      "status": "REACHED",
+      "max_angle_error_deg": 2.134447113455451e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 2,
+          "compressed_after": 0,
+          "before_p05": 0.6567426919937134,
+          "after_p05": 0.6236131191253662,
+          "min_ratio": 0.32533130049705505
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9489092230796814,
+          "after_p05": 0.9759610891342163,
+          "min_ratio": 0.9677486419677734
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 3,
+          "before_p05": 0.5953295826911926,
+          "after_p05": 0.5336326956748962,
+          "min_ratio": 0.08795159310102463
+        },
+        "R:elbow": {
+          "compressed_before": 2,
+          "compressed_after": 2,
+          "before_p05": 0.7974128127098083,
+          "after_p05": 0.7889329195022583,
+          "min_ratio": 0.31116819381713867
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.948135495185852,
+          "after_p05": 0.9755898714065552,
+          "min_ratio": 0.9672882556915283
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.6956233382225037,
+          "after_p05": 0.8455328345298767,
+          "min_ratio": 0.7988443374633789
+        }
+      }
+    },
+    {
+      "sample": 1,
+      "status": "REACHED",
+      "max_angle_error_deg": 2.5086337942070713e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.831421434879303,
+          "after_p05": 0.8313007950782776,
+          "min_ratio": 0.4924290180206299
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8302563428878784,
+          "after_p05": 0.9251203536987305,
+          "min_ratio": 0.9140015840530396
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.6207852363586426,
+          "after_p05": 0.6955137252807617,
+          "min_ratio": 0.5952666401863098
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9929201602935791,
+          "after_p05": 0.9926163554191589,
+          "min_ratio": 0.5883616209030151
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9638996720314026,
+          "after_p05": 0.9835183620452881,
+          "min_ratio": 0.9769071936607361
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.776581883430481,
+          "after_p05": 0.8852419257164001,
+          "min_ratio": 0.8698963522911072
+        }
+      }
+    },
+    {
+      "sample": 2,
+      "status": "REACHED",
+      "max_angle_error_deg": 2.2651747994428817e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7565715909004211,
+          "after_p05": 0.7488276958465576,
+          "min_ratio": 0.4143313765525818
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8876641392707825,
+          "after_p05": 0.9485577940940857,
+          "min_ratio": 0.9376021027565002
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 1,
+          "before_p05": 0.4958967864513397,
+          "after_p05": 0.5506379008293152,
+          "min_ratio": 0.06758042424917221
+        },
+        "R:elbow": {
+          "compressed_before": 2,
+          "compressed_after": 0,
+          "before_p05": 0.8338397145271301,
+          "after_p05": 0.8327547907829285,
+          "min_ratio": 0.37262246012687683
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9100409746170044,
+          "after_p05": 0.9582996964454651,
+          "min_ratio": 0.9479591250419617
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7048845291137695,
+          "after_p05": 0.8411555290222168,
+          "min_ratio": 0.7713723182678223
+        }
+      }
+    },
+    {
+      "sample": 3,
+      "status": "REACHED",
+      "max_angle_error_deg": 1.9617909259750377e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9095438718795776,
+          "after_p05": 0.9095028638839722,
+          "min_ratio": 0.624671995639801
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9479291439056396,
+          "after_p05": 0.9754804968833923,
+          "min_ratio": 0.9671598076820374
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.689318835735321,
+          "after_p05": 0.7124369740486145,
+          "min_ratio": 0.42009058594703674
+        },
+        "R:elbow": {
+          "compressed_before": 8,
+          "compressed_after": 6,
+          "before_p05": 0.6200157403945923,
+          "after_p05": 0.6352413892745972,
+          "min_ratio": 0.13052016496658325
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9719496369361877,
+          "after_p05": 0.9871346354484558,
+          "min_ratio": 0.9814748167991638
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.5786100625991821,
+          "after_p05": 0.7435867190361023,
+          "min_ratio": 0.6758350729942322
+        }
+      }
+    },
+    {
+      "sample": 4,
+      "status": "REACHED",
+      "max_angle_error_deg": 1.585409427207196e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9547885060310364,
+          "after_p05": 0.9518502950668335,
+          "min_ratio": 0.7247349619865417
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9648025631904602,
+          "after_p05": 0.983927845954895,
+          "min_ratio": 0.9773964285850525
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.6963727474212646,
+          "after_p05": 0.8444394469261169,
+          "min_ratio": 0.7848586440086365
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9882221221923828,
+          "after_p05": 0.98696368932724,
+          "min_ratio": 0.5707430243492126
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7734841108322144,
+          "after_p05": 0.9048687815666199,
+          "min_ratio": 0.8947381973266602
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7994289398193359,
+          "after_p05": 0.9113354682922363,
+          "min_ratio": 0.8887758851051331
+        }
+      }
+    },
+    {
+      "sample": 5,
+      "status": "REACHED",
+      "max_angle_error_deg": 2.7758509716591107e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 6,
+          "before_p05": 0.44509759545326233,
+          "after_p05": 0.37880557775497437,
+          "min_ratio": 0.1445813924074173
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7817880511283875,
+          "after_p05": 0.9074832201004028,
+          "min_ratio": 0.8973085880279541
+        },
+        "L:wrist": {
+          "compressed_before": 3,
+          "compressed_after": 0,
+          "before_p05": 0.5289108753204346,
+          "after_p05": 0.5541664958000183,
+          "min_ratio": 0.34699875116348267
+        },
+        "R:elbow": {
+          "compressed_before": 8,
+          "compressed_after": 3,
+          "before_p05": 0.7408892512321472,
+          "after_p05": 0.7366805672645569,
+          "min_ratio": 0.24394690990447998
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7757481336593628,
+          "after_p05": 0.9055880308151245,
+          "min_ratio": 0.8954423069953918
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.6647646427154541,
+          "after_p05": 0.855565071105957,
+          "min_ratio": 0.8027738332748413
+        }
+      }
+    },
+    {
+      "sample": 6,
+      "status": "REACHED",
+      "max_angle_error_deg": 2.224873465372923e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 8,
+          "compressed_after": 10,
+          "before_p05": 0.3290046453475952,
+          "after_p05": 0.2781951427459717,
+          "min_ratio": 0.12562881410121918
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9088344573974609,
+          "after_p05": 0.9577723741531372,
+          "min_ratio": 0.9473833441734314
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 1,
+          "before_p05": 0.5726028084754944,
+          "after_p05": 0.6230663061141968,
+          "min_ratio": 0.22233976423740387
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9355210065841675,
+          "after_p05": 0.9356816411018372,
+          "min_ratio": 0.4520680904388428
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.878761887550354,
+          "after_p05": 0.9447529911994934,
+          "min_ratio": 0.9336702823638916
+        },
+        "R:wrist": {
+          "compressed_before": 5,
+          "compressed_after": 0,
+          "before_p05": 0.39042162895202637,
+          "after_p05": 0.65743088722229,
+          "min_ratio": 0.6081038117408752
+        }
+      }
+    },
+    {
+      "sample": 7,
+      "status": "REACHED",
+      "max_angle_error_deg": 2.0106267907049613e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 2,
+          "compressed_after": 0,
+          "before_p05": 0.6983341574668884,
+          "after_p05": 0.6745738983154297,
+          "min_ratio": 0.3751446604728699
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8833306431770325,
+          "after_p05": 0.946695864200592,
+          "min_ratio": 0.9356755614280701
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 2,
+          "before_p05": 0.5229721665382385,
+          "after_p05": 0.6185163259506226,
+          "min_ratio": 0.1369696706533432
+        },
+        "R:elbow": {
+          "compressed_before": 13,
+          "compressed_after": 12,
+          "before_p05": 0.4717109203338623,
+          "after_p05": 0.6226215362548828,
+          "min_ratio": 0.10895945876836777
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.984078049659729,
+          "after_p05": 0.9921166896820068,
+          "min_ratio": 0.9890970587730408
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.6644451022148132,
+          "after_p05": 0.8378894329071045,
+          "min_ratio": 0.7675679326057434
+        }
+      }
+    },
+    {
+      "sample": 8,
+      "status": "REACHED",
+      "max_angle_error_deg": 1.6916310912051813e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.829350471496582,
+          "after_p05": 0.8292944431304932,
+          "min_ratio": 0.48907002806663513
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9672052264213562,
+          "after_p05": 0.9850219488143921,
+          "min_ratio": 0.9787564873695374
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.909494161605835,
+          "after_p05": 0.9689334630966187,
+          "min_ratio": 0.9574954509735107
+        },
+        "R:elbow": {
+          "compressed_before": 11,
+          "compressed_after": 12,
+          "before_p05": 0.49307021498680115,
+          "after_p05": 0.6260648965835571,
+          "min_ratio": 0.11832612752914429
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.934247612953186,
+          "after_p05": 0.9692044258117676,
+          "min_ratio": 0.959926187992096
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.5607385635375977,
+          "after_p05": 0.723186731338501,
+          "min_ratio": 0.6150550842285156
+        }
+      }
+    },
+    {
+      "sample": 9,
+      "status": "REACHED",
+      "max_angle_error_deg": 3.074277970682715e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 9,
+          "compressed_after": 10,
+          "before_p05": 0.2885139584541321,
+          "after_p05": 0.24556201696395874,
+          "min_ratio": 0.10986007750034332
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8175051808357239,
+          "after_p05": 0.9202565550804138,
+          "min_ratio": 0.9093111157417297
+        },
+        "L:wrist": {
+          "compressed_before": 3,
+          "compressed_after": 0,
+          "before_p05": 0.5160781741142273,
+          "after_p05": 0.5968191623687744,
+          "min_ratio": 0.3369472622871399
+        },
+        "R:elbow": {
+          "compressed_before": 4,
+          "compressed_after": 2,
+          "before_p05": 0.778782069683075,
+          "after_p05": 0.7654467225074768,
+          "min_ratio": 0.2842066287994385
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9621935486793518,
+          "after_p05": 0.9827044606208801,
+          "min_ratio": 0.9758828282356262
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7463364601135254,
+          "after_p05": 0.8640850186347961,
+          "min_ratio": 0.8235106468200684
+        }
+      }
+    },
+    {
+      "sample": 10,
+      "status": "REACHED",
+      "max_angle_error_deg": 1.7269178741605162e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 9,
+          "compressed_after": 9,
+          "before_p05": 0.25668755173683167,
+          "after_p05": 0.23862218856811523,
+          "min_ratio": 0.10504022985696793
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7732750773429871,
+          "after_p05": 0.9048054218292236,
+          "min_ratio": 0.8946822285652161
+        },
+        "L:wrist": {
+          "compressed_before": 5,
+          "compressed_after": 1,
+          "before_p05": 0.5001685619354248,
+          "after_p05": 0.61844801902771,
+          "min_ratio": 0.28124186396598816
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9895023703575134,
+          "after_p05": 0.9881790280342102,
+          "min_ratio": 0.5754841566085815
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7815064787864685,
+          "after_p05": 0.9074071645736694,
+          "min_ratio": 0.8972166180610657
+        },
+        "R:wrist": {
+          "compressed_before": 1,
+          "compressed_after": 0,
+          "before_p05": 0.5291187763214111,
+          "after_p05": 0.7990731596946716,
+          "min_ratio": 0.7516607642173767
+        }
+      }
+    },
+    {
+      "sample": 11,
+      "status": "REACHED",
+      "max_angle_error_deg": 2.6233156475541364e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 6,
+          "before_p05": 0.42717552185058594,
+          "after_p05": 0.3651588261127472,
+          "min_ratio": 0.12927456200122833
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9651777148246765,
+          "after_p05": 0.9841086268424988,
+          "min_ratio": 0.977609395980835
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 1,
+          "before_p05": 0.4999554753303528,
+          "after_p05": 0.6448173522949219,
+          "min_ratio": 0.18733376264572144
+        },
+        "R:elbow": {
+          "compressed_before": 14,
+          "compressed_after": 13,
+          "before_p05": 0.4442095160484314,
+          "after_p05": 0.619651734828949,
+          "min_ratio": 0.10479643195867538
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9625401496887207,
+          "after_p05": 0.982867956161499,
+          "min_ratio": 0.9761211276054382
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.5092694759368896,
+          "after_p05": 0.7157154083251953,
+          "min_ratio": 0.6775352954864502
+        }
+      }
+    },
+    {
+      "sample": 12,
+      "status": "REACHED",
+      "max_angle_error_deg": 3.89710635726459e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.735292375087738,
+          "after_p05": 0.72188800573349,
+          "min_ratio": 0.4041920304298401
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.98104327917099,
+          "after_p05": 0.9908090233802795,
+          "min_ratio": 0.9870341420173645
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9320951700210571,
+          "after_p05": 0.9642386436462402,
+          "min_ratio": 0.9551278352737427
+        },
+        "R:elbow": {
+          "compressed_before": 8,
+          "compressed_after": 6,
+          "before_p05": 0.6846958994865417,
+          "after_p05": 0.7142054438591003,
+          "min_ratio": 0.19184434413909912
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8693628907203674,
+          "after_p05": 0.9408296346664429,
+          "min_ratio": 0.9296209216117859
+        },
+        "R:wrist": {
+          "compressed_before": 6,
+          "compressed_after": 0,
+          "before_p05": 0.32470428943634033,
+          "after_p05": 0.6253806352615356,
+          "min_ratio": 0.5562507510185242
+        }
+      }
+    },
+    {
+      "sample": 13,
+      "status": "REACHED",
+      "max_angle_error_deg": 4.219562016061218e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 9,
+          "compressed_after": 10,
+          "before_p05": 0.264365017414093,
+          "after_p05": 0.2337675392627716,
+          "min_ratio": 0.11000917106866837
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9102616906166077,
+          "after_p05": 0.9584054350852966,
+          "min_ratio": 0.9480637311935425
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.6899353265762329,
+          "after_p05": 0.7643557786941528,
+          "min_ratio": 0.6297274827957153
+        },
+        "R:elbow": {
+          "compressed_before": 8,
+          "compressed_after": 2,
+          "before_p05": 0.7522221207618713,
+          "after_p05": 0.7403080463409424,
+          "min_ratio": 0.25455591082572937
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8369523286819458,
+          "after_p05": 0.9277288913726807,
+          "min_ratio": 0.91653972864151
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.5486614108085632,
+          "after_p05": 0.7419281005859375,
+          "min_ratio": 0.6422494649887085
+        }
+      }
+    },
+    {
+      "sample": 14,
+      "status": "REACHED",
+      "max_angle_error_deg": 3.200215751064661e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 3,
+          "compressed_after": 2,
+          "before_p05": 0.6191189289093018,
+          "after_p05": 0.5781647562980652,
+          "min_ratio": 0.2851952612400055
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9829201698303223,
+          "after_p05": 0.9916070699691772,
+          "min_ratio": 0.9882768988609314
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9428452849388123,
+          "after_p05": 0.9853115081787109,
+          "min_ratio": 0.9819217920303345
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.999896764755249,
+          "after_p05": 0.9977505803108215,
+          "min_ratio": 0.683133602142334
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7864401936531067,
+          "after_p05": 0.9089689254760742,
+          "min_ratio": 0.8987807035446167
+        },
+        "R:wrist": {
+          "compressed_before": 1,
+          "compressed_after": 0,
+          "before_p05": 0.560685396194458,
+          "after_p05": 0.7527257204055786,
+          "min_ratio": 0.6612589359283447
+        }
+      }
+    },
+    {
+      "sample": 15,
+      "status": "REACHED",
+      "max_angle_error_deg": 2.088936086597215e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7618849873542786,
+          "after_p05": 0.7554650902748108,
+          "min_ratio": 0.41679760813713074
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8478854298591614,
+          "after_p05": 0.9320595860481262,
+          "min_ratio": 0.9207882881164551
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.6159472465515137,
+          "after_p05": 0.729515552520752,
+          "min_ratio": 0.565938413143158
+        },
+        "R:elbow": {
+          "compressed_before": 10,
+          "compressed_after": 12,
+          "before_p05": 0.46416452527046204,
+          "after_p05": 0.5370596647262573,
+          "min_ratio": 0.04993419721722603
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9340387582778931,
+          "after_p05": 0.969103991985321,
+          "min_ratio": 0.9598183035850525
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.6074550747871399,
+          "after_p05": 0.7635819911956787,
+          "min_ratio": 0.70667564868927
+        }
+      }
+    },
+    {
+      "sample": 16,
+      "status": "REACHED",
+      "max_angle_error_deg": 1.908467896782895e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 6,
+          "before_p05": 0.45861169695854187,
+          "after_p05": 0.39164555072784424,
+          "min_ratio": 0.15564250946044922
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8248160481452942,
+          "after_p05": 0.9230308532714844,
+          "min_ratio": 0.9119712114334106
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.5542075634002686,
+          "after_p05": 0.6714861989021301,
+          "min_ratio": 0.3871704638004303
+        },
+        "R:elbow": {
+          "compressed_before": 2,
+          "compressed_after": 2,
+          "before_p05": 0.7980039119720459,
+          "after_p05": 0.7895917892456055,
+          "min_ratio": 0.31193774938583374
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9718058109283447,
+          "after_p05": 0.9870830178260803,
+          "min_ratio": 0.9813655018806458
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7115116119384766,
+          "after_p05": 0.8233300447463989,
+          "min_ratio": 0.7560990452766418
+        }
+      }
+    },
+    {
+      "sample": 17,
+      "status": "REACHED",
+      "max_angle_error_deg": 1.4957526637715546e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8614371418952942,
+          "after_p05": 0.861379086971283,
+          "min_ratio": 0.5394254326820374
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9448980689048767,
+          "after_p05": 0.9740479588508606,
+          "min_ratio": 0.965507447719574
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 1,
+          "before_p05": 0.5236687064170837,
+          "after_p05": 0.556422770023346,
+          "min_ratio": 0.16261407732963562
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9748554229736328,
+          "after_p05": 0.9749621152877808,
+          "min_ratio": 0.5249271988868713
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9127665162086487,
+          "after_p05": 0.9595107436180115,
+          "min_ratio": 0.9492657780647278
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8737354278564453,
+          "after_p05": 0.933220386505127,
+          "min_ratio": 0.9196842908859253
+        }
+      }
+    },
+    {
+      "sample": 18,
+      "status": "REACHED",
+      "max_angle_error_deg": 2.6583530086554674e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 9,
+          "compressed_after": 9,
+          "before_p05": 0.2786431610584259,
+          "after_p05": 0.2688503861427307,
+          "min_ratio": 0.10722526162862778
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9851219058036804,
+          "after_p05": 0.9925962686538696,
+          "min_ratio": 0.9898107051849365
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8139505386352539,
+          "after_p05": 0.8838416934013367,
+          "min_ratio": 0.8272560834884644
+        },
+        "R:elbow": {
+          "compressed_before": 13,
+          "compressed_after": 12,
+          "before_p05": 0.4719328284263611,
+          "after_p05": 0.6226428151130676,
+          "min_ratio": 0.10901376605033875
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9643410444259644,
+          "after_p05": 0.9837108254432678,
+          "min_ratio": 0.9771590232849121
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7078456878662109,
+          "after_p05": 0.867120087146759,
+          "min_ratio": 0.8431103825569153
+        }
+      }
+    },
+    {
+      "sample": 19,
+      "status": "REACHED",
+      "max_angle_error_deg": 2.4758598613061622e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 9,
+          "compressed_after": 9,
+          "before_p05": 0.26529988646507263,
+          "after_p05": 0.2536202073097229,
+          "min_ratio": 0.10513178259134293
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9747419357299805,
+          "after_p05": 0.9882800579071045,
+          "min_ratio": 0.9830916523933411
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8041955828666687,
+          "after_p05": 0.8616656064987183,
+          "min_ratio": 0.788384735584259
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9495007395744324,
+          "after_p05": 0.9495611786842346,
+          "min_ratio": 0.47491759061813354
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9750103950500488,
+          "after_p05": 0.9883691072463989,
+          "min_ratio": 0.9832401275634766
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.6740803122520447,
+          "after_p05": 0.8172347545623779,
+          "min_ratio": 0.763870120048523
+        }
+      }
+    },
+    {
+      "sample": 20,
+      "status": "REACHED",
+      "max_angle_error_deg": 1.5246797588019945e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 7,
+          "compressed_after": 8,
+          "before_p05": 0.33191221952438354,
+          "after_p05": 0.3146846890449524,
+          "min_ratio": 0.12391963601112366
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.975917637348175,
+          "after_p05": 0.9887183308601379,
+          "min_ratio": 0.9837505221366882
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9107972383499146,
+          "after_p05": 0.9480958580970764,
+          "min_ratio": 0.9198206067085266
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9766380786895752,
+          "after_p05": 0.9765255451202393,
+          "min_ratio": 0.530759871006012
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8355170488357544,
+          "after_p05": 0.9271658658981323,
+          "min_ratio": 0.9159719347953796
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.6813891530036926,
+          "after_p05": 0.8512610197067261,
+          "min_ratio": 0.8219008445739746
+        }
+      }
+    },
+    {
+      "sample": 21,
+      "status": "REACHED",
+      "max_angle_error_deg": 2.0450141683170386e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8882544636726379,
+          "after_p05": 0.8881948590278625,
+          "min_ratio": 0.5851624011993408
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9253872632980347,
+          "after_p05": 0.9651901721954346,
+          "min_ratio": 0.9554170370101929
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 2,
+          "before_p05": 0.5623442530632019,
+          "after_p05": 0.49013298749923706,
+          "min_ratio": 0.17069955170154572
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.999896764755249,
+          "after_p05": 0.9991030693054199,
+          "min_ratio": 0.6588560342788696
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9673399925231934,
+          "after_p05": 0.9850718379020691,
+          "min_ratio": 0.9788275957107544
+        },
+        "R:wrist": {
+          "compressed_before": 3,
+          "compressed_after": 0,
+          "before_p05": 0.40717148780822754,
+          "after_p05": 0.6717272996902466,
+          "min_ratio": 0.5602706074714661
+        }
+      }
+    },
+    {
+      "sample": 22,
+      "status": "REACHED",
+      "max_angle_error_deg": 1.4946063639609264e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 6,
+          "before_p05": 0.5168790817260742,
+          "after_p05": 0.4567968547344208,
+          "min_ratio": 0.20676827430725098
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9072880148887634,
+          "after_p05": 0.9570916891098022,
+          "min_ratio": 0.9466601014137268
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7809617519378662,
+          "after_p05": 0.8776360154151917,
+          "min_ratio": 0.8098538517951965
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9761505126953125,
+          "after_p05": 0.9762330055236816,
+          "min_ratio": 0.5291277170181274
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8809839487075806,
+          "after_p05": 0.945709228515625,
+          "min_ratio": 0.9346476197242737
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9086458683013916,
+          "after_p05": 0.9554638862609863,
+          "min_ratio": 0.9393734931945801
+        }
+      }
+    },
+    {
+      "sample": 23,
+      "status": "REACHED",
+      "max_angle_error_deg": 3.192894426717885e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7221879363059998,
+          "after_p05": 0.7059558629989624,
+          "min_ratio": 0.39629065990448
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9711542725563049,
+          "after_p05": 0.98681640625,
+          "min_ratio": 0.9810083508491516
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.5504287481307983,
+          "after_p05": 0.6000590920448303,
+          "min_ratio": 0.3641273081302643
+        },
+        "R:elbow": {
+          "compressed_before": 14,
+          "compressed_after": 13,
+          "before_p05": 0.4251682758331299,
+          "after_p05": 0.6132313013076782,
+          "min_ratio": 0.07507004588842392
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8863052725791931,
+          "after_p05": 0.9479743838310242,
+          "min_ratio": 0.9370075464248657
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.5678179264068604,
+          "after_p05": 0.7955564856529236,
+          "min_ratio": 0.7097275853157043
+        }
+      }
+    },
+    {
+      "sample": 24,
+      "status": "REACHED",
+      "max_angle_error_deg": 2.610476673403639e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 9,
+          "compressed_after": 9,
+          "before_p05": 0.2782749831676483,
+          "after_p05": 0.26608285307884216,
+          "min_ratio": 0.10683581233024597
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8705671429634094,
+          "after_p05": 0.9413273930549622,
+          "min_ratio": 0.9301337599754333
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7915118336677551,
+          "after_p05": 0.8905851244926453,
+          "min_ratio": 0.8252943754196167
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.999896764755249,
+          "after_p05": 0.9986011385917664,
+          "min_ratio": 0.6797450184822083
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9227213263511658,
+          "after_p05": 0.9639751315116882,
+          "min_ratio": 0.9541152715682983
+        },
+        "R:wrist": {
+          "compressed_before": 5,
+          "compressed_after": 0,
+          "before_p05": 0.3462504744529724,
+          "after_p05": 0.6361185312271118,
+          "min_ratio": 0.5891782641410828
+        }
+      }
+    },
+    {
+      "sample": 25,
+      "status": "REACHED",
+      "max_angle_error_deg": 2.6908314005424927e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8963838815689087,
+          "after_p05": 0.8963456153869629,
+          "min_ratio": 0.5998117327690125
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9611939191818237,
+          "after_p05": 0.982177734375,
+          "min_ratio": 0.9752568006515503
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.6673130393028259,
+          "after_p05": 0.8364516496658325,
+          "min_ratio": 0.792314887046814
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9266546368598938,
+          "after_p05": 0.9265297651290894,
+          "min_ratio": 0.4378741979598999
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9787731170654297,
+          "after_p05": 0.9898721575737,
+          "min_ratio": 0.985575795173645
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7419649362564087,
+          "after_p05": 0.852323055267334,
+          "min_ratio": 0.8050389885902405
+        }
+      }
+    },
+    {
+      "sample": 26,
+      "status": "REACHED",
+      "max_angle_error_deg": 1.873394793250327e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7283452153205872,
+          "after_p05": 0.7126165628433228,
+          "min_ratio": 0.400743693113327
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8252378106117249,
+          "after_p05": 0.923182487487793,
+          "min_ratio": 0.9121277928352356
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7283074855804443,
+          "after_p05": 0.905796229839325,
+          "min_ratio": 0.8704071640968323
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8912995457649231,
+          "after_p05": 0.8867679834365845,
+          "min_ratio": 0.41398030519485474
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9598596096038818,
+          "after_p05": 0.981476902961731,
+          "min_ratio": 0.9744060635566711
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.645543098449707,
+          "after_p05": 0.7814423441886902,
+          "min_ratio": 0.6967506408691406
+        }
+      }
+    },
+    {
+      "sample": 27,
+      "status": "REACHED",
+      "max_angle_error_deg": 1.793877601130589e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8657940030097961,
+          "after_p05": 0.8657668232917786,
+          "min_ratio": 0.5465035438537598
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9831984639167786,
+          "after_p05": 0.9917334318161011,
+          "min_ratio": 0.9884896874427795
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7592794895172119,
+          "after_p05": 0.7260197401046753,
+          "min_ratio": 0.5008252859115601
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9998643398284912,
+          "after_p05": 0.9978749752044678,
+          "min_ratio": 0.6224760413169861
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8119309544563293,
+          "after_p05": 0.9181587100028992,
+          "min_ratio": 0.907334566116333
+        },
+        "R:wrist": {
+          "compressed_before": 2,
+          "compressed_after": 0,
+          "before_p05": 0.4501833915710449,
+          "after_p05": 0.725366473197937,
+          "min_ratio": 0.670973002910614
+        }
+      }
+    },
+    {
+      "sample": 28,
+      "status": "REACHED",
+      "max_angle_error_deg": 2.724264575526547e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 6,
+          "before_p05": 0.47501710057258606,
+          "after_p05": 0.4089478552341461,
+          "min_ratio": 0.16874809563159943
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9586809277534485,
+          "after_p05": 0.9808474779129028,
+          "min_ratio": 0.9736505746841431
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.678817868232727,
+          "after_p05": 0.6685658097267151,
+          "min_ratio": 0.6025338768959045
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9319568276405334,
+          "after_p05": 0.932067334651947,
+          "min_ratio": 0.4463101327419281
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9286898374557495,
+          "after_p05": 0.9666704535484314,
+          "min_ratio": 0.9571048617362976
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8782653212547302,
+          "after_p05": 0.9448062777519226,
+          "min_ratio": 0.9258333444595337
+        }
+      }
+    },
+    {
+      "sample": 29,
+      "status": "REACHED",
+      "max_angle_error_deg": 1.9420152781890465e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9554867148399353,
+          "after_p05": 0.9524973630905151,
+          "min_ratio": 0.7265499830245972
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9657246470451355,
+          "after_p05": 0.9843400120735168,
+          "min_ratio": 0.9779305458068848
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 1,
+          "before_p05": 0.5185831189155579,
+          "after_p05": 0.5523790121078491,
+          "min_ratio": 0.2764628231525421
+        },
+        "R:elbow": {
+          "compressed_before": 8,
+          "compressed_after": 4,
+          "before_p05": 0.727375864982605,
+          "after_p05": 0.7277271747589111,
+          "min_ratio": 0.22934384644031525
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9818270802497864,
+          "after_p05": 0.991112232208252,
+          "min_ratio": 0.9875394105911255
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8590705394744873,
+          "after_p05": 0.930387020111084,
+          "min_ratio": 0.9141830205917358
+        }
+      }
+    },
+    {
+      "sample": 30,
+      "status": "REACHED",
+      "max_angle_error_deg": 3.50755415396975e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 7,
+          "compressed_after": 10,
+          "before_p05": 0.3289673626422882,
+          "after_p05": 0.2766821086406708,
+          "min_ratio": 0.12416017800569534
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8515998721122742,
+          "after_p05": 0.9335625767707825,
+          "min_ratio": 0.9222726821899414
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 1,
+          "before_p05": 0.5634803175926208,
+          "after_p05": 0.6213376522064209,
+          "min_ratio": 0.22954905033111572
+        },
+        "R:elbow": {
+          "compressed_before": 8,
+          "compressed_after": 4,
+          "before_p05": 0.7364093661308289,
+          "after_p05": 0.7324196100234985,
+          "min_ratio": 0.23816223442554474
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9335335493087769,
+          "after_p05": 0.9688743352890015,
+          "min_ratio": 0.9595690965652466
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8131581544876099,
+          "after_p05": 0.9115635752677917,
+          "min_ratio": 0.8978278636932373
+        }
+      }
+    },
+    {
+      "sample": 31,
+      "status": "REACHED",
+      "max_angle_error_deg": 1.6421921211318136e-05,
+      "metric": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 6,
+          "before_p05": 0.40970197319984436,
+          "after_p05": 0.3551991879940033,
+          "min_ratio": 0.11942727118730545
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8963985443115234,
+          "after_p05": 0.952323853969574,
+          "min_ratio": 0.9415790438652039
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7204567193984985,
+          "after_p05": 0.8328748345375061,
+          "min_ratio": 0.691985547542572
+        },
+        "R:elbow": {
+          "compressed_before": 10,
+          "compressed_after": 12,
+          "before_p05": 0.4684968590736389,
+          "after_p05": 0.5246943235397339,
+          "min_ratio": 0.05096914619207382
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9685441255569458,
+          "after_p05": 0.9856274127960205,
+          "min_ratio": 0.9795067310333252
+        },
+        "R:wrist": {
+          "compressed_before": 7,
+          "compressed_after": 0,
+          "before_p05": 0.320595383644104,
+          "after_p05": 0.6080341339111328,
+          "min_ratio": 0.5438040494918823
+        }
+      }
+    }
+  ],
+  "wrist_targets": {
+    "L": {
+      "reachable": 0.0,
+      "unreachable": 2745.5307891746675
+    },
+    "R": {
+      "reachable": 8.429369702178807e-05,
+      "unreachable": 2745.5308452368467
+    }
+  },
+  "bp8_distal_cases": 44,
+  "peak_angle_error_deg": 5.512070711977255e-05,
+  "shoulder_and_wardrobe": "Exact during every distal sample",
+  "geometry_counts_diagnostic": "Preserved BP8 32% area reporting bound; screen REVIEW at five remaining compressed faces. Visual verdict separate."
+}

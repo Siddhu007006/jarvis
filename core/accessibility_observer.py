@@ -261,8 +261,12 @@ class AccessibilityObserver:
             self._stats["dialogs_detected"] += 1
 
             if self._bus:
-                self._bus.emit_async("DIALOG_DETECTED", dialog_info)
-                self._stats["events_emitted"] += 1
+                if self._bus.emit_async("DIALOG_DETECTED", dialog_info):
+                    self._stats["events_emitted"] += 1
+                else:
+                    self._stats.setdefault("events_rejected", 0)
+                    self._stats["events_rejected"] += 1
+                    log.error("Dialog detection event rejected; hwnd=%s", hwnd)
                 log.info("Dialog detected: %s — \"%s\"",
                          dialog_info["type"], dialog_info["title"][:60])
 
@@ -272,7 +276,10 @@ class AccessibilityObserver:
             self._stats["dialogs_dismissed"] += 1
 
             if self._bus:
-                self._bus.emit_async("DIALOG_DISMISSED", dialog_info)
+                if not self._bus.emit_async("DIALOG_DISMISSED", dialog_info):
+                    self._stats.setdefault("events_rejected", 0)
+                    self._stats["events_rejected"] += 1
+                    log.error("Dialog dismissal event rejected; hwnd=%s", hwnd)
                 log.info("Dialog dismissed: %s — \"%s\"",
                          dialog_info["type"], dialog_info["title"][:60])
 

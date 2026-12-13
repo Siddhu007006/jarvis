@@ -1,0 +1,57 @@
+{
+  "master_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+  "lighting": "Workbench FLAT with shadows and cavity off",
+  "source_skin_texture": "blackprince_skin.png",
+  "samples": {
+    "flat-texture": {
+      "png_sha256": "ca322fe028ff838aac24ddde4e4facbc9c84be8ccec061fda037ae37489dfb2b",
+      "image_rgb_float_neighborhoods": {
+        "under_jaw": [
+          0.99906,
+          0.83827,
+          0.78447
+        ],
+        "neck_control": [
+          0.9989,
+          0.9371,
+          0.9371
+        ],
+        "lateral": [
+          0.99969,
+          0.93741,
+          0.93741
+        ],
+        "arm_control": [
+          0.99906,
+          0.91498,
+          0.90478
+        ]
+      }
+    },
+    "flat-uniform": {
+      "png_sha256": "6a49b3a226e1d2ecc11219e7613d6b45a6012c1cece8be782d7acff78ae9ffbc",
+      "image_rgb_float_neighborhoods": {
+        "under_jaw": [
+          0.90541,
+          0.90541,
+          0.90541
+        ],
+        "neck_control": [
+          0.90541,
+          0.90541,
+          0.90541
+        ],
+        "lateral": [
+          0.90573,
+          0.90573,
+          0.90573
+        ],
+        "arm_control": [
+          0.90541,
+          0.90541,
+          0.90541
+        ]
+      }
+    }
+  }
+}

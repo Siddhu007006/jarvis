@@ -1,0 +1,2629 @@
+{
+  "distal_only": [
+    {
+      "id": "forearms.L.elbow_flexion",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_L",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 1391,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 6,
+          "before_p05": 0.36162132024765015,
+          "after_p05": 0.3624953627586365,
+          "min_ratio": 0.13562129437923431
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087847471237183,
+          "after_p05": 0.9577543139457703,
+          "min_ratio": 0.9473560452461243
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8723745942115784,
+          "after_p05": 0.9679456949234009,
+          "min_ratio": 0.9439919590950012
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9999740123748779,
+          "after_p05": 0.9973769783973694,
+          "min_ratio": 0.9676386713981628
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087894558906555,
+          "after_p05": 0.9577524662017822,
+          "min_ratio": 0.9473311305046082
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9175429344177246,
+          "after_p05": 0.9779939651489258,
+          "min_ratio": 0.971341609954834
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 7.070469071401612e-06
+    },
+    {
+      "id": "forearms.L.elbow_extension",
+      "historical_verdict": "APPROXIMATED",
+      "historical_witness": "arm_UpperS_L",
+      "historical_reason": "Endpoint acceptable under the automated gate. Transition includes a strain or overlap flag.",
+      "historical_peak_frame": 1439,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.999966025352478,
+          "after_p05": 0.9957364797592163,
+          "min_ratio": 0.9676140546798706
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.908786952495575,
+          "after_p05": 0.9577450752258301,
+          "min_ratio": 0.9473509788513184
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8723664283752441,
+          "after_p05": 0.9678654074668884,
+          "min_ratio": 0.9435580968856812
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9999740123748779,
+          "after_p05": 0.9973769783973694,
+          "min_ratio": 0.9676386713981628
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087894558906555,
+          "after_p05": 0.9577524662017822,
+          "min_ratio": 0.9473311305046082
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9175429344177246,
+          "after_p05": 0.9779939651489258,
+          "min_ratio": 0.971341609954834
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.0039850482317538e-05
+    },
+    {
+      "id": "forearms.L.repeated_bend_and_straighten",
+      "historical_verdict": "APPROXIMATED",
+      "historical_witness": "arm_UpperS_L",
+      "historical_reason": "Endpoint acceptable under the automated gate. Transition includes a strain or overlap flag.",
+      "historical_peak_frame": 1503,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9953274726867676,
+          "after_p05": 0.9946160316467285,
+          "min_ratio": 0.9223962426185608
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087874889373779,
+          "after_p05": 0.9577584862709045,
+          "min_ratio": 0.9473372101783752
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8723785281181335,
+          "after_p05": 0.9680496454238892,
+          "min_ratio": 0.9440100789070129
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9999740123748779,
+          "after_p05": 0.9973769783973694,
+          "min_ratio": 0.9676386713981628
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087894558906555,
+          "after_p05": 0.9577524662017822,
+          "min_ratio": 0.9473311305046082
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9175429344177246,
+          "after_p05": 0.9779939651489258,
+          "min_ratio": 0.971341609954834
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.0118652845595059e-05
+    },
+    {
+      "id": "forearms.L.pronation_at_elbow_15_degrees",
+      "historical_verdict": "APPROXIMATED",
+      "historical_witness": "",
+      "historical_reason": "Recipe and technical probes exercised. Anatomical or physical contact fidelity remains limited.",
+      "historical_peak_frame": 1551,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.986242949962616,
+          "after_p05": 0.9860861897468567,
+          "min_ratio": 0.8506284356117249
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9877510666847229,
+          "after_p05": 0.9938125014305115,
+          "min_ratio": 0.991685152053833
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9579201340675354,
+          "after_p05": 0.9937567710876465,
+          "min_ratio": 0.9879809617996216
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9999740123748779,
+          "after_p05": 0.9973769783973694,
+          "min_ratio": 0.9676386713981628
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087894558906555,
+          "after_p05": 0.9577524662017822,
+          "min_ratio": 0.9473311305046082
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9175429344177246,
+          "after_p05": 0.9779939651489258,
+          "min_ratio": 0.971341609954834
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.650396128383136e-05
+    },
+    {
+      "id": "forearms.L.supination_at_elbow_15_degrees",
+      "historical_verdict": "APPROXIMATED",
+      "historical_witness": "",
+      "historical_reason": "Recipe and technical probes exercised. Anatomical or physical contact fidelity remains limited.",
+      "historical_peak_frame": 1599,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.986242949962616,
+          "after_p05": 0.9847844243049622,
+          "min_ratio": 0.850694477558136
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7572374939918518,
+          "after_p05": 0.8998180627822876,
+          "min_ratio": 0.8900142312049866
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7041165232658386,
+          "after_p05": 0.9149506688117981,
+          "min_ratio": 0.88600754737854
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9999740123748779,
+          "after_p05": 0.9973769783973694,
+          "min_ratio": 0.9676386713981628
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087894558906555,
+          "after_p05": 0.9577524662017822,
+          "min_ratio": 0.9473311305046082
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9175429344177246,
+          "after_p05": 0.9779939651489258,
+          "min_ratio": 0.971341609954834
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 3.9939340794603595e-06
+    },
+    {
+      "id": "forearms.L.pronation_at_elbow_60_degrees",
+      "historical_verdict": "APPROXIMATED",
+      "historical_witness": "",
+      "historical_reason": "Recipe and technical probes exercised. Anatomical or physical contact fidelity remains limited.",
+      "historical_peak_frame": 1647,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7093068957328796,
+          "after_p05": 0.6899744868278503,
+          "min_ratio": 0.3860510587692261
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9877530336380005,
+          "after_p05": 0.9938459396362305,
+          "min_ratio": 0.9917036890983582
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.957922637462616,
+          "after_p05": 0.9940412640571594,
+          "min_ratio": 0.9881129860877991
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9999740123748779,
+          "after_p05": 0.9973769783973694,
+          "min_ratio": 0.9676386713981628
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087894558906555,
+          "after_p05": 0.9577524662017822,
+          "min_ratio": 0.9473311305046082
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9175429344177246,
+          "after_p05": 0.9779939651489258,
+          "min_ratio": 0.971341609954834
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.0439559702483155e-05
+    },
+    {
+      "id": "forearms.L.supination_at_elbow_60_degrees",
+      "historical_verdict": "APPROXIMATED",
+      "historical_witness": "",
+      "historical_reason": "Recipe and technical probes exercised. Anatomical or physical contact fidelity remains limited.",
+      "historical_peak_frame": 1695,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7093068957328796,
+          "after_p05": 0.6881303787231445,
+          "min_ratio": 0.3864326477050781
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7572343349456787,
+          "after_p05": 0.8998273611068726,
+          "min_ratio": 0.8900021314620972
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7040435075759888,
+          "after_p05": 0.9149936437606812,
+          "min_ratio": 0.8862696886062622
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9999740123748779,
+          "after_p05": 0.9973769783973694,
+          "min_ratio": 0.9676386713981628
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087894558906555,
+          "after_p05": 0.9577524662017822,
+          "min_ratio": 0.9473311305046082
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9175429344177246,
+          "after_p05": 0.9779939651489258,
+          "min_ratio": 0.971341609954834
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.0091797868483354e-05
+    },
+    {
+      "id": "forearms.L.pronation_at_elbow_95_degrees",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_L",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 1743,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 7,
+          "compressed_after": 8,
+          "before_p05": 0.3358287215232849,
+          "after_p05": 0.31754010915756226,
+          "min_ratio": 0.12114763259887695
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9877538681030273,
+          "after_p05": 0.9938236474990845,
+          "min_ratio": 0.9916867017745972
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9578943848609924,
+          "after_p05": 0.9939355850219727,
+          "min_ratio": 0.9876849055290222
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9999740123748779,
+          "after_p05": 0.9973769783973694,
+          "min_ratio": 0.9676386713981628
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087894558906555,
+          "after_p05": 0.9577524662017822,
+          "min_ratio": 0.9473311305046082
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9175429344177246,
+          "after_p05": 0.9779939651489258,
+          "min_ratio": 0.971341609954834
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 2.45946115597917e-05
+    },
+    {
+      "id": "forearms.L.supination_at_elbow_95_degrees",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_L",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 1791,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 7,
+          "compressed_after": 8,
+          "before_p05": 0.3358287215232849,
+          "after_p05": 0.3150210976600647,
+          "min_ratio": 0.12273622304201126
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.757239818572998,
+          "after_p05": 0.8998219966888428,
+          "min_ratio": 0.8900064826011658
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7040576934814453,
+          "after_p05": 0.9147666692733765,
+          "min_ratio": 0.8858227133750916
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9999740123748779,
+          "after_p05": 0.9973769783973694,
+          "min_ratio": 0.9676386713981628
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087894558906555,
+          "after_p05": 0.9577524662017822,
+          "min_ratio": 0.9473311305046082
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9175429344177246,
+          "after_p05": 0.9779939651489258,
+          "min_ratio": 0.971341609954834
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 7.210552602998632e-06
+    },
+    {
+      "id": "forearms.L.pronation_at_elbow_120_degrees",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_L",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 1839,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 8,
+          "compressed_after": 8,
+          "before_p05": 0.3448876142501831,
+          "after_p05": 0.28821584582328796,
+          "min_ratio": 0.10317543894052505
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9877492785453796,
+          "after_p05": 0.9938275218009949,
+          "min_ratio": 0.9916884899139404
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9579753279685974,
+          "after_p05": 0.9941775798797607,
+          "min_ratio": 0.9877501130104065
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9999740123748779,
+          "after_p05": 0.9973769783973694,
+          "min_ratio": 0.9676386713981628
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087894558906555,
+          "after_p05": 0.9577524662017822,
+          "min_ratio": 0.9473311305046082
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9175429344177246,
+          "after_p05": 0.9779939651489258,
+          "min_ratio": 0.971341609954834
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.3622856712913745e-05
+    },
+    {
+      "id": "forearms.L.supination_at_elbow_120_degrees",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_L",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 1887,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 8,
+          "compressed_after": 8,
+          "before_p05": 0.3448876142501831,
+          "after_p05": 0.29039615392684937,
+          "min_ratio": 0.10188760608434677
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7572407722473145,
+          "after_p05": 0.899817943572998,
+          "min_ratio": 0.8900030255317688
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7041680812835693,
+          "after_p05": 0.9149587154388428,
+          "min_ratio": 0.8855337500572205
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9999740123748779,
+          "after_p05": 0.9973769783973694,
+          "min_ratio": 0.9676386713981628
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087894558906555,
+          "after_p05": 0.9577524662017822,
+          "min_ratio": 0.9473311305046082
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9175429344177246,
+          "after_p05": 0.9779939651489258,
+          "min_ratio": 0.971341609954834
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.0236856353777019e-05
+    },
+    {
+      "id": "forearms.L.distributed_twist_helper",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_L",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 1935,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 6,
+          "before_p05": 0.439436137676239,
+          "after_p05": 0.37383246421813965,
+          "min_ratio": 0.13826057314872742
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9850916862487793,
+          "after_p05": 0.9925858974456787,
+          "min_ratio": 0.9897873997688293
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9520334005355835,
+          "after_p05": 0.992958128452301,
+          "min_ratio": 0.9856897592544556
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9999740123748779,
+          "after_p05": 0.9973769783973694,
+          "min_ratio": 0.9676386713981628
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087894558906555,
+          "after_p05": 0.9577524662017822,
+          "min_ratio": 0.9473311305046082
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9175429344177246,
+          "after_p05": 0.9779939651489258,
+          "min_ratio": 0.971341609954834
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.3820040251254093e-05
+    },
+    {
+      "id": "forearms.L.shoulder_elbow_and_forearm_combination",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_Lower_L",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 1983,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 9,
+          "compressed_after": 10,
+          "before_p05": 0.3074468672275543,
+          "after_p05": 0.26309624314308167,
+          "min_ratio": 0.11537039279937744
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671711921691895,
+          "after_p05": 0.9850035309791565,
+          "min_ratio": 0.9787463545799255
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9250043034553528,
+          "after_p05": 0.9876137375831604,
+          "min_ratio": 0.9739112257957458
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9999740123748779,
+          "after_p05": 0.9973769783973694,
+          "min_ratio": 0.9676386713981628
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087894558906555,
+          "after_p05": 0.9577524662017822,
+          "min_ratio": 0.9473311305046082
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9175429344177246,
+          "after_p05": 0.9779939651489258,
+          "min_ratio": 0.971341609954834
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.3272929209051654e-05
+    },
+    {
+      "id": "forearms.R.elbow_flexion",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_R",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 2031,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 9,
+          "compressed_after": 10,
+          "before_p05": 0.3074468672275543,
+          "after_p05": 0.26309624314308167,
+          "min_ratio": 0.11537039279937744
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671711921691895,
+          "after_p05": 0.9850035309791565,
+          "min_ratio": 0.9787463545799255
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9250043034553528,
+          "after_p05": 0.9876137375831604,
+          "min_ratio": 0.9739112257957458
+        },
+        "R:elbow": {
+          "compressed_before": 8,
+          "compressed_after": 9,
+          "before_p05": 0.5183334946632385,
+          "after_p05": 0.4258117973804474,
+          "min_ratio": 0.11809306591749191
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087872505187988,
+          "after_p05": 0.957749605178833,
+          "min_ratio": 0.9473524689674377
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9175384044647217,
+          "after_p05": 0.9780004024505615,
+          "min_ratio": 0.9713517427444458
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.683452659230104e-05
+    },
+    {
+      "id": "forearms.R.elbow_extension",
+      "historical_verdict": "APPROXIMATED",
+      "historical_witness": "arm_UpperS_R",
+      "historical_reason": "Endpoint acceptable under the automated gate. Transition includes a strain or overlap flag.",
+      "historical_peak_frame": 2079,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 9,
+          "compressed_after": 10,
+          "before_p05": 0.3074468672275543,
+          "after_p05": 0.26309624314308167,
+          "min_ratio": 0.11537039279937744
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671711921691895,
+          "after_p05": 0.9850035309791565,
+          "min_ratio": 0.9787463545799255
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9250043034553528,
+          "after_p05": 0.9876137375831604,
+          "min_ratio": 0.9739112257957458
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9999740123748779,
+          "after_p05": 0.9973769783973694,
+          "min_ratio": 0.9676386713981628
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087894558906555,
+          "after_p05": 0.9577524662017822,
+          "min_ratio": 0.9473311305046082
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9175429344177246,
+          "after_p05": 0.9779939651489258,
+          "min_ratio": 0.971341609954834
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 5.200077875448783e-06
+    },
+    {
+      "id": "forearms.R.repeated_bend_and_straighten",
+      "historical_verdict": "APPROXIMATED",
+      "historical_witness": "arm_UpperS_R",
+      "historical_reason": "Endpoint acceptable under the automated gate. Transition includes a strain or overlap flag.",
+      "historical_peak_frame": 2143,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 9,
+          "compressed_after": 10,
+          "before_p05": 0.3074468672275543,
+          "after_p05": 0.26309624314308167,
+          "min_ratio": 0.11537039279937744
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671711921691895,
+          "after_p05": 0.9850035309791565,
+          "min_ratio": 0.9787463545799255
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9250043034553528,
+          "after_p05": 0.9876137375831604,
+          "min_ratio": 0.9739112257957458
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9999402165412903,
+          "after_p05": 0.999896764755249,
+          "min_ratio": 0.9223887920379639
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087859392166138,
+          "after_p05": 0.9577392935752869,
+          "min_ratio": 0.9473589062690735
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9175397157669067,
+          "after_p05": 0.9779784679412842,
+          "min_ratio": 0.9713402986526489
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 9.310207491715713e-06
+    },
+    {
+      "id": "forearms.R.pronation_at_elbow_15_degrees",
+      "historical_verdict": "APPROXIMATED",
+      "historical_witness": "",
+      "historical_reason": "Recipe and technical probes exercised. Anatomical or physical contact fidelity remains limited.",
+      "historical_peak_frame": 2191,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 9,
+          "compressed_after": 10,
+          "before_p05": 0.3074468672275543,
+          "after_p05": 0.26309624314308167,
+          "min_ratio": 0.11537039279937744
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671711921691895,
+          "after_p05": 0.9850035309791565,
+          "min_ratio": 0.9787463545799255
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9250043034553528,
+          "after_p05": 0.9876137375831604,
+          "min_ratio": 0.9739112257957458
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9999402165412903,
+          "after_p05": 0.999896764755249,
+          "min_ratio": 0.8506255149841309
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9877493381500244,
+          "after_p05": 0.9938185811042786,
+          "min_ratio": 0.9916990399360657
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9783778786659241,
+          "after_p05": 0.9964559078216553,
+          "min_ratio": 0.9934366941452026
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.2920461884391443e-05
+    },
+    {
+      "id": "forearms.R.supination_at_elbow_15_degrees",
+      "historical_verdict": "APPROXIMATED",
+      "historical_witness": "",
+      "historical_reason": "Recipe and technical probes exercised. Anatomical or physical contact fidelity remains limited.",
+      "historical_peak_frame": 2239,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 9,
+          "compressed_after": 10,
+          "before_p05": 0.3074468672275543,
+          "after_p05": 0.26309624314308167,
+          "min_ratio": 0.11537039279937744
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671711921691895,
+          "after_p05": 0.9850035309791565,
+          "min_ratio": 0.9787463545799255
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9250043034553528,
+          "after_p05": 0.9876137375831604,
+          "min_ratio": 0.9739112257957458
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9999402165412903,
+          "after_p05": 0.999896764755249,
+          "min_ratio": 0.8506801128387451
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.757235050201416,
+          "after_p05": 0.8998224139213562,
+          "min_ratio": 0.8900107741355896
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.82100510597229,
+          "after_p05": 0.941307544708252,
+          "min_ratio": 0.9299302101135254
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 6.867768695793726e-06
+    },
+    {
+      "id": "forearms.R.pronation_at_elbow_60_degrees",
+      "historical_verdict": "APPROXIMATED",
+      "historical_witness": "",
+      "historical_reason": "Recipe and technical probes exercised. Anatomical or physical contact fidelity remains limited.",
+      "historical_peak_frame": 2287,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 9,
+          "compressed_after": 10,
+          "before_p05": 0.3074468672275543,
+          "after_p05": 0.26309624314308167,
+          "min_ratio": 0.11537039279937744
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671711921691895,
+          "after_p05": 0.9850035309791565,
+          "min_ratio": 0.9787463545799255
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9250043034553528,
+          "after_p05": 0.9876137375831604,
+          "min_ratio": 0.9739112257957458
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.846140444278717,
+          "after_p05": 0.8400784730911255,
+          "min_ratio": 0.38605010509490967
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9877516031265259,
+          "after_p05": 0.9938221573829651,
+          "min_ratio": 0.9916832447052002
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9783642888069153,
+          "after_p05": 0.9964718818664551,
+          "min_ratio": 0.9934305548667908
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.043572043357699e-05
+    },
+    {
+      "id": "forearms.R.supination_at_elbow_60_degrees",
+      "historical_verdict": "APPROXIMATED",
+      "historical_witness": "",
+      "historical_reason": "Recipe and technical probes exercised. Anatomical or physical contact fidelity remains limited.",
+      "historical_peak_frame": 2335,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 9,
+          "compressed_after": 10,
+          "before_p05": 0.3074468672275543,
+          "after_p05": 0.26309624314308167,
+          "min_ratio": 0.11537039279937744
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671711921691895,
+          "after_p05": 0.9850035309791565,
+          "min_ratio": 0.9787463545799255
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9250043034553528,
+          "after_p05": 0.9876137375831604,
+          "min_ratio": 0.9739112257957458
+        },
+        "R:elbow": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.846140444278717,
+          "after_p05": 0.842271625995636,
+          "min_ratio": 0.38642778992652893
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7572404146194458,
+          "after_p05": 0.8998211622238159,
+          "min_ratio": 0.8900007009506226
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8209930658340454,
+          "after_p05": 0.9413116574287415,
+          "min_ratio": 0.9299218058586121
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 7.031076467129117e-06
+    },
+    {
+      "id": "forearms.R.pronation_at_elbow_95_degrees",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_R",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 2383,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 9,
+          "compressed_after": 10,
+          "before_p05": 0.3074468672275543,
+          "after_p05": 0.26309624314308167,
+          "min_ratio": 0.11537039279937744
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671711921691895,
+          "after_p05": 0.9850035309791565,
+          "min_ratio": 0.9787463545799255
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9250043034553528,
+          "after_p05": 0.9876137375831604,
+          "min_ratio": 0.9739112257957458
+        },
+        "R:elbow": {
+          "compressed_before": 9,
+          "compressed_after": 10,
+          "before_p05": 0.5277988910675049,
+          "after_p05": 0.6336215734481812,
+          "min_ratio": 0.11936957389116287
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9877513647079468,
+          "after_p05": 0.9938316345214844,
+          "min_ratio": 0.9916917681694031
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.978361189365387,
+          "after_p05": 0.9964559078216553,
+          "min_ratio": 0.9934324622154236
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 2.003401150574291e-05
+    },
+    {
+      "id": "forearms.R.supination_at_elbow_95_degrees",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_R",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 2431,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 9,
+          "compressed_after": 10,
+          "before_p05": 0.3074468672275543,
+          "after_p05": 0.26309624314308167,
+          "min_ratio": 0.11537039279937744
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671711921691895,
+          "after_p05": 0.9850035309791565,
+          "min_ratio": 0.9787463545799255
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9250043034553528,
+          "after_p05": 0.9876137375831604,
+          "min_ratio": 0.9739112257957458
+        },
+        "R:elbow": {
+          "compressed_before": 9,
+          "compressed_after": 10,
+          "before_p05": 0.5277988910675049,
+          "after_p05": 0.6336066722869873,
+          "min_ratio": 0.1209290623664856
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7572389841079712,
+          "after_p05": 0.8998232483863831,
+          "min_ratio": 0.8900086283683777
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8210076093673706,
+          "after_p05": 0.9413059949874878,
+          "min_ratio": 0.9299206137657166
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.6573138829301115e-05
+    },
+    {
+      "id": "forearms.R.pronation_at_elbow_120_degrees",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_R",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 2479,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 9,
+          "compressed_after": 10,
+          "before_p05": 0.3074468672275543,
+          "after_p05": 0.26309624314308167,
+          "min_ratio": 0.11537039279937744
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671711921691895,
+          "after_p05": 0.9850035309791565,
+          "min_ratio": 0.9787463545799255
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9250043034553528,
+          "after_p05": 0.9876137375831604,
+          "min_ratio": 0.9739112257957458
+        },
+        "R:elbow": {
+          "compressed_before": 10,
+          "compressed_after": 12,
+          "before_p05": 0.48135605454444885,
+          "after_p05": 0.49295052886009216,
+          "min_ratio": 0.060215603560209274
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9877479076385498,
+          "after_p05": 0.9938288927078247,
+          "min_ratio": 0.9916962385177612
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9783740043640137,
+          "after_p05": 0.9964396357536316,
+          "min_ratio": 0.993401050567627
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.399423026526847e-05
+    },
+    {
+      "id": "forearms.R.supination_at_elbow_120_degrees",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_R",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 2527,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 9,
+          "compressed_after": 10,
+          "before_p05": 0.3074468672275543,
+          "after_p05": 0.26309624314308167,
+          "min_ratio": 0.11537039279937744
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671711921691895,
+          "after_p05": 0.9850035309791565,
+          "min_ratio": 0.9787463545799255
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9250043034553528,
+          "after_p05": 0.9876137375831604,
+          "min_ratio": 0.9739112257957458
+        },
+        "R:elbow": {
+          "compressed_before": 10,
+          "compressed_after": 12,
+          "before_p05": 0.48135605454444885,
+          "after_p05": 0.49754464626312256,
+          "min_ratio": 0.05948865786194801
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7572400569915771,
+          "after_p05": 0.8998133540153503,
+          "min_ratio": 0.8900021910667419
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.8209961652755737,
+          "after_p05": 0.94130539894104,
+          "min_ratio": 0.9299474954605103
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.603991062637533e-05
+    },
+    {
+      "id": "forearms.R.distributed_twist_helper",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_R",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 2575,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 9,
+          "compressed_after": 10,
+          "before_p05": 0.3074468672275543,
+          "after_p05": 0.26309624314308167,
+          "min_ratio": 0.11537039279937744
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671711921691895,
+          "after_p05": 0.9850035309791565,
+          "min_ratio": 0.9787463545799255
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9250043034553528,
+          "after_p05": 0.9876137375831604,
+          "min_ratio": 0.9739112257957458
+        },
+        "R:elbow": {
+          "compressed_before": 8,
+          "compressed_after": 6,
+          "before_p05": 0.6288909912109375,
+          "after_p05": 0.6437821388244629,
+          "min_ratio": 0.13777928054332733
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9850879311561584,
+          "after_p05": 0.992584228515625,
+          "min_ratio": 0.9897909164428711
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9753127098083496,
+          "after_p05": 0.9958001971244812,
+          "min_ratio": 0.9924094080924988
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.5527142978545665e-05
+    },
+    {
+      "id": "forearms.R.shoulder_elbow_and_forearm_combination",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_R",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 2623,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 9,
+          "compressed_after": 10,
+          "before_p05": 0.3074468672275543,
+          "after_p05": 0.26309624314308167,
+          "min_ratio": 0.11537039279937744
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671711921691895,
+          "after_p05": 0.9850035309791565,
+          "min_ratio": 0.9787463545799255
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9250043034553528,
+          "after_p05": 0.9876137375831604,
+          "min_ratio": 0.9739112257957458
+        },
+        "R:elbow": {
+          "compressed_before": 14,
+          "compressed_after": 13,
+          "before_p05": 0.43414226174354553,
+          "after_p05": 0.6010438203811646,
+          "min_ratio": 0.06401997059583664
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671691656112671,
+          "after_p05": 0.9850010275840759,
+          "min_ratio": 0.9787406921386719
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9579187631607056,
+          "after_p05": 0.9916573762893677,
+          "min_ratio": 0.9864851236343384
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.3853745662652105e-05
+    },
+    {
+      "id": "wrists.L.wrist_flexion",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_L",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 2655,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 4,
+          "before_p05": 0.5588705539703369,
+          "after_p05": 0.5058426260948181,
+          "min_ratio": 0.2355709671974182
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087837934494019,
+          "after_p05": 0.9577550888061523,
+          "min_ratio": 0.9473520517349243
+        },
+        "L:wrist": {
+          "compressed_before": 10,
+          "compressed_after": 2,
+          "before_p05": 0.30476459860801697,
+          "after_p05": 0.549897313117981,
+          "min_ratio": 0.15028557181358337
+        },
+        "R:elbow": {
+          "compressed_before": 14,
+          "compressed_after": 13,
+          "before_p05": 0.43414226174354553,
+          "after_p05": 0.6010438203811646,
+          "min_ratio": 0.06401997059583664
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671691656112671,
+          "after_p05": 0.9850010275840759,
+          "min_ratio": 0.9787406921386719
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9579187631607056,
+          "after_p05": 0.9916573762893677,
+          "min_ratio": 0.9864851236343384
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 2.1785669655322526e-05
+    },
+    {
+      "id": "wrists.L.wrist_extension",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_L",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 2687,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 4,
+          "before_p05": 0.5588705539703369,
+          "after_p05": 0.5058426260948181,
+          "min_ratio": 0.2355709671974182
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087837934494019,
+          "after_p05": 0.9577550888061523,
+          "min_ratio": 0.9473520517349243
+        },
+        "L:wrist": {
+          "compressed_before": 2,
+          "compressed_after": 1,
+          "before_p05": 0.49214062094688416,
+          "after_p05": 0.5305694341659546,
+          "min_ratio": 0.3131985366344452
+        },
+        "R:elbow": {
+          "compressed_before": 14,
+          "compressed_after": 13,
+          "before_p05": 0.43414226174354553,
+          "after_p05": 0.6010438203811646,
+          "min_ratio": 0.06401997059583664
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671691656112671,
+          "after_p05": 0.9850010275840759,
+          "min_ratio": 0.9787406921386719
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9579187631607056,
+          "after_p05": 0.9916573762893677,
+          "min_ratio": 0.9864851236343384
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 9.550274713161502e-06
+    },
+    {
+      "id": "wrists.L.radial_deviation",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_L",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 2719,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 4,
+          "before_p05": 0.5588705539703369,
+          "after_p05": 0.5058426260948181,
+          "min_ratio": 0.2355709671974182
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087837934494019,
+          "after_p05": 0.9577550888061523,
+          "min_ratio": 0.9473520517349243
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7637176513671875,
+          "after_p05": 0.8065773844718933,
+          "min_ratio": 0.640997588634491
+        },
+        "R:elbow": {
+          "compressed_before": 14,
+          "compressed_after": 13,
+          "before_p05": 0.43414226174354553,
+          "after_p05": 0.6010438203811646,
+          "min_ratio": 0.06401997059583664
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671691656112671,
+          "after_p05": 0.9850010275840759,
+          "min_ratio": 0.9787406921386719
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9579187631607056,
+          "after_p05": 0.9916573762893677,
+          "min_ratio": 0.9864851236343384
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.0293175865051395e-05
+    },
+    {
+      "id": "wrists.L.ulnar_deviation",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_L",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 2751,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 4,
+          "before_p05": 0.5588705539703369,
+          "after_p05": 0.5058426260948181,
+          "min_ratio": 0.2355709671974182
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087837934494019,
+          "after_p05": 0.9577550888061523,
+          "min_ratio": 0.9473520517349243
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.5991834402084351,
+          "after_p05": 0.624250590801239,
+          "min_ratio": 0.37019971013069153
+        },
+        "R:elbow": {
+          "compressed_before": 14,
+          "compressed_after": 13,
+          "before_p05": 0.43414226174354553,
+          "after_p05": 0.6010438203811646,
+          "min_ratio": 0.06401997059583664
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671691656112671,
+          "after_p05": 0.9850010275840759,
+          "min_ratio": 0.9787406921386719
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9579187631607056,
+          "after_p05": 0.9916573762893677,
+          "min_ratio": 0.9864851236343384
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.0497684728387115e-05
+    },
+    {
+      "id": "wrists.L.wrist_with_curled_fingers",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_L",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 2783,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 4,
+          "before_p05": 0.5588705539703369,
+          "after_p05": 0.5058426260948181,
+          "min_ratio": 0.2355709671974182
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087837934494019,
+          "after_p05": 0.9577550888061523,
+          "min_ratio": 0.9473520517349243
+        },
+        "L:wrist": {
+          "compressed_before": 4,
+          "compressed_after": 1,
+          "before_p05": 0.41190212965011597,
+          "after_p05": 0.6274592280387878,
+          "min_ratio": 0.30760177969932556
+        },
+        "R:elbow": {
+          "compressed_before": 14,
+          "compressed_after": 13,
+          "before_p05": 0.43414226174354553,
+          "after_p05": 0.6010438203811646,
+          "min_ratio": 0.06401997059583664
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671691656112671,
+          "after_p05": 0.9850010275840759,
+          "min_ratio": 0.9787406921386719
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9579187631607056,
+          "after_p05": 0.9916573762893677,
+          "min_ratio": 0.9864851236343384
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 5.963268189098557e-06
+    },
+    {
+      "id": "wrists.L.wrist_with_partly_curled_fingers",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_L",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 2815,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 4,
+          "before_p05": 0.5588705539703369,
+          "after_p05": 0.5058426260948181,
+          "min_ratio": 0.2355709671974182
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087837934494019,
+          "after_p05": 0.9577550888061523,
+          "min_ratio": 0.9473520517349243
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 3,
+          "before_p05": 0.5472263097763062,
+          "after_p05": 0.5252388715744019,
+          "min_ratio": 0.020086508244276047
+        },
+        "R:elbow": {
+          "compressed_before": 14,
+          "compressed_after": 13,
+          "before_p05": 0.43414226174354553,
+          "after_p05": 0.6010438203811646,
+          "min_ratio": 0.06401997059583664
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671691656112671,
+          "after_p05": 0.9850010275840759,
+          "min_ratio": 0.9787406921386719
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9579187631607056,
+          "after_p05": 0.9916573762893677,
+          "min_ratio": 0.9864851236343384
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.1772476696592094e-05
+    },
+    {
+      "id": "wrists.L.wrist_with_extended_fingers",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_L",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 2847,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 4,
+          "before_p05": 0.5588705539703369,
+          "after_p05": 0.5058426260948181,
+          "min_ratio": 0.2355709671974182
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087837934494019,
+          "after_p05": 0.9577550888061523,
+          "min_ratio": 0.9473520517349243
+        },
+        "L:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 2,
+          "before_p05": 0.5341199040412903,
+          "after_p05": 0.4915297329425812,
+          "min_ratio": 0.13541187345981598
+        },
+        "R:elbow": {
+          "compressed_before": 14,
+          "compressed_after": 13,
+          "before_p05": 0.43414226174354553,
+          "after_p05": 0.6010438203811646,
+          "min_ratio": 0.06401997059583664
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671691656112671,
+          "after_p05": 0.9850010275840759,
+          "min_ratio": 0.9787406921386719
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9579187631607056,
+          "after_p05": 0.9916573762893677,
+          "min_ratio": 0.9864851236343384
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 8.386213403315122e-06
+    },
+    {
+      "id": "wrists.L.wrist_with_forearm_rotation",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_L",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 2879,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 4,
+          "before_p05": 0.5588705539703369,
+          "after_p05": 0.5060256719589233,
+          "min_ratio": 0.23672324419021606
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.79938805103302,
+          "after_p05": 0.9135506749153137,
+          "min_ratio": 0.9030150175094604
+        },
+        "L:wrist": {
+          "compressed_before": 8,
+          "compressed_after": 1,
+          "before_p05": 0.35978710651397705,
+          "after_p05": 0.6151412725448608,
+          "min_ratio": 0.13256870210170746
+        },
+        "R:elbow": {
+          "compressed_before": 14,
+          "compressed_after": 13,
+          "before_p05": 0.43414226174354553,
+          "after_p05": 0.6010438203811646,
+          "min_ratio": 0.06401997059583664
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671691656112671,
+          "after_p05": 0.9850010275840759,
+          "min_ratio": 0.9787406921386719
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9579187631607056,
+          "after_p05": 0.9916573762893677,
+          "min_ratio": 0.9864851236343384
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.6224136818010493e-05
+    },
+    {
+      "id": "wrists.L.wrist_circumduction",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_L",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 2975,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 4,
+          "before_p05": 0.5588705539703369,
+          "after_p05": 0.5058426260948181,
+          "min_ratio": 0.2355709671974182
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087837934494019,
+          "after_p05": 0.9577550888061523,
+          "min_ratio": 0.9473520517349243
+        },
+        "L:wrist": {
+          "compressed_before": 6,
+          "compressed_after": 1,
+          "before_p05": 0.4006550908088684,
+          "after_p05": 0.6125651001930237,
+          "min_ratio": 0.294466108083725
+        },
+        "R:elbow": {
+          "compressed_before": 14,
+          "compressed_after": 13,
+          "before_p05": 0.43414226174354553,
+          "after_p05": 0.6010438203811646,
+          "min_ratio": 0.06401997059583664
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9671691656112671,
+          "after_p05": 0.9850010275840759,
+          "min_ratio": 0.9787406921386719
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9579187631607056,
+          "after_p05": 0.9916573762893677,
+          "min_ratio": 0.9864851236343384
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.1917184267282676e-05
+    },
+    {
+      "id": "wrists.R.wrist_flexion",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_R",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 3007,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 4,
+          "before_p05": 0.5588705539703369,
+          "after_p05": 0.5058426260948181,
+          "min_ratio": 0.2355709671974182
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087837934494019,
+          "after_p05": 0.9577550888061523,
+          "min_ratio": 0.9473520517349243
+        },
+        "L:wrist": {
+          "compressed_before": 6,
+          "compressed_after": 1,
+          "before_p05": 0.4006550908088684,
+          "after_p05": 0.6125651001930237,
+          "min_ratio": 0.294466108083725
+        },
+        "R:elbow": {
+          "compressed_before": 8,
+          "compressed_after": 4,
+          "before_p05": 0.7331476807594299,
+          "after_p05": 0.7318069934844971,
+          "min_ratio": 0.2354634702205658
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087825417518616,
+          "after_p05": 0.9577468037605286,
+          "min_ratio": 0.9473532438278198
+        },
+        "R:wrist": {
+          "compressed_before": 7,
+          "compressed_after": 0,
+          "before_p05": 0.3022582530975342,
+          "after_p05": 0.6084474921226501,
+          "min_ratio": 0.5376558303833008
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.421996951478377e-05
+    },
+    {
+      "id": "wrists.R.wrist_extension",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_R",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 3039,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 4,
+          "before_p05": 0.5588705539703369,
+          "after_p05": 0.5058426260948181,
+          "min_ratio": 0.2355709671974182
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087837934494019,
+          "after_p05": 0.9577550888061523,
+          "min_ratio": 0.9473520517349243
+        },
+        "L:wrist": {
+          "compressed_before": 6,
+          "compressed_after": 1,
+          "before_p05": 0.4006550908088684,
+          "after_p05": 0.6125651001930237,
+          "min_ratio": 0.294466108083725
+        },
+        "R:elbow": {
+          "compressed_before": 8,
+          "compressed_after": 4,
+          "before_p05": 0.7331476807594299,
+          "after_p05": 0.7318069934844971,
+          "min_ratio": 0.2354634702205658
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087825417518616,
+          "after_p05": 0.9577468037605286,
+          "min_ratio": 0.9473532438278198
+        },
+        "R:wrist": {
+          "compressed_before": 1,
+          "compressed_after": 0,
+          "before_p05": 0.470355749130249,
+          "after_p05": 0.7110080122947693,
+          "min_ratio": 0.5901492238044739
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 2.033813853573319e-05
+    },
+    {
+      "id": "wrists.R.radial_deviation",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_R",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 3071,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 4,
+          "before_p05": 0.5588705539703369,
+          "after_p05": 0.5058426260948181,
+          "min_ratio": 0.2355709671974182
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087837934494019,
+          "after_p05": 0.9577550888061523,
+          "min_ratio": 0.9473520517349243
+        },
+        "L:wrist": {
+          "compressed_before": 6,
+          "compressed_after": 1,
+          "before_p05": 0.4006550908088684,
+          "after_p05": 0.6125651001930237,
+          "min_ratio": 0.294466108083725
+        },
+        "R:elbow": {
+          "compressed_before": 8,
+          "compressed_after": 4,
+          "before_p05": 0.7331476807594299,
+          "after_p05": 0.7318069934844971,
+          "min_ratio": 0.2354634702205658
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087825417518616,
+          "after_p05": 0.9577468037605286,
+          "min_ratio": 0.9473532438278198
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7339590191841125,
+          "after_p05": 0.8654141426086426,
+          "min_ratio": 0.8451904058456421
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.2897224692665077e-05
+    },
+    {
+      "id": "wrists.R.ulnar_deviation",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_R",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 3103,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 4,
+          "before_p05": 0.5588705539703369,
+          "after_p05": 0.5058426260948181,
+          "min_ratio": 0.2355709671974182
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087837934494019,
+          "after_p05": 0.9577550888061523,
+          "min_ratio": 0.9473520517349243
+        },
+        "L:wrist": {
+          "compressed_before": 6,
+          "compressed_after": 1,
+          "before_p05": 0.4006550908088684,
+          "after_p05": 0.6125651001930237,
+          "min_ratio": 0.294466108083725
+        },
+        "R:elbow": {
+          "compressed_before": 8,
+          "compressed_after": 4,
+          "before_p05": 0.7331476807594299,
+          "after_p05": 0.7318069934844971,
+          "min_ratio": 0.2354634702205658
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087825417518616,
+          "after_p05": 0.9577468037605286,
+          "min_ratio": 0.9473532438278198
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.5741754770278931,
+          "after_p05": 0.7625684142112732,
+          "min_ratio": 0.6791723966598511
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.2897224692665077e-05
+    },
+    {
+      "id": "wrists.R.wrist_with_curled_fingers",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_R",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 3135,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 4,
+          "before_p05": 0.5588705539703369,
+          "after_p05": 0.5058426260948181,
+          "min_ratio": 0.2355709671974182
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087837934494019,
+          "after_p05": 0.9577550888061523,
+          "min_ratio": 0.9473520517349243
+        },
+        "L:wrist": {
+          "compressed_before": 6,
+          "compressed_after": 1,
+          "before_p05": 0.4006550908088684,
+          "after_p05": 0.6125651001930237,
+          "min_ratio": 0.294466108083725
+        },
+        "R:elbow": {
+          "compressed_before": 8,
+          "compressed_after": 4,
+          "before_p05": 0.7331476807594299,
+          "after_p05": 0.7318069934844971,
+          "min_ratio": 0.2354634702205658
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087825417518616,
+          "after_p05": 0.9577468037605286,
+          "min_ratio": 0.9473532438278198
+        },
+        "R:wrist": {
+          "compressed_before": 3,
+          "compressed_after": 0,
+          "before_p05": 0.3902992904186249,
+          "after_p05": 0.6507595777511597,
+          "min_ratio": 0.6185638308525085
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.2897224692665077e-05
+    },
+    {
+      "id": "wrists.R.wrist_with_partly_curled_fingers",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_R",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 3167,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 4,
+          "before_p05": 0.5588705539703369,
+          "after_p05": 0.5058426260948181,
+          "min_ratio": 0.2355709671974182
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087837934494019,
+          "after_p05": 0.9577550888061523,
+          "min_ratio": 0.9473520517349243
+        },
+        "L:wrist": {
+          "compressed_before": 6,
+          "compressed_after": 1,
+          "before_p05": 0.4006550908088684,
+          "after_p05": 0.6125651001930237,
+          "min_ratio": 0.294466108083725
+        },
+        "R:elbow": {
+          "compressed_before": 8,
+          "compressed_after": 4,
+          "before_p05": 0.7331476807594299,
+          "after_p05": 0.7318069934844971,
+          "min_ratio": 0.2354634702205658
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087825417518616,
+          "after_p05": 0.9577468037605286,
+          "min_ratio": 0.9473532438278198
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.5732722878456116,
+          "after_p05": 0.7489292025566101,
+          "min_ratio": 0.649208664894104
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.2897224692665077e-05
+    },
+    {
+      "id": "wrists.R.wrist_with_extended_fingers",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_R",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 3199,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 4,
+          "before_p05": 0.5588705539703369,
+          "after_p05": 0.5058426260948181,
+          "min_ratio": 0.2355709671974182
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087837934494019,
+          "after_p05": 0.9577550888061523,
+          "min_ratio": 0.9473520517349243
+        },
+        "L:wrist": {
+          "compressed_before": 6,
+          "compressed_after": 1,
+          "before_p05": 0.4006550908088684,
+          "after_p05": 0.6125651001930237,
+          "min_ratio": 0.294466108083725
+        },
+        "R:elbow": {
+          "compressed_before": 8,
+          "compressed_after": 4,
+          "before_p05": 0.7331476807594299,
+          "after_p05": 0.7318069934844971,
+          "min_ratio": 0.2354634702205658
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087825417518616,
+          "after_p05": 0.9577468037605286,
+          "min_ratio": 0.9473532438278198
+        },
+        "R:wrist": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.5413001775741577,
+          "after_p05": 0.730623722076416,
+          "min_ratio": 0.6265338063240051
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.7188040715154784e-05
+    },
+    {
+      "id": "wrists.R.wrist_with_forearm_rotation",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_R",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 3231,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 4,
+          "before_p05": 0.5588705539703369,
+          "after_p05": 0.5058426260948181,
+          "min_ratio": 0.2355709671974182
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087837934494019,
+          "after_p05": 0.9577550888061523,
+          "min_ratio": 0.9473520517349243
+        },
+        "L:wrist": {
+          "compressed_before": 6,
+          "compressed_after": 1,
+          "before_p05": 0.4006550908088684,
+          "after_p05": 0.6125651001930237,
+          "min_ratio": 0.294466108083725
+        },
+        "R:elbow": {
+          "compressed_before": 8,
+          "compressed_after": 4,
+          "before_p05": 0.7331476807594299,
+          "after_p05": 0.7336185574531555,
+          "min_ratio": 0.23660317063331604
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.7993910908699036,
+          "after_p05": 0.9135411977767944,
+          "min_ratio": 0.9030084609985352
+        },
+        "R:wrist": {
+          "compressed_before": 6,
+          "compressed_after": 0,
+          "before_p05": 0.36457931995391846,
+          "after_p05": 0.6631250977516174,
+          "min_ratio": 0.5925573110580444
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 2.685660967927106e-05
+    },
+    {
+      "id": "wrists.R.wrist_circumduction",
+      "historical_verdict": "FAIL",
+      "historical_witness": "arm_UpperS_R",
+      "historical_reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "historical_peak_frame": 3327,
+      "distal_measurement": {
+        "L:elbow": {
+          "compressed_before": 6,
+          "compressed_after": 4,
+          "before_p05": 0.5588705539703369,
+          "after_p05": 0.5058426260948181,
+          "min_ratio": 0.2355709671974182
+        },
+        "L:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087837934494019,
+          "after_p05": 0.9577550888061523,
+          "min_ratio": 0.9473520517349243
+        },
+        "L:wrist": {
+          "compressed_before": 6,
+          "compressed_after": 1,
+          "before_p05": 0.4006550908088684,
+          "after_p05": 0.6125651001930237,
+          "min_ratio": 0.294466108083725
+        },
+        "R:elbow": {
+          "compressed_before": 8,
+          "compressed_after": 4,
+          "before_p05": 0.7331476807594299,
+          "after_p05": 0.7318069934844971,
+          "min_ratio": 0.2354634702205658
+        },
+        "R:forearm": {
+          "compressed_before": 0,
+          "compressed_after": 0,
+          "before_p05": 0.9087825417518616,
+          "after_p05": 0.9577468037605286,
+          "min_ratio": 0.9473532438278198
+        },
+        "R:wrist": {
+          "compressed_before": 5,
+          "compressed_after": 0,
+          "before_p05": 0.36210986971855164,
+          "after_p05": 0.6424599885940552,
+          "min_ratio": 0.6043131947517395
+        }
+      },
+      "test": "Distal waypoint only, BP8 saved all-channel replay verified separately",
+      "status": "REACHED",
+      "angle_error_deg": 1.723210773581737e-05
+    }
+  ],
+  "deferred_or_out_of_scope_shoulder_cases": [
+    {
+      "id": "shoulders.L.elevation",
+      "historical": "APPROXIMATED",
+      "reason": "Recipe and technical probes exercised. Anatomical or physical contact fidelity remains limited.",
+      "witness": ""
+    },
+    {
+      "id": "shoulders.L.depression",
+      "historical": "FAIL",
+      "reason": "Endpoint mesh intrusion sample 17.3 mm",
+      "witness": "left arm/clothing"
+    },
+    {
+      "id": "shoulders.L.protraction",
+      "historical": "APPROXIMATED",
+      "reason": "Recipe and technical probes exercised. Anatomical or physical contact fidelity remains limited.",
+      "witness": ""
+    },
+    {
+      "id": "shoulders.L.retraction",
+      "historical": "APPROXIMATED",
+      "reason": "Recipe and technical probes exercised. Anatomical or physical contact fidelity remains limited.",
+      "witness": ""
+    },
+    {
+      "id": "shoulders.L.flexion",
+      "historical": "FAIL",
+      "reason": "Endpoint mesh intrusion sample 5.4 mm",
+      "witness": "left arm/body"
+    },
+    {
+      "id": "shoulders.L.extension",
+      "historical": "APPROXIMATED",
+      "reason": "Endpoint acceptable under the automated gate. Transition includes a strain or overlap flag.",
+      "witness": ""
+    },
+    {
+      "id": "shoulders.L.abduction",
+      "historical": "PASS",
+      "reason": "Evaluated motion and automated endpoint/transition checks passed",
+      "witness": ""
+    },
+    {
+      "id": "shoulders.L.adduction",
+      "historical": "FAIL",
+      "reason": "Endpoint mesh intrusion sample 20.7 mm",
+      "witness": "left arm/clothing"
+    },
+    {
+      "id": "shoulders.L.internal_rotation",
+      "historical": "FAIL",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness": "arm_UpperS_L"
+    },
+    {
+      "id": "shoulders.L.external_rotation",
+      "historical": "FAIL",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness": "arm_UpperS_L"
+    },
+    {
+      "id": "shoulders.L.horizontal_adduction",
+      "historical": "PASS",
+      "reason": "Evaluated motion and automated endpoint/transition checks passed",
+      "witness": ""
+    },
+    {
+      "id": "shoulders.L.horizontal_abduction",
+      "historical": "PASS",
+      "reason": "Evaluated motion and automated endpoint/transition checks passed",
+      "witness": ""
+    },
+    {
+      "id": "shoulders.L.overhead_reach",
+      "historical": "FAIL",
+      "reason": "Endpoint mesh intrusion sample 15.6 mm",
+      "witness": "left arm/body"
+    },
+    {
+      "id": "shoulders.L.forward_reach",
+      "historical": "APPROXIMATED",
+      "reason": "Endpoint acceptable under the automated gate. Transition includes a strain or overlap flag.",
+      "witness": ""
+    },
+    {
+      "id": "shoulders.L.lateral_reach",
+      "historical": "PASS",
+      "reason": "Evaluated motion and automated endpoint/transition checks passed",
+      "witness": ""
+    },
+    {
+      "id": "shoulders.L.backward_reach",
+      "historical": "APPROXIMATED",
+      "reason": "Endpoint acceptable under the automated gate. Transition includes a strain or overlap flag.",
+      "witness": ""
+    },
+    {
+      "id": "shoulders.L.across-body_reach",
+      "historical": "FAIL",
+      "reason": "Endpoint mesh intrusion sample 3.4 mm",
+      "witness": "left arm/clothing"
+    },
+    {
+      "id": "shoulders.L.behind-torso_reach",
+      "historical": "FAIL",
+      "reason": "Endpoint mesh intrusion sample 18.2 mm",
+      "witness": "left arm/clothing"
+    },
+    {
+      "id": "shoulders.L.circumduction",
+      "historical": "APPROXIMATED",
+      "reason": "Recipe and technical probes exercised. Anatomical or physical contact fidelity remains limited.",
+      "witness": ""
+    },
+    {
+      "id": "shoulders.R.elevation",
+      "historical": "APPROXIMATED",
+      "reason": "Recipe and technical probes exercised. Anatomical or physical contact fidelity remains limited.",
+      "witness": ""
+    },
+    {
+      "id": "shoulders.R.depression",
+      "historical": "FAIL",
+      "reason": "Endpoint mesh intrusion sample 8.0 mm",
+      "witness": "right arm/clothing"
+    },
+    {
+      "id": "shoulders.R.protraction",
+      "historical": "APPROXIMATED",
+      "reason": "Recipe and technical probes exercised. Anatomical or physical contact fidelity remains limited.",
+      "witness": ""
+    },
+    {
+      "id": "shoulders.R.retraction",
+      "historical": "APPROXIMATED",
+      "reason": "Recipe and technical probes exercised. Anatomical or physical contact fidelity remains limited.",
+      "witness": ""
+    },
+    {
+      "id": "shoulders.R.flexion",
+      "historical": "FAIL",
+      "reason": "Endpoint mesh intrusion sample 5.4 mm",
+      "witness": "right arm/body"
+    },
+    {
+      "id": "shoulders.R.extension",
+      "historical": "APPROXIMATED",
+      "reason": "Endpoint acceptable under the automated gate. Transition includes a strain or overlap flag.",
+      "witness": ""
+    },
+    {
+      "id": "shoulders.R.abduction",
+      "historical": "PASS",
+      "reason": "Evaluated motion and automated endpoint/transition checks passed",
+      "witness": ""
+    },
+    {
+      "id": "shoulders.R.adduction",
+      "historical": "FAIL",
+      "reason": "Endpoint mesh intrusion sample 17.1 mm",
+      "witness": "right arm/body"
+    },
+    {
+      "id": "shoulders.R.internal_rotation",
+      "historical": "FAIL",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness": "arm_UpperS_R"
+    },
+    {
+      "id": "shoulders.R.external_rotation",
+      "historical": "FAIL",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness": "arm_UpperS_R"
+    },
+    {
+      "id": "shoulders.R.horizontal_adduction",
+      "historical": "PASS",
+      "reason": "Evaluated motion and automated endpoint/transition checks passed",
+      "witness": ""
+    },
+    {
+      "id": "shoulders.R.horizontal_abduction",
+      "historical": "PASS",
+      "reason": "Evaluated motion and automated endpoint/transition checks passed",
+      "witness": ""
+    },
+    {
+      "id": "shoulders.R.overhead_reach",
+      "historical": "FAIL",
+      "reason": "Endpoint mesh intrusion sample 15.6 mm",
+      "witness": "right arm/body"
+    },
+    {
+      "id": "shoulders.R.forward_reach",
+      "historical": "APPROXIMATED",
+      "reason": "Endpoint acceptable under the automated gate. Transition includes a strain or overlap flag.",
+      "witness": ""
+    },
+    {
+      "id": "shoulders.R.lateral_reach",
+      "historical": "PASS",
+      "reason": "Evaluated motion and automated endpoint/transition checks passed",
+      "witness": ""
+    },
+    {
+      "id": "shoulders.R.backward_reach",
+      "historical": "APPROXIMATED",
+      "reason": "Endpoint acceptable under the automated gate. Transition includes a strain or overlap flag.",
+      "witness": ""
+    },
+    {
+      "id": "shoulders.R.across-body_reach",
+      "historical": "FAIL",
+      "reason": "Endpoint mesh intrusion sample 3.3 mm",
+      "witness": "right arm/clothing"
+    },
+    {
+      "id": "shoulders.R.behind-torso_reach",
+      "historical": "FAIL",
+      "reason": "Endpoint mesh intrusion sample 10.2 mm",
+      "witness": "right arm/body"
+    },
+    {
+      "id": "shoulders.R.circumduction",
+      "historical": "APPROXIMATED",
+      "reason": "Recipe and technical probes exercised. Anatomical or physical contact fidelity remains limited.",
+      "witness": ""
+    },
+    {
+      "id": "shoulders.B.bilateral_overhead",
+      "historical": "FAIL",
+      "reason": "Endpoint mesh intrusion sample 12.9 mm",
+      "witness": "right arm/clothing"
+    },
+    {
+      "id": "shoulders.B.asymmetric_scapular_coordination",
+      "historical": "APPROXIMATED",
+      "reason": "Recipe and technical probes exercised. Anatomical or physical contact fidelity remains limited.",
+      "witness": ""
+    }
+  ],
+  "historical_totals": {
+    "APPROXIMATED": 29,
+    "FAIL": 253,
+    "PASS": 10,
+    "UNSUPPORTED": 2
+  },
+  "historical_source": "BlackPrince/verification/historical/BP8/automated_qualification.json"
+}

@@ -26,6 +26,9 @@ Install:
 import time
 import logging
 import threading
+import io
+import uuid
+import httpx
 from PIL import Image
 from datetime import datetime
 
@@ -265,9 +268,9 @@ class VisionEngine:
         self._world_state   = world_state
         self.screen_context = "JARVIS just started. Screen context not yet loaded."
         self.last_app       = ""
-        self._model         = None
-        self._tokenizer     = None
-        self._ready         = False
+        # This subsystem is ready to accept work, but deliberately owns no
+        # resident model. Provider-backed inference is loaded on demand.
+        self._ready         = True
         self._lock          = threading.Lock()
 
         # V5.1: Track skip/run stats for debugging
@@ -278,43 +281,14 @@ class VisionEngine:
             "last_skip_reason": "",
         }
 
-        # Load model in background thread so startup isn't blocked
-        t = threading.Thread(target=self._load_model, daemon=True)
-        t.start()
-
         # Subscribe to screen change events
         self.bus.on("SCREEN_CHANGED", self._on_screen_changed)
+        log.info("VisionEngine ready (on-demand configured provider; no model loaded)")
 
     # ── Model loading ─────────────────────────────────────
     def _load_model(self):
-        """Load moondream2. Downloads on first run, cached after."""
-        log.info("Loading moondream2 vision model...")
-        start = time.time()
-        try:
-            from transformers import AutoTokenizer, AutoModelForCausalLM
-
-            model_id = "vikhyatk/moondream2"
-            revision  = "2024-07-23"   # Pin to stable version
-
-            self._tokenizer = AutoTokenizer.from_pretrained(
-                model_id, revision=revision, trust_remote_code=True
-            )
-            self._model = AutoModelForCausalLM.from_pretrained(
-                model_id, revision=revision,
-                trust_remote_code = True,
-                torch_dtype       = "auto",    # Uses fp16 if GPU available
-                low_cpu_mem_usage = True,
-            )
-            self._model.eval()
-            self._ready = True
-            elapsed = time.time() - start
-            log.info(f"moondream2 loaded in {elapsed:.1f}s")
-            self.bus.emit("VISION_READY", {})
-
-        except Exception as e:
-            log.error(f"Failed to load moondream2: {e}")
-            log.info("Falling back to screen description via OCR only")
-            self._ready = False
+        """Deprecated compatibility hook; models are never loaded at startup."""
+        log.info("Vision model loading is deferred to the configured provider")
 
     # ── Screen change handler (V5.1 — conditional) ────────
     def _on_screen_changed(self, event: dict):
@@ -330,9 +304,6 @@ class VisionEngine:
             - When WorldState has no active window info
             - Unknown/custom apps with empty titles
         """
-        if not self._ready:
-            return
-
         img = event.get("image")
         if img is None:
             return
@@ -405,9 +376,6 @@ class VisionEngine:
         NOTE: User-requested screen questions ALWAYS run vision.
         The conditional gate only applies to automatic SCREEN_CHANGED events.
         """
-        if not self._ready:
-            return "Vision model is still loading, please wait a moment."
-
         if img is None:
             # Use cached frame — no new screenshot needed
             with self._lock:
@@ -419,9 +387,6 @@ class VisionEngine:
 
     def get_opinion(self, aspect: str = "general") -> str:
         """Get JARVIS's opinion on what's currently on screen."""
-        if not self._ready:
-            return "My vision module is still warming up."
-
         prompts = {
             "general": "Look at this screen and give a brief honest opinion or observation about what you see.",
             "design":  "Evaluate the visual design and layout of what's on screen. Be honest about issues.",
@@ -440,24 +405,36 @@ class VisionEngine:
 
     # ── Core inference ────────────────────────────────────
     def _describe(self, img: Image.Image, question: str) -> str:
-        """Run moondream2 inference. Thread-safe."""
-        if not self._ready or self._model is None:
-            return "Vision model not available."
+        """Run configured on-demand vision inference without model residency."""
 
         # Cache the image for subsequent asks without new screenshot
         with self._lock:
             self._cached_img = img
 
         try:
-            # Encode image
-            enc_image = self._model.encode_image(img)
-
-            # Run inference
-            answer = self._model.answer_question(enc_image, question, self._tokenizer)
-            return answer.strip()
-
+            from core.resource_manager import AdmissionRequest, get_resource_manager
+            from core.providers import _load_settings, vision_describe
+            settings = _load_settings()
+            model_id = str(settings.get("vision_model", "moondream"))
+            manager = get_resource_manager()
+            decision = manager.request_admission(AdmissionRequest(
+                task_id=uuid.uuid4().hex, workload="vision", model_id=model_id,
+            ))
+            if not decision.admitted or decision.lease is None:
+                log.info("Vision deferred: %s", decision.reason)
+                return "Visual analysis is temporarily deferred to protect system responsiveness."
+            with decision.lease:
+                encoded = io.BytesIO()
+                img.convert("RGB").save(encoded, format="PNG", optimize=True)
+                return vision_describe(encoded.getvalue(), question).strip()
+        except ConnectionError:
+            log.warning("Configured Ollama vision provider is unavailable")
+            return "Visual analysis is unavailable because Ollama is not running."
+        except (TimeoutError, httpx.TimeoutException):
+            log.warning("Configured vision provider timed out")
+            return "Visual analysis timed out; please try again."
         except Exception as e:
-            log.error(f"moondream2 inference error: {e}")
+            log.error("Vision analysis failed: %s", e)
             return "I had trouble analyzing the screen."
 
     # ── Active app detection ──────────────────────────────

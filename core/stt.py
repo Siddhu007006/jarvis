@@ -19,8 +19,12 @@ import logging
 import threading
 import time
 import wave
+import uuid
 from pathlib import Path
 from typing import Optional
+from enum import Enum
+
+from core.resource_manager import AdmissionRequest, get_resource_manager
 
 log = logging.getLogger(__name__)
 
@@ -28,11 +32,122 @@ log = logging.getLogger(__name__)
 
 _whisper_model = None
 _whisper_lock = threading.Lock()  # Phase 2: module-level — no lazy-init race
+_stt_status_lock = threading.Lock()
+_stt_status = {
+    "state": "UNINITIALIZED", "provider": None, "model_id": None,
+    "reason": None,
+}
 
 
-def _get_model():
+class STTState(str, Enum):
+    UNINITIALIZED = "UNINITIALIZED"
+    READY = "READY"
+    DEGRADED = "DEGRADED"
+    UNAVAILABLE = "UNAVAILABLE"
+    FAILED = "FAILED"
+    CANCELLED = "CANCELLED"
+
+
+def _set_stt_status(state: STTState, *, provider=None, model_id=None, reason=None) -> None:
+    with _stt_status_lock:
+        _stt_status.update(state=state.value, provider=provider, model_id=model_id, reason=reason)
+
+
+def get_stt_status() -> dict:
+    """Return safe, content-free STT availability and last-operation status."""
+    with _stt_status_lock:
+        return dict(_stt_status)
+
+
+def _fallback_after_primary_failure(wav_source, cancel_event) -> str:
+    primary = get_stt_status()
+    fallback_text = _vosk_fallback_file(wav_source, cancel_event=cancel_event)
+    if fallback_text or get_stt_status().get("state") == STTState.DEGRADED.value:
+        return fallback_text
+    if cancel_event is not None and cancel_event.is_set():
+        return ""
+    fallback = get_stt_status()
+    _set_stt_status(
+        STTState.UNAVAILABLE, provider=None, model_id=primary.get("model_id"),
+        reason=(f"{primary.get('provider') or 'primary STT'} unavailable: "
+                f"{primary.get('reason') or 'not available'}; Vosk fallback unavailable: "
+                f"{fallback.get('reason') or 'not available'}"),
+    )
+    return ""
+
+
+def _configured_whisper_model() -> str:
+    import json
+    settings_path = Path(__file__).parent.parent / "config" / "settings.json"
+    try:
+        settings = json.loads(settings_path.read_text(encoding="utf-8"))
+        return str(settings.get("stt_model", "base"))
+    except Exception:
+        return "base"
+
+
+def _torch_distribution_is_cpu_only() -> bool:
+    """Recognize the installed CPU wheel without importing its heavyweight runtime.
+
+    A shadowed module, missing metadata or an unrecognized version fails back
+    to the original torch.cuda check rather than changing device selection.
+    """
+    import ast
+    from importlib import metadata, util
+
+    try:
+        distribution = metadata.distribution("torch")
+        spec = util.find_spec("torch")
+        if spec is None or not spec.origin:
+            return False
+        origin = Path(spec.origin).resolve()
+        if origin != Path(distribution.locate_file("torch/__init__.py")).resolve():
+            return False
+        version_path = origin.parent / "version.py"
+        with version_path.open("rb") as source:
+            content = source.read(16_385)
+        if len(content) > 16_384:
+            return False
+        values = {}
+        for node in ast.parse(content).body:
+            if not isinstance(node, (ast.Import, ast.ImportFrom, ast.Assign, ast.AnnAssign)):
+                return False
+            if isinstance(node, ast.Assign) and len(node.targets) == 1 and isinstance(node.targets[0], ast.Name):
+                key, value = node.targets[0].id, node.value
+            elif isinstance(node, ast.AnnAssign) and isinstance(node.target, ast.Name):
+                key, value = node.target.id, node.value
+            else:
+                continue
+            if key in ("__version__", "cuda"):
+                if key in values or not isinstance(value, ast.Constant):
+                    return False
+                values[key] = value.value
+        version = values.get("__version__")
+        return (isinstance(version, str) and version.partition("+")[2].split(".")[0].lower() == "cpu"
+                and "cuda" in values and values["cuda"] is None)
+    except (metadata.PackageNotFoundError, OSError, ValueError, TypeError, SyntaxError, ImportError, RuntimeError):
+        return False
+
+
+def _whisper_device():
+    if _torch_distribution_is_cpu_only():
+        return "cpu", "int8"
+    try:
+        import torch
+        if torch.cuda.is_available():
+            log.info("CUDA detected (%s) — using GPU acceleration", torch.cuda.get_device_name(0))
+            return "cuda", "float16"
+    except ImportError:
+        pass
+    return "cpu", "int8"
+
+
+def _get_model(lease, model_size: str | None = None):
     """Lazy-load the faster-whisper model on first use."""
     global _whisper_model
+
+    if lease is None or not lease.active:
+        raise RuntimeError("an active ResourceManager lease is required to load faster-whisper")
 
     with _whisper_lock:
         if _whisper_model is not None:
@@ -41,36 +156,13 @@ def _get_model():
         try:
             from faster_whisper import WhisperModel
 
-            # Load settings for model size
-            import json
-            settings_path = Path(__file__).parent.parent / "config" / "settings.json"
-            model_size = "base"
-            try:
-                settings = json.loads(settings_path.read_text(encoding="utf-8"))
-                model_size = settings.get("stt_model", "base")
-            except Exception:
-                pass
+            model_size = model_size or _configured_whisper_model()
 
             log.info("🎙️ Loading faster-whisper model '%s'...", model_size)
             start = time.time()
 
-            # Auto-detect CUDA GPU for massive speedup (400ms → 80ms on RTX 3050)
-            # Concept: faster-whisper uses CTranslate2 which supports CUDA natively.
-            # float16 on GPU is both faster AND more accurate than int8 on CPU.
-            # Falls back to CPU int8 if no CUDA device is available.
-            try:
-                import torch
-                if torch.cuda.is_available():
-                    device = "cuda"
-                    compute_type = "float16"
-                    log.info("🎮 CUDA detected (%s) — using GPU acceleration",
-                             torch.cuda.get_device_name(0))
-                else:
-                    device = "cpu"
-                    compute_type = "int8"
-            except ImportError:
-                device = "cpu"
-                compute_type = "int8"
+            # Preserve the existing torch-based route selection for CUDA builds.
+            device, compute_type = _whisper_device()
 
             _whisper_model = WhisperModel(
                 model_size,
@@ -88,6 +180,69 @@ def _get_model():
         except Exception as e:
             log.error("Failed to load faster-whisper: %s", e)
             return None
+
+
+def _run_admitted_local_model(*, model_id: str, provider: str, loader,
+                              inference, cancel_event: threading.Event | None = None,
+                              success_state: STTState = STTState.READY,
+                              success_reason: str | None = None):
+    """Run one local STT model under an exclusive, characterized lease."""
+    if cancel_event is not None and cancel_event.is_set():
+        _set_stt_status(STTState.CANCELLED, provider=provider, model_id=model_id,
+                        reason="STT request cancelled before admission")
+        return False, None, "cancelled"
+
+    request = AdmissionRequest(uuid.uuid4().hex, "stt", model_id)
+    try:
+        decision = get_resource_manager().request_admission(request)
+    except Exception as exc:
+        _set_stt_status(STTState.FAILED, provider=provider, model_id=model_id,
+                        reason=f"resource admission failed ({type(exc).__name__})")
+        log.error("STT resource admission failed (%s)", type(exc).__name__)
+        return False, None, "admission"
+
+    if not decision.admitted or decision.lease is None:
+        _set_stt_status(STTState.UNAVAILABLE, provider=provider, model_id=model_id,
+                        reason=decision.reason)
+        log.info("STT %s denied: %s", model_id, decision.reason)
+        return False, None, "admission"
+
+    # The context manager releases the lease after model load, inference,
+    # exceptions, and cooperative cancellation checks.
+    with decision.lease as lease:
+        try:
+            model = loader(lease)
+        except Exception as exc:
+            _set_stt_status(STTState.FAILED, provider=provider, model_id=model_id,
+                            reason=f"{provider} model initialization failed ({type(exc).__name__})")
+            log.error("STT %s model initialization failed (%s)", provider, type(exc).__name__)
+            return False, None, "load"
+        if model is None:
+            _set_stt_status(STTState.FAILED, provider=provider, model_id=model_id,
+                            reason=f"{provider} model initialization failed")
+            return False, None, "load"
+        if cancel_event is not None and cancel_event.is_set():
+            _set_stt_status(STTState.CANCELLED, provider=provider, model_id=model_id,
+                            reason="STT request cancelled after model initialization")
+            return False, None, "cancelled"
+        try:
+            result = inference(model)
+            if cancel_event is not None and cancel_event.is_set():
+                _set_stt_status(STTState.CANCELLED, provider=provider, model_id=model_id,
+                                reason="STT request cancelled during local inference")
+                return False, None, "cancelled"
+            _set_stt_status(success_state, provider=provider, model_id=model_id,
+                            reason=success_reason)
+            return True, result, "success"
+        except Exception as exc:
+            if isinstance(exc, InterruptedError) or (cancel_event is not None and cancel_event.is_set()):
+                _set_stt_status(STTState.CANCELLED, provider=provider, model_id=model_id,
+                                reason="STT request cancelled during local inference")
+                return False, None, "cancelled"
+            _set_stt_status(STTState.FAILED, provider=provider, model_id=model_id,
+                            reason=f"{provider} operation failed ({type(exc).__name__})")
+            log.error("STT %s operation failed (%s)", provider, type(exc).__name__)
+            return False, None, "inference"
 
 
 # ── Public API ──────────────────────────────────────────────────
@@ -250,190 +405,150 @@ def _estimate_beam_size(
 _CONFIDENCE_RE_DECODE_THRESHOLD = -0.8
 
 
-def transcribe_file(wav_path: str, context_hint: Optional[str] = None) -> str:
-    """
-    Transcribe a WAV file to text.
-
-    Args:
-        wav_path: Path to a WAV file (16kHz, mono, int16)
-
-    Returns:
-        Transcribed text string, or "" if failed
-    """
-    model = _get_model()
-    if model is None:
-        return _vosk_fallback_file(wav_path)
-
+def _transcribe_file_with_model(model, wav_path: str, context_hint: Optional[str]) -> str:
+    start = time.time()
     try:
-        start = time.time()
+        import wave as _wav
+        with _wav.open(str(wav_path), "rb") as wf:
+            raw_pcm = wf.readframes(wf.getnframes())
+            sample_rate = wf.getframerate()
+    except Exception:
+        raw_pcm, sample_rate = b"", 16000
+    beam = _estimate_beam_size(raw_pcm, sample_rate, context_hint)
+    segments, info = model.transcribe(
+        wav_path, beam_size=beam, language="en", vad_filter=True,
+        vad_parameters=dict(min_silence_duration_ms=500, speech_pad_ms=200),
+    )
+    seg_list = list(segments)
+    text = " ".join(seg.text.strip() for seg in seg_list).strip()
+    if beam < 5 and seg_list:
+        avg_lp = sum(s.avg_logprob for s in seg_list) / len(seg_list)
+        if avg_lp < _CONFIDENCE_RE_DECODE_THRESHOLD:
+            log.info("Low confidence (avg_logprob=%.2f), re-decoding beam=5", avg_lp)
+            segments2, _ = model.transcribe(
+                wav_path, beam_size=5, language="en", vad_filter=True,
+                vad_parameters=dict(min_silence_duration_ms=500, speech_pad_ms=200),
+            )
+            seg_list2 = list(segments2)
+            text2 = " ".join(s.text.strip() for s in seg_list2).strip()
+            if seg_list2 and sum(s.avg_logprob for s in seg_list2) / len(seg_list2) > avg_lp:
+                text, beam = text2, 5
+    log.info("STT: '%s' (%.1fs, beam=%d, lang=%s, prob=%.2f)",
+             text[:80], time.time() - start, beam, info.language, info.language_probability)
+    return text
 
-        # Read raw audio for complexity estimation (file path case)
-        try:
-            import wave as _wav
-            with _wav.open(str(wav_path), "rb") as wf:
-                raw_pcm = wf.readframes(wf.getnframes())
-                sr = wf.getframerate()
-        except Exception:
-            raw_pcm = b""
-            sr = 16000
 
-        beam = _estimate_beam_size(raw_pcm, sr, context_hint)
-
-        segments, info = model.transcribe(
-            wav_path,
-            beam_size=beam,
-            language="en",
-            vad_filter=True,  # Skip silence segments
-            vad_parameters=dict(
-                min_silence_duration_ms=500,
-                speech_pad_ms=200,
-            ),
-        )
-
-        seg_list = list(segments)
-        text = " ".join(seg.text.strip() for seg in seg_list).strip()
-
-        # Confidence-gated re-transcription.
-        # Concept: If the initial decode has low confidence AND we used
-        # a narrow beam, the greedy path may have missed the correct
-        # hypothesis. Re-decoding with beam=5 explores 5x more paths.
-        # Cost: ~2x latency, but only triggers on uncertain audio (~5% of calls).
-        if beam < 5 and seg_list:
-            avg_lp = sum(s.avg_logprob for s in seg_list) / len(seg_list)
-            if avg_lp < _CONFIDENCE_RE_DECODE_THRESHOLD:
-                log.info("Low confidence (avg_logprob=%.2f), re-decoding beam=5", avg_lp)
-                segments2, info2 = model.transcribe(
-                    wav_path, beam_size=5, language="en",
-                    vad_filter=True,
-                    vad_parameters=dict(
-                        min_silence_duration_ms=500, speech_pad_ms=200,
-                    ),
-                )
-                seg_list2 = list(segments2)
-                text2 = " ".join(s.text.strip() for s in seg_list2).strip()
-                if seg_list2:
-                    avg_lp2 = sum(s.avg_logprob for s in seg_list2) / len(seg_list2)
-                    if avg_lp2 > avg_lp:  # only use if actually better
-                        text = text2
-                        beam = 5
-                        log.info("Re-decode improved: %.2f → %.2f", avg_lp, avg_lp2)
-
-        elapsed = time.time() - start
-
-        log.info("STT: '%s' (%.1fs, beam=%d, lang=%s, prob=%.2f)",
-                 text[:80], elapsed, beam,
-                 info.language, info.language_probability)
+def transcribe_file(wav_path: str, context_hint: Optional[str] = None,
+                    cancel_event: threading.Event | None = None) -> str:
+    """Transcribe WAV with admitted lazy faster-whisper or admitted Vosk fallback."""
+    model_size = _configured_whisper_model()
+    ok, text, phase = _run_admitted_local_model(
+        model_id=f"faster-whisper:{model_size}", provider="faster-whisper",
+        loader=lambda lease: _get_model(lease, model_size),
+        inference=lambda model: _transcribe_file_with_model(model, wav_path, context_hint),
+        cancel_event=cancel_event,
+    )
+    if ok:
         return text
-
-    except Exception as e:
-        log.error("STT transcription failed: %s", e)
-        return _vosk_fallback_file(wav_path)
+    if phase == "cancelled":
+        return ""
+    return _fallback_after_primary_failure(wav_path, cancel_event)
 
 
 def transcribe_pcm(
     pcm_bytes: bytes,
     sample_rate: int = 16000,
     context_hint: Optional[str] = None,
+    cancel_event: threading.Event | None = None,
+    *,
+    allow_cloud: bool = False,
 ) -> str:
-    """
-    Transcribe raw PCM int16 audio bytes.
-
-    Phase 2 improvement: Eliminated the disk round-trip.
-    Concept: faster-whisper's CTranslate2 backend accepts any file-like
-    object, not just file paths. By wrapping PCM bytes in an in-memory
-    WAV via io.BytesIO, we skip the temp-file write+read cycle.
-
-    Beam selection uses intent complexity estimation (audio signals +
-    context hint), not just duration. See _estimate_beam_size().
-
-    Args:
-        pcm_bytes:    Raw PCM audio data (int16, mono)
-        sample_rate:  Sample rate in Hz (default 16000)
-        context_hint: Optional — "command" | "dictation" | None
-
-    Returns:
-        Transcribed text string
-    """
-    if not pcm_bytes or len(pcm_bytes) < 1600:  # Less than 0.1s
+    """Transcribe PCM locally first; cloud is allowed only for opted-in command audio."""
+    if not pcm_bytes or len(pcm_bytes) < 1600:
         return ""
 
-    model = _get_model()
-    if model is None:
-        # Vosk fallback still needs a file — write temp
-        import tempfile
-        tmp = tempfile.NamedTemporaryFile(suffix=".wav", delete=False)
-        try:
-            with wave.open(tmp.name, "wb") as wf:
-                wf.setnchannels(1)
-                wf.setsampwidth(2)
-                wf.setframerate(sample_rate)
-                wf.writeframes(pcm_bytes)
-            return _vosk_fallback_file(tmp.name)
-        finally:
-            try:
-                Path(tmp.name).unlink(missing_ok=True)
-            except Exception:
-                pass
-
-    # Build in-memory WAV (no disk I/O)
-    buf = io.BytesIO()
-    with wave.open(buf, "wb") as wf:
-        wf.setnchannels(1)
-        wf.setsampwidth(2)  # int16 = 2 bytes
-        wf.setframerate(sample_rate)
-        wf.writeframes(pcm_bytes)
-    buf.seek(0)
-
-    try:
+    def infer(model):
+        buf = io.BytesIO()
+        with wave.open(buf, "wb") as wf:
+            wf.setnchannels(1)
+            wf.setsampwidth(2)
+            wf.setframerate(sample_rate)
+            wf.writeframes(pcm_bytes)
+        buf.seek(0)
         start = time.time()
-
         beam = _estimate_beam_size(pcm_bytes, sample_rate, context_hint)
-
         segments, info = model.transcribe(
-            buf,
-            beam_size=beam,
-            language="en",
-            vad_filter=True,
-            vad_parameters=dict(
-                min_silence_duration_ms=500,
-                speech_pad_ms=200,
-            ),
+            buf, beam_size=beam, language="en", vad_filter=True,
+            vad_parameters=dict(min_silence_duration_ms=500, speech_pad_ms=200),
         )
-
         seg_list = list(segments)
         text = " ".join(seg.text.strip() for seg in seg_list).strip()
-
-        # Confidence-gated re-transcription (same logic as transcribe_file)
         if beam < 5 and seg_list:
             avg_lp = sum(s.avg_logprob for s in seg_list) / len(seg_list)
             if avg_lp < _CONFIDENCE_RE_DECODE_THRESHOLD:
                 log.info("Low confidence (avg_logprob=%.2f), re-decoding beam=5", avg_lp)
                 buf.seek(0)
                 segments2, _ = model.transcribe(
-                    buf, beam_size=5, language="en",
-                    vad_filter=True,
-                    vad_parameters=dict(
-                        min_silence_duration_ms=500, speech_pad_ms=200,
-                    ),
+                    buf, beam_size=5, language="en", vad_filter=True,
+                    vad_parameters=dict(min_silence_duration_ms=500, speech_pad_ms=200),
                 )
                 seg_list2 = list(segments2)
                 text2 = " ".join(s.text.strip() for s in seg_list2).strip()
-                if seg_list2:
-                    avg_lp2 = sum(s.avg_logprob for s in seg_list2) / len(seg_list2)
-                    if avg_lp2 > avg_lp:
-                        text = text2
-                        beam = 5
-                        log.info("Re-decode improved: %.2f → %.2f", avg_lp, avg_lp2)
-
-        elapsed = time.time() - start
-
-        log.info("STT (PCM in-memory, beam=%d): '%s' (%.1fs)",
-                 beam, text[:80], elapsed)
+                if seg_list2 and sum(s.avg_logprob for s in seg_list2) / len(seg_list2) > avg_lp:
+                    text, beam = text2, 5
+        log.info("STT (PCM in-memory, beam=%d) finished in %.1fs; has transcript=%s",
+                 beam, time.time() - start, bool(text))
         return text
 
-    except Exception as e:
-        log.error("PCM transcription failed: %s", e)
+    model_size = _configured_whisper_model()
+    ok, text, phase = _run_admitted_local_model(
+        model_id=f"faster-whisper:{model_size}", provider="faster-whisper",
+        loader=lambda lease: _get_model(lease, model_size), inference=infer,
+        cancel_event=cancel_event,
+    )
+    if ok:
+        return text
+    if phase == "inference" or phase == "cancelled":
+        if phase == "cancelled" or not allow_cloud:
+            return ""
+        return _transcribe_cloud_command(pcm_bytes, sample_rate)
+    # Preserve the existing initialization fallback. Vosk gets its own profile
+    # and lease; it is not treated as free because it is smaller than Whisper.
+    if cancel_event is not None and cancel_event.is_set():
         return ""
+    with io.BytesIO() as fallback:
+        with wave.open(fallback, "wb") as wf:
+            wf.setnchannels(1)
+            wf.setsampwidth(2)
+            wf.setframerate(sample_rate)
+            wf.writeframes(pcm_bytes)
+        fallback.seek(0)
+        fallback_text = _fallback_after_primary_failure(fallback, cancel_event)
+        fallback_state = get_stt_status().get("state")
+        if fallback_text or fallback_state == STTState.DEGRADED.value:
+            return fallback_text
+        if not allow_cloud or (cancel_event is not None and cancel_event.is_set()):
+            return ""
+        return _transcribe_cloud_command(pcm_bytes, sample_rate)
+
+
+def _transcribe_cloud_command(pcm_bytes: bytes, sample_rate: int) -> str:
+    """Use the explicitly enabled Groq route for one already recorded command."""
+    try:
+        from core.groq_stt import GroqSTTError, transcribe_command_pcm
+        result = transcribe_command_pcm(pcm_bytes, sample_rate)
+    except Exception as exc:
+        if exc.__class__.__name__ == "GroqSTTError":
+            reason = str(exc)
+        else:
+            reason = f"cloud STT failed ({type(exc).__name__})"
+        _set_stt_status(STTState.UNAVAILABLE, provider="groq", model_id="whisper-large-v3-turbo",
+                        reason=reason)
+        log.info("Groq STT unavailable: %s", reason)
+        return ""
+    _set_stt_status(STTState.READY, provider=result.provider, model_id=result.model,
+                    reason="cloud transcription completed")
+    return result.text
 
 
 # ── Vosk Fallback ───────────────────────────────────────────────
@@ -443,46 +558,42 @@ _vosk_model = None
 _vosk_lock = threading.Lock()
 
 
-def _vosk_fallback_file(wav_path: str) -> str:
-    """
-    Fallback STT using Vosk (already installed for wake word).
-    Less accurate than Whisper but works offline without extra downloads.
-
-    Phase 2: Vosk model is now cached at module level. The original code
-    called vosk.Model(lang="en-us") on every fallback invocation, which
-    loads ~40MB of model files from disk each time (~1-2s overhead).
-    """
+def _vosk_fallback_file(wav_source, *, cancel_event: threading.Event | None = None) -> str:
+    """Run cached Vosk fallback only after its own model admission succeeds."""
     global _vosk_model
-    try:
+
+    def load_vosk(_lease):
+        global _vosk_model
         import vosk
-        import json as _json
-
         vosk.SetLogLevel(-1)
-
         with _vosk_lock:
             if _vosk_model is None:
                 _vosk_model = vosk.Model(lang="en-us")
+        return _vosk_model
 
-        with wave.open(wav_path, "rb") as wf:
-            rec = vosk.KaldiRecognizer(_vosk_model, wf.getframerate())
-            rec.SetWords(True)
-
+    def decode(model):
+        import json as _json
+        import vosk
+        with wave.open(wav_source, "rb") as wf:
+            recognizer = vosk.KaldiRecognizer(model, wf.getframerate())
+            recognizer.SetWords(True)
             results = []
             while True:
+                if cancel_event is not None and cancel_event.is_set():
+                    raise InterruptedError("Vosk transcription cancelled")
                 data = wf.readframes(4000)
-                if len(data) == 0:
+                if not data:
                     break
-                if rec.AcceptWaveform(data):
-                    r = _json.loads(rec.Result())
-                    results.append(r.get("text", ""))
-
-            r = _json.loads(rec.FinalResult())
-            results.append(r.get("text", ""))
-
-        text = " ".join(r for r in results if r).strip()
-        log.info("STT (Vosk fallback): '%s'", text[:80])
+                if recognizer.AcceptWaveform(data):
+                    results.append(_json.loads(recognizer.Result()).get("text", ""))
+            results.append(_json.loads(recognizer.FinalResult()).get("text", ""))
+        text = " ".join(result for result in results if result).strip()
+        log.info("STT (Vosk fallback) completed; has transcript=%s", bool(text))
         return text
 
-    except Exception as e:
-        log.error("Vosk fallback failed: %s", e)
-        return ""
+    ok, text, _phase = _run_admitted_local_model(
+        model_id="vosk:en-us", provider="vosk", loader=load_vosk,
+        inference=decode, cancel_event=cancel_event,
+        success_state=STTState.DEGRADED, success_reason="using Vosk fallback",
+    )
+    return text if ok else ""

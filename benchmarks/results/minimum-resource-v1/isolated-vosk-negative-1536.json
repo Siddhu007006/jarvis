@@ -1,0 +1,157 @@
+{
+  "status": "MEASURED",
+  "engine": "vosk",
+  "pid": 28680,
+  "init_ms": 1130.58,
+  "cpu_seconds": 16.46875,
+  "memory": {
+    "before": {
+      "rss_bytes": 27152384,
+      "private_bytes": 16101376,
+      "threads": 4
+    },
+    "loaded": {
+      "rss_bytes": 158748672,
+      "private_bytes": 1232789504,
+      "threads": 4
+    },
+    "after_release": {
+      "rss_bytes": 44994560,
+      "private_bytes": 1107681280,
+      "threads": 4
+    }
+  },
+  "rows": [
+    {
+      "file": "negative-000.pcm",
+      "wake": false,
+      "variant": "indian-english",
+      "sha256": "0015a1d9d4e2ff8a6222264ccf93c6a91cd89f096107923d3bfebfa408fb170e",
+      "seconds": 148.3,
+      "activation": true,
+      "activation_times_s": [
+        11.2,
+        29.2,
+        57.8
+      ],
+      "audio_time_s": 11.2,
+      "decode_ms": 4452.206,
+      "rss_bytes": 172040192,
+      "private_bytes": 1244565504,
+      "threads": 4
+    },
+    {
+      "file": "negative-001.pcm",
+      "wake": false,
+      "variant": "conversation",
+      "sha256": "c9c467289442daf7241e275378ae81de2ade9f32fdeaf29a5864ca5b2af9a24e",
+      "seconds": 89.1,
+      "activation": true,
+      "activation_times_s": [
+        46.5,
+        59.3,
+        73.3,
+        77.2,
+        84.7
+      ],
+      "audio_time_s": 46.5,
+      "decode_ms": 2392.018,
+      "rss_bytes": 165101568,
+      "private_bytes": 1237811200,
+      "threads": 4
+    },
+    {
+      "file": "negative-002.pcm",
+      "wake": false,
+      "variant": "gaming",
+      "sha256": "396201f5b3e29ced27358628fcd8e3599534f477ee06e20eba1904e1180fa74d",
+      "seconds": 99.0,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 3134.743,
+      "rss_bytes": 171925504,
+      "private_bytes": 1244418048,
+      "threads": 4
+    },
+    {
+      "file": "negative-003.pcm",
+      "wake": false,
+      "variant": "media",
+      "sha256": "fdf6cc4c0d66739903e81f4bb77a872649cc0bfa926fefe9eccc9022e272edaf",
+      "seconds": 180.0,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 5553.072,
+      "rss_bytes": 180678656,
+      "private_bytes": 1253572608,
+      "threads": 4
+    },
+    {
+      "file": "negative-004.pcm",
+      "wake": false,
+      "variant": "self-tts",
+      "sha256": "dbe77e896fb7987b8d5a6501ec86e0558fa92904c0abafd3cc0d6eeea6cbf3bb",
+      "seconds": 45.2,
+      "activation": true,
+      "activation_times_s": [
+        5.7
+      ],
+      "audio_time_s": 5.7,
+      "decode_ms": 1489.036,
+      "rss_bytes": 165945344,
+      "private_bytes": 1240707072,
+      "threads": 4
+    }
+  ],
+  "containment": {
+    "mode": "job_list",
+    "commit_cap_bytes": 1610612736,
+    "verified_worker": true,
+    "native_peak_job_commit_bytes": 1261404160,
+    "all_owned_processes_exited": true
+  },
+  "starting_headroom": {
+    "available_mib": 1950.390625,
+    "commit_headroom_bytes": 5449768960
+  },
+  "summary": {
+    "detected": 0,
+    "positive_clips": 0,
+    "false_activations": 3,
+    "negative_clips": 5,
+    "negative_audio_seconds": 561.6,
+    "median_detection_from_clip_start_s": null,
+    "median_decode_ms": 3134.743,
+    "peak_private_bytes": 1253572608,
+    "peak_rss_bytes": 180678656
+  },
+  "continuous_negatives": {
+    "conversation": {
+      "audio_seconds": 89.1,
+      "false_activations": 5,
+      "observed_false_activations_per_hour": 202.02020202020202
+    },
+    "gaming": {
+      "audio_seconds": 99.0,
+      "false_activations": 0,
+      "observed_false_activations_per_hour": 0.0
+    },
+    "indian-english": {
+      "audio_seconds": 148.3,
+      "false_activations": 3,
+      "observed_false_activations_per_hour": 72.82535401213755
+    },
+    "media": {
+      "audio_seconds": 180.0,
+      "false_activations": 0,
+      "observed_false_activations_per_hour": 0.0
+    },
+    "self-tts": {
+      "audio_seconds": 45.2,
+      "false_activations": 1,
+      "observed_false_activations_per_hour": 79.64601769911503
+    }
+  }
+}

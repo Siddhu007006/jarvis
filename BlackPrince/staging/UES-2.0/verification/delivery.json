@@ -1,0 +1,66 @@
+{
+  "ues1": "FORMALLY CLOSED IN OWNER-APPROVED DIAGNOSTIC SCOPE",
+  "ues2_0": "STAGED FOR OWNER REVIEW",
+  "ues2_1": "NOT STARTED",
+  "ues1_preserved_nine_pass_entries": true,
+  "ues1_prior_failures_preserved": true,
+  "protected_hashes_matched": 152,
+  "stage_sha256": "a5e2a313c5553c859bd363daff65bc718cefb4fe26f9ca1d7781f33606d58b78",
+  "git_branch": "codex/mk37-phase0-audit",
+  "git_head": "0a50a7190935f73447c1b46bc03173501e92e429",
+  "staged_files": [
+    "config/settings.template.json",
+    "docs/TEST_RESULTS.md",
+    "screen/vision.py",
+    "tests/test_vision_lifecycle.py"
+  ],
+  "status_before_after_match": true,
+  "test_counts": {
+    "ues2": 7,
+    "ues1": 16,
+    "ues0": 20,
+    "native_blender": 34
+  },
+  "blend_replay": {
+    "r6_frames": 337,
+    "reopened_assets": 2,
+    "bp8_clips": 294,
+    "bp8_frames": 11593
+  },
+  "inventory_byte_reproduction": true,
+  "compiled_python_files": 11,
+  "launcher_parse": "PASS",
+  "dependency_check": "PASS",
+  "git_diff_check": "PASS",
+  "native_temporary_session_removed": true,
+  "owner_verification": "NOT TESTED",
+  "benchmark": {
+    "compile_p95_ms": 0.6413000000975444,
+    "tick_p95_ms": 5.076999999801046,
+    "working_set_bytes": 35913728,
+    "private_bytes": 23957504
+  },
+  "modified_existing": [
+    "AGENTS.md",
+    "BlackPrince/DEVELOPMENT.md",
+    "BlackPrince/UNIVERSAL_EMBODIMENT_SYSTEM.md",
+    "BlackPrince/capabilities/phases.json",
+    "BlackPrince/staging/UES-1/UES-1-closure.md",
+    "BlackPrince/staging/UES-1/README.md"
+  ],
+  "new_source_files": [
+    "BlackPrince/ues2/__init__.py",
+    "BlackPrince/ues2/anatomical.py",
+    "BlackPrince/ues2/benchmark.py",
+    "BlackPrince/ues2/blender_surface.py",
+    "BlackPrince/ues2/deformation.py",
+    "BlackPrince/ues2/inventory.py",
+    "BlackPrince/ues2/lab.py",
+    "BlackPrince/ues2/native_smoke.py",
+    "BlackPrince/ues2/publication.py",
+    "BlackPrince/ues2/replay.py",
+    "BlackPrince/ues2/tests/test_ues20.py"
+  ],
+  "new_stage": "BlackPrince/staging/UES-2.0",
+  "commit_created": false
+}

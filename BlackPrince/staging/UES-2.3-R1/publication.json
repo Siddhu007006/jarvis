@@ -1,0 +1,27 @@
+{
+  "schema": "mk37.ues2.hand_r1_publication/1",
+  "disposition": "STAGED_OWNER_REVIEW",
+  "prior_sha256": "b66ea2cf135a39459c55a70dfd6f04f45fc8351b9da4d902ac12c0e9e2020f8d",
+  "assets": {
+    "BlackPrince_Master.blend": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+    "BlackPrince_MovementLab.blend": "9567eab587fe19b60b15c80e0893d24d457a3eacdb53a002cf03cd89fe177271"
+  },
+  "source": {
+    "__init__.py": "230be4cf59b8e1daffbecef56f23b3cebc28de7ac11c1a4d359081576c2b0fa9",
+    "arch.py": "c4e422b39edf45c90c3ff7e5433f7672dde526c600fe5c984f6ee56c57ad5757",
+    "surface.py": "411ced5126a342b6d6e53b605a11c7977ca8ba169ab8b6eb7fe191831911a5e8",
+    "grasp.py": "aa66ff3752b8ca542d96337f558ff08bb479ea5462823d1dc8fe4b9c63e0aaf3",
+    "mesh.py": "6349d1df1b3e14aaa115f79e69ac8215e4c36d667cd767ba24a4ba9c1bb46a0a",
+    "lab.py": "4de1ee0b5509a264dcd58a4f20780f055165beb8ef2969281e4994de32c88361",
+    "verify.py": "62cbffd996ddea542062d81d61d9461ef4348b37ce8e63ece8a6aef460f2f43d",
+    "replay.py": "d9ab69258ab9e63add1a1f795c9a0fb60c37a6c910164a1a6996aab743d87227",
+    "publication.py": "bf3b801e77525995cb3bb5a62fca1cb130576ea2ee1324dfcd8af755a8b11b1a",
+    "native_smoke.py": "b1f071ae7f6bd5bdea59ad8f540464e2d54b2410f4b14c346dd0226afa04fdcf",
+    "tests/test_r1.py": "421dc723af8e087422c45528029efbc15ff6ca36ceed8cdffd00ea667177fa7e"
+  },
+  "evidence": {
+    "r1.json": "6c277255eb8207f61ba7d5d104b3ffceb673fcd43c1c04baa225220f6e7fc673",
+    "blender_regression.json": "edde1425708841982d1a66658717483ae8bcd708b693d11cde5f11870d0bff85"
+  },
+  "owner_audit_sha256": "8ee5325adc20a6e0fcb625d005fd64b0f6c3fe08c8101d0b6aa9a5dc6f2763ce"
+}

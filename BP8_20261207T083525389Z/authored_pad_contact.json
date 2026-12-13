@@ -1,0 +1,71 @@
+{
+  "bilateral.B.chest-level_clap": {
+    "217": {
+      "frame": 10059,
+      "pads": {
+        "L": {
+          "minimum_gap_mm": 136.35095953941345,
+          "area_within_3mm_and_opposed": 0.0
+        },
+        "R": {
+          "minimum_gap_mm": 136.35095953941345,
+          "area_within_3mm_and_opposed": 0.0
+        }
+      }
+    },
+    "229": {
+      "frame": 10071,
+      "pads": {
+        "L": {
+          "minimum_gap_mm": 1.0921161156147718,
+          "area_within_3mm_and_opposed": 0.3127855956554413
+        },
+        "R": {
+          "minimum_gap_mm": 1.0921161156147718,
+          "area_within_3mm_and_opposed": 0.31278496980667114
+        }
+      }
+    },
+    "241": {
+      "frame": 10083,
+      "pads": {
+        "L": {
+          "minimum_gap_mm": 136.35095953941345,
+          "area_within_3mm_and_opposed": 0.0
+        },
+        "R": {
+          "minimum_gap_mm": 136.35095953941345,
+          "area_within_3mm_and_opposed": 0.0
+        }
+      }
+    },
+    "253": {
+      "frame": 10095,
+      "pads": {
+        "L": {
+          "minimum_gap_mm": 1.0921161156147718,
+          "area_within_3mm_and_opposed": 0.3127855062484741
+        },
+        "R": {
+          "minimum_gap_mm": 1.0921161156147718,
+          "area_within_3mm_and_opposed": 0.31278491020202637
+        }
+      }
+    }
+  },
+  "bilateral.B.prayer": {
+    "265": {
+      "frame": 10126,
+      "pads": {
+        "L": {
+          "minimum_gap_mm": 1.0999441146850586,
+          "area_within_3mm_and_opposed": 0.3127857446670532
+        },
+        "R": {
+          "minimum_gap_mm": 1.0999441146850586,
+          "area_within_3mm_and_opposed": 0.3127845525741577
+        }
+      }
+    }
+  }
+}

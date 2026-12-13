@@ -1,0 +1,38 @@
+{
+  "checks": {
+    "Native sidebar and confinement": true,
+    "Open baseline copy independently": true,
+    "Exclusive entry": true,
+    "Registered viewport drag group": true,
+    "Generated demo accepted": true,
+    "Both generated regions have moved": true,
+    "Pause request": true,
+    "Paused pose is stationary": true,
+    "Native resume": true
+  },
+  "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\BlackPrince\\ues1\\native_smoke.py\", line 77, in run\n    settings.offset1.x += .003\n    ^^^^^^^^^^^^^^^^^^\nAttributeError: 'bpy_prop_array' object has no attribute 'x'\n",
+  "native": true,
+  "scratch": "C:\\Users\\Siddharth Reddy\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{8f9fa115-ec4c-4592-b837-290309ca166d}\\Temp\\blackprince-ues1-preview-xats665_",
+  "feedback": {
+    "schema": "mk37.ues.motion_feedback/1",
+    "command_id": "8bc19960f22647c4b78fdbc001934c57",
+    "status": "executing",
+    "pose_revision": 10,
+    "timestamp_ns": 36012939483300,
+    "progress": 0.13930594597356466,
+    "residuals": [
+      {
+        "segment": "joint.left_hand",
+        "position_m": 0.02666707249707309,
+        "orientation_rad": null
+      },
+      {
+        "segment": "joint.right_foot",
+        "position_m": 0.04779303050287677,
+        "orientation_rad": null
+      }
+    ],
+    "clearance": [],
+    "reason": ""
+  }
+}

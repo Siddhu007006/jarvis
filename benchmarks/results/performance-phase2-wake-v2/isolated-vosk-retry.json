@@ -1,0 +1,16 @@
+{
+  "status": "WORKER_FAILED",
+  "engine": "vosk",
+  "exit": 1,
+  "diagnostics": "Traceback (most recent call last):\r\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"<local path>\", line 287, in <module>\r\n    raise SystemExit(main())\r\n                     ^^^^^^\r\n  File \"<local path>\", line 253, in main\r\n    output.write_text(json.dumps(evaluate(corpus, sys.argv[6], model)), encoding=\"utf-8\")\r\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<local path>\", line 144, in evaluate\r\n    probe = (VoskProbe if engine == \"vosk\" else PocketSphinxProbe)(model)\r\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<local path>\", line 101, in __init__\r\n    from vosk import Model, SetLogLevel\r\n  File \"<local path>\", line 19, in <module>\r\n    Path.home() / \"AppData/Local/vosk\", Path.home() / \".cache/vosk\"]\r\n    ^^^^^^^^^^^\r\n  File \"<local path>\", line 1202, in home\r\n    return cls(\"~\").expanduser()\r\n           ^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<local path>\", line 1406, in expanduser\r\n    raise RuntimeError(\"Could not determine home directory.\")\r\nRuntimeError: Could not determine home directory.",
+  "containment": {
+    "mode": "job_list",
+    "commit_cap_bytes": 1610612736,
+    "verified_worker": true,
+    "all_owned_processes_exited": true
+  },
+  "starting_headroom": {
+    "available_mib": 1937.140625,
+    "commit_headroom_bytes": 5247827968
+  }
+}

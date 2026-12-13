@@ -1,0 +1,31 @@
+{
+  "native": true,
+  "blender": "5.3.0",
+  "checks": {
+    "actual launcher displays sidebar": true,
+    "contact default": true,
+    "overlay": true,
+    "blocked dangerous target": true,
+    "comparison reports penetration": true,
+    "draggable target accepted": true,
+    "changing modes cancels previous sweep": true,
+    "bilateral sweep queued": true,
+    "sweep advanced": true,
+    "pause": true,
+    "resume": true,
+    "bilateral near garment": true,
+    "view Front": true,
+    "view Rear": true,
+    "view Side": true,
+    "view Three-quarter": true,
+    "view Close-up": true,
+    "owner result writes": true,
+    "owner note and asset binding": true,
+    "neutral restored": true,
+    "B elbow controls still respond": true,
+    "BP8 still selectable": true
+  },
+  "error": null,
+  "unchanged_after_open": true,
+  "pass": true
+}

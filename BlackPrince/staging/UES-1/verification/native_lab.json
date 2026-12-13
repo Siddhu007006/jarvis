@@ -1,0 +1,34 @@
+{
+  "checks": {
+    "Native sidebar and confinement": true,
+    "Open baseline copy independently": true,
+    "Exclusive entry": true,
+    "Registered viewport drag group": true,
+    "Generated demo accepted": true,
+    "Both generated regions have moved": true,
+    "Pause request": true,
+    "Paused pose is stationary": true,
+    "Native resume": true,
+    "Live target edit submitted new plan": true,
+    "Native motion cancel": true,
+    "Visible bone matches committed pose": true,
+    "External observation": true,
+    "Bind reset": true,
+    "Legacy controls restored": true,
+    "Save only changes scratch": true
+  },
+  "error": null,
+  "native": true,
+  "scratch": "C:\\Users\\Siddharth Reddy\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{dc380201-bff2-418e-8005-2a556575bb28}\\Temp\\blackprince-ues1-preview-knsras2v",
+  "feedback": {
+    "schema": "mk37.ues.motion_feedback/1",
+    "command_id": null,
+    "status": "idle",
+    "pose_revision": 0,
+    "timestamp_ns": 36206476787800,
+    "progress": 0.0,
+    "residuals": [],
+    "clearance": [],
+    "reason": ""
+  }
+}

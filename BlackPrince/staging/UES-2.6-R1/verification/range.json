@@ -1,0 +1,1291 @@
+{
+  "schema": "mk37.ues2.facial_range_verification/1",
+  "master_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+  "articulation": "PASS",
+  "neutral": {
+    "patch_area_ratio_p05": 1.0,
+    "patch_area_ratio_p95": 1.0,
+    "cheek_mean_depth_mm": 0.0,
+    "mouth_peak_delta_mm": 0.0,
+    "eye_rim_overlap_candidates": 40,
+    "non_adjacent_face_overlap_candidates": 376
+  },
+  "neutral_max_error_m": 0.0,
+  "cases": {
+    "left.inner_raise": {
+      "local_target_mm": 4.6,
+      "previous_max": {
+        "local_mm": 2.9863758087158203,
+        "surface": {
+          "patch_area_ratio_p05": 0.9985522031784058,
+          "patch_area_ratio_p95": 1.0579562187194824,
+          "cheek_mean_depth_mm": -0.0001340374001301825,
+          "mouth_peak_delta_mm": 0.0,
+          "eye_rim_overlap_candidates": 40,
+          "non_adjacent_face_overlap_candidates": 378
+        }
+      },
+      "levels": [
+        {
+          "requested": 0.3,
+          "motor_achieved": 0.29999999999999993,
+          "resolved": 0.29999999999999993,
+          "local_mm": 1.3799999952316284,
+          "evaluated_mm": 1.3799738883972168,
+          "surface": {
+            "patch_area_ratio_p05": 0.9989961981773376,
+            "patch_area_ratio_p95": 1.0267242193222046,
+            "cheek_mean_depth_mm": -6.196034519234672e-05,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 38,
+            "non_adjacent_face_overlap_candidates": 378
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 0.62,
+          "motor_achieved": 0.62,
+          "resolved": 0.62,
+          "local_mm": 2.8519999980926514,
+          "evaluated_mm": 2.8519692420959473,
+          "surface": {
+            "patch_area_ratio_p05": 0.998555600643158,
+            "patch_area_ratio_p95": 1.0553377866744995,
+            "cheek_mean_depth_mm": -0.00012801119009964168,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 378
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 1.0,
+          "motor_achieved": 1.0,
+          "resolved": 1.0,
+          "local_mm": 4.599999904632568,
+          "evaluated_mm": 4.600030899047852,
+          "surface": {
+            "patch_area_ratio_p05": 0.9988532662391663,
+            "patch_area_ratio_p95": 1.0894933938980103,
+            "cheek_mean_depth_mm": -0.00020647970086429268,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 38,
+            "non_adjacent_face_overlap_candidates": 378
+          },
+          "guard_scale": 1.0
+        }
+      ]
+    },
+    "left.outer_raise": {
+      "local_target_mm": 4.45,
+      "previous_max": {
+        "local_mm": 3.081451892852783,
+        "surface": {
+          "patch_area_ratio_p05": 1.0,
+          "patch_area_ratio_p95": 1.0662870407104492,
+          "cheek_mean_depth_mm": -1.6435105010259576e-07,
+          "mouth_peak_delta_mm": 0.0,
+          "eye_rim_overlap_candidates": 28,
+          "non_adjacent_face_overlap_candidates": 376
+        }
+      },
+      "levels": [
+        {
+          "requested": 0.3,
+          "motor_achieved": 0.29999999999999993,
+          "resolved": 0.29999999999999993,
+          "local_mm": 1.3350000381469727,
+          "evaluated_mm": 1.3350251913070679,
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.028673768043518,
+            "cheek_mean_depth_mm": -7.304490878823344e-08,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 32,
+            "non_adjacent_face_overlap_candidates": 378
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 0.62,
+          "motor_achieved": 0.62,
+          "resolved": 0.62,
+          "local_mm": 2.759000062942505,
+          "evaluated_mm": 2.759005069732666,
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.0593265295028687,
+            "cheek_mean_depth_mm": -1.6435105010259576e-07,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 30,
+            "non_adjacent_face_overlap_candidates": 378
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 1.0,
+          "motor_achieved": 1.0,
+          "resolved": 1.0,
+          "local_mm": 4.449999809265137,
+          "evaluated_mm": 4.449965953826904,
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.0960627794265747,
+            "cheek_mean_depth_mm": -2.3739596599625656e-07,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 20,
+            "non_adjacent_face_overlap_candidates": 374
+          },
+          "guard_scale": 1.0
+        }
+      ]
+    },
+    "left.brow_lower": {
+      "local_target_mm": 4.3,
+      "previous_max": {
+        "local_mm": 3.0139060020446777,
+        "surface": {
+          "patch_area_ratio_p05": 0.9199817180633545,
+          "patch_area_ratio_p95": 1.0002844333648682,
+          "cheek_mean_depth_mm": 0.0,
+          "mouth_peak_delta_mm": 0.0,
+          "eye_rim_overlap_candidates": 41,
+          "non_adjacent_face_overlap_candidates": 375
+        }
+      },
+      "levels": [
+        {
+          "requested": 0.3,
+          "motor_achieved": 0.29999999999999993,
+          "resolved": 0.29999999999999993,
+          "local_mm": 1.290000081062317,
+          "evaluated_mm": 1.290034294128418,
+          "surface": {
+            "patch_area_ratio_p05": 0.9654252529144287,
+            "patch_area_ratio_p95": 1.0001220703125,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 41,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 0.62,
+          "motor_achieved": 0.62,
+          "resolved": 0.62,
+          "local_mm": 2.6660001277923584,
+          "evaluated_mm": 2.665992021560669,
+          "surface": {
+            "patch_area_ratio_p05": 0.9290662407875061,
+            "patch_area_ratio_p95": 1.000244140625,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 41,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 1.0,
+          "motor_achieved": 1.0,
+          "resolved": 1.0,
+          "local_mm": 4.300000190734863,
+          "evaluated_mm": 4.299956321716309,
+          "surface": {
+            "patch_area_ratio_p05": 0.8870230913162231,
+            "patch_area_ratio_p95": 1.0004706382751465,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 45,
+            "non_adjacent_face_overlap_candidates": 371
+          },
+          "guard_scale": 1.0
+        }
+      ]
+    },
+    "left.brow_draw": {
+      "local_target_mm": 4.05,
+      "previous_max": {
+        "local_mm": 2.874208927154541,
+        "surface": {
+          "patch_area_ratio_p05": 0.9684064388275146,
+          "patch_area_ratio_p95": 1.030706763267517,
+          "cheek_mean_depth_mm": 0.0,
+          "mouth_peak_delta_mm": 0.0,
+          "eye_rim_overlap_candidates": 40,
+          "non_adjacent_face_overlap_candidates": 378
+        }
+      },
+      "levels": [
+        {
+          "requested": 0.3,
+          "motor_achieved": 0.29999999999999993,
+          "resolved": 0.29999999999999993,
+          "local_mm": 1.2149999141693115,
+          "evaluated_mm": 1.215003490447998,
+          "surface": {
+            "patch_area_ratio_p05": 0.9856786727905273,
+            "patch_area_ratio_p95": 1.0124567747116089,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 378
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 0.62,
+          "motor_achieved": 0.62,
+          "resolved": 0.62,
+          "local_mm": 2.5109996795654297,
+          "evaluated_mm": 2.5110063552856445,
+          "surface": {
+            "patch_area_ratio_p05": 0.9705318808555603,
+            "patch_area_ratio_p95": 1.0257809162139893,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 378
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 1.0,
+          "motor_achieved": 1.0,
+          "resolved": 1.0,
+          "local_mm": 4.049999713897705,
+          "evaluated_mm": 4.049991130828857,
+          "surface": {
+            "patch_area_ratio_p05": 0.952515184879303,
+            "patch_area_ratio_p95": 1.041660189628601,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 374
+          },
+          "guard_scale": 1.0
+        }
+      ]
+    },
+    "left.cheek_raise": {
+      "local_target_mm": 4.25,
+      "previous_max": {
+        "local_mm": 3.3081281185150146,
+        "surface": {
+          "patch_area_ratio_p05": 0.9350723028182983,
+          "patch_area_ratio_p95": 1.0030109882354736,
+          "cheek_mean_depth_mm": -0.19812634587287903,
+          "mouth_peak_delta_mm": 0.0,
+          "eye_rim_overlap_candidates": 49,
+          "non_adjacent_face_overlap_candidates": 376
+        }
+      },
+      "levels": [
+        {
+          "requested": 0.3,
+          "motor_achieved": 0.29999999999999993,
+          "resolved": 0.29999999999999993,
+          "local_mm": 1.2750000953674316,
+          "evaluated_mm": 1.2750005722045898,
+          "surface": {
+            "patch_area_ratio_p05": 0.9755340218544006,
+            "patch_area_ratio_p95": 1.0000709295272827,
+            "cheek_mean_depth_mm": -0.07244855165481567,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 38,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 0.62,
+          "motor_achieved": 0.62,
+          "resolved": 0.62,
+          "local_mm": 2.6349997520446777,
+          "evaluated_mm": 2.6350486278533936,
+          "surface": {
+            "patch_area_ratio_p05": 0.9497861266136169,
+            "patch_area_ratio_p95": 1.0001587867736816,
+            "cheek_mean_depth_mm": -0.14972703158855438,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 49,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 1.0,
+          "motor_achieved": 1.0,
+          "resolved": 1.0,
+          "local_mm": 4.25,
+          "evaluated_mm": 4.250005722045898,
+          "surface": {
+            "patch_area_ratio_p05": 0.9194114804267883,
+            "patch_area_ratio_p95": 1.000275731086731,
+            "cheek_mean_depth_mm": -0.2414950430393219,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 53,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        }
+      ]
+    },
+    "left.orbital_tighten": {
+      "local_target_mm": 2.55,
+      "previous_max": {
+        "local_mm": 1.6539897918701172,
+        "surface": {
+          "patch_area_ratio_p05": 0.976797878742218,
+          "patch_area_ratio_p95": 1.0668048858642578,
+          "cheek_mean_depth_mm": -0.01857130415737629,
+          "mouth_peak_delta_mm": 0.0,
+          "eye_rim_overlap_candidates": 39,
+          "non_adjacent_face_overlap_candidates": 376
+        }
+      },
+      "levels": [
+        {
+          "requested": 0.3,
+          "motor_achieved": 0.29999999999999993,
+          "resolved": 0.29999999999999993,
+          "local_mm": 0.7649999856948853,
+          "evaluated_mm": 0.7650450468063354,
+          "surface": {
+            "patch_area_ratio_p05": 0.9886936545372009,
+            "patch_area_ratio_p95": 1.0310934782028198,
+            "cheek_mean_depth_mm": -0.007971463724970818,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 39,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 0.62,
+          "motor_achieved": 0.62,
+          "resolved": 0.62,
+          "local_mm": 1.5809999704360962,
+          "evaluated_mm": 1.5810269117355347,
+          "surface": {
+            "patch_area_ratio_p05": 0.9775108695030212,
+            "patch_area_ratio_p95": 1.0647056102752686,
+            "cheek_mean_depth_mm": -0.016474256291985512,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 39,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 1.0,
+          "motor_achieved": 1.0,
+          "resolved": 1.0,
+          "local_mm": 2.549999952316284,
+          "evaluated_mm": 2.5500385761260986,
+          "surface": {
+            "patch_area_ratio_p05": 0.9650062918663025,
+            "patch_area_ratio_p95": 1.1054110527038574,
+            "cheek_mean_depth_mm": -0.026571491733193398,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 43,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        }
+      ]
+    },
+    "left.cheek_compress": {
+      "local_target_mm": 3.4,
+      "previous_max": {
+        "local_mm": 2.6474263668060303,
+        "surface": {
+          "patch_area_ratio_p05": 0.9800113439559937,
+          "patch_area_ratio_p95": 1.007980465888977,
+          "cheek_mean_depth_mm": 0.4717293381690979,
+          "mouth_peak_delta_mm": 0.0,
+          "eye_rim_overlap_candidates": 55,
+          "non_adjacent_face_overlap_candidates": 374
+        }
+      },
+      "levels": [
+        {
+          "requested": 0.3,
+          "motor_achieved": 0.29999999999999993,
+          "resolved": 0.29999999999999993,
+          "local_mm": 1.0199999809265137,
+          "evaluated_mm": 1.0199888944625854,
+          "surface": {
+            "patch_area_ratio_p05": 0.9902949929237366,
+            "patch_area_ratio_p95": 1.001771092414856,
+            "cheek_mean_depth_mm": 0.17243635654449463,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 42,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 0.62,
+          "motor_achieved": 0.62,
+          "resolved": 0.62,
+          "local_mm": 2.107999801635742,
+          "evaluated_mm": 2.108010768890381,
+          "surface": {
+            "patch_area_ratio_p05": 0.9802581667900085,
+            "patch_area_ratio_p95": 1.0038108825683594,
+            "cheek_mean_depth_mm": 0.3563682734966278,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 47,
+            "non_adjacent_face_overlap_candidates": 378
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 1.0,
+          "motor_achieved": 1.0,
+          "resolved": 1.0,
+          "local_mm": 3.3999998569488525,
+          "evaluated_mm": 3.4000091552734375,
+          "surface": {
+            "patch_area_ratio_p05": 0.9685742259025574,
+            "patch_area_ratio_p95": 1.0065284967422485,
+            "cheek_mean_depth_mm": 0.5747876167297363,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 56,
+            "non_adjacent_face_overlap_candidates": 374
+          },
+          "guard_scale": 1.0
+        }
+      ]
+    },
+    "left.cheek_lateral": {
+      "local_target_mm": 3.55,
+      "previous_max": {
+        "local_mm": 2.713366985321045,
+        "surface": {
+          "patch_area_ratio_p05": 0.9576933979988098,
+          "patch_area_ratio_p95": 1.0380589962005615,
+          "cheek_mean_depth_mm": 0.04717298597097397,
+          "mouth_peak_delta_mm": 0.0,
+          "eye_rim_overlap_candidates": 49,
+          "non_adjacent_face_overlap_candidates": 376
+        }
+      },
+      "levels": [
+        {
+          "requested": 0.3,
+          "motor_achieved": 0.29999999999999993,
+          "resolved": 0.29999999999999993,
+          "local_mm": 1.065000057220459,
+          "evaluated_mm": 1.064998745918274,
+          "surface": {
+            "patch_area_ratio_p05": 0.9841197729110718,
+            "patch_area_ratio_p95": 1.014110803604126,
+            "cheek_mean_depth_mm": 0.017566898837685585,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 45,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 0.62,
+          "motor_achieved": 0.62,
+          "resolved": 0.62,
+          "local_mm": 2.2009999752044678,
+          "evaluated_mm": 2.2010021209716797,
+          "surface": {
+            "patch_area_ratio_p05": 0.9676204323768616,
+            "patch_area_ratio_p95": 1.0291569232940674,
+            "cheek_mean_depth_mm": 0.03630487248301506,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 45,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 1.0,
+          "motor_achieved": 1.0,
+          "resolved": 1.0,
+          "local_mm": 3.549999713897705,
+          "evaluated_mm": 3.549999475479126,
+          "surface": {
+            "patch_area_ratio_p05": 0.9497149586677551,
+            "patch_area_ratio_p95": 1.0474518537521362,
+            "cheek_mean_depth_mm": 0.05855608358979225,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 48,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        }
+      ]
+    },
+    "left.nose_wrinkle": {
+      "local_target_mm": 2.42,
+      "previous_max": {
+        "local_mm": 1.9589120149612427,
+        "surface": {
+          "patch_area_ratio_p05": 0.9960492849349976,
+          "patch_area_ratio_p95": 1.0001866817474365,
+          "cheek_mean_depth_mm": -0.002990549663081765,
+          "mouth_peak_delta_mm": 0.0,
+          "eye_rim_overlap_candidates": 40,
+          "non_adjacent_face_overlap_candidates": 376
+        }
+      },
+      "levels": [
+        {
+          "requested": 0.3,
+          "motor_achieved": 0.29999999999999993,
+          "resolved": 0.29999999999999993,
+          "local_mm": 0.7260000705718994,
+          "evaluated_mm": 0.7259594202041626,
+          "surface": {
+            "patch_area_ratio_p05": 0.9981212019920349,
+            "patch_area_ratio_p95": 1.0000065565109253,
+            "cheek_mean_depth_mm": -0.0009381340350955725,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 0.62,
+          "motor_achieved": 0.62,
+          "resolved": 0.62,
+          "local_mm": 1.500400185585022,
+          "evaluated_mm": 1.5004160404205322,
+          "surface": {
+            "patch_area_ratio_p05": 0.9961240291595459,
+            "patch_area_ratio_p95": 1.000012755393982,
+            "cheek_mean_depth_mm": -0.0019388492219150066,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 1.0,
+          "motor_achieved": 1.0,
+          "resolved": 1.0,
+          "local_mm": 2.4200000762939453,
+          "evaluated_mm": 2.4200403690338135,
+          "surface": {
+            "patch_area_ratio_p05": 0.9937534928321838,
+            "patch_area_ratio_p95": 1.0000176429748535,
+            "cheek_mean_depth_mm": -0.003127271542325616,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        }
+      ]
+    },
+    "right.inner_raise": {
+      "local_target_mm": 4.6,
+      "previous_max": {
+        "local_mm": 2.9863784313201904,
+        "surface": {
+          "patch_area_ratio_p05": 0.9985514879226685,
+          "patch_area_ratio_p95": 1.0579549074172974,
+          "cheek_mean_depth_mm": -0.0001340374001301825,
+          "mouth_peak_delta_mm": 0.0,
+          "eye_rim_overlap_candidates": 38,
+          "non_adjacent_face_overlap_candidates": 378
+        }
+      },
+      "levels": [
+        {
+          "requested": 0.3,
+          "motor_achieved": 0.29999999999999993,
+          "resolved": 0.29999999999999993,
+          "local_mm": 1.3799999952316284,
+          "evaluated_mm": 1.3799738883972168,
+          "surface": {
+            "patch_area_ratio_p05": 0.9989961981773376,
+            "patch_area_ratio_p95": 1.026723861694336,
+            "cheek_mean_depth_mm": -6.196034519234672e-05,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 38,
+            "non_adjacent_face_overlap_candidates": 378
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 0.62,
+          "motor_achieved": 0.62,
+          "resolved": 0.62,
+          "local_mm": 2.8519999980926514,
+          "evaluated_mm": 2.8519692420959473,
+          "surface": {
+            "patch_area_ratio_p05": 0.9985548853874207,
+            "patch_area_ratio_p95": 1.055336594581604,
+            "cheek_mean_depth_mm": -0.00012804771540686488,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 38,
+            "non_adjacent_face_overlap_candidates": 378
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 1.0,
+          "motor_achieved": 1.0,
+          "resolved": 1.0,
+          "local_mm": 4.599999904632568,
+          "evaluated_mm": 4.600030899047852,
+          "surface": {
+            "patch_area_ratio_p05": 0.9988532662391663,
+            "patch_area_ratio_p95": 1.089491844177246,
+            "cheek_mean_depth_mm": -0.00020647970086429268,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 34,
+            "non_adjacent_face_overlap_candidates": 378
+          },
+          "guard_scale": 1.0
+        }
+      ]
+    },
+    "right.outer_raise": {
+      "local_target_mm": 4.45,
+      "previous_max": {
+        "local_mm": 3.081453561782837,
+        "surface": {
+          "patch_area_ratio_p05": 1.0,
+          "patch_area_ratio_p95": 1.0662870407104492,
+          "cheek_mean_depth_mm": -1.6435105010259576e-07,
+          "mouth_peak_delta_mm": 0.0,
+          "eye_rim_overlap_candidates": 28,
+          "non_adjacent_face_overlap_candidates": 376
+        }
+      },
+      "levels": [
+        {
+          "requested": 0.3,
+          "motor_achieved": 0.29999999999999993,
+          "resolved": 0.29999999999999993,
+          "local_mm": 1.3350000381469727,
+          "evaluated_mm": 1.3350251913070679,
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.0286736488342285,
+            "cheek_mean_depth_mm": -7.304490878823344e-08,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 32,
+            "non_adjacent_face_overlap_candidates": 378
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 0.62,
+          "motor_achieved": 0.62,
+          "resolved": 0.62,
+          "local_mm": 2.759000062942505,
+          "evaluated_mm": 2.759005069732666,
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.0593265295028687,
+            "cheek_mean_depth_mm": -1.6435105010259576e-07,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 30,
+            "non_adjacent_face_overlap_candidates": 378
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 1.0,
+          "motor_achieved": 1.0,
+          "resolved": 1.0,
+          "local_mm": 4.449999809265137,
+          "evaluated_mm": 4.449965953826904,
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.0960626602172852,
+            "cheek_mean_depth_mm": -2.3739596599625656e-07,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 20,
+            "non_adjacent_face_overlap_candidates": 374
+          },
+          "guard_scale": 1.0
+        }
+      ]
+    },
+    "right.brow_lower": {
+      "local_target_mm": 4.3,
+      "previous_max": {
+        "local_mm": 3.0139076709747314,
+        "surface": {
+          "patch_area_ratio_p05": 0.9199821352958679,
+          "patch_area_ratio_p95": 1.0002844333648682,
+          "cheek_mean_depth_mm": 0.0,
+          "mouth_peak_delta_mm": 0.0,
+          "eye_rim_overlap_candidates": 41,
+          "non_adjacent_face_overlap_candidates": 375
+        }
+      },
+      "levels": [
+        {
+          "requested": 0.3,
+          "motor_achieved": 0.29999999999999993,
+          "resolved": 0.29999999999999993,
+          "local_mm": 1.290000081062317,
+          "evaluated_mm": 1.290034294128418,
+          "surface": {
+            "patch_area_ratio_p05": 0.9654253721237183,
+            "patch_area_ratio_p95": 1.0001220703125,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 41,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 0.62,
+          "motor_achieved": 0.62,
+          "resolved": 0.62,
+          "local_mm": 2.6660001277923584,
+          "evaluated_mm": 2.665992021560669,
+          "surface": {
+            "patch_area_ratio_p05": 0.9290716052055359,
+            "patch_area_ratio_p95": 1.000244140625,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 41,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 1.0,
+          "motor_achieved": 1.0,
+          "resolved": 1.0,
+          "local_mm": 4.300000190734863,
+          "evaluated_mm": 4.299956321716309,
+          "surface": {
+            "patch_area_ratio_p05": 0.8870216012001038,
+            "patch_area_ratio_p95": 1.000470519065857,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 45,
+            "non_adjacent_face_overlap_candidates": 371
+          },
+          "guard_scale": 1.0
+        }
+      ]
+    },
+    "right.brow_draw": {
+      "local_target_mm": 4.05,
+      "previous_max": {
+        "local_mm": 2.8742105960845947,
+        "surface": {
+          "patch_area_ratio_p05": 0.9684069752693176,
+          "patch_area_ratio_p95": 1.030706763267517,
+          "cheek_mean_depth_mm": 0.0,
+          "mouth_peak_delta_mm": 0.0,
+          "eye_rim_overlap_candidates": 40,
+          "non_adjacent_face_overlap_candidates": 378
+        }
+      },
+      "levels": [
+        {
+          "requested": 0.3,
+          "motor_achieved": 0.29999999999999993,
+          "resolved": 0.29999999999999993,
+          "local_mm": 1.215000033378601,
+          "evaluated_mm": 1.215003490447998,
+          "surface": {
+            "patch_area_ratio_p05": 0.985679030418396,
+            "patch_area_ratio_p95": 1.012457013130188,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 378
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 0.62,
+          "motor_achieved": 0.62,
+          "resolved": 0.62,
+          "local_mm": 2.510999917984009,
+          "evaluated_mm": 2.5110082626342773,
+          "surface": {
+            "patch_area_ratio_p05": 0.9705318808555603,
+            "patch_area_ratio_p95": 1.025780439376831,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 378
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 1.0,
+          "motor_achieved": 1.0,
+          "resolved": 1.0,
+          "local_mm": 4.050000190734863,
+          "evaluated_mm": 4.049991130828857,
+          "surface": {
+            "patch_area_ratio_p05": 0.952515184879303,
+            "patch_area_ratio_p95": 1.0416594743728638,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 374
+          },
+          "guard_scale": 1.0
+        }
+      ]
+    },
+    "right.cheek_raise": {
+      "local_target_mm": 4.25,
+      "previous_max": {
+        "local_mm": 3.3081281185150146,
+        "surface": {
+          "patch_area_ratio_p05": 0.9350723028182983,
+          "patch_area_ratio_p95": 1.0030100345611572,
+          "cheek_mean_depth_mm": -0.19812631607055664,
+          "mouth_peak_delta_mm": 0.0,
+          "eye_rim_overlap_candidates": 49,
+          "non_adjacent_face_overlap_candidates": 376
+        }
+      },
+      "levels": [
+        {
+          "requested": 0.3,
+          "motor_achieved": 0.29999999999999993,
+          "resolved": 0.29999999999999993,
+          "local_mm": 1.2750000953674316,
+          "evaluated_mm": 1.2750005722045898,
+          "surface": {
+            "patch_area_ratio_p05": 0.9755333662033081,
+            "patch_area_ratio_p95": 1.0000709295272827,
+            "cheek_mean_depth_mm": -0.07244857400655746,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 38,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 0.62,
+          "motor_achieved": 0.62,
+          "resolved": 0.62,
+          "local_mm": 2.6349997520446777,
+          "evaluated_mm": 2.6350486278533936,
+          "surface": {
+            "patch_area_ratio_p05": 0.9497861266136169,
+            "patch_area_ratio_p95": 1.0001587867736816,
+            "cheek_mean_depth_mm": -0.14972709119319916,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 49,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 1.0,
+          "motor_achieved": 1.0,
+          "resolved": 1.0,
+          "local_mm": 4.25,
+          "evaluated_mm": 4.250005722045898,
+          "surface": {
+            "patch_area_ratio_p05": 0.9194104075431824,
+            "patch_area_ratio_p95": 1.000275731086731,
+            "cheek_mean_depth_mm": -0.2414952516555786,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 53,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        }
+      ]
+    },
+    "right.orbital_tighten": {
+      "local_target_mm": 2.55,
+      "previous_max": {
+        "local_mm": 1.6539897918701172,
+        "surface": {
+          "patch_area_ratio_p05": 0.976797878742218,
+          "patch_area_ratio_p95": 1.06680428981781,
+          "cheek_mean_depth_mm": -0.018571265041828156,
+          "mouth_peak_delta_mm": 0.0,
+          "eye_rim_overlap_candidates": 39,
+          "non_adjacent_face_overlap_candidates": 376
+        }
+      },
+      "levels": [
+        {
+          "requested": 0.3,
+          "motor_achieved": 0.29999999999999993,
+          "resolved": 0.29999999999999993,
+          "local_mm": 0.7649999856948853,
+          "evaluated_mm": 0.7650450468063354,
+          "surface": {
+            "patch_area_ratio_p05": 0.9886936545372009,
+            "patch_area_ratio_p95": 1.0310951471328735,
+            "cheek_mean_depth_mm": -0.007971427403390408,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 39,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 0.62,
+          "motor_achieved": 0.62,
+          "resolved": 0.62,
+          "local_mm": 1.5809999704360962,
+          "evaluated_mm": 1.5810269117355347,
+          "surface": {
+            "patch_area_ratio_p05": 0.9775108695030212,
+            "patch_area_ratio_p95": 1.0647324323654175,
+            "cheek_mean_depth_mm": -0.016474202275276184,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 39,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 1.0,
+          "motor_achieved": 1.0,
+          "resolved": 1.0,
+          "local_mm": 2.549999952316284,
+          "evaluated_mm": 2.5500385761260986,
+          "surface": {
+            "patch_area_ratio_p05": 0.965006411075592,
+            "patch_area_ratio_p95": 1.1053946018218994,
+            "cheek_mean_depth_mm": -0.026571400463581085,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        }
+      ]
+    },
+    "right.cheek_compress": {
+      "local_target_mm": 3.4,
+      "previous_max": {
+        "local_mm": 2.6474263668060303,
+        "surface": {
+          "patch_area_ratio_p05": 0.9800119400024414,
+          "patch_area_ratio_p95": 1.007979393005371,
+          "cheek_mean_depth_mm": 0.4717293381690979,
+          "mouth_peak_delta_mm": 0.0,
+          "eye_rim_overlap_candidates": 51,
+          "non_adjacent_face_overlap_candidates": 374
+        }
+      },
+      "levels": [
+        {
+          "requested": 0.3,
+          "motor_achieved": 0.29999999999999993,
+          "resolved": 0.29999999999999993,
+          "local_mm": 1.0199999809265137,
+          "evaluated_mm": 1.0199888944625854,
+          "surface": {
+            "patch_area_ratio_p05": 0.990294873714447,
+            "patch_area_ratio_p95": 1.0017718076705933,
+            "cheek_mean_depth_mm": 0.17243652045726776,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 0.62,
+          "motor_achieved": 0.62,
+          "resolved": 0.62,
+          "local_mm": 2.107999801635742,
+          "evaluated_mm": 2.108010768890381,
+          "surface": {
+            "patch_area_ratio_p05": 0.980258584022522,
+            "patch_area_ratio_p95": 1.0038108825683594,
+            "cheek_mean_depth_mm": 0.3563685715198517,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 44,
+            "non_adjacent_face_overlap_candidates": 378
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 1.0,
+          "motor_achieved": 1.0,
+          "resolved": 1.0,
+          "local_mm": 3.3999998569488525,
+          "evaluated_mm": 3.4000091552734375,
+          "surface": {
+            "patch_area_ratio_p05": 0.9685737490653992,
+            "patch_area_ratio_p95": 1.0065284967422485,
+            "cheek_mean_depth_mm": 0.5747881531715393,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 52,
+            "non_adjacent_face_overlap_candidates": 374
+          },
+          "guard_scale": 1.0
+        }
+      ]
+    },
+    "right.cheek_lateral": {
+      "local_target_mm": 3.55,
+      "previous_max": {
+        "local_mm": 2.713366985321045,
+        "surface": {
+          "patch_area_ratio_p05": 0.9576933979988098,
+          "patch_area_ratio_p95": 1.0380593538284302,
+          "cheek_mean_depth_mm": 0.04717298597097397,
+          "mouth_peak_delta_mm": 0.0,
+          "eye_rim_overlap_candidates": 38,
+          "non_adjacent_face_overlap_candidates": 376
+        }
+      },
+      "levels": [
+        {
+          "requested": 0.3,
+          "motor_achieved": 0.29999999999999993,
+          "resolved": 0.29999999999999993,
+          "local_mm": 1.065000057220459,
+          "evaluated_mm": 1.064998745918274,
+          "surface": {
+            "patch_area_ratio_p05": 0.9841219186782837,
+            "patch_area_ratio_p95": 1.014110803604126,
+            "cheek_mean_depth_mm": 0.017566917464137077,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 0.62,
+          "motor_achieved": 0.62,
+          "resolved": 0.62,
+          "local_mm": 2.2009999752044678,
+          "evaluated_mm": 2.2010021209716797,
+          "surface": {
+            "patch_area_ratio_p05": 0.9676209688186646,
+            "patch_area_ratio_p95": 1.0291566848754883,
+            "cheek_mean_depth_mm": 0.03630489110946655,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 38,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 1.0,
+          "motor_achieved": 1.0,
+          "resolved": 1.0,
+          "local_mm": 3.549999713897705,
+          "evaluated_mm": 3.549999475479126,
+          "surface": {
+            "patch_area_ratio_p05": 0.949715256690979,
+            "patch_area_ratio_p95": 1.0474514961242676,
+            "cheek_mean_depth_mm": 0.05855613946914673,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 38,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        }
+      ]
+    },
+    "right.nose_wrinkle": {
+      "local_target_mm": 2.42,
+      "previous_max": {
+        "local_mm": 1.9589120149612427,
+        "surface": {
+          "patch_area_ratio_p05": 0.9960492253303528,
+          "patch_area_ratio_p95": 1.0001866817474365,
+          "cheek_mean_depth_mm": -0.0029905682895332575,
+          "mouth_peak_delta_mm": 0.0,
+          "eye_rim_overlap_candidates": 40,
+          "non_adjacent_face_overlap_candidates": 376
+        }
+      },
+      "levels": [
+        {
+          "requested": 0.3,
+          "motor_achieved": 0.29999999999999993,
+          "resolved": 0.29999999999999993,
+          "local_mm": 0.7260000705718994,
+          "evaluated_mm": 0.7259594202041626,
+          "surface": {
+            "patch_area_ratio_p05": 0.9981212019920349,
+            "patch_area_ratio_p95": 1.0000065565109253,
+            "cheek_mean_depth_mm": -0.0009381522540934384,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 0.62,
+          "motor_achieved": 0.62,
+          "resolved": 0.62,
+          "local_mm": 1.500400185585022,
+          "evaluated_mm": 1.5004160404205322,
+          "surface": {
+            "patch_area_ratio_p05": 0.9961240291595459,
+            "patch_area_ratio_p95": 1.000012755393982,
+            "cheek_mean_depth_mm": -0.0019388310611248016,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        },
+        {
+          "requested": 1.0,
+          "motor_achieved": 1.0,
+          "resolved": 1.0,
+          "local_mm": 2.4200000762939453,
+          "evaluated_mm": 2.4200403690338135,
+          "surface": {
+            "patch_area_ratio_p05": 0.9937536120414734,
+            "patch_area_ratio_p95": 1.000017523765564,
+            "cheek_mean_depth_mm": -0.003127253381535411,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376
+          },
+          "guard_scale": 1.0
+        }
+      ]
+    }
+  },
+  "combined": {
+    "unseen-0": {
+      "local_mm": 2.8106486797332764,
+      "surface": {
+        "patch_area_ratio_p05": 0.9215981364250183,
+        "patch_area_ratio_p95": 1.106825590133667,
+        "cheek_mean_depth_mm": 0.21313774585723877,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 62,
+        "non_adjacent_face_overlap_candidates": 380
+      },
+      "guard_scale": 1.0
+    },
+    "unseen-1": {
+      "local_mm": 3.393826484680176,
+      "surface": {
+        "patch_area_ratio_p05": 0.9218841195106506,
+        "patch_area_ratio_p95": 1.1365382671356201,
+        "cheek_mean_depth_mm": 0.24835588037967682,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 50,
+        "non_adjacent_face_overlap_candidates": 380
+      },
+      "guard_scale": 1.0
+    },
+    "unseen-2": {
+      "local_mm": 2.962937593460083,
+      "surface": {
+        "patch_area_ratio_p05": 0.8791487216949463,
+        "patch_area_ratio_p95": 1.0984046459197998,
+        "cheek_mean_depth_mm": 0.3315812349319458,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 82,
+        "non_adjacent_face_overlap_candidates": 380
+      },
+      "guard_scale": 1.0
+    },
+    "unseen-3": {
+      "local_mm": 3.4476144313812256,
+      "surface": {
+        "patch_area_ratio_p05": 0.9014554619789124,
+        "patch_area_ratio_p95": 1.126804232597351,
+        "cheek_mean_depth_mm": 0.20503661036491394,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 57,
+        "non_adjacent_face_overlap_candidates": 378
+      },
+      "guard_scale": 1.0
+    },
+    "unseen-4": {
+      "local_mm": 3.7304635047912598,
+      "surface": {
+        "patch_area_ratio_p05": 0.8908694982528687,
+        "patch_area_ratio_p95": 1.0857816934585571,
+        "cheek_mean_depth_mm": 0.13346299529075623,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 70,
+        "non_adjacent_face_overlap_candidates": 380
+      },
+      "guard_scale": 1.0
+    },
+    "eyes_lids_face": {
+      "local_mm": 4.369999885559082,
+      "guard_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.609333336353302,
+        "patch_area_ratio_p95": 1.3665964603424072,
+        "cheek_mean_depth_mm": 0.8535901308059692,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 163,
+        "non_adjacent_face_overlap_candidates": 216
+      },
+      "same_pose_neutral_face_delta_mm": 4.369976043701172,
+      "eyes_and_lids_only": {
+        "patch_area_ratio_p05": 0.5861227512359619,
+        "patch_area_ratio_p95": 1.3140555620193481,
+        "cheek_mean_depth_mm": 0.5377916097640991,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 166,
+        "non_adjacent_face_overlap_candidates": 228
+      },
+      "corrective_disabled": {
+        "patch_area_ratio_p05": 0.6074967384338379,
+        "patch_area_ratio_p95": 1.362816333770752,
+        "cheek_mean_depth_mm": 0.8578484654426575,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 163,
+        "non_adjacent_face_overlap_candidates": 215
+      }
+    },
+    "head_face": {
+      "local_mm": 4.369999885559082,
+      "surface": {
+        "patch_area_ratio_p05": 0.9336147904396057,
+        "patch_area_ratio_p95": 1.1218199729919434,
+        "cheek_mean_depth_mm": 13.92756175994873,
+        "mouth_peak_delta_mm": 22.51508903503418,
+        "eye_rim_overlap_candidates": 40,
+        "non_adjacent_face_overlap_candidates": 376
+      },
+      "guard_scale": 1.0
+    }
+  },
+  "under_neck_and_chest_max_delta": {
+    "body": {
+      "tested_vertices": 6194,
+      "peak_delta_mm": 0.0
+    },
+    "cloth1": {
+      "tested_vertices": 13631,
+      "peak_delta_mm": 0.0
+    },
+    "metal": {
+      "tested_vertices": 7466,
+      "peak_delta_mm": 0.0
+    }
+  },
+  "timing_ms": {
+    "samples": 978,
+    "median": 16.71024999996007,
+    "p95": 41.447979999065865,
+    "max": 117.55570000059379
+  }
+}

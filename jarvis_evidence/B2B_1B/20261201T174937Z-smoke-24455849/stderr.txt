@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\benchmarks\stt_characterization\run_smoke.py", line 375, in main
+    smoke(result, observations)
+  File "C:\Users\Siddharth Reddy\projects\jarvis\benchmarks\stt_characterization\run_smoke.py", line 277, in smoke
+    raise trial_error
+  File "C:\Users\Siddharth Reddy\projects\jarvis\benchmarks\stt_characterization\run_smoke.py", line 239, in smoke
+    raise whisper.CharacterizationError("SYNTHETIC_PHRASE_MISMATCH")
+core.isolated_worker.whisper_characterization.CharacterizationError: SYNTHETIC_PHRASE_MISMATCH

@@ -1,0 +1,41 @@
+[
+  {
+    "segments": 166,
+    "distinct_poses": 12,
+    "samples": 200,
+    "max_component_abs_error": 2.42861286636753E-16,
+    "median_ms": {
+      "python_fk": 1.35095,
+      "native_prepared_input": 0.0144,
+      "native_with_python_transforms": 0.8862000000000001,
+      "native_with_input_and_output_construction": 1.2332
+    },
+    "limitations": "Microbenchmark only; production integration, full motor update and rendering are not tested."
+  },
+  {
+    "segments": 166,
+    "distinct_poses": 12,
+    "samples": 200,
+    "max_component_abs_error": 2.42861286636753E-16,
+    "median_ms": {
+      "python_fk": 1.4597,
+      "native_prepared_input": 0.015850000000000003,
+      "native_with_python_transforms": 0.99455,
+      "native_with_input_and_output_construction": 1.30275
+    },
+    "limitations": "Microbenchmark only; production integration, full motor update and rendering are not tested."
+  },
+  {
+    "segments": 166,
+    "distinct_poses": 12,
+    "samples": 200,
+    "max_component_abs_error": 2.42861286636753E-16,
+    "median_ms": {
+      "python_fk": 1.41655,
+      "native_prepared_input": 0.0171,
+      "native_with_python_transforms": 0.9239999999999999,
+      "native_with_input_and_output_construction": 1.28505
+    },
+    "limitations": "Microbenchmark only; production integration, full motor update and rendering are not tested."
+  }
+]

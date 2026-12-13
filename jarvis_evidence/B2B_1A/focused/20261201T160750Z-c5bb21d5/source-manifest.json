@@ -1,0 +1,26 @@
+{
+  "before": {
+    "core/isolated_worker/__init__.py": "71f50f63789fb5189b1c844c3073c63b8c2184f0a07926a0646c5466c335693d",
+    "core/isolated_worker/containment.py": "d9effc642458de01e96dd856cacf8a3c2b8d3831137868ca9459f0d141983b9d",
+    "core/isolated_worker/lifecycle.py": "d5db1ee65896946bfb5e634a35bf7f5222a8281424bec9e5afa71bbc94be995f",
+    "core/isolated_worker/protocol.py": "480b1f8cab2655ab8ef21365ea156ca6d9c71a9acc9850412c509f4c4aeba96d",
+    "core/isolated_worker/worker.py": "c87bb5465daffce5c15ee8cd6d149ee454e1aa49caa7facfe9956a71f3baf2c8",
+    "tests/test_isolated_worker_containment.py": "168c622f8ab5f0909cc89e7275585cbc076b0dd6144aa0082fbdb3d098ad3b61",
+    "tests/test_isolated_worker_lifecycle.py": "10acd5641e89a58ceb6a22341ae0ade9f1f9870a051bd538cddf2df9b3ff46e3",
+    "tests/test_isolated_worker_protocol.py": "75c554bdfc928e899216f9ff0bccc8eda4453c80619801548cf2587c955afd08",
+    "benchmarks/isolated_worker_acceptance/run_acceptance.py": "a3a6f94373696fdbc55146326226c6d53678ebe74e5a2ef0b2b68438c42eab0a",
+    "docs/B2B_CHECKPOINT_1A.md": "890ed50d8fe8213a47704b1378a4bd3b50574d1b93e536883079ef5652b4af7e"
+  },
+  "after": {
+    "core/isolated_worker/__init__.py": "71f50f63789fb5189b1c844c3073c63b8c2184f0a07926a0646c5466c335693d",
+    "core/isolated_worker/containment.py": "d9effc642458de01e96dd856cacf8a3c2b8d3831137868ca9459f0d141983b9d",
+    "core/isolated_worker/lifecycle.py": "d5db1ee65896946bfb5e634a35bf7f5222a8281424bec9e5afa71bbc94be995f",
+    "core/isolated_worker/protocol.py": "480b1f8cab2655ab8ef21365ea156ca6d9c71a9acc9850412c509f4c4aeba96d",
+    "core/isolated_worker/worker.py": "c87bb5465daffce5c15ee8cd6d149ee454e1aa49caa7facfe9956a71f3baf2c8",
+    "tests/test_isolated_worker_containment.py": "168c622f8ab5f0909cc89e7275585cbc076b0dd6144aa0082fbdb3d098ad3b61",
+    "tests/test_isolated_worker_lifecycle.py": "10acd5641e89a58ceb6a22341ae0ade9f1f9870a051bd538cddf2df9b3ff46e3",
+    "tests/test_isolated_worker_protocol.py": "75c554bdfc928e899216f9ff0bccc8eda4453c80619801548cf2587c955afd08",
+    "benchmarks/isolated_worker_acceptance/run_acceptance.py": "a3a6f94373696fdbc55146326226c6d53678ebe74e5a2ef0b2b68438c42eab0a",
+    "docs/B2B_CHECKPOINT_1A.md": "890ed50d8fe8213a47704b1378a4bd3b50574d1b93e536883079ef5652b4af7e"
+  }
+}

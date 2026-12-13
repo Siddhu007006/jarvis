@@ -1,0 +1,158 @@
+{
+  "status": "MEASURED",
+  "engine": "sherpa",
+  "model_identity": {
+    "runtime_version": "2.0.4",
+    "asset_sha256": {
+      "tokens": "fd2ded4050a55d2b1578870ba8697d02371980217806b7558bd0a5cc60f3ba53",
+      "tokenizer": "c8a2a0129c4ab8e463164c142f82d25649661b122c8cd0b7aab5c9e80b90ad24",
+      "encoder": "1e721676515bcd42a186979733981213c66c80db680e1cc582dfedf3be76e678",
+      "decoder": "f61ebd3eed3773a44d088d53dfae92dbb6aec4839f4dcaee2d402414741663a3",
+      "joiner": "eae9da0c7e1e6c6a3f4cc42d167899c388f6c6701b94cb96320e4f55df79624c"
+    }
+  },
+  "pid": 24944,
+  "init_ms": 1813.74,
+  "cpu_seconds": 17.03125,
+  "memory": {
+    "before": {
+      "rss_bytes": 27045888,
+      "private_bytes": 15982592,
+      "threads": 4
+    },
+    "loaded": {
+      "rss_bytes": 80703488,
+      "private_bytes": 60362752,
+      "threads": 4
+    },
+    "after_release": {
+      "rss_bytes": 59092992,
+      "private_bytes": 38211584,
+      "threads": 4
+    }
+  },
+  "rows": [
+    {
+      "file": "negative-000.pcm",
+      "wake": false,
+      "variant": "indian-english",
+      "sha256": "0015a1d9d4e2ff8a6222264ccf93c6a91cd89f096107923d3bfebfa408fb170e",
+      "seconds": 148.3,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 4620.029,
+      "rss_bytes": 92487680,
+      "private_bytes": 74776576,
+      "threads": 4
+    },
+    {
+      "file": "negative-001.pcm",
+      "wake": false,
+      "variant": "conversation",
+      "sha256": "c9c467289442daf7241e275378ae81de2ade9f32fdeaf29a5864ca5b2af9a24e",
+      "seconds": 89.1,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 2680.526,
+      "rss_bytes": 90607616,
+      "private_bytes": 72884224,
+      "threads": 4
+    },
+    {
+      "file": "negative-002.pcm",
+      "wake": false,
+      "variant": "gaming",
+      "sha256": "396201f5b3e29ced27358628fcd8e3599534f477ee06e20eba1904e1180fa74d",
+      "seconds": 99.0,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 3018.153,
+      "rss_bytes": 90927104,
+      "private_bytes": 73199616,
+      "threads": 4
+    },
+    {
+      "file": "negative-003.pcm",
+      "wake": false,
+      "variant": "media",
+      "sha256": "fdf6cc4c0d66739903e81f4bb77a872649cc0bfa926fefe9eccc9022e272edaf",
+      "seconds": 180.0,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 5687.42,
+      "rss_bytes": 93552640,
+      "private_bytes": 75792384,
+      "threads": 4
+    },
+    {
+      "file": "negative-004.pcm",
+      "wake": false,
+      "variant": "self-tts",
+      "sha256": "dbe77e896fb7987b8d5a6501ec86e0558fa92904c0abafd3cc0d6eeea6cbf3bb",
+      "seconds": 45.2,
+      "activation": true,
+      "activation_times_s": [
+        6.9,
+        17.1
+      ],
+      "audio_time_s": 6.9,
+      "decode_ms": 1236.863,
+      "rss_bytes": 89243648,
+      "private_bytes": 71479296,
+      "threads": 4
+    }
+  ],
+  "containment": {
+    "mode": "job_list",
+    "commit_cap_bytes": 134217728,
+    "verified_worker": true,
+    "native_peak_job_commit_bytes": 83615744,
+    "all_owned_processes_exited": true
+  },
+  "starting_headroom": {
+    "available_mib": 3380.16796875,
+    "commit_headroom_bytes": 8307113984
+  },
+  "summary": {
+    "detected": 0,
+    "positive_clips": 0,
+    "false_activations": 1,
+    "negative_clips": 5,
+    "negative_audio_seconds": 561.6,
+    "median_detection_from_clip_start_s": null,
+    "median_decode_ms": 3018.153,
+    "peak_private_bytes": 75792384,
+    "peak_rss_bytes": 93552640
+  },
+  "continuous_negatives": {
+    "conversation": {
+      "audio_seconds": 89.1,
+      "false_activations": 0,
+      "observed_false_activations_per_hour": 0.0
+    },
+    "gaming": {
+      "audio_seconds": 99.0,
+      "false_activations": 0,
+      "observed_false_activations_per_hour": 0.0
+    },
+    "indian-english": {
+      "audio_seconds": 148.3,
+      "false_activations": 0,
+      "observed_false_activations_per_hour": 0.0
+    },
+    "media": {
+      "audio_seconds": 180.0,
+      "false_activations": 0,
+      "observed_false_activations_per_hour": 0.0
+    },
+    "self-tts": {
+      "audio_seconds": 45.2,
+      "false_activations": 2,
+      "observed_false_activations_per_hour": 159.29203539823007
+    }
+  }
+}

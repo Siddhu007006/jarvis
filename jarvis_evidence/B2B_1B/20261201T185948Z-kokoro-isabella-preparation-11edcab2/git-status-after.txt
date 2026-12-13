@@ -1,0 +1,74 @@
+## codex/mk37-phase0-audit
+ D .orchids/orchids.json
+MM config/settings.template.json
+ M core/accessibility_observer.py
+ M core/automation.py
+ M core/engine.py
+ M core/events.py
+ M core/execution_graph.py
+ M core/executor.py
+ M core/providers.py
+ M core/resource_manager.py
+ M core/stt.py
+ M core/terminal_observer.py
+ M core/verification.py
+ M core/world_state.py
+ M docs/RESOURCE_BASELINE.md
+MM docs/TEST_RESULTS.md
+ M main.py
+ M requirements.txt
+MM screen/vision.py
+AM tests/test_vision_lifecycle.py
+ M ui/dynamic_island.py
+ M verify_local.py
+?? benchmarks/RESOURCE_BASELINE_STAGE1B_V2.md
+?? benchmarks/RESOURCE_BENCHMARK_STAGE1B.md
+?? benchmarks/isolated_worker_acceptance/
+?? benchmarks/resource_benchmark.py
+?? benchmarks/resource_telemetry.schema.json
+?? benchmarks/results/
+?? benchmarks/stt_characterization/
+?? config/settings.json.20261126_192951.bak
+?? core/action_gateway.py
+?? core/approval.py
+?? core/execution_outcome.py
+?? core/file_cleanup.py
+?? core/groq_stt.py
+?? core/isolated_worker/
+?? core/providers.py.20261126_192951.bak
+?? core/runtime.py
+?? core/task_contract.py
+?? core/task_lifecycle_adapter.py
+?? core/task_store.py
+?? core/telemetry.py
+?? core/voice_approval.py
+?? docs/ACTION_EXECUTION_GATEWAY.md
+?? docs/B2B_CHECKPOINT_1A.md
+?? docs/B2B_CHECKPOINT_1B.md
+?? docs/PROJECT_PORTFOLIO.md
+?? docs/RESOURCE_MEASUREMENT_PROTOCOL.md
+?? docs/TASK_STORE_PROTOCOL.md
+?? jarvis_evidence/
+?? requirements.txt.20261126_192951.bak
+?? tests/test_action_gateway.py
+?? tests/test_approval_core.py
+?? tests/test_characterization_admission.py
+?? tests/test_event_bus.py
+?? tests/test_execution_outcome.py
+?? tests/test_file_cleanup_proposal.py
+?? tests/test_groq_stt.py
+?? tests/test_isolated_worker_containment.py
+?? tests/test_isolated_worker_lifecycle.py
+?? tests/test_isolated_worker_protocol.py
+?? tests/test_kokoro_fixture_diagnostic.py
+?? tests/test_main_event_bus_lifecycle.py
+?? tests/test_resource_admission.py
+?? tests/test_runtime.py
+?? tests/test_runtime_dependency_shutdown.py
+?? tests/test_stt_lifecycle.py
+?? tests/test_task_contract.py
+?? tests/test_task_store.py
+?? tests/test_telemetry.py
+?? tests/test_terminal_observer_lifecycle.py
+?? tests/test_voice_approval.py
+?? tests/test_whisper_characterization_worker.py

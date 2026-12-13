@@ -281,6 +281,9 @@ class TerminalObserver:
         self._world_state = world_state
         self._running = False
         self._lock = threading.Lock()
+        self._lifecycle_lock = threading.RLock()
+        self._stop_event = threading.Event()
+        self._thread: threading.Thread | None = None
 
         # Anti-spam state
         self._last_error_hash: str = ""
@@ -309,31 +312,70 @@ class TerminalObserver:
 
     # ─── Lifecycle ────────────────────────────────────────────
 
-    def start(self) -> None:
-        """Start the terminal monitoring loop (every 3 seconds)."""
-        if self._running:
-            return
-        self._running = True
-        t = threading.Thread(
-            target=self._loop, daemon=True, name="terminal-observer"
-        )
-        t.start()
+    def set_world_state(self, world_state) -> None:
+        """Attach WorldState after construction without changing observer lifecycle."""
+        self._world_state = world_state
+
+    def start(self, stop_event: threading.Event | None = None) -> None:
+        """Start one owned polling worker; safe to call repeatedly."""
+        with self._lifecycle_lock:
+            if self._thread is not None and self._thread.is_alive():
+                return
+            self._stop_event = stop_event if stop_event is not None else threading.Event()
+            if self._stop_event.is_set():
+                raise RuntimeError("TerminalObserver cannot start after cancellation")
+            self._running = True
+            self._thread = threading.Thread(
+                target=self._loop, daemon=True, name="terminal-observer"
+            )
+            self._thread.start()
         log.info("TerminalObserver started (3s polling)")
 
-    def stop(self) -> None:
-        """Stop the monitoring loop."""
+    def request_stop(self) -> None:
+        """Request cooperative shutdown without waiting for the worker."""
         self._running = False
+        self._stop_event.set()
+
+    def join(self, timeout_s: float) -> bool:
+        """Join the owned worker within the caller's bounded timeout."""
+        with self._lifecycle_lock:
+            worker = self._thread
+        if worker is not None and worker is not threading.current_thread():
+            worker.join(max(0.0, timeout_s))
+        stopped = worker is None or not worker.is_alive()
+        if stopped:
+            self._running = False
+        return stopped
+
+    def stop(self, timeout_s: float = 5.0) -> bool:
+        """Compatibility shutdown API for callers outside RuntimeManager."""
+        self.request_stop()
+        return self.join(timeout_s)
+
+    def health(self) -> dict:
+        """Return lifecycle status without exposing terminal contents."""
+        with self._lifecycle_lock:
+            worker = self._thread
+            return {
+                "running": self._running,
+                "worker_alive": bool(worker and worker.is_alive()),
+                "worker_name": worker.name if worker else None,
+                "total_checks": self._stats["total_checks"],
+                "events_emitted": self._stats["events_emitted"],
+                "events_suppressed": self._stats["events_suppressed"],
+                "subscriptions_owned": 0,
+            }
 
     # ─── Main Loop ────────────────────────────────────────────
 
     def _loop(self) -> None:
         """Poll every 3 seconds, only read when a terminal is focused."""
-        while self._running:
+        while self._running and not self._stop_event.is_set():
             try:
                 self._check()
             except Exception as e:
                 log.error("TerminalObserver loop error: %s", e, exc_info=True)
-            time.sleep(3.0)
+            self._stop_event.wait(3.0)
 
     def _check(self) -> None:
         """
@@ -413,8 +455,13 @@ class TerminalObserver:
         }
 
         if self._bus:
-            self._bus.emit_async(event_name, event_data)
-            self._stats["events_emitted"] += 1
+            if self._bus.emit_async(event_name, event_data):
+                self._stats["events_emitted"] += 1
+            else:
+                self._stats.setdefault("events_rejected", 0)
+                self._stats["events_rejected"] += 1
+                log.error("Terminal error event rejected; category=%s hash=%s",
+                          category, error_hash)
             log.info("Terminal error detected: %s — %s", category, matched_line.strip()[:80])
 
     # ─── Pattern Matching ─────────────────────────────────────

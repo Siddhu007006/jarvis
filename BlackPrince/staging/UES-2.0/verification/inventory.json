@@ -1,0 +1,1650 @@
+{
+  "schema": "mk37.ues2.inventory/1",
+  "master_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+  "blender": "5.3.0",
+  "canonical_sha256": "d531e3f0e6b2b12a5f8851819cee65d31eec49e069d8ca2b421676b4adeb557b",
+  "regions": {
+    "root_pelvis": {
+      "label": "Root and pelvis",
+      "mapped": 2,
+      "classes": {
+        "skeletal_segment": 2
+      },
+      "weighted_bone_ids": [
+        "joint.hips"
+      ],
+      "diagnostic_actuators": [],
+      "region_capabilities_requiring_characterization": [
+        "articulation",
+        "joint_coupling",
+        "physical_simulation",
+        "sensory_feedback"
+      ],
+      "qualified_anatomy": false,
+      "inventory_source": "canonical binding reconciled against Master"
+    },
+    "torso": {
+      "label": "Spine, chest and respiration",
+      "mapped": 4,
+      "classes": {
+        "skeletal_segment": 2,
+        "deformation_helper": 2
+      },
+      "weighted_bone_ids": [
+        "joint.spine",
+        "joint.chest",
+        "helper.breasts_l",
+        "helper.breasts_r"
+      ],
+      "diagnostic_actuators": [
+        "joint.spine",
+        "joint.chest"
+      ],
+      "region_capabilities_requiring_characterization": [
+        "articulation",
+        "joint_coupling",
+        "deformation",
+        "expression_control"
+      ],
+      "qualified_anatomy": false,
+      "inventory_source": "canonical binding reconciled against Master"
+    },
+    "neck_head": {
+      "label": "Head and neck",
+      "mapped": 2,
+      "classes": {
+        "skeletal_segment": 2
+      },
+      "weighted_bone_ids": [
+        "joint.neck",
+        "joint.head"
+      ],
+      "diagnostic_actuators": [
+        "joint.neck",
+        "joint.head"
+      ],
+      "region_capabilities_requiring_characterization": [
+        "articulation",
+        "joint_coupling",
+        "deformation",
+        "sensory_feedback"
+      ],
+      "qualified_anatomy": false,
+      "inventory_source": "canonical binding reconciled against Master"
+    },
+    "face": {
+      "label": "Face, eyes, jaw and tongue",
+      "mapped": 5,
+      "classes": {
+        "deformation_helper": 2,
+        "skeletal_segment": 3
+      },
+      "weighted_bone_ids": [
+        "joint.left_eye",
+        "joint.right_eye"
+      ],
+      "diagnostic_actuators": [],
+      "region_capabilities_requiring_characterization": [
+        "expression_control",
+        "joint_coupling",
+        "deformation",
+        "sensory_feedback"
+      ],
+      "qualified_anatomy": false,
+      "inventory_source": "canonical binding reconciled against Master"
+    },
+    "shoulder": {
+      "label": "Shoulder girdle",
+      "mapped": 2,
+      "classes": {
+        "skeletal_segment": 2
+      },
+      "weighted_bone_ids": [
+        "joint.left_shoulder",
+        "joint.right_shoulder"
+      ],
+      "diagnostic_actuators": [],
+      "region_capabilities_requiring_characterization": [
+        "articulation",
+        "joint_coupling",
+        "deformation",
+        "physical_simulation"
+      ],
+      "qualified_anatomy": false,
+      "inventory_source": "canonical binding reconciled against Master"
+    },
+    "arm": {
+      "label": "Upper arms, elbows and forearms",
+      "mapped": 10,
+      "classes": {
+        "historical_control_helper": 2,
+        "skeletal_segment": 4,
+        "twist_helper": 4
+      },
+      "weighted_bone_ids": [
+        "joint.left_upper_arm",
+        "joint.left_lower_arm",
+        "helper.arm_lower_s_l",
+        "helper.arm_upper_s_l",
+        "joint.right_upper_arm",
+        "joint.right_lower_arm",
+        "helper.arm_lower_s_r",
+        "helper.arm_upper_s_r"
+      ],
+      "diagnostic_actuators": [
+        "joint.left_upper_arm",
+        "joint.right_upper_arm"
+      ],
+      "region_capabilities_requiring_characterization": [
+        "articulation",
+        "joint_coupling",
+        "deformation",
+        "physical_simulation"
+      ],
+      "qualified_anatomy": false,
+      "inventory_source": "canonical binding reconciled against Master"
+    },
+    "hand": {
+      "label": "Wrists and fingers",
+      "mapped": 32,
+      "classes": {
+        "skeletal_segment": 32
+      },
+      "weighted_bone_ids": [
+        "joint.left_hand",
+        "joint.left_index_proximal",
+        "joint.left_index_intermediate",
+        "joint.left_index_distal",
+        "joint.left_little_proximal",
+        "joint.left_little_intermediate",
+        "joint.left_little_distal",
+        "joint.left_middle_proximal",
+        "joint.left_middle_intermediate",
+        "joint.left_middle_distal",
+        "joint.left_ring_proximal",
+        "joint.left_ring_intermediate",
+        "joint.left_ring_distal",
+        "joint.left_thumb_metacarpal",
+        "joint.left_thumb_proximal",
+        "joint.left_thumb_distal",
+        "joint.right_hand",
+        "joint.right_index_proximal",
+        "joint.right_index_intermediate",
+        "joint.right_index_distal",
+        "joint.right_little_proximal",
+        "joint.right_little_intermediate",
+        "joint.right_little_distal",
+        "joint.right_middle_proximal",
+        "joint.right_middle_intermediate",
+        "joint.right_middle_distal",
+        "joint.right_ring_proximal",
+        "joint.right_ring_intermediate",
+        "joint.right_ring_distal",
+        "joint.right_thumb_metacarpal",
+        "joint.right_thumb_proximal",
+        "joint.right_thumb_distal"
+      ],
+      "diagnostic_actuators": [
+        "joint.left_hand",
+        "joint.left_index_proximal",
+        "joint.right_hand",
+        "joint.right_index_proximal"
+      ],
+      "region_capabilities_requiring_characterization": [
+        "articulation",
+        "joint_coupling",
+        "deformation",
+        "sensory_feedback",
+        "physical_simulation"
+      ],
+      "qualified_anatomy": false,
+      "inventory_source": "canonical binding reconciled against Master"
+    },
+    "leg": {
+      "label": "Hips, thighs and knees",
+      "mapped": 8,
+      "classes": {
+        "skeletal_segment": 4,
+        "deformation_helper": 4
+      },
+      "weighted_bone_ids": [
+        "joint.left_upper_leg",
+        "joint.left_lower_leg",
+        "helper.leg_lower_d_l",
+        "joint.right_upper_leg",
+        "joint.right_lower_leg",
+        "helper.leg_lower_d_r"
+      ],
+      "diagnostic_actuators": [
+        "joint.left_upper_leg",
+        "joint.right_upper_leg"
+      ],
+      "region_capabilities_requiring_characterization": [
+        "articulation",
+        "joint_coupling",
+        "deformation",
+        "physical_simulation"
+      ],
+      "qualified_anatomy": false,
+      "inventory_source": "canonical binding reconciled against Master"
+    },
+    "foot": {
+      "label": "Ankles, feet and toes",
+      "mapped": 8,
+      "classes": {
+        "skeletal_segment": 4,
+        "historical_control_helper": 4
+      },
+      "weighted_bone_ids": [
+        "joint.left_foot",
+        "joint.left_toes",
+        "joint.right_foot",
+        "joint.right_toes"
+      ],
+      "diagnostic_actuators": [
+        "joint.left_foot",
+        "joint.right_foot"
+      ],
+      "region_capabilities_requiring_characterization": [
+        "articulation",
+        "joint_coupling",
+        "deformation",
+        "sensory_feedback",
+        "physical_simulation"
+      ],
+      "qualified_anatomy": false,
+      "inventory_source": "canonical binding reconciled against Master"
+    },
+    "hair": {
+      "label": "Hair and scalp",
+      "mapped": 24,
+      "classes": {
+        "secondary_motion_helper": 24
+      },
+      "weighted_bone_ids": [
+        "helper.hairribbon1",
+        "helper.hairribbon2",
+        "helper.hair1",
+        "helper.hair2",
+        "helper.hair3",
+        "helper.hair4",
+        "helper.hair5",
+        "helper.hair6",
+        "helper.hair7",
+        "helper.hair8",
+        "helper.hair9",
+        "helper.hairback1_l",
+        "helper.hairback1_r",
+        "helper.hairback2_l",
+        "helper.hairback2_r",
+        "helper.hairback3_l",
+        "helper.hairback3_r",
+        "helper.hairback4_l",
+        "helper.hairback4_r",
+        "helper.hairback5",
+        "helper.hairback6",
+        "helper.hairside1",
+        "helper.hairside2"
+      ],
+      "diagnostic_actuators": [],
+      "region_capabilities_requiring_characterization": [
+        "secondary_motion",
+        "physical_simulation",
+        "deformation"
+      ],
+      "qualified_anatomy": false,
+      "inventory_source": "canonical binding reconciled against Master"
+    },
+    "garment": {
+      "label": "Clothing and ribbons",
+      "mapped": 69,
+      "classes": {
+        "secondary_motion_helper": 69
+      },
+      "weighted_bone_ids": [
+        "helper.skirt1",
+        "helper.skirt1_001",
+        "helper.skirt1_002",
+        "helper.skirt1_003",
+        "helper.skirt2_l",
+        "helper.skirt2_l_001",
+        "helper.skirt2_l_002",
+        "helper.skirt2_l_003",
+        "helper.skirt2_r",
+        "helper.skirt2_r_001",
+        "helper.skirt2_r_002",
+        "helper.skirt2_r_003",
+        "helper.skirt3_l",
+        "helper.skirt3_l_001",
+        "helper.skirt3_l_002",
+        "helper.skirt3_l_003",
+        "helper.skirt3_r",
+        "helper.skirt3_r_001",
+        "helper.skirt3_r_002",
+        "helper.skirt3_r_003",
+        "helper.skirt4_l",
+        "helper.skirt4_l_001",
+        "helper.skirt4_l_002",
+        "helper.skirt4_l_003",
+        "helper.skirt4_r",
+        "helper.skirt4_r_001",
+        "helper.skirt4_r_002",
+        "helper.skirt4_r_003",
+        "helper.skirt5_l",
+        "helper.skirt5_l_001",
+        "helper.skirt5_l_002",
+        "helper.skirt5_l_003",
+        "helper.skirt5_r",
+        "helper.skirt5_r_001",
+        "helper.skirt5_r_002",
+        "helper.skirt5_r_003",
+        "helper.skirt6_l",
+        "helper.skirt6_l_001",
+        "helper.skirt6_l_002",
+        "helper.skirt6_l_003",
+        "helper.skirt6_r",
+        "helper.skirt6_r_001",
+        "helper.skirt6_r_002",
+        "helper.skirt6_r_003",
+        "helper.skirt7_l",
+        "helper.skirt7_l_001",
+        "helper.skirt7_l_002",
+        "helper.skirt7_l_003",
+        "helper.skirt7_r",
+        "helper.skirt7_r_001",
+        "helper.skirt7_r_002",
+        "helper.skirt7_r_003",
+        "helper.skirt8",
+        "helper.skirt8_001",
+        "helper.skirt8_002",
+        "helper.skirt8_003",
+        "helper.chestribbon1_l",
+        "helper.chestribbon2_l",
+        "helper.chestribbon2_l_001",
+        "helper.chestribbon2_l_002",
+        "helper.chestribbon2_l_003",
+        "helper.chestribbon2_r",
+        "helper.chestribbon2_r_001",
+        "helper.chestribbon2_r_002",
+        "helper.chestribbon2_r_003"
+      ],
+      "diagnostic_actuators": [],
+      "region_capabilities_requiring_characterization": [
+        "secondary_motion",
+        "physical_simulation",
+        "deformation"
+      ],
+      "qualified_anatomy": false,
+      "inventory_source": "canonical binding reconciled against Master"
+    },
+    "accessory": {
+      "label": "Other helper and accessory bones",
+      "mapped": 0,
+      "classes": {},
+      "weighted_bone_ids": [],
+      "diagnostic_actuators": [],
+      "region_capabilities_requiring_characterization": [
+        "secondary_motion",
+        "physical_simulation"
+      ],
+      "qualified_anatomy": false,
+      "inventory_source": "canonical binding reconciled against Master"
+    }
+  },
+  "meshes": {
+    "body": {
+      "vertices": 10038,
+      "triangles": 15336,
+      "edges": 25117,
+      "materials": [
+        "skin",
+        "skinskell"
+      ],
+      "modifiers": [
+        {
+          "name": "Armature",
+          "type": "ARMATURE",
+          "viewport": true,
+          "preserve_volume": false
+        }
+      ],
+      "positive_bone_group_memberships": 12395,
+      "weighted_groups": {
+        "arm_LowerS_L": 107,
+        "arm_LowerS_R": 81,
+        "arm_Lower_L": 88,
+        "arm_Lower_R": 86,
+        "arm_UpperS_L": 281,
+        "arm_UpperS_R": 395,
+        "arm_Upper_L": 165,
+        "arm_Upper_R": 163,
+        "breasts_L": 75,
+        "breasts_R": 75,
+        "chest": 620,
+        "eyeR_L": 506,
+        "eyeR_R": 485,
+        "hand_L": 263,
+        "hand_R": 234,
+        "head": 3189,
+        "hips": 338,
+        "index1_L": 53,
+        "index1_R": 53,
+        "index2_L": 72,
+        "index2_R": 72,
+        "index3_L": 123,
+        "index3_R": 123,
+        "leg_LowerD_L": 111,
+        "leg_LowerD_R": 111,
+        "leg_Lower_L": 319,
+        "leg_Lower_R": 319,
+        "leg_Upper_L": 371,
+        "leg_Upper_R": 618,
+        "leg_foot_L": 151,
+        "leg_foot_R": 151,
+        "little1_L": 54,
+        "little1_R": 54,
+        "little2_L": 66,
+        "little2_R": 66,
+        "little3_L": 121,
+        "little3_R": 121,
+        "middle1_L": 55,
+        "middle1_R": 55,
+        "middle2_L": 72,
+        "middle2_R": 72,
+        "middle3_L": 123,
+        "middle3_R": 123,
+        "neck": 163,
+        "ring1_L": 55,
+        "ring1_R": 55,
+        "ring2_L": 72,
+        "ring2_R": 72,
+        "ring3_L": 121,
+        "ring3_R": 121,
+        "shoulder_L": 219,
+        "shoulder_R": 219,
+        "spine": 50,
+        "thumb1_L": 38,
+        "thumb1_R": 38,
+        "thumb2_L": 75,
+        "thumb2_R": 75,
+        "thumb3_L": 121,
+        "thumb3_R": 121
+      },
+      "vertices_without_positive_bone_weight": 0,
+      "observed_weight_sums": [
+        0.9999999105930328,
+        1.000000074505806
+      ],
+      "shape_keys": [
+        "Basis",
+        "怒り眉",
+        "困り眉",
+        "びっくり眉",
+        "ほんわか眉",
+        "怒り眉L",
+        "怒り眉R",
+        "困り眉L",
+        "困り眉R",
+        "びっくり眉L",
+        "びっくり眉R",
+        "ほんわか眉L",
+        "ほんわか眉R",
+        "blink",
+        "smile",
+        "あ",
+        "い",
+        "う",
+        "え",
+        "お",
+        "△",
+        "おー",
+        "わーん",
+        "舌出し大",
+        "舌出し小",
+        "白目",
+        "ハイライトなし",
+        "ん",
+        "口角上げ",
+        "口角下げ",
+        "大開口",
+        "vrc.v_sil",
+        "vrc.v_sil2",
+        "vrc.v_pp",
+        "vrc.v_ff",
+        "vrc.v_th",
+        "vrc.v_dd",
+        "vrc.v_kk",
+        "vrc.v_ch",
+        "vrc.v_ss",
+        "vrc.v_nn",
+        "vrc.v_rr ",
+        "vrc.v_aa",
+        "vrc.v_e",
+        "vrc.v_ih",
+        "vrc.v_oh",
+        "vrc.v_ou",
+        "vrc.v_blink",
+        "ウインク1L",
+        "ウインク1R",
+        "ウインク2L",
+        "ウインク2R",
+        "BP7_joint_corrective_019",
+        "BP7_joint_corrective_028",
+        "BP7_joint_corrective_037",
+        "BP7_joint_corrective_046",
+        "BP7_joint_corrective_055",
+        "BP7_joint_corrective_064",
+        "BP7_joint_corrective_073",
+        "BP7_joint_corrective_085",
+        "BP7_joint_corrective_097",
+        "BP7_joint_corrective_109",
+        "BP7_joint_corrective_118",
+        "BP7_joint_corrective_127",
+        "BP7_joint_corrective_136",
+        "BP7_joint_corrective_145",
+        "BP7_joint_corrective_157",
+        "BP7_joint_corrective_169",
+        "BP7_joint_corrective_181",
+        "BP7_joint_corrective_190",
+        "BP7_joint_corrective_199",
+        "BP7_joint_corrective_208",
+        "BP7_joint_corrective_217",
+        "BP7_joint_corrective_223",
+        "BP7_joint_corrective_229",
+        "BP7_joint_corrective_235",
+        "BP7_joint_corrective_241",
+        "BP7_joint_corrective_247",
+        "BP7_joint_corrective_253",
+        "BP7_joint_corrective_259",
+        "BP7_joint_corrective_265",
+        "BP7_joint_corrective_274",
+        "BP7_joint_corrective_283",
+        "BP7_joint_corrective_301",
+        "BP7_joint_corrective_310",
+        "BP7_joint_corrective_319",
+        "BP7_joint_corrective_328",
+        "BP7_R6_Armhole_L_1",
+        "BP7_R6_Armhole_L_2",
+        "BP7_R6_Armhole_L_3",
+        "BP7_R6_Armhole_L_4",
+        "BP7_R6_Armhole_R_1",
+        "BP7_R6_Armhole_R_2",
+        "BP7_R6_Armhole_R_3",
+        "BP7_R6_Armhole_R_4"
+      ],
+      "shape_driver_paths": []
+    },
+    "cloth1": {
+      "vertices": 14370,
+      "triangles": 19878,
+      "edges": 34374,
+      "materials": [
+        "cloth1"
+      ],
+      "modifiers": [
+        {
+          "name": "Armature",
+          "type": "ARMATURE",
+          "viewport": true,
+          "preserve_volume": false
+        }
+      ],
+      "positive_bone_group_memberships": 22910,
+      "weighted_groups": {
+        "breasts_L": 132,
+        "breasts_R": 133,
+        "chest": 5909,
+        "chestribbon1_L": 240,
+        "chestribbon2_L": 50,
+        "chestribbon2_L.001": 50,
+        "chestribbon2_L.002": 50,
+        "chestribbon2_L.003": 46,
+        "chestribbon2_R": 50,
+        "chestribbon2_R.001": 50,
+        "chestribbon2_R.002": 50,
+        "chestribbon2_R.003": 46,
+        "hairribbon1": 178,
+        "hairribbon2": 112,
+        "head": 739,
+        "hips": 2438,
+        "leg_foot_L": 689,
+        "leg_foot_R": 689,
+        "leg_tose_L": 179,
+        "leg_tose_R": 179,
+        "neck": 996,
+        "shoulder_L": 40,
+        "shoulder_R": 40,
+        "skirt1": 92,
+        "skirt1.001": 168,
+        "skirt1.002": 278,
+        "skirt1.003": 276,
+        "skirt2_L": 132,
+        "skirt2_L.001": 222,
+        "skirt2_L.002": 320,
+        "skirt2_L.003": 298,
+        "skirt2_R": 132,
+        "skirt2_R.001": 222,
+        "skirt2_R.002": 320,
+        "skirt2_R.003": 298,
+        "skirt3_L": 88,
+        "skirt3_L.001": 142,
+        "skirt3_L.002": 207,
+        "skirt3_L.003": 186,
+        "skirt3_R": 88,
+        "skirt3_R.001": 142,
+        "skirt3_R.002": 207,
+        "skirt3_R.003": 186,
+        "skirt4_L": 86,
+        "skirt4_L.001": 150,
+        "skirt4_L.002": 162,
+        "skirt4_L.003": 182,
+        "skirt4_R": 86,
+        "skirt4_R.001": 150,
+        "skirt4_R.002": 162,
+        "skirt4_R.003": 182,
+        "skirt5_L": 70,
+        "skirt5_L.001": 110,
+        "skirt5_L.002": 138,
+        "skirt5_L.003": 242,
+        "skirt5_R": 70,
+        "skirt5_R.001": 110,
+        "skirt5_R.002": 138,
+        "skirt5_R.003": 242,
+        "skirt6_L": 50,
+        "skirt6_L.001": 80,
+        "skirt6_L.002": 128,
+        "skirt6_L.003": 250,
+        "skirt6_R": 50,
+        "skirt6_R.001": 80,
+        "skirt6_R.002": 128,
+        "skirt6_R.003": 250,
+        "skirt7_L": 66,
+        "skirt7_L.001": 131,
+        "skirt7_L.002": 201,
+        "skirt7_L.003": 273,
+        "skirt7_R": 66,
+        "skirt7_R.001": 131,
+        "skirt7_R.002": 201,
+        "skirt7_R.003": 273,
+        "skirt8": 90,
+        "skirt8.001": 168,
+        "skirt8.002": 272,
+        "skirt8.003": 304,
+        "spine": 349
+      },
+      "vertices_without_positive_bone_weight": 0,
+      "observed_weight_sums": [
+        0.9999999105930328,
+        1.0000000894069672
+      ],
+      "shape_keys": [],
+      "shape_driver_paths": []
+    },
+    "emote": {
+      "vertices": 260,
+      "triangles": 206,
+      "edges": 438,
+      "materials": [
+        "emote"
+      ],
+      "modifiers": [
+        {
+          "name": "Armature",
+          "type": "ARMATURE",
+          "viewport": true,
+          "preserve_volume": false
+        }
+      ],
+      "positive_bone_group_memberships": 260,
+      "weighted_groups": {
+        "eyeR_L": 69,
+        "eyeR_R": 69,
+        "head": 122
+      },
+      "vertices_without_positive_bone_weight": 0,
+      "observed_weight_sums": [
+        1.0,
+        1.0
+      ],
+      "shape_keys": [
+        "Basis",
+        "汗1",
+        "汗2",
+        "どよーん",
+        "怒り",
+        "青ざめ1",
+        "青ざめ2",
+        "ぐるぐる",
+        "丸目",
+        "キラキラ",
+        "ハート",
+        "涙"
+      ],
+      "shape_driver_paths": []
+    },
+    "hair": {
+      "vertices": 3423,
+      "triangles": 4928,
+      "edges": 8302,
+      "materials": [
+        "hair"
+      ],
+      "modifiers": [
+        {
+          "name": "Armature",
+          "type": "ARMATURE",
+          "viewport": true,
+          "preserve_volume": false
+        }
+      ],
+      "positive_bone_group_memberships": 4713,
+      "weighted_groups": {
+        "hair1": 113,
+        "hair2": 199,
+        "hair3": 126,
+        "hair4": 153,
+        "hair5": 92,
+        "hair6": 93,
+        "hair7": 94,
+        "hair8": 70,
+        "hair9": 59,
+        "hairback1_L": 65,
+        "hairback1_R": 60,
+        "hairback2_L": 57,
+        "hairback2_R": 56,
+        "hairback3_L": 69,
+        "hairback3_R": 64,
+        "hairback4_L": 60,
+        "hairback4_R": 61,
+        "hairback5": 71,
+        "hairback6": 63,
+        "hairside1": 129,
+        "hairside2": 94,
+        "head": 2865
+      },
+      "vertices_without_positive_bone_weight": 0,
+      "observed_weight_sums": [
+        0.999999925494194,
+        1.0000000447034836
+      ],
+      "shape_keys": [],
+      "shape_driver_paths": []
+    },
+    "metal": {
+      "vertices": 7466,
+      "triangles": 8074,
+      "edges": 15146,
+      "materials": [
+        "cloth1"
+      ],
+      "modifiers": [
+        {
+          "name": "Armature",
+          "type": "ARMATURE",
+          "viewport": true,
+          "preserve_volume": false
+        }
+      ],
+      "positive_bone_group_memberships": 17121,
+      "weighted_groups": {
+        "hips": 60,
+        "leg_Upper_R": 40,
+        "skirt1": 761,
+        "skirt1.001": 1828,
+        "skirt1.002": 2485,
+        "skirt1.003": 1335,
+        "skirt2_L": 365,
+        "skirt2_L.001": 948,
+        "skirt2_L.002": 1222,
+        "skirt2_L.003": 684,
+        "skirt2_R": 362,
+        "skirt2_R.001": 938,
+        "skirt2_R.002": 1227,
+        "skirt2_R.003": 694,
+        "skirt3_L.001": 10,
+        "skirt3_L.002": 9,
+        "skirt3_R.001": 10,
+        "skirt3_R.002": 9,
+        "spine": 4134
+      },
+      "vertices_without_positive_bone_weight": 0,
+      "observed_weight_sums": [
+        0.9999998807907104,
+        1.0000001192092896
+      ],
+      "shape_keys": [],
+      "shape_driver_paths": []
+    }
+  },
+  "bone_count": 166,
+  "pose_constraints": 0,
+  "humanoid_counts": {
+    "vrm1": 53,
+    "vrm0": 53
+  },
+  "existing_expressions": {
+    "vrm1": {
+      "happy": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "あ",
+            0.5
+          ],
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "ウインク2L",
+            1.0
+          ],
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "ほんわか眉",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "blend",
+          "none",
+          "blend"
+        ]
+      },
+      "angry": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "口角下げ",
+            0.20000000298023224
+          ],
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "怒り眉",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "blend",
+          "none",
+          "blend"
+        ]
+      },
+      "sad": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "ん",
+            0.3499999940395355
+          ],
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "困り眉",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "blend",
+          "none",
+          "blend"
+        ]
+      },
+      "relaxed": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "ほんわか眉",
+            0.5
+          ],
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "口角上げ",
+            0.5
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "blend",
+          "none",
+          "blend"
+        ]
+      },
+      "surprised": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "びっくり眉",
+            1.0
+          ],
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "大開口",
+            0.5
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "blend",
+          "none",
+          "blend"
+        ]
+      },
+      "neutral": {
+        "morphs": [],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "aa": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "vrc.v_aa",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "ih": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "vrc.v_ih",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "ou": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "vrc.v_ou",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "ee": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "vrc.v_e",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "oh": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "vrc.v_oh",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "blink": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "vrc.v_blink",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "blinkLeft": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "ウインク1L",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "blinkRight": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "ウインク1R",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "lookUp": {
+        "morphs": [],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "lookDown": {
+        "morphs": [],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "lookLeft": {
+        "morphs": [],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "lookRight": {
+        "morphs": [],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "guruguru_BP": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "口角下げ",
+            0.6600000262260437
+          ],
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "困り眉",
+            1.0
+          ],
+          [
+            [
+              "OBJECT",
+              "emote"
+            ],
+            "ぐるぐる",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "blend",
+          "none",
+          "blend"
+        ]
+      },
+      "jitome_BP": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "blink",
+            0.3100000023841858
+          ],
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "ハイライトなし",
+            1.0
+          ],
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "ん",
+            0.3499999940395355
+          ],
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "怒り眉",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "blend",
+          "none",
+          "blend"
+        ]
+      },
+      "viseme_aa": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "vrc.v_aa",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "viseme_ch": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "vrc.v_ch",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "viseme_dd": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "vrc.v_dd",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "viseme_e": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "vrc.v_e",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "viseme_ff": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "vrc.v_ff",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "viseme_ih": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "vrc.v_ih",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "viseme_kk": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "vrc.v_kk",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "viseme_nn": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "vrc.v_nn",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "viseme_oh": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "vrc.v_oh",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "viseme_ou": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "vrc.v_ou",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "viseme_pp": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "vrc.v_pp",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "viseme_rr": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "vrc.v_rr ",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "viseme_sil": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "vrc.v_sil",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "viseme_ss": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "vrc.v_ss",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      "viseme_th": {
+        "morphs": [
+          [
+            [
+              "OBJECT",
+              "body"
+            ],
+            "vrc.v_th",
+            1.0
+          ]
+        ],
+        "materials": [],
+        "uv_transforms": [],
+        "binary": false,
+        "overrides": [
+          "none",
+          "none",
+          "none"
+        ]
+      }
+    },
+    "vrm0": [],
+    "look_at": {
+      "offset_from_head_bone": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "type": "bone",
+      "range_map_horizontal_inner": "",
+      "range_map_horizontal_outer": "",
+      "range_map_vertical_down": "",
+      "range_map_vertical_up": "",
+      "enable_preview": false,
+      "preview_target_bpy_object": null,
+      "previous_preview_matrix": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "spring_metadata": {
+    "springs_vrm1": [],
+    "colliders_vrm1": 0,
+    "state": "helpers_present_physics_unqualified"
+  },
+  "legacy_joint_controls": [
+    "joint.left_shoulder",
+    "joint.left_upper_arm",
+    "joint.left_lower_arm",
+    "joint.left_hand",
+    "joint.left_index_proximal",
+    "joint.left_index_intermediate",
+    "joint.left_index_distal",
+    "joint.left_little_proximal",
+    "joint.left_little_intermediate",
+    "joint.left_little_distal",
+    "joint.left_middle_proximal",
+    "joint.left_middle_intermediate",
+    "joint.left_middle_distal",
+    "joint.left_ring_proximal",
+    "joint.left_ring_intermediate",
+    "joint.left_ring_distal",
+    "joint.left_thumb_metacarpal",
+    "joint.left_thumb_proximal",
+    "joint.left_thumb_distal",
+    "joint.right_shoulder",
+    "joint.right_upper_arm",
+    "joint.right_lower_arm",
+    "joint.right_hand",
+    "joint.right_index_proximal",
+    "joint.right_index_intermediate",
+    "joint.right_index_distal",
+    "joint.right_little_proximal",
+    "joint.right_little_intermediate",
+    "joint.right_little_distal",
+    "joint.right_middle_proximal",
+    "joint.right_middle_intermediate",
+    "joint.right_middle_distal",
+    "joint.right_ring_proximal",
+    "joint.right_ring_intermediate",
+    "joint.right_ring_distal",
+    "joint.right_thumb_metacarpal",
+    "joint.right_thumb_proximal",
+    "joint.right_thumb_distal"
+  ]
+}

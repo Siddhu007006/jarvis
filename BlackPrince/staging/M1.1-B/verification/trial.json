@@ -1,0 +1,617 @@
+[
+  {
+    "side": "L",
+    "pose": "elbow",
+    "mode": "raw",
+    "measured": {
+      "status": "REACHED",
+      "sides": {
+        "L": {
+          "joint_values_deg": {
+            "elbow": 132.0,
+            "twist": 60.0,
+            "wrist": 0.0,
+            "dev": 0.0
+          },
+          "elbow_measured_deg": 132.00001185857687,
+          "pronation_measured_deg": 59.99998680939934,
+          "wrist_m": [
+            0.14667659997940063,
+            -0.1751527190208435,
+            1.4262018203735352
+          ],
+          "wrist_axis_world": [
+            -0.5035069584846497,
+            -0.5322019457817078,
+            0.6806187629699707
+          ]
+        }
+      },
+      "target_errors_mm": {},
+      "limited_axes": {
+        "L": []
+      },
+      "corrective_bind_delta_mm": {},
+      "shoulder_context": "Fixed upstream pose"
+    },
+    "metrics": {
+      "elbow": {
+        "p05": 0.3819788694381714,
+        "low_area": 6
+      },
+      "shaft": {
+        "p05": 0.9865230917930603,
+        "low_area": 0
+      },
+      "wrist": {
+        "p05": 0.9549729824066162,
+        "low_area": 0
+      }
+    }
+  },
+  {
+    "side": "L",
+    "pose": "elbow",
+    "mode": "corrected",
+    "measured": {
+      "status": "REACHED",
+      "sides": {
+        "L": {
+          "joint_values_deg": {
+            "elbow": 132.0,
+            "twist": 60.0,
+            "wrist": 0.0,
+            "dev": 0.0
+          },
+          "elbow_measured_deg": 132.00001185857687,
+          "pronation_measured_deg": 59.99998680939934,
+          "wrist_m": [
+            0.14667659997940063,
+            -0.1751527190208435,
+            1.4262018203735352
+          ],
+          "wrist_axis_world": [
+            -0.5035069584846497,
+            -0.5322019457817078,
+            0.6806187629699707
+          ]
+        }
+      },
+      "target_errors_mm": {},
+      "limited_axes": {
+        "L": []
+      },
+      "corrective_bind_delta_mm": {
+        "L": 32.02533240402614
+      },
+      "shoulder_context": "Fixed upstream pose"
+    },
+    "metrics": {
+      "elbow": {
+        "p05": 0.36134418845176697,
+        "low_area": 6
+      },
+      "shaft": {
+        "p05": 0.9926738142967224,
+        "low_area": 0
+      },
+      "wrist": {
+        "p05": 0.993277907371521,
+        "low_area": 0
+      }
+    }
+  },
+  {
+    "side": "L",
+    "pose": "supination",
+    "mode": "raw",
+    "measured": {
+      "status": "REACHED",
+      "sides": {
+        "L": {
+          "joint_values_deg": {
+            "elbow": 85.0,
+            "twist": -73.0,
+            "wrist": 0.0,
+            "dev": 0.0
+          },
+          "elbow_measured_deg": 85.00000691433729,
+          "pronation_measured_deg": -73.00001353068645,
+          "wrist_m": [
+            0.27886077761650085,
+            -0.27336743474006653,
+            1.3364160060882568
+          ],
+          "wrist_axis_world": [
+            0.06772420555353165,
+            -0.9486807584762573,
+            0.3088986873626709
+          ]
+        }
+      },
+      "target_errors_mm": {},
+      "limited_axes": {
+        "L": []
+      },
+      "corrective_bind_delta_mm": {},
+      "shoulder_context": "Fixed upstream pose"
+    },
+    "metrics": {
+      "elbow": {
+        "p05": 0.439436137676239,
+        "low_area": 6
+      },
+      "shaft": {
+        "p05": 0.7203760147094727,
+        "low_area": 0
+      },
+      "wrist": {
+        "p05": 0.6651180386543274,
+        "low_area": 0
+      }
+    }
+  },
+  {
+    "side": "L",
+    "pose": "supination",
+    "mode": "corrected",
+    "measured": {
+      "status": "REACHED",
+      "sides": {
+        "L": {
+          "joint_values_deg": {
+            "elbow": 85.0,
+            "twist": -73.0,
+            "wrist": 0.0,
+            "dev": 0.0
+          },
+          "elbow_measured_deg": 85.00000691433729,
+          "pronation_measured_deg": -73.00001353068645,
+          "wrist_m": [
+            0.27886077761650085,
+            -0.27336743474006653,
+            1.3364160060882568
+          ],
+          "wrist_axis_world": [
+            0.06772420555353165,
+            -0.9486807584762573,
+            0.3088986873626709
+          ]
+        }
+      },
+      "target_errors_mm": {},
+      "limited_axes": {
+        "L": []
+      },
+      "corrective_bind_delta_mm": {
+        "L": 31.70873218265387
+      },
+      "shoulder_context": "Fixed upstream pose"
+    },
+    "metrics": {
+      "elbow": {
+        "p05": 0.37368184328079224,
+        "low_area": 6
+      },
+      "shaft": {
+        "p05": 0.887021005153656,
+        "low_area": 0
+      },
+      "wrist": {
+        "p05": 0.9037365317344666,
+        "low_area": 0
+      }
+    }
+  },
+  {
+    "side": "L",
+    "pose": "wrist",
+    "mode": "raw",
+    "measured": {
+      "status": "REACHED",
+      "sides": {
+        "L": {
+          "joint_values_deg": {
+            "elbow": 65.0,
+            "twist": 55.0,
+            "wrist": 49.0,
+            "dev": 18.0
+          },
+          "elbow_measured_deg": 65.00001353018195,
+          "pronation_measured_deg": 54.99998768789269,
+          "wrist_m": [
+            0.3374931216239929,
+            -0.2725502848625183,
+            1.2795536518096924
+          ],
+          "wrist_axis_world": [
+            -0.48164504766464233,
+            -0.8305227756500244,
+            -0.27973198890686035
+          ]
+        }
+      },
+      "target_errors_mm": {},
+      "limited_axes": {
+        "L": []
+      },
+      "corrective_bind_delta_mm": {},
+      "shoulder_context": "Fixed upstream pose"
+    },
+    "metrics": {
+      "elbow": {
+        "p05": 0.6578106880187988,
+        "low_area": 2
+      },
+      "shaft": {
+        "p05": 0.9829108715057373,
+        "low_area": 0
+      },
+      "wrist": {
+        "p05": 0.310255765914917,
+        "low_area": 10
+      }
+    }
+  },
+  {
+    "side": "L",
+    "pose": "wrist",
+    "mode": "corrected",
+    "measured": {
+      "status": "REACHED",
+      "sides": {
+        "L": {
+          "joint_values_deg": {
+            "elbow": 65.0,
+            "twist": 55.0,
+            "wrist": 49.0,
+            "dev": 18.0
+          },
+          "elbow_measured_deg": 65.00001353018195,
+          "pronation_measured_deg": 54.99998768789269,
+          "wrist_m": [
+            0.3374931216239929,
+            -0.2725502848625183,
+            1.2795536518096924
+          ],
+          "wrist_axis_world": [
+            -0.48164504766464233,
+            -0.8305227756500244,
+            -0.27973198890686035
+          ]
+        }
+      },
+      "target_errors_mm": {},
+      "limited_axes": {
+        "L": []
+      },
+      "corrective_bind_delta_mm": {
+        "L": 10.424025082038371
+      },
+      "shoulder_context": "Fixed upstream pose"
+    },
+    "metrics": {
+      "elbow": {
+        "p05": 0.6249025464057922,
+        "low_area": 0
+      },
+      "shaft": {
+        "p05": 0.9906188249588013,
+        "low_area": 0
+      },
+      "wrist": {
+        "p05": 0.5936508774757385,
+        "low_area": 3
+      }
+    }
+  },
+  {
+    "side": "R",
+    "pose": "elbow",
+    "mode": "raw",
+    "measured": {
+      "status": "REACHED",
+      "sides": {
+        "R": {
+          "joint_values_deg": {
+            "elbow": 132.0,
+            "twist": 60.0,
+            "wrist": 0.0,
+            "dev": 0.0
+          },
+          "elbow_measured_deg": 132.00001674482195,
+          "pronation_measured_deg": 59.99997978930854,
+          "wrist_m": [
+            -0.14667657017707825,
+            -0.17515267431735992,
+            1.4262018203735352
+          ],
+          "wrist_axis_world": [
+            0.5035067796707153,
+            -0.5322021245956421,
+            0.6806186437606812
+          ]
+        }
+      },
+      "target_errors_mm": {},
+      "limited_axes": {
+        "R": []
+      },
+      "corrective_bind_delta_mm": {},
+      "shoulder_context": "Fixed upstream pose"
+    },
+    "metrics": {
+      "elbow": {
+        "p05": 0.5606743693351746,
+        "low_area": 7
+      },
+      "shaft": {
+        "p05": 0.9865219593048096,
+        "low_area": 0
+      },
+      "wrist": {
+        "p05": 0.9768224954605103,
+        "low_area": 0
+      }
+    }
+  },
+  {
+    "side": "R",
+    "pose": "elbow",
+    "mode": "corrected",
+    "measured": {
+      "status": "REACHED",
+      "sides": {
+        "R": {
+          "joint_values_deg": {
+            "elbow": 132.0,
+            "twist": 60.0,
+            "wrist": 0.0,
+            "dev": 0.0
+          },
+          "elbow_measured_deg": 132.00001674482195,
+          "pronation_measured_deg": 59.99997978930854,
+          "wrist_m": [
+            -0.14667657017707825,
+            -0.17515267431735992,
+            1.4262018203735352
+          ],
+          "wrist_axis_world": [
+            0.5035067796707153,
+            -0.5322021245956421,
+            0.6806186437606812
+          ]
+        }
+      },
+      "target_errors_mm": {},
+      "limited_axes": {
+        "R": []
+      },
+      "corrective_bind_delta_mm": {
+        "L": 10.424025082038371,
+        "R": 32.08157730520878
+      },
+      "shoulder_context": "Fixed upstream pose"
+    },
+    "metrics": {
+      "elbow": {
+        "p05": 0.4281131327152252,
+        "low_area": 9
+      },
+      "shaft": {
+        "p05": 0.9926794767379761,
+        "low_area": 0
+      },
+      "wrist": {
+        "p05": 0.9960907697677612,
+        "low_area": 0
+      }
+    }
+  },
+  {
+    "side": "R",
+    "pose": "supination",
+    "mode": "raw",
+    "measured": {
+      "status": "REACHED",
+      "sides": {
+        "R": {
+          "joint_values_deg": {
+            "elbow": 85.0,
+            "twist": -73.0,
+            "wrist": 0.0,
+            "dev": 0.0
+          },
+          "elbow_measured_deg": 85.00001003999596,
+          "pronation_measured_deg": -72.99999926524232,
+          "wrist_m": [
+            -0.27886074781417847,
+            -0.27336737513542175,
+            1.3364160060882568
+          ],
+          "wrist_axis_world": [
+            -0.06772466748952866,
+            -0.948680579662323,
+            0.30889880657196045
+          ]
+        }
+      },
+      "target_errors_mm": {},
+      "limited_axes": {
+        "R": []
+      },
+      "corrective_bind_delta_mm": {},
+      "shoulder_context": "Fixed upstream pose"
+    },
+    "metrics": {
+      "elbow": {
+        "p05": 0.6288909912109375,
+        "low_area": 8
+      },
+      "shaft": {
+        "p05": 0.7203724980354309,
+        "low_area": 0
+      },
+      "wrist": {
+        "p05": 0.7994311451911926,
+        "low_area": 0
+      }
+    }
+  },
+  {
+    "side": "R",
+    "pose": "supination",
+    "mode": "corrected",
+    "measured": {
+      "status": "REACHED",
+      "sides": {
+        "R": {
+          "joint_values_deg": {
+            "elbow": 85.0,
+            "twist": -73.0,
+            "wrist": 0.0,
+            "dev": 0.0
+          },
+          "elbow_measured_deg": 85.00001003999596,
+          "pronation_measured_deg": -72.99999926524232,
+          "wrist_m": [
+            -0.27886074781417847,
+            -0.27336737513542175,
+            1.3364160060882568
+          ],
+          "wrist_axis_world": [
+            -0.06772466748952866,
+            -0.948680579662323,
+            0.30889880657196045
+          ]
+        }
+      },
+      "target_errors_mm": {},
+      "limited_axes": {
+        "R": []
+      },
+      "corrective_bind_delta_mm": {
+        "L": 10.424025082038371,
+        "R": 31.70889164282299
+      },
+      "shoulder_context": "Fixed upstream pose"
+    },
+    "metrics": {
+      "elbow": {
+        "p05": 0.64441978931427,
+        "low_area": 6
+      },
+      "shaft": {
+        "p05": 0.8870224952697754,
+        "low_area": 0
+      },
+      "wrist": {
+        "p05": 0.934493899345398,
+        "low_area": 0
+      }
+    }
+  },
+  {
+    "side": "R",
+    "pose": "wrist",
+    "mode": "raw",
+    "measured": {
+      "status": "REACHED",
+      "sides": {
+        "R": {
+          "joint_values_deg": {
+            "elbow": 65.0,
+            "twist": 55.0,
+            "wrist": 49.0,
+            "dev": 18.0
+          },
+          "elbow_measured_deg": 65.00000625746806,
+          "pronation_measured_deg": 54.99998282422939,
+          "wrist_m": [
+            -0.33749309182167053,
+            -0.27255022525787354,
+            1.2795536518096924
+          ],
+          "wrist_axis_world": [
+            0.4816446900367737,
+            -0.830522894859314,
+            -0.27973201870918274
+          ]
+        }
+      },
+      "target_errors_mm": {},
+      "limited_axes": {
+        "R": []
+      },
+      "corrective_bind_delta_mm": {},
+      "shoulder_context": "Fixed upstream pose"
+    },
+    "metrics": {
+      "elbow": {
+        "p05": 0.807013213634491,
+        "low_area": 2
+      },
+      "shaft": {
+        "p05": 0.9829072952270508,
+        "low_area": 0
+      },
+      "wrist": {
+        "p05": 0.32439950108528137,
+        "low_area": 7
+      }
+    }
+  },
+  {
+    "side": "R",
+    "pose": "wrist",
+    "mode": "corrected",
+    "measured": {
+      "status": "REACHED",
+      "sides": {
+        "R": {
+          "joint_values_deg": {
+            "elbow": 65.0,
+            "twist": 55.0,
+            "wrist": 49.0,
+            "dev": 18.0
+          },
+          "elbow_measured_deg": 65.00000625746806,
+          "pronation_measured_deg": 54.99998282422939,
+          "wrist_m": [
+            -0.33749309182167053,
+            -0.27255022525787354,
+            1.2795536518096924
+          ],
+          "wrist_axis_world": [
+            0.4816446900367737,
+            -0.830522894859314,
+            -0.27973201870918274
+          ]
+        }
+      },
+      "target_errors_mm": {},
+      "limited_axes": {
+        "R": []
+      },
+      "corrective_bind_delta_mm": {
+        "L": 10.424025082038371,
+        "R": 10.423807353773944
+      },
+      "shoulder_context": "Fixed upstream pose"
+    },
+    "metrics": {
+      "elbow": {
+        "p05": 0.7981753349304199,
+        "low_area": 0
+      },
+      "shaft": {
+        "p05": 0.9906057119369507,
+        "low_area": 0
+      },
+      "wrist": {
+        "p05": 0.6346827745437622,
+        "low_area": 0
+      }
+    }
+  }
+]

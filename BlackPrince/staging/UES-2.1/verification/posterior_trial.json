@@ -1,0 +1,230 @@
+{
+  "135.0": {
+    "trial": {
+      "support_vertices": 44,
+      "loaded_triangles": 12,
+      "guard_scale": 1.0
+    },
+    "before": {
+      "front_rim_gaps_m": {
+        "left": [
+          0.00039999125874601305,
+          0.0003999769105575979,
+          0.00040012659155763686
+        ],
+        "right": [
+          0.0004000149492640048,
+          0.00039998855208978057,
+          0.00040001608431339264
+        ]
+      },
+      "regions": {
+        "left": {
+          "skin_triangles": 790,
+          "cloth_triangles": 4106,
+          "skin_area_ratio_p05": 0.6626017689704895,
+          "skin_area_ratio_min": 0.1823883056640625,
+          "skin_area_under_half_count": 23,
+          "skin_self_surface_candidate_pairs": 2,
+          "skin_cloth_surface_candidate_pairs": 223
+        },
+        "right": {
+          "skin_triangles": 789,
+          "cloth_triangles": 4106,
+          "skin_area_ratio_p05": 0.6499372124671936,
+          "skin_area_ratio_min": 0.18253308534622192,
+          "skin_area_under_half_count": 23,
+          "skin_self_surface_candidate_pairs": 2,
+          "skin_cloth_surface_candidate_pairs": 221
+        }
+      }
+    },
+    "after": {
+      "front_rim_gaps_m": {
+        "left": [
+          0.00039999125874601305,
+          0.0003999769105575979,
+          0.00040012659155763686
+        ],
+        "right": [
+          0.0004000149492640048,
+          0.00039998855208978057,
+          0.00040001608431339264
+        ]
+      },
+      "regions": {
+        "left": {
+          "skin_triangles": 790,
+          "cloth_triangles": 4106,
+          "skin_area_ratio_p05": 0.698861837387085,
+          "skin_area_ratio_min": 0.1823883056640625,
+          "skin_area_under_half_count": 22,
+          "skin_self_surface_candidate_pairs": 2,
+          "skin_cloth_surface_candidate_pairs": 223
+        },
+        "right": {
+          "skin_triangles": 789,
+          "cloth_triangles": 4106,
+          "skin_area_ratio_p05": 0.685803234577179,
+          "skin_area_ratio_min": 0.18253308534622192,
+          "skin_area_under_half_count": 23,
+          "skin_self_surface_candidate_pairs": 2,
+          "skin_cloth_surface_candidate_pairs": 221
+        }
+      }
+    },
+    "max_m": 0.0027968252543359995
+  },
+  "150.0": {
+    "trial": {
+      "support_vertices": 44,
+      "loaded_triangles": 20,
+      "guard_scale": 0.5
+    },
+    "before": {
+      "front_rim_gaps_m": {
+        "left": [
+          0.0003999695472884923,
+          0.0003999875043518841,
+          0.0004001219058409333
+        ],
+        "right": [
+          0.00039990636287257075,
+          0.00039992420352064073,
+          0.00040004317997954786
+        ]
+      },
+      "regions": {
+        "left": {
+          "skin_triangles": 790,
+          "cloth_triangles": 4106,
+          "skin_area_ratio_p05": 0.6620668768882751,
+          "skin_area_ratio_min": 0.0453108549118042,
+          "skin_area_under_half_count": 23,
+          "skin_self_surface_candidate_pairs": 1,
+          "skin_cloth_surface_candidate_pairs": 232
+        },
+        "right": {
+          "skin_triangles": 789,
+          "cloth_triangles": 4106,
+          "skin_area_ratio_p05": 0.6619757413864136,
+          "skin_area_ratio_min": 0.05443939194083214,
+          "skin_area_under_half_count": 23,
+          "skin_self_surface_candidate_pairs": 1,
+          "skin_cloth_surface_candidate_pairs": 233
+        }
+      }
+    },
+    "after": {
+      "front_rim_gaps_m": {
+        "left": [
+          0.0003999695472884923,
+          0.0003999875043518841,
+          0.0004001219058409333
+        ],
+        "right": [
+          0.00039990636287257075,
+          0.00039992420352064073,
+          0.00040004317997954786
+        ]
+      },
+      "regions": {
+        "left": {
+          "skin_triangles": 790,
+          "cloth_triangles": 4106,
+          "skin_area_ratio_p05": 0.6662178039550781,
+          "skin_area_ratio_min": 0.19843792915344238,
+          "skin_area_under_half_count": 22,
+          "skin_self_surface_candidate_pairs": 2,
+          "skin_cloth_surface_candidate_pairs": 232
+        },
+        "right": {
+          "skin_triangles": 789,
+          "cloth_triangles": 4106,
+          "skin_area_ratio_p05": 0.666077733039856,
+          "skin_area_ratio_min": 0.20135894417762756,
+          "skin_area_under_half_count": 22,
+          "skin_self_surface_candidate_pairs": 2,
+          "skin_cloth_surface_candidate_pairs": 233
+        }
+      }
+    },
+    "max_m": 0.0018427043687552214
+  },
+  "160.0": {
+    "trial": {
+      "support_vertices": 44,
+      "loaded_triangles": 20,
+      "guard_scale": 0.5
+    },
+    "before": {
+      "front_rim_gaps_m": {
+        "left": [
+          0.00040001876186579466,
+          0.00040000767330639064,
+          0.0004000942572019994
+        ],
+        "right": [
+          0.0003999554319307208,
+          0.00040004588663578033,
+          0.0004000055487267673
+        ]
+      },
+      "regions": {
+        "left": {
+          "skin_triangles": 790,
+          "cloth_triangles": 4106,
+          "skin_area_ratio_p05": 0.6411827802658081,
+          "skin_area_ratio_min": 0.06417975574731827,
+          "skin_area_under_half_count": 24,
+          "skin_self_surface_candidate_pairs": 1,
+          "skin_cloth_surface_candidate_pairs": 245
+        },
+        "right": {
+          "skin_triangles": 789,
+          "cloth_triangles": 4106,
+          "skin_area_ratio_p05": 0.640180230140686,
+          "skin_area_ratio_min": 0.0826248750090599,
+          "skin_area_under_half_count": 24,
+          "skin_self_surface_candidate_pairs": 1,
+          "skin_cloth_surface_candidate_pairs": 245
+        }
+      }
+    },
+    "after": {
+      "front_rim_gaps_m": {
+        "left": [
+          0.00040001876186579466,
+          0.00040000767330639064,
+          0.0004000942572019994
+        ],
+        "right": [
+          0.0003999554319307208,
+          0.00040004588663578033,
+          0.0004000055487267673
+        ]
+      },
+      "regions": {
+        "left": {
+          "skin_triangles": 790,
+          "cloth_triangles": 4106,
+          "skin_area_ratio_p05": 0.6413026452064514,
+          "skin_area_ratio_min": 0.18273663520812988,
+          "skin_area_under_half_count": 24,
+          "skin_self_surface_candidate_pairs": 3,
+          "skin_cloth_surface_candidate_pairs": 245
+        },
+        "right": {
+          "skin_triangles": 789,
+          "cloth_triangles": 4106,
+          "skin_area_ratio_p05": 0.6407152414321899,
+          "skin_area_ratio_min": 0.18184885382652283,
+          "skin_area_under_half_count": 24,
+          "skin_self_surface_candidate_pairs": 3,
+          "skin_cloth_surface_candidate_pairs": 245
+        }
+      }
+    },
+    "max_m": 0.0020000129006803036
+  }
+}

@@ -1,0 +1,3814 @@
+{
+  "schema": "mk37.ues2.arm_owner/1",
+  "publication_sha256": "85da9c5530d3b7f9c025fb14d45e1e4e1a05d13be48b8dcab407b28ae91c8d1b",
+  "observations": [
+    {
+      "case": "right",
+      "owner_verdict": "PASS",
+      "view": "three_quarter",
+      "close_up": "elbow",
+      "skin_only": false,
+      "arm_corrective_enabled": true,
+      "note": "",
+      "completed_trace": {
+        "case": "right",
+        "segments": [
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.67778738942684
+              },
+              "left_shoulder": {
+                "elevation_deg": 90.0,
+                "plane_deg": 90.0,
+                "external_deg": 0.0,
+                "girdle_lift_deg": 0.0,
+                "girdle_forward_deg": 0.0,
+                "girdle_roll_deg": 0.0
+              },
+              "right_shoulder": {
+                "elevation_deg": 90.0,
+                "plane_deg": 90.0,
+                "external_deg": 0.0,
+                "girdle_lift_deg": 0.0,
+                "girdle_forward_deg": 0.0,
+                "girdle_roll_deg": 0.0
+              }
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "7113043f3cd64a4e8eeb08a8956e1fa7",
+            "status": "reached",
+            "pose_revision": 1557,
+            "timestamp_ns": 6905584468400,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.left_upper_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.left_shoulder",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_upper_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_shoulder",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1557,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.67778738942684
+                  },
+                  "measured_flexion_deg": 0.0,
+                  "measured_pronation_deg": 88.67778738942684,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.67778738942684
+                  ],
+                  "wrist_rig_m": [
+                    -0.5551870733620169,
+                    0.002906410759272168,
+                    1.4023495721442034
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 30.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "a01b3a098efa4aa091062e7181eea394",
+            "status": "reached",
+            "pose_revision": 1594,
+            "timestamp_ns": 6906934937900,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1594,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 29.999999999999993,
+                    "pronation_deg": 19.999999999999986
+                  },
+                  "measured_flexion_deg": 30.000000000000025,
+                  "measured_pronation_deg": 19.999999999999957,
+                  "pronation_limits_deg": [
+                    -70.0,
+                    85.05218143520361
+                  ],
+                  "wrist_rig_m": [
+                    -0.5236774835464372,
+                    -0.11468886692215245,
+                    1.4023495682514384
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 75.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "ecc9be681d0b4dd0ada02d61a5a6326f",
+            "status": "reached",
+            "pose_revision": 1619,
+            "timestamp_ns": 6907877004000,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1619,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 75.0,
+                    "pronation_deg": 20.000000000000014
+                  },
+                  "measured_flexion_deg": 75.00000000000004,
+                  "measured_pronation_deg": 19.99999999999997,
+                  "pronation_limits_deg": [
+                    -70.0,
+                    79.61377250386877
+                  ],
+                  "wrist_rig_m": [
+                    -0.38086824748808057,
+                    -0.22427019364755707,
+                    1.4023495506084669
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 118.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "522582d1022a40848bd46b4ea234c307",
+            "status": "reached",
+            "pose_revision": 1644,
+            "timestamp_ns": 6908800844400,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1644,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 118.00000000000001,
+                    "pronation_deg": 19.999999999999986
+                  },
+                  "measured_flexion_deg": 118.00000000000007,
+                  "measured_pronation_deg": 19.999999999999957,
+                  "pronation_limits_deg": [
+                    -66.39999999999999,
+                    74.41707063614882
+                  ],
+                  "wrist_rig_m": [
+                    -0.20958116864747617,
+                    -0.20475445465111392,
+                    1.4023495294472792
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 138.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "2a913c36a3d944fdb031a083236f63d6",
+            "status": "reached",
+            "pose_revision": 1659,
+            "timestamp_ns": 6909416066500,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1659,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 138.0,
+                    "pronation_deg": 19.999999999999986
+                  },
+                  "measured_flexion_deg": 138.00000000000003,
+                  "measured_pronation_deg": 19.999999999999943,
+                  "pronation_limits_deg": [
+                    -60.4,
+                    72.0
+                  ],
+                  "wrist_rig_m": [
+                    -0.14521580990496508,
+                    -0.15446670024394613,
+                    1.4023495214954391
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 55.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "ca742bf3dc1946919d7ebba169178126",
+            "status": "reached",
+            "pose_revision": 1700,
+            "timestamp_ns": 6911174315500,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1700,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 54.999999999999986,
+                    "pronation_deg": 20.000000000000014
+                  },
+                  "measured_flexion_deg": 55.000000000000014,
+                  "measured_pronation_deg": 19.99999999999997,
+                  "pronation_limits_deg": [
+                    -70.0,
+                    82.0308431400176
+                  ],
+                  "wrist_rig_m": [
+                    -0.4548962261330771,
+                    -0.18975040183034397,
+                    1.4023495597540485
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "94b03867629e4f0fa4a28c854991af35",
+            "status": "reached",
+            "pose_revision": 1730,
+            "timestamp_ns": 6912338368500,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1730,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 19.999999999999986
+                  },
+                  "measured_flexion_deg": 0.0,
+                  "measured_pronation_deg": 19.999999999999957,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.67778738942684
+                  ],
+                  "wrist_rig_m": [
+                    -0.5551870733620169,
+                    0.002906410759272168,
+                    1.4023495721442034
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          }
+        ],
+        "revision": 1730
+      }
+    },
+    {
+      "case": "right",
+      "owner_verdict": "PASS",
+      "view": "three_quarter",
+      "close_up": "elbow",
+      "skin_only": false,
+      "arm_corrective_enabled": true,
+      "note": "",
+      "completed_trace": {
+        "case": "right",
+        "segments": [
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.67778738942684
+              },
+              "left_shoulder": {
+                "elevation_deg": 90.0,
+                "plane_deg": 90.0,
+                "external_deg": 0.0,
+                "girdle_lift_deg": 0.0,
+                "girdle_forward_deg": 0.0,
+                "girdle_roll_deg": 0.0
+              },
+              "right_shoulder": {
+                "elevation_deg": 90.0,
+                "plane_deg": 90.0,
+                "external_deg": 0.0,
+                "girdle_lift_deg": 0.0,
+                "girdle_forward_deg": 0.0,
+                "girdle_roll_deg": 0.0
+              }
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "7113043f3cd64a4e8eeb08a8956e1fa7",
+            "status": "reached",
+            "pose_revision": 1557,
+            "timestamp_ns": 6905584468400,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.left_upper_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.left_shoulder",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_upper_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_shoulder",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1557,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.67778738942684
+                  },
+                  "measured_flexion_deg": 0.0,
+                  "measured_pronation_deg": 88.67778738942684,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.67778738942684
+                  ],
+                  "wrist_rig_m": [
+                    -0.5551870733620169,
+                    0.002906410759272168,
+                    1.4023495721442034
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 30.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "a01b3a098efa4aa091062e7181eea394",
+            "status": "reached",
+            "pose_revision": 1594,
+            "timestamp_ns": 6906934937900,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1594,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 29.999999999999993,
+                    "pronation_deg": 19.999999999999986
+                  },
+                  "measured_flexion_deg": 30.000000000000025,
+                  "measured_pronation_deg": 19.999999999999957,
+                  "pronation_limits_deg": [
+                    -70.0,
+                    85.05218143520361
+                  ],
+                  "wrist_rig_m": [
+                    -0.5236774835464372,
+                    -0.11468886692215245,
+                    1.4023495682514384
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 75.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "ecc9be681d0b4dd0ada02d61a5a6326f",
+            "status": "reached",
+            "pose_revision": 1619,
+            "timestamp_ns": 6907877004000,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1619,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 75.0,
+                    "pronation_deg": 20.000000000000014
+                  },
+                  "measured_flexion_deg": 75.00000000000004,
+                  "measured_pronation_deg": 19.99999999999997,
+                  "pronation_limits_deg": [
+                    -70.0,
+                    79.61377250386877
+                  ],
+                  "wrist_rig_m": [
+                    -0.38086824748808057,
+                    -0.22427019364755707,
+                    1.4023495506084669
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 118.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "522582d1022a40848bd46b4ea234c307",
+            "status": "reached",
+            "pose_revision": 1644,
+            "timestamp_ns": 6908800844400,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1644,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 118.00000000000001,
+                    "pronation_deg": 19.999999999999986
+                  },
+                  "measured_flexion_deg": 118.00000000000007,
+                  "measured_pronation_deg": 19.999999999999957,
+                  "pronation_limits_deg": [
+                    -66.39999999999999,
+                    74.41707063614882
+                  ],
+                  "wrist_rig_m": [
+                    -0.20958116864747617,
+                    -0.20475445465111392,
+                    1.4023495294472792
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 138.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "2a913c36a3d944fdb031a083236f63d6",
+            "status": "reached",
+            "pose_revision": 1659,
+            "timestamp_ns": 6909416066500,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1659,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 138.0,
+                    "pronation_deg": 19.999999999999986
+                  },
+                  "measured_flexion_deg": 138.00000000000003,
+                  "measured_pronation_deg": 19.999999999999943,
+                  "pronation_limits_deg": [
+                    -60.4,
+                    72.0
+                  ],
+                  "wrist_rig_m": [
+                    -0.14521580990496508,
+                    -0.15446670024394613,
+                    1.4023495214954391
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 55.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "ca742bf3dc1946919d7ebba169178126",
+            "status": "reached",
+            "pose_revision": 1700,
+            "timestamp_ns": 6911174315500,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1700,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 54.999999999999986,
+                    "pronation_deg": 20.000000000000014
+                  },
+                  "measured_flexion_deg": 55.000000000000014,
+                  "measured_pronation_deg": 19.99999999999997,
+                  "pronation_limits_deg": [
+                    -70.0,
+                    82.0308431400176
+                  ],
+                  "wrist_rig_m": [
+                    -0.4548962261330771,
+                    -0.18975040183034397,
+                    1.4023495597540485
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "94b03867629e4f0fa4a28c854991af35",
+            "status": "reached",
+            "pose_revision": 1730,
+            "timestamp_ns": 6912338368500,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1730,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 19.999999999999986
+                  },
+                  "measured_flexion_deg": 0.0,
+                  "measured_pronation_deg": 19.999999999999957,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.67778738942684
+                  ],
+                  "wrist_rig_m": [
+                    -0.5551870733620169,
+                    0.002906410759272168,
+                    1.4023495721442034
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          }
+        ],
+        "revision": 1730
+      }
+    },
+    {
+      "case": "right",
+      "owner_verdict": "PASS",
+      "view": "three_quarter",
+      "close_up": "elbow",
+      "skin_only": false,
+      "arm_corrective_enabled": true,
+      "note": "",
+      "completed_trace": {
+        "case": "right",
+        "segments": [
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.67778738942684
+              },
+              "left_shoulder": {
+                "elevation_deg": 90.0,
+                "plane_deg": 90.0,
+                "external_deg": 0.0,
+                "girdle_lift_deg": 0.0,
+                "girdle_forward_deg": 0.0,
+                "girdle_roll_deg": 0.0
+              },
+              "right_shoulder": {
+                "elevation_deg": 90.0,
+                "plane_deg": 90.0,
+                "external_deg": 0.0,
+                "girdle_lift_deg": 0.0,
+                "girdle_forward_deg": 0.0,
+                "girdle_roll_deg": 0.0
+              }
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "7113043f3cd64a4e8eeb08a8956e1fa7",
+            "status": "reached",
+            "pose_revision": 1557,
+            "timestamp_ns": 6905584468400,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.left_upper_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.left_shoulder",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_upper_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_shoulder",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1557,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.67778738942684
+                  },
+                  "measured_flexion_deg": 0.0,
+                  "measured_pronation_deg": 88.67778738942684,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.67778738942684
+                  ],
+                  "wrist_rig_m": [
+                    -0.5551870733620169,
+                    0.002906410759272168,
+                    1.4023495721442034
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 30.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "a01b3a098efa4aa091062e7181eea394",
+            "status": "reached",
+            "pose_revision": 1594,
+            "timestamp_ns": 6906934937900,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1594,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 29.999999999999993,
+                    "pronation_deg": 19.999999999999986
+                  },
+                  "measured_flexion_deg": 30.000000000000025,
+                  "measured_pronation_deg": 19.999999999999957,
+                  "pronation_limits_deg": [
+                    -70.0,
+                    85.05218143520361
+                  ],
+                  "wrist_rig_m": [
+                    -0.5236774835464372,
+                    -0.11468886692215245,
+                    1.4023495682514384
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 75.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "ecc9be681d0b4dd0ada02d61a5a6326f",
+            "status": "reached",
+            "pose_revision": 1619,
+            "timestamp_ns": 6907877004000,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1619,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 75.0,
+                    "pronation_deg": 20.000000000000014
+                  },
+                  "measured_flexion_deg": 75.00000000000004,
+                  "measured_pronation_deg": 19.99999999999997,
+                  "pronation_limits_deg": [
+                    -70.0,
+                    79.61377250386877
+                  ],
+                  "wrist_rig_m": [
+                    -0.38086824748808057,
+                    -0.22427019364755707,
+                    1.4023495506084669
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 118.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "522582d1022a40848bd46b4ea234c307",
+            "status": "reached",
+            "pose_revision": 1644,
+            "timestamp_ns": 6908800844400,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1644,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 118.00000000000001,
+                    "pronation_deg": 19.999999999999986
+                  },
+                  "measured_flexion_deg": 118.00000000000007,
+                  "measured_pronation_deg": 19.999999999999957,
+                  "pronation_limits_deg": [
+                    -66.39999999999999,
+                    74.41707063614882
+                  ],
+                  "wrist_rig_m": [
+                    -0.20958116864747617,
+                    -0.20475445465111392,
+                    1.4023495294472792
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 138.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "2a913c36a3d944fdb031a083236f63d6",
+            "status": "reached",
+            "pose_revision": 1659,
+            "timestamp_ns": 6909416066500,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1659,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 138.0,
+                    "pronation_deg": 19.999999999999986
+                  },
+                  "measured_flexion_deg": 138.00000000000003,
+                  "measured_pronation_deg": 19.999999999999943,
+                  "pronation_limits_deg": [
+                    -60.4,
+                    72.0
+                  ],
+                  "wrist_rig_m": [
+                    -0.14521580990496508,
+                    -0.15446670024394613,
+                    1.4023495214954391
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 55.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "ca742bf3dc1946919d7ebba169178126",
+            "status": "reached",
+            "pose_revision": 1700,
+            "timestamp_ns": 6911174315500,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1700,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 54.999999999999986,
+                    "pronation_deg": 20.000000000000014
+                  },
+                  "measured_flexion_deg": 55.000000000000014,
+                  "measured_pronation_deg": 19.99999999999997,
+                  "pronation_limits_deg": [
+                    -70.0,
+                    82.0308431400176
+                  ],
+                  "wrist_rig_m": [
+                    -0.4548962261330771,
+                    -0.18975040183034397,
+                    1.4023495597540485
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "94b03867629e4f0fa4a28c854991af35",
+            "status": "reached",
+            "pose_revision": 1730,
+            "timestamp_ns": 6912338368500,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1730,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 19.999999999999986
+                  },
+                  "measured_flexion_deg": 0.0,
+                  "measured_pronation_deg": 19.999999999999957,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.67778738942684
+                  ],
+                  "wrist_rig_m": [
+                    -0.5551870733620169,
+                    0.002906410759272168,
+                    1.4023495721442034
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          }
+        ],
+        "revision": 1730
+      }
+    },
+    {
+      "case": "right",
+      "owner_verdict": "PASS",
+      "view": "three_quarter",
+      "close_up": "elbow",
+      "skin_only": false,
+      "arm_corrective_enabled": true,
+      "note": "",
+      "completed_trace": {
+        "case": "right",
+        "segments": [
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.67778738942684
+              },
+              "left_shoulder": {
+                "elevation_deg": 90.0,
+                "plane_deg": 90.0,
+                "external_deg": 0.0,
+                "girdle_lift_deg": 0.0,
+                "girdle_forward_deg": 0.0,
+                "girdle_roll_deg": 0.0
+              },
+              "right_shoulder": {
+                "elevation_deg": 90.0,
+                "plane_deg": 90.0,
+                "external_deg": 0.0,
+                "girdle_lift_deg": 0.0,
+                "girdle_forward_deg": 0.0,
+                "girdle_roll_deg": 0.0
+              }
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "7113043f3cd64a4e8eeb08a8956e1fa7",
+            "status": "reached",
+            "pose_revision": 1557,
+            "timestamp_ns": 6905584468400,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.left_upper_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.left_shoulder",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_upper_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_shoulder",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1557,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.67778738942684
+                  },
+                  "measured_flexion_deg": 0.0,
+                  "measured_pronation_deg": 88.67778738942684,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.67778738942684
+                  ],
+                  "wrist_rig_m": [
+                    -0.5551870733620169,
+                    0.002906410759272168,
+                    1.4023495721442034
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 30.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "a01b3a098efa4aa091062e7181eea394",
+            "status": "reached",
+            "pose_revision": 1594,
+            "timestamp_ns": 6906934937900,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1594,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 29.999999999999993,
+                    "pronation_deg": 19.999999999999986
+                  },
+                  "measured_flexion_deg": 30.000000000000025,
+                  "measured_pronation_deg": 19.999999999999957,
+                  "pronation_limits_deg": [
+                    -70.0,
+                    85.05218143520361
+                  ],
+                  "wrist_rig_m": [
+                    -0.5236774835464372,
+                    -0.11468886692215245,
+                    1.4023495682514384
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 75.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "ecc9be681d0b4dd0ada02d61a5a6326f",
+            "status": "reached",
+            "pose_revision": 1619,
+            "timestamp_ns": 6907877004000,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1619,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 75.0,
+                    "pronation_deg": 20.000000000000014
+                  },
+                  "measured_flexion_deg": 75.00000000000004,
+                  "measured_pronation_deg": 19.99999999999997,
+                  "pronation_limits_deg": [
+                    -70.0,
+                    79.61377250386877
+                  ],
+                  "wrist_rig_m": [
+                    -0.38086824748808057,
+                    -0.22427019364755707,
+                    1.4023495506084669
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 118.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "522582d1022a40848bd46b4ea234c307",
+            "status": "reached",
+            "pose_revision": 1644,
+            "timestamp_ns": 6908800844400,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1644,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 118.00000000000001,
+                    "pronation_deg": 19.999999999999986
+                  },
+                  "measured_flexion_deg": 118.00000000000007,
+                  "measured_pronation_deg": 19.999999999999957,
+                  "pronation_limits_deg": [
+                    -66.39999999999999,
+                    74.41707063614882
+                  ],
+                  "wrist_rig_m": [
+                    -0.20958116864747617,
+                    -0.20475445465111392,
+                    1.4023495294472792
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 138.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "2a913c36a3d944fdb031a083236f63d6",
+            "status": "reached",
+            "pose_revision": 1659,
+            "timestamp_ns": 6909416066500,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1659,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 138.0,
+                    "pronation_deg": 19.999999999999986
+                  },
+                  "measured_flexion_deg": 138.00000000000003,
+                  "measured_pronation_deg": 19.999999999999943,
+                  "pronation_limits_deg": [
+                    -60.4,
+                    72.0
+                  ],
+                  "wrist_rig_m": [
+                    -0.14521580990496508,
+                    -0.15446670024394613,
+                    1.4023495214954391
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 55.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "ca742bf3dc1946919d7ebba169178126",
+            "status": "reached",
+            "pose_revision": 1700,
+            "timestamp_ns": 6911174315500,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1700,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 54.999999999999986,
+                    "pronation_deg": 20.000000000000014
+                  },
+                  "measured_flexion_deg": 55.000000000000014,
+                  "measured_pronation_deg": 19.99999999999997,
+                  "pronation_limits_deg": [
+                    -70.0,
+                    82.0308431400176
+                  ],
+                  "wrist_rig_m": [
+                    -0.4548962261330771,
+                    -0.18975040183034397,
+                    1.4023495597540485
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "request": {
+              "schema": "mk37.ues2.arm_move/1",
+              "angle_unit": "deg",
+              "speed": 0.32,
+              "left": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 88.6777781878151
+              },
+              "right": {
+                "flexion_deg": 0.0,
+                "pronation_deg": 20.0
+              },
+              "left_shoulder": null,
+              "right_shoulder": null
+            },
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "94b03867629e4f0fa4a28c854991af35",
+            "status": "reached",
+            "pose_revision": 1730,
+            "timestamp_ns": 6912338368500,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_lower_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.arm_feedback/1",
+              "pose_revision": 1730,
+              "sides": {
+                "left": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 88.6777781878151
+                  },
+                  "measured_flexion_deg": 1.5166066557891454e-21,
+                  "measured_pronation_deg": 88.6777781878151,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.6777781878151
+                  ],
+                  "wrist_rig_m": [
+                    0.5551871076274197,
+                    0.0029063979409673156,
+                    1.4023493393352935
+                  ]
+                },
+                "right": {
+                  "objective_deg": {
+                    "flexion_deg": 0.0,
+                    "pronation_deg": 19.999999999999986
+                  },
+                  "measured_flexion_deg": 0.0,
+                  "measured_pronation_deg": 19.999999999999957,
+                  "pronation_limits_deg": [
+                    -59.0,
+                    88.67778738942684
+                  ],
+                  "wrist_rig_m": [
+                    -0.5551870733620169,
+                    0.002906410759272168,
+                    1.4023495721442034
+                  ]
+                }
+              },
+              "shoulders": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.00124737413789,
+                  "clavicle_xyzw": [
+                    -0.06345437279174677,
+                    -0.12275507987599683,
+                    -0.4547648384726426,
+                    0.879825934277454
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.176805351670336e-05,
+                    6.3737750542504365e-06,
+                    -0.7071069883544213,
+                    0.7071065736548255
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 90.0,
+                    "plane_deg": 90.0,
+                    "external_deg": 0.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 90.0012467326634,
+                  "clavicle_xyzw": [
+                    -0.0634543079214244,
+                    0.12275504612360207,
+                    0.4547647444489668,
+                    0.8798259922641927
+                  ],
+                  "virtual_scapula_xyzw": [
+                    2.1795686619155433e-05,
+                    -6.4093250731027404e-06,
+                    0.7071069813493279,
+                    0.7071065806587504
+                  ],
+                  "scapular_upward_component_deg": 0.0,
+                  "glenoid_to_humerus_axis_angle_deg": 0.0
+                }
+              }
+            }
+          }
+        ],
+        "revision": 1730
+      }
+    }
+  ]
+}

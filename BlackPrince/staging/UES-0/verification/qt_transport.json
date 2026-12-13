@@ -1,0 +1,27 @@
+{
+  "qt": "6.12.0",
+  "pyqt": "6.12.1",
+  "before_view": {
+    "working_set_bytes": 51183616,
+    "private_bytes": 23699456,
+    "threads": 7
+  },
+  "conditions": "existing development VRM, native Windows event loop, diagnostic admission",
+  "historical_assets": {
+    "BlackPrince_BP7_r2.vrm": "The local avatar exceeds the 24 MiB asset limit or is incomplete.",
+    "BlackPrince_BP7_r3.vrm": "accepted by existing parser",
+    "BlackPrince_BP7_r4.vrm": "accepted by existing parser"
+  },
+  "nonempty_frame": true,
+  "nontransparent_pixels": 34431,
+  "load_and_bind_ms": 1250.0,
+  "active_view": {
+    "working_set_bytes": 183431168,
+    "private_bytes": 551657472,
+    "threads": 38
+  },
+  "graphics_api": "Direct3D11Rhi",
+  "morph_bindings": 12,
+  "errors": [],
+  "cleanup_pending": true
+}

@@ -1,0 +1,287 @@
+{
+  "schema": "mk37.ues2.shoulder_owner/1",
+  "publication_sha256": "0a8811244d847e45076d93a43704b7a5dcf2f7e0af84da76b012bf936e53769e",
+  "observations": [
+    {
+      "case": "high",
+      "owner_verdict": "NOT TESTED",
+      "note": "Automation only. Owner verdict remains NOT TESTED.",
+      "completed_trace": {
+        "case": "high",
+        "segments": [
+          {
+            "command_id": "57e0d34b2a994258951cfce67ced639d",
+            "schema": "mk37.ues.motion_feedback/1",
+            "status": "reached",
+            "pose_revision": 44,
+            "timestamp_ns": 8914254176400,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_upper_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.left_shoulder",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_upper_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_shoulder",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.shoulder_feedback/1",
+              "pose_revision": 44,
+              "qualification": "EXPERIMENTAL",
+              "sides": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 120.00000000000001,
+                    "plane_deg": 44.99999999999998,
+                    "external_deg": 10.000000000000007,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 120.000882022533,
+                  "clavicle_xyzw": [
+                    -0.024840489882963886,
+                    -0.12889824448997175,
+                    -0.47222064719541745,
+                    0.8716512221021196
+                  ],
+                  "virtual_scapula_xyzw": [
+                    0.15469766495518855,
+                    -0.0351524105423319,
+                    -0.7336154051592926,
+                    0.6607884516268745
+                  ],
+                  "scapular_upward_component_deg": 12.308412060033696,
+                  "glenoid_to_humerus_axis_angle_deg": 37.70773362660083
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 120.0,
+                    "plane_deg": 83.0,
+                    "external_deg": -5.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 120.00123743954777,
+                  "clavicle_xyzw": [
+                    -0.019883927980056258,
+                    0.12973727378020294,
+                    0.4524753602331196,
+                    0.882065143615863
+                  ],
+                  "virtual_scapula_xyzw": [
+                    0.16227482782083244,
+                    0.034081321499202726,
+                    0.6981461739540312,
+                    0.6964892415349532
+                  ],
+                  "scapular_upward_component_deg": 12.921730088009838,
+                  "glenoid_to_humerus_axis_angle_deg": 14.95295043614537
+                }
+              }
+            }
+          },
+          {
+            "command_id": "adc1807bc6e84fc799590990778b0d0f",
+            "schema": "mk37.ues.motion_feedback/1",
+            "status": "reached",
+            "pose_revision": 71,
+            "timestamp_ns": 8915534073900,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_upper_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.left_shoulder",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_upper_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_shoulder",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.shoulder_feedback/1",
+              "pose_revision": 71,
+              "qualification": "EXPERIMENTAL",
+              "sides": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 149.99999999999997,
+                    "plane_deg": 45.000000000000014,
+                    "external_deg": 9.999999999999998,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 150.00088201469342,
+                  "clavicle_xyzw": [
+                    0.006844839720845997,
+                    -0.13465329234027834,
+                    -0.4781551394559968,
+                    0.8678647945636092
+                  ],
+                  "virtual_scapula_xyzw": [
+                    0.2735358760754394,
+                    -0.06942199993753582,
+                    -0.732670310134291,
+                    0.6193164999190938
+                  ],
+                  "scapular_upward_component_deg": 22.147969519671015,
+                  "glenoid_to_humerus_axis_angle_deg": 39.83774075834082
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 150.0,
+                    "plane_deg": 83.0,
+                    "external_deg": -5.000000000000001,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 150.0012374393152,
+                  "clavicle_xyzw": [
+                    0.014819541726624336,
+                    0.13479041856121074,
+                    0.4469604528868717,
+                    0.8842161940398224
+                  ],
+                  "virtual_scapula_xyzw": [
+                    0.28502320478437143,
+                    0.06474508752605564,
+                    0.6783666058981718,
+                    0.674083521811566
+                  ],
+                  "scapular_upward_component_deg": 23.110596422140304,
+                  "glenoid_to_humerus_axis_angle_deg": 31.849349534433042
+                }
+              }
+            }
+          },
+          {
+            "command_id": "37786599b79f48b0bbe6431bd28c9f84",
+            "schema": "mk37.ues.motion_feedback/1",
+            "status": "reached",
+            "pose_revision": 85,
+            "timestamp_ns": 8916154461200,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_upper_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.left_shoulder",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_upper_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              },
+              {
+                "segment": "joint.right_shoulder",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": "",
+            "anatomy": {
+              "schema": "mk37.ues2.shoulder_feedback/1",
+              "pose_revision": 85,
+              "qualification": "EXPERIMENTAL",
+              "sides": {
+                "left": {
+                  "goal": {
+                    "elevation_deg": 160.0,
+                    "plane_deg": 45.00000000000001,
+                    "external_deg": 10.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 160.00088200779908,
+                  "clavicle_xyzw": [
+                    0.009626298920045455,
+                    -0.1351782559157386,
+                    -0.4785645179229727,
+                    0.8675310805278585
+                  ],
+                  "virtual_scapula_xyzw": [
+                    0.2836574275531577,
+                    -0.07273034500178095,
+                    -0.7320527512835331,
+                    0.6150996098584818
+                  ],
+                  "scapular_upward_component_deg": 23.012806244979107,
+                  "glenoid_to_humerus_axis_angle_deg": 46.20649236778306
+                },
+                "right": {
+                  "goal": {
+                    "elevation_deg": 160.0,
+                    "plane_deg": 83.0,
+                    "external_deg": -5.0,
+                    "girdle_lift_deg": 0.0,
+                    "girdle_forward_deg": 0.0,
+                    "girdle_roll_deg": 0.0
+                  },
+                  "measured_elevation_deg": 160.00123743911058,
+                  "clavicle_xyzw": [
+                    0.01787219217681845,
+                    0.13521276200047638,
+                    0.4463564948833021,
+                    0.8844003466838365
+                  ],
+                  "virtual_scapula_xyzw": [
+                    0.29547076601514005,
+                    0.067647466399989,
+                    0.6761878978401782,
+                    0.6714840083982412
+                  ],
+                  "scapular_upward_component_deg": 24.006135254161723,
+                  "glenoid_to_humerus_axis_angle_deg": 40.77802407923038
+                }
+              }
+            }
+          }
+        ],
+        "speed": 0.3199999928474426
+      },
+      "view": "three_quarter",
+      "skin_only": false,
+      "rim_corrective_enabled": true
+    }
+  ]
+}

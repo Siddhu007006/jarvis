@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "failure": null,
+  "source_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+  "baseline_lower_body_cloth_bvh_candidates": 0,
+  "cases": {
+    "left": {
+      "ticks": 46,
+      "peak_step_m": 0.01478886411775843,
+      "knee_angles_deg": {
+        "joint.left_lower_leg": 46.0,
+        "joint.right_lower_leg": 0.0
+      },
+      "peak_skin_displacement_m": {
+        "joint.left_lower_leg": 0.1399418914612034,
+        "joint.right_lower_leg": 0.0
+      },
+      "minimum_skin_edge_ratio_over_sweep": {
+        "joint.left_lower_leg": 0.24267602637029215,
+        "joint.right_lower_leg": 1.0
+      },
+      "lower_body_cloth_bvh_candidates": 0,
+      "foot_travel_m": {
+        "joint.left_foot": 0.34631439535560166,
+        "joint.right_foot": 0.0
+      }
+    },
+    "right": {
+      "ticks": 46,
+      "peak_step_m": 0.014788864118287904,
+      "knee_angles_deg": {
+        "joint.left_lower_leg": 0.0,
+        "joint.right_lower_leg": 46.0
+      },
+      "peak_skin_displacement_m": {
+        "joint.left_lower_leg": 0.0,
+        "joint.right_lower_leg": 0.13994187283512308
+      },
+      "minimum_skin_edge_ratio_over_sweep": {
+        "joint.left_lower_leg": 1.0,
+        "joint.right_lower_leg": 0.2406201395813512
+      },
+      "lower_body_cloth_bvh_candidates": 0,
+      "foot_travel_m": {
+        "joint.left_foot": 0.0,
+        "joint.right_foot": 0.3463143953597313
+      }
+    },
+    "both": {
+      "ticks": 59,
+      "peak_step_m": 0.014790694498457952,
+      "knee_angles_deg": {
+        "joint.left_lower_leg": 60.0,
+        "joint.right_lower_leg": 60.0
+      },
+      "peak_skin_displacement_m": {
+        "joint.left_lower_leg": 0.1792035142481628,
+        "joint.right_lower_leg": 0.1792035142481628
+      },
+      "minimum_skin_edge_ratio_over_sweep": {
+        "joint.left_lower_leg": 0.12846244330756248,
+        "joint.right_lower_leg": 0.1306049393130428
+      },
+      "lower_body_cloth_bvh_candidates": 6,
+      "foot_travel_m": {
+        "joint.left_foot": 0.4431620238864743,
+        "joint.right_foot": 0.4431620238903594
+      }
+    },
+    "combined": {
+      "ticks": 47,
+      "peak_step_m": 0.005794868283624673,
+      "knee_angles_deg": {
+        "joint.left_lower_leg": 47.0,
+        "joint.right_lower_leg": 31.99999999999999
+      },
+      "peak_skin_displacement_m": {
+        "joint.left_lower_leg": 0.14777764366787588,
+        "joint.right_lower_leg": 0.07594388140758711
+      },
+      "minimum_skin_edge_ratio_over_sweep": {
+        "joint.left_lower_leg": 0.22763458207845347,
+        "joint.right_lower_leg": 0.4707715697979093
+      },
+      "lower_body_cloth_bvh_candidates": 0,
+      "foot_travel_m": {
+        "joint.left_foot": 0.13552620239783691,
+        "joint.right_foot": 0.12294900403975398
+      }
+    }
+  },
+  "skin_cloth_qualification": "MEASURED CANDIDATES ONLY",
+  "exact_reset": true
+}

@@ -1,0 +1,2612 @@
+{
+  "schema": "mk37.black_prince_live/1",
+  "status": "RENDERED",
+  "inputs": "synthetic local presence and playback envelope",
+  "rows": [
+    {
+      "seconds": 0.0,
+      "cue": "IDLE",
+      "revision": 2,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 7.162721885833889e-05,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.0,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 0.03956468205889273,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.05595291023658669
+    },
+    {
+      "seconds": 0.096,
+      "cue": "IDLE",
+      "revision": 3,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.0003868177009280771,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.0,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 0.0,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.06852804019207596
+    },
+    {
+      "seconds": 0.191,
+      "cue": "IDLE",
+      "revision": 4,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.0011138078989461064,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.0,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 0.08846932034957805,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.06852804019207596
+    },
+    {
+      "seconds": 0.286,
+      "cue": "IDLE",
+      "revision": 5,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.002401527017354965,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.0,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 0.17245846624702127,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.05595291023658669
+    },
+    {
+      "seconds": 0.368,
+      "cue": "IDLE",
+      "revision": 6,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.004381153266876936,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.0,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 0.3262588349221792,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.07912936529690494
+    },
+    {
+      "seconds": 0.463,
+      "cue": "IDLE",
+      "revision": 8,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.010856011882424355,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.0,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 0.7952418592212268,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.10467831254882617
+    },
+    {
+      "seconds": 0.56,
+      "cue": "IDLE",
+      "revision": 9,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.015530732460319996,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.0,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 1.1398521286113696,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.14803749444005213
+    },
+    {
+      "seconds": 0.656,
+      "cue": "IDLE",
+      "revision": 10,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.02125764638185501,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.0,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 1.5606870647085662,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.19782343387685997
+    },
+    {
+      "seconds": 0.748,
+      "cue": "IDLE",
+      "revision": 11,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.02808898501098156,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.0,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 2.0653649836691654,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.23738813362255598
+    },
+    {
+      "seconds": 0.84,
+      "cue": "IDLE",
+      "revision": 12,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.03606315702199936,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.05595291023658669,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 2.6523687762826658,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.290739925177646
+    },
+    {
+      "seconds": 0.932,
+      "cue": "IDLE",
+      "revision": 14,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.055528424680233,
+        "aa": 0.0,
+        "blink": 0.7290322780609131
+      },
+      "degrees": {
+        "joint.head": 0.07912936529690494,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 4.092437492441267,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.4130676292093849
+    },
+    {
+      "seconds": 1.024,
+      "cue": "IDLE",
+      "revision": 15,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.0670330822467804,
+        "aa": 0.0,
+        "blink": 0.7677419185638428
+      },
+      "degrees": {
+        "joint.head": 0.07912936529690494,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 4.946602283031729,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.47477652193551806
+    },
+    {
+      "seconds": 1.12,
+      "cue": "IDLE",
+      "revision": 16,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.0797090083360672,
+        "aa": 0.0,
+        "blink": 0.26451611518859863
+      },
+      "degrees": {
+        "joint.head": 0.11190582380822714,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 5.890074215489579,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.5097556875161973
+    },
+    {
+      "seconds": 1.216,
+      "cue": "IDLE",
+      "revision": 17,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.09353529661893845,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.1251145157995564,
+        "joint.neck": 0.03956468205889273,
+        "joint.left_upper_arm": 6.922384477438969,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.5760710699977849
+    },
+    {
+      "seconds": 1.311,
+      "cue": "IDLE",
+      "revision": 18,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.10848110914230347,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.14803749444005213,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 8.042046406236713,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.6464930859386029
+    },
+    {
+      "seconds": 1.409,
+      "cue": "IDLE",
+      "revision": 20,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.14156246185302734,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.19382658790265828,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 10.53505222290139,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.7893144845514448
+    },
+    {
+      "seconds": 1.502,
+      "cue": "IDLE",
+      "revision": 21,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.15959273278713226,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.2167047196568988,
+        "joint.neck": 0.03956468205889273,
+        "joint.left_upper_arm": 11.903207806059502,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.8586558785236696
+    },
+    {
+      "seconds": 1.597,
+      "cue": "IDLE",
+      "revision": 22,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.17853328585624695,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.24389312492978824,
+        "joint.neck": 0.03956468205889273,
+        "joint.left_upper_arm": 13.34729716308933,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.8784806523999799
+    },
+    {
+      "seconds": 1.68,
+      "cue": "IDLE",
+      "revision": 23,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.1983136236667633,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.268340789379711,
+        "joint.neck": 0.03956468205889273,
+        "joint.left_upper_arm": 14.863675857266397,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.9512021954466396
+    },
+    {
+      "seconds": 1.775,
+      "cue": "IDLE",
+      "revision": 24,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.21885721385478973,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.2960750506462138,
+        "joint.neck": 0.05595291023658669,
+        "joint.left_upper_arm": 16.447991325496652,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.0218144353297167
+    },
+    {
+      "seconds": 1.874,
+      "cue": "IDLE",
+      "revision": 26,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.26190218329429626,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.35827357805602417,
+        "joint.neck": 0.06852804019207596,
+        "joint.left_upper_arm": 19.799362315979362,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.1555374724456473
+    },
+    {
+      "seconds": 1.966,
+      "cue": "IDLE",
+      "revision": 27,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.28422656655311584,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.38765331444110224,
+        "joint.neck": 0.07912936529690494,
+        "joint.left_upper_arm": 21.555535146899235,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.1622911673013483
+    },
+    {
+      "seconds": 2.059,
+      "cue": "IDLE",
+      "revision": 28,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.30696144700050354,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.41871346857162284,
+        "joint.neck": 0.07912936529690494,
+        "joint.left_upper_arm": 23.35737497334937,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.216257750339952
+    },
+    {
+      "seconds": 2.15,
+      "cue": "IDLE",
+      "revision": 29,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.3300102651119232,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.45110707090124846,
+        "joint.neck": 0.08846932034957805,
+        "joint.left_upper_arm": 25.195532001146695,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.2679295256715761
+    },
+    {
+      "seconds": 2.244,
+      "cue": "IDLE",
+      "revision": 30,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.3532743453979492,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.48132548254555524,
+        "joint.neck": 0.10467831254882617,
+        "joint.left_upper_arm": 27.05168538743922,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.323503624850994
+    },
+    {
+      "seconds": 2.337,
+      "cue": "IDLE",
+      "revision": 32,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.4000474512577057,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.5453620183327778,
+        "joint.neck": 0.11869405089315645,
+        "joint.left_upper_arm": 30.7812402312776,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.365992695512935
+    },
+    {
+      "seconds": 2.432,
+      "cue": "IDLE",
+      "revision": 33,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.42335477471351624,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.5787820134033391,
+        "joint.neck": 0.14265249836352042,
+        "joint.left_upper_arm": 32.638396627931094,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.4094225849511277
+    },
+    {
+      "seconds": 2.528,
+      "cue": "IDLE",
+      "revision": 34,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.4464752972126007,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.6103749052449634,
+        "joint.neck": 0.1370560865110373,
+        "joint.left_upper_arm": 34.479815046117,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.4472335470949382
+    },
+    {
+      "seconds": 2.624,
+      "cue": "IDLE",
+      "revision": 35,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.46930989623069763,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.6404111560402005,
+        "joint.neck": 0.15323336536774143,
+        "joint.left_upper_arm": 36.29750233076451,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.4809137579468301
+    },
+    {
+      "seconds": 2.721,
+      "cue": "IDLE",
+      "revision": 36,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.49176138639450073,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.6714358766679953,
+        "joint.neck": 0.15323336536774143,
+        "joint.left_upper_arm": 38.083647558205065,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.503989203443874
+    },
+    {
+      "seconds": 2.809,
+      "cue": "IDLE",
+      "revision": 38,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.5351391434669495,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.7316804796191803,
+        "joint.neck": 0.17245846624702127,
+        "joint.left_upper_arm": 41.53157440479405,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.4930204091283052
+    },
+    {
+      "seconds": 2.905,
+      "cue": "IDLE",
+      "revision": 39,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.5558861494064331,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.7589835812736377,
+        "joint.neck": 0.16312937613715478,
+        "joint.left_upper_arm": 43.17913929178964,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.512292984824872
+    },
+    {
+      "seconds": 2.999,
+      "cue": "IDLE",
+      "revision": 40,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.5758928060531616,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.7873287767677186,
+        "joint.neck": 0.18130816839308894,
+        "joint.left_upper_arm": 44.76694624279894,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.5236367967069673
+    },
+    {
+      "seconds": 3.088,
+      "cue": "IDLE",
+      "revision": 41,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.5950809717178345,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.8127646638359345,
+        "joint.neck": 0.18974557016236898,
+        "joint.left_upper_arm": 46.28873906253029,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.5297888784476519
+    },
+    {
+      "seconds": 3.184,
+      "cue": "IDLE",
+      "revision": 42,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6133784055709839,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.8374283347599477,
+        "joint.neck": 0.19382658790265828,
+        "joint.left_upper_arm": 47.73895285714843,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.5303004355962861
+    },
+    {
+      "seconds": 3.276,
+      "cue": "IDLE",
+      "revision": 44,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6470445394515991,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.8846953786982036,
+        "joint.neck": 0.20558414508377434,
+        "joint.left_upper_arm": 50.40479465668387,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.47561901715288
+    },
+    {
+      "seconds": 3.371,
+      "cue": "IDLE",
+      "revision": 45,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6623035073280334,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.9056793209985974,
+        "joint.neck": 0.20558414508377434,
+        "joint.left_upper_arm": 51.61190199704833,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.461227394229995
+    },
+    {
+      "seconds": 3.462,
+      "cue": "IDLE",
+      "revision": 46,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6764535307884216,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.9244962994338876,
+        "joint.neck": 0.20558414508377434,
+        "joint.left_upper_arm": 52.730627008372714,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.4456101559483434
+    },
+    {
+      "seconds": 3.568,
+      "cue": "IDLE",
+      "revision": 47,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6894609928131104,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.9429378547405419,
+        "joint.neck": 0.22028685961951236,
+        "joint.left_upper_arm": 53.758466451426195,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.426534102996171
+    },
+    {
+      "seconds": 3.661,
+      "cue": "IDLE",
+      "revision": 48,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7013021111488342,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.957762326382537,
+        "joint.neck": 0.2167047196568988,
+        "joint.left_upper_arm": 54.69362986580049,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.3813768080751372
+    },
+    {
+      "seconds": 3.744,
+      "cue": "IDLE",
+      "revision": 50,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7214425802230835,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.9867433587000686,
+        "joint.neck": 0.22728183080315315,
+        "joint.left_upper_arm": 56.2830924523602,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.3264572513471877
+    },
+    {
+      "seconds": 3.84,
+      "cue": "IDLE",
+      "revision": 51,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7297487258911133,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.9977864633929961,
+        "joint.neck": 0.23069979563490706,
+        "joint.left_upper_arm": 56.93822497504352,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.295410411112119
+    },
+    {
+      "seconds": 3.935,
+      "cue": "IDLE",
+      "revision": 52,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7369035482406616,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.007155615953385,
+        "joint.neck": 0.22728183080315315,
+        "joint.left_upper_arm": 57.502274187836406,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.2592576151148054
+    },
+    {
+      "seconds": 4.031,
+      "cue": "IDLE",
+      "revision": 53,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7429415583610535,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0148971762438659,
+        "joint.neck": 0.23069979563490706,
+        "joint.left_upper_arm": 57.97815563318592,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.2233160854845913
+    },
+    {
+      "seconds": 4.124,
+      "cue": "IDLE",
+      "revision": 54,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7479110360145569,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0225801313634544,
+        "joint.neck": 0.23406785518273043,
+        "joint.left_upper_arm": 58.369727544124025,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.1809960688939565
+    },
+    {
+      "seconds": 4.211,
+      "cue": "IDLE",
+      "revision": 56,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7549091577529907,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0317241614009984,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 58.920979925805234,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.1796698399468815
+    },
+    {
+      "seconds": 4.309,
+      "cue": "IDLE",
+      "revision": 57,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7571083307266235,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0347542153897975,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.09418906891284,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.198103464263012
+    },
+    {
+      "seconds": 4.4,
+      "cue": "IDLE",
+      "revision": 58,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.758581280708313,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0362659200117257,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.210138439839724,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.21368090606343
+    },
+    {
+      "seconds": 4.495,
+      "cue": "IDLE",
+      "revision": 59,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7594541907310486,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.037775422629072,
+        "joint.neck": 0.24066260858483682,
+        "joint.left_upper_arm": 59.27887153488111,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.2245950484285557
+    },
+    {
+      "seconds": 4.588,
+      "cue": "LISTENING",
+      "revision": 60,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7598708868026733,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0392827328367185,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.311720083608535,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.2347790645122037
+    },
+    {
+      "seconds": 4.682,
+      "cue": "LISTENING",
+      "revision": 62,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7599999904632568,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0392827328367185,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.2486464756891995
+    },
+    {
+      "seconds": 4.776,
+      "cue": "LISTENING",
+      "revision": 63,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7595786452293396,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.040787860160069,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.2536511406575086
+    },
+    {
+      "seconds": 4.87,
+      "cue": "LISTENING",
+      "revision": 64,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7568474411964417,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0557211220484275,
+        "joint.neck": 0.24066260858483682,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.283879117512235
+    },
+    {
+      "seconds": 4.966,
+      "cue": "LISTENING",
+      "revision": 65,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7500702738761902,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0921613599529765,
+        "joint.neck": 0.2533376249713025,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.3539064323070744
+    },
+    {
+      "seconds": 5.055,
+      "cue": "LISTENING",
+      "revision": 66,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7380836009979248,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.1589192394285395,
+        "joint.neck": 0.2741122220371872,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.4708374550639065
+    },
+    {
+      "seconds": 5.157,
+      "cue": "LISTENING",
+      "revision": 68,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6963365077972412,
+        "aa": 0.0,
+        "blink": 0.5290322303771973
+      },
+      "degrees": {
+        "joint.head": 1.3999500589799392,
+        "joint.neck": 0.32385098612569774,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.917991501639452
+    },
+    {
+      "seconds": 5.247,
+      "cue": "LISTENING",
+      "revision": 69,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6665814518928528,
+        "aa": 0.0,
+        "blink": 0.9677419066429138
+      },
+      "degrees": {
+        "joint.head": 1.5766538390335771,
+        "joint.neck": 0.3669079222182352,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.318205786125248
+    },
+    {
+      "seconds": 5.34,
+      "cue": "LISTENING",
+      "revision": 70,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6315100789070129,
+        "aa": 0.0,
+        "blink": 0.46451613306999207
+      },
+      "degrees": {
+        "joint.head": 1.789636819685296,
+        "joint.neck": 0.4149581108462635,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.59930778012295
+    },
+    {
+      "seconds": 5.435,
+      "cue": "LISTENING",
+      "revision": 71,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.5919381380081177,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.0332818116908853,
+        "joint.neck": 0.47477652193551806,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 3.0002262377581066
+    },
+    {
+      "seconds": 5.527,
+      "cue": "LISTENING",
+      "revision": 72,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.548900842666626,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.3005811495698203,
+        "joint.neck": 0.5381383480373231,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 3.3738085635920454
+    },
+    {
+      "seconds": 5.62,
+      "cue": "LISTENING",
+      "revision": 74,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.4573145806789398,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.87743731534126,
+        "joint.neck": 0.6772392501219737,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 3.965360707609175
+    },
+    {
+      "seconds": 5.712,
+      "cue": "LISTENING",
+      "revision": 75,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.4114028215408325,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 3.167747239201517,
+        "joint.neck": 0.7475539766913898,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 4.028234017824613
+    },
+    {
+      "seconds": 5.807,
+      "cue": "LISTENING",
+      "revision": 76,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.36718258261680603,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 3.44884529819015,
+        "joint.neck": 0.8137270893681191,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 4.458994515781307
+    },
+    {
+      "seconds": 5.899,
+      "cue": "LISTENING",
+      "revision": 77,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.3259028196334839,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 3.711447481597666,
+        "joint.neck": 0.8775892417713462,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 4.869234067796017
+    },
+    {
+      "seconds": 6.0,
+      "cue": "LISTENING",
+      "revision": 78,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.2886785864830017,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 3.9491391685697286,
+        "joint.neck": 0.935437525286468,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 5.238108654630453
+    },
+    {
+      "seconds": 6.095,
+      "cue": "LISTENING",
+      "revision": 80,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.22983509302139282,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.324768695781463,
+        "joint.neck": 1.0248737871949143,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 5.8191898280374525
+    },
+    {
+      "seconds": 6.191,
+      "cue": "LISTENING",
+      "revision": 81,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.20924723148345947,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.4565358145845195,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.023758529869545
+    },
+    {
+      "seconds": 6.284,
+      "cue": "LISTENING",
+      "revision": 82,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.19466005265712738,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.549893227862428,
+        "joint.neck": 1.079184628183835,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.169664473906277
+    },
+    {
+      "seconds": 6.368,
+      "cue": "LISTENING",
+      "revision": 83,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.1856367290019989,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.607685130042392,
+        "joint.neck": 1.0921613599529765,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.261506999221397
+    },
+    {
+      "seconds": 6.464,
+      "cue": "LISTENING",
+      "revision": 84,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.18125341832637787,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0985922479183385,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.307982523174716
+    },
+    {
+      "seconds": 6.56,
+      "cue": "PROCESSING",
+      "revision": 86,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.18000000715255737,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.643735066782354,
+        "joint.neck": 1.1014383684781381,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.325462169916354
+    },
+    {
+      "seconds": 6.656,
+      "cue": "PROCESSING",
+      "revision": 87,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.18035832047462463,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635973354632836,
+        "joint.neck": 1.1000162286570236,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.3157985507092675
+    },
+    {
+      "seconds": 6.75,
+      "cue": "PROCESSING",
+      "revision": 88,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.18269102275371552,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.585543626155223,
+        "joint.neck": 1.0878529819018017,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.242594221978009
+    },
+    {
+      "seconds": 6.841,
+      "cue": "PROCESSING",
+      "revision": 89,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.18850980699062347,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.460398879695423,
+        "joint.neck": 1.057202847135637,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.057333071666607
+    },
+    {
+      "seconds": 6.932,
+      "cue": "PROCESSING",
+      "revision": 90,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.19886229932308197,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.23865146001023,
+        "joint.neck": 1.0017009264626229,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 5.727917105761147
+    },
+    {
+      "seconds": 7.024,
+      "cue": "PROCESSING",
+      "revision": 92,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.23530609905719757,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 3.4723704440338787,
+        "joint.neck": 0.8146883779665594,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 4.596798018261259
+    },
+    {
+      "seconds": 7.12,
+      "cue": "PROCESSING",
+      "revision": 93,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.2615739703178406,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.9412032652034084,
+        "joint.neck": 0.6852814128607521,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 4.0759532400596505
+    },
+    {
+      "seconds": 7.216,
+      "cue": "PROCESSING",
+      "revision": 94,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.29281798005104065,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.3517281529305096,
+        "joint.neck": 0.5439249590664746,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 4.253401460490809
+    },
+    {
+      "seconds": 7.312,
+      "cue": "PROCESSING",
+      "revision": 95,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.3284350037574768,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.7905113241218855,
+        "joint.neck": 0.4130676292093849,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 5.730377183508641
+    },
+    {
+      "seconds": 7.408,
+      "cue": "PROCESSING",
+      "revision": 96,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.367625892162323,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.474026886451482,
+        "joint.neck": 0.35827357805602417,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.530494763014079
+    },
+    {
+      "seconds": 7.499,
+      "cue": "PROCESSING",
+      "revision": 98,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.4528195559978485,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.3283131674458093,
+        "joint.neck": 0.5974142716560948,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.906640945987026
+    },
+    {
+      "seconds": 7.595,
+      "cue": "PROCESSING",
+      "revision": 99,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.49664512276649475,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 3.1672529808421817,
+        "joint.neck": 0.8079353397958329,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 7.006498435801702
+    },
+    {
+      "seconds": 7.68,
+      "cue": "PROCESSING",
+      "revision": 100,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.5397794246673584,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.064027784835758,
+        "joint.neck": 1.0302057924905221,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 7.0601699516287155
+    },
+    {
+      "seconds": 7.776,
+      "cue": "PROCESSING",
+      "revision": 101,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.5811124444007874,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.955141784912221,
+        "joint.neck": 1.2480194815139778,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 7.1601859460287045
+    },
+    {
+      "seconds": 7.872,
+      "cue": "PROCESSING",
+      "revision": 102,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6196060180664062,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 5.799646127976574,
+        "joint.neck": 1.4553233415004083,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 7.673718281684896
+    },
+    {
+      "seconds": 7.962,
+      "cue": "PROCESSING",
+      "revision": 104,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6845490336418152,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 7.242190587920295,
+        "joint.neck": 1.8083454774054541,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 9.869580820710976
+    },
+    {
+      "seconds": 8.056,
+      "cue": "PROCESSING",
+      "revision": 105,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7096832394599915,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 7.804482109873791,
+        "joint.neck": 1.9455439336983826,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 10.705828738993015
+    },
+    {
+      "seconds": 8.16,
+      "cue": "PROCESSING",
+      "revision": 106,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7294366359710693,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 8.247481153162488,
+        "joint.neck": 2.0535831168250573,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 11.35612531583236
+    },
+    {
+      "seconds": 8.255,
+      "cue": "PROCESSING",
+      "revision": 107,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7438002228736877,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 8.570286140540434,
+        "joint.neck": 2.1321229679507088,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 11.812619317967249
+    },
+    {
+      "seconds": 8.35,
+      "cue": "PROCESSING",
+      "revision": 108,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.753104567527771,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 8.779266453642038,
+        "joint.neck": 2.1832722520235337,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 12.116055361093338
+    },
+    {
+      "seconds": 8.432,
+      "cue": "PROCESSING",
+      "revision": 110,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7598252892494202,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 8.930563138923796,
+        "joint.neck": 2.220597007057454,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 12.335417024864533
+    },
+    {
+      "seconds": 8.528,
+      "cue": "SPEAKING",
+      "revision": 111,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7599999904632568,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 8.934597791752612,
+        "joint.neck": 2.2213018686948938,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 12.34151850016782
+    },
+    {
+      "seconds": 8.625,
+      "cue": "SPEAKING",
+      "revision": 112,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7595786452293396,
+        "aa": 0.3596031963825226,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 8.927141029537648,
+        "joint.neck": 2.219539294946918,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 12.33153848324207
+    },
+    {
+      "seconds": 8.716,
+      "cue": "SPEAKING",
+      "revision": 113,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7568474411964417,
+        "aa": 0.48026615381240845,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 8.879358000232289,
+        "joint.neck": 2.2082255129136237,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 12.264009722469437
+    },
+    {
+      "seconds": 8.809,
+      "cue": "SPEAKING",
+      "revision": 114,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7500702738761902,
+        "aa": 0.5207539796829224,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 8.760864081592809,
+        "joint.neck": 2.1793250519312033,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 12.094614382377978
+    },
+    {
+      "seconds": 8.898,
+      "cue": "SPEAKING",
+      "revision": 116,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7202374339103699,
+        "aa": 0.5389299988746643,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 8.239403776786023,
+        "joint.neck": 2.0516764800733416,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 11.341480586528569
+    },
+    {
+      "seconds": 9.006,
+      "cue": "SPEAKING",
+      "revision": 117,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6963365077972412,
+        "aa": 0.5404382944107056,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 7.822326496971566,
+        "joint.neck": 1.9499643667677085,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 10.733249159464204
+    },
+    {
+      "seconds": 9.088,
+      "cue": "SPEAKING",
+      "revision": 118,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6665814518928528,
+        "aa": 0.5409443974494934,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 7.304645479817401,
+        "joint.neck": 1.8238609680221989,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 9.994483590626139
+    },
+    {
+      "seconds": 9.184,
+      "cue": "SPEAKING",
+      "revision": 119,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6315100789070129,
+        "aa": 0.5411142110824585,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 6.6962742437580225,
+        "joint.neck": 1.6753351118890853,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 9.09529459440936
+    },
+    {
+      "seconds": 9.28,
+      "cue": "SPEAKING",
+      "revision": 120,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.5919381380081177,
+        "aa": 0.5411712527275085,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 6.0132199382625355,
+        "joint.neck": 1.5065890512781752,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 8.071602899427909
+    },
+    {
+      "seconds": 9.376,
+      "cue": "SPEAKING",
+      "revision": 122,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.503593921661377,
+        "aa": 0.5411967635154724,
+        "blink": 0.32258063554763794
+      },
+      "degrees": {
+        "joint.head": 4.5099706308546805,
+        "joint.neck": 1.1391652580948115,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.342770236167791
+    },
+    {
+      "seconds": 9.47,
+      "cue": "SPEAKING",
+      "revision": 123,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.4573145806789398,
+        "aa": 0.5411989092826843,
+        "blink": 0.8258064389228821
+      },
+      "degrees": {
+        "joint.head": 3.743370100391427,
+        "joint.neck": 0.9503789952490361,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.128404220119563
+    },
+    {
+      "seconds": 9.563,
+      "cue": "SPEAKING",
+      "revision": 124,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.4114028215408325,
+        "aa": 0.5411996245384216,
+        "blink": 0.6645161509513855
+      },
+      "degrees": {
+        "joint.head": 3.011164277688302,
+        "joint.neck": 0.7702436036619117,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.228151964196508
+    },
+    {
+      "seconds": 9.654,
+      "cue": "SPEAKING",
+      "revision": 125,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.36718258261680603,
+        "aa": 0.5411998629570007,
+        "blink": 0.16129031777381897
+      },
+      "degrees": {
+        "joint.head": 2.3573795550906698,
+        "joint.neck": 0.6039293568595779,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.290952279557214
+    },
+    {
+      "seconds": 9.743,
+      "cue": "SPEAKING",
+      "revision": 126,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.3259028196334839,
+        "aa": 0.5411999821662903,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.8422221243962429,
+        "joint.neck": 0.47642220175613853,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.27761918597585
+    },
+    {
+      "seconds": 9.841,
+      "cue": "SPEAKING",
+      "revision": 128,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.2564323842525482,
+        "aa": 0.5411999821662903,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.4719013667188383,
+        "joint.neck": 0.3538774132280195,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 5.757504719642319
+    },
+    {
+      "seconds": 9.933,
+      "cue": "SPEAKING",
+      "revision": 129,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.22983509302139282,
+        "aa": 0.5411999821662903,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.5816104021236088,
+        "joint.neck": 0.3732526271885324,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 5.6275201377580695
+    },
+    {
+      "seconds": 10.025,
+      "cue": "SPEAKING",
+      "revision": 130,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.20924723148345947,
+        "aa": 0.5411999821662903,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.749831872080996,
+        "joint.neck": 0.4073435455705108,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 5.442489331083714
+    },
+    {
+      "seconds": 10.119,
+      "cue": "SPEAKING",
+      "revision": 131,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.19466005265712738,
+        "aa": 0.5411999821662903,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.9032434640356368,
+        "joint.neck": 0.43879381663943184,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 4.907512191745075
+    },
+    {
+      "seconds": 10.223,
+      "cue": "SPEAKING",
+      "revision": 132,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.1856367290019989,
+        "aa": 0.5411999821662903,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.008883241324384,
+        "joint.neck": 0.46309304339103013,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 4.010900563187786
+    },
+    {
+      "seconds": 10.31,
+      "cue": "SPEAKING",
+      "revision": 134,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.18004050850868225,
+        "aa": 0.5411999821662903,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.077833569687513,
+        "joint.neck": 0.48132548254555524,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.253487216660885
+    },
+    {
+      "seconds": 10.4,
+      "cue": "SPEAKING",
+      "revision": 135,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.18000000715255737,
+        "aa": 0.5411999821662903,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.078586837986001,
+        "joint.neck": 0.4796966244507343,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.2507067594529357
+    },
+    {
+      "seconds": 10.496,
+      "cue": "SPEAKING",
+      "revision": 136,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.1804213523864746,
+        "aa": 0.5411999821662903,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.078586837986001,
+        "joint.neck": 0.4796966244507343,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.2486191605957666
+    },
+    {
+      "seconds": 10.592,
+      "cue": "IDLE",
+      "revision": 137,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.18315258622169495,
+        "aa": 0.5411999821662903,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.078586837986001,
+        "joint.neck": 0.4796966244507343,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.2482710390206875
+    },
+    {
+      "seconds": 10.688,
+      "cue": "IDLE",
+      "revision": 138,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.18992973864078522,
+        "aa": 0.1815968155860901,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.078586837986001,
+        "joint.neck": 0.4796966244507343,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.2475746341320857
+    },
+    {
+      "seconds": 10.784,
+      "cue": "IDLE",
+      "revision": 140,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.21976259350776672,
+        "aa": 0.020161783322691917,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.078586837986001,
+        "joint.neck": 0.4796966244507343,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.241995608655767
+    },
+    {
+      "seconds": 10.878,
+      "cue": "IDLE",
+      "revision": 141,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.24366351962089539,
+        "aa": 0.006765180267393589,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.078586837986001,
+        "joint.neck": 0.4796966244507343,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.2412972541468847
+    },
+    {
+      "seconds": 10.966,
+      "cue": "IDLE",
+      "revision": 142,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.27341851592063904,
+        "aa": 0.002270020544528961,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.078586837986001,
+        "joint.neck": 0.4796966244507343,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.2409479952913536
+    },
+    {
+      "seconds": 11.057,
+      "cue": "IDLE",
+      "revision": 143,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.30848994851112366,
+        "aa": 0.0007616934599354863,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.078586837986001,
+        "joint.neck": 0.4796966244507343,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.241995608655767
+    },
+    {
+      "seconds": 11.152,
+      "cue": "IDLE",
+      "revision": 144,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.34806185960769653,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.078586837986001,
+        "joint.neck": 0.4796966244507343,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.2300938441693146
+    },
+    {
+      "seconds": 11.248,
+      "cue": "IDLE",
+      "revision": 146,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.43640607595443726,
+        "aa": 2.8776070394087583e-05,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.078586837986001,
+        "joint.neck": 0.4796966244507343,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.346396753796932
+    },
+    {
+      "seconds": 11.34,
+      "cue": "IDLE",
+      "revision": 147,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.4826854169368744,
+        "aa": 9.655658686824609e-06,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.078586837986001,
+        "joint.neck": 0.4796966244507343,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.4514611535247366
+    },
+    {
+      "seconds": 11.432,
+      "cue": "IDLE",
+      "revision": 148,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.5285971760749817,
+        "aa": 3.194862983946223e-06,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.078586837986001,
+        "joint.neck": 0.4796966244507343,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.515443414242454
+    },
+    {
+      "seconds": 11.525,
+      "cue": "IDLE",
+      "revision": 149,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.5728173851966858,
+        "aa": 1.0720194723035092e-06,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.078586837986001,
+        "joint.neck": 0.4796966244507343,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.545141004310521
+    },
+    {
+      "seconds": 11.632,
+      "cue": "IDLE",
+      "revision": 150,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6140971779823303,
+        "aa": 3.597104694108566e-07,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.078586837986001,
+        "joint.neck": 0.4796966244507343,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.486650486652118
+    },
+    {
+      "seconds": 11.712,
+      "cue": "IDLE",
+      "revision": 152,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6835676431655884,
+        "aa": 4.04998985459315e-08,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.078586837986001,
+        "joint.neck": 0.4796966244507343,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.128276444049961
+    },
+    {
+      "seconds": 11.808,
+      "cue": "IDLE",
+      "revision": 153,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7101649045944214,
+        "aa": 1.3589527725343942e-08,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.078586837986001,
+        "joint.neck": 0.4796966244507343,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 8.928018618276127
+    },
+    {
+      "seconds": 11.904,
+      "cue": "IDLE",
+      "revision": 154,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7307527661323547,
+        "aa": 4.559894239974938e-09,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.078586837986001,
+        "joint.neck": 0.4796966244507343,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 8.327824776306418
+    }
+  ],
+  "before": {
+    "schema_version": 2,
+    "record_type": "resource_sample",
+    "timestamp_utc": "2026-12-11T15:13:46.710032+00:00",
+    "sampling_interval_seconds": null,
+    "system": {
+      "physical_ram_total_bytes": 16395866112,
+      "physical_ram_available_bytes": 1982697472,
+      "physical_ram_used_percent": 87.9,
+      "commit_charge_bytes": 28641865728,
+      "commit_limit_bytes": 32791732224,
+      "commit_percent": 87.34477804450127,
+      "pages_per_second": null,
+      "page_reads_per_second": null,
+      "paging_activity_counters_available": false,
+      "pagefile": null,
+      "total_cpu_percent": null,
+      "cpu_percent_primed": false,
+      "logical_cpu_count": 12
+    },
+    "jarvis": {
+      "root_pid": 35028,
+      "process_count": 1,
+      "thread_count": 6,
+      "working_set_bytes": 61337600,
+      "private_bytes": 30846976,
+      "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+      "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+      "cpu_time_user_seconds": 0.3125,
+      "cpu_time_system_seconds": 0.5625,
+      "cpu_percent_one_core_sum": null,
+      "cpu_percent_system_capacity": null,
+      "cpu_percent_valid_process_count": 0,
+      "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+      "processes": [
+        {
+          "pid": 35028,
+          "parent_pid": 38620,
+          "ownership_classification": "jarvis_root",
+          "working_set_bytes": 61337600,
+          "private_bytes": 30846976,
+          "private_bytes_source": "psutil.memory_info.private",
+          "cpu_time_user_seconds": 0.3125,
+          "cpu_time_system_seconds": 0.5625,
+          "cpu_time_delta_seconds": null,
+          "cpu_percent_one_core": null,
+          "cpu_percent_system_capacity": null,
+          "thread_count": 6,
+          "cpu_delta_interval_seconds": null
+        }
+      ]
+    },
+    "runtime": null,
+    "event_bus": null,
+    "resource_manager": null,
+    "resource_retention": null
+  },
+  "bound_ms": 3274.94,
+  "asset": "black-prince-live-v1.vrm",
+  "platform": "windows",
+  "graphics": "Direct3D11Rhi",
+  "rig_bindings": 53,
+  "live_pose_bindings": 33,
+  "render_scale": 0.75,
+  "dpr": 1.25,
+  "target_size": [
+    263,
+    384
+  ],
+  "material_lighting": {
+    "skin": 0,
+    "skinskell": 0,
+    "cloth1": 0,
+    "emote": 0,
+    "hair": 0
+  },
+  "during": {
+    "schema_version": 2,
+    "record_type": "resource_sample",
+    "timestamp_utc": "2026-12-11T15:13:54.413496+00:00",
+    "sampling_interval_seconds": 7.703000000008615,
+    "system": {
+      "physical_ram_total_bytes": 16395866112,
+      "physical_ram_available_bytes": 1660178432,
+      "physical_ram_used_percent": 89.9,
+      "commit_charge_bytes": 29443035136,
+      "commit_limit_bytes": 32791732224,
+      "commit_percent": 89.7879835529118,
+      "pages_per_second": null,
+      "page_reads_per_second": null,
+      "paging_activity_counters_available": false,
+      "pagefile": null,
+      "total_cpu_percent": 31.7,
+      "cpu_percent_primed": true,
+      "logical_cpu_count": 12
+    },
+    "jarvis": {
+      "root_pid": 35028,
+      "process_count": 1,
+      "thread_count": 43,
+      "working_set_bytes": 456015872,
+      "private_bytes": 880119808,
+      "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+      "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+      "cpu_time_user_seconds": 3.96875,
+      "cpu_time_system_seconds": 1.640625,
+      "cpu_percent_one_core_sum": 61.5,
+      "cpu_percent_system_capacity": 5.125,
+      "cpu_percent_valid_process_count": 1,
+      "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+      "processes": [
+        {
+          "pid": 35028,
+          "parent_pid": 38620,
+          "ownership_classification": "jarvis_root",
+          "working_set_bytes": 456015872,
+          "private_bytes": 880119808,
+          "private_bytes_source": "psutil.memory_info.private",
+          "cpu_time_user_seconds": 3.96875,
+          "cpu_time_system_seconds": 1.640625,
+          "cpu_time_delta_seconds": 4.734375,
+          "cpu_percent_one_core": 61.5,
+          "cpu_percent_system_capacity": 5.125,
+          "thread_count": 43,
+          "cpu_delta_interval_seconds": 7.703000000008615
+        }
+      ]
+    },
+    "runtime": null,
+    "event_bus": null,
+    "resource_manager": null,
+    "resource_retention": null
+  },
+  "active": {
+    "schema_version": 2,
+    "record_type": "resource_sample",
+    "timestamp_utc": "2026-12-11T15:14:01.902488+00:00",
+    "sampling_interval_seconds": 7.48399999999674,
+    "system": {
+      "physical_ram_total_bytes": 16395866112,
+      "physical_ram_available_bytes": 1799389184,
+      "physical_ram_used_percent": 89.0,
+      "commit_charge_bytes": 29334757376,
+      "commit_limit_bytes": 32791732224,
+      "commit_percent": 89.45778519906958,
+      "pages_per_second": null,
+      "page_reads_per_second": null,
+      "paging_activity_counters_available": false,
+      "pagefile": null,
+      "total_cpu_percent": 49.7,
+      "cpu_percent_primed": true,
+      "logical_cpu_count": 12
+    },
+    "jarvis": {
+      "root_pid": 35028,
+      "process_count": 1,
+      "thread_count": 43,
+      "working_set_bytes": 467828736,
+      "private_bytes": 881049600,
+      "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+      "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+      "cpu_time_user_seconds": 5.75,
+      "cpu_time_system_seconds": 2.140625,
+      "cpu_percent_one_core_sum": 30.5,
+      "cpu_percent_system_capacity": 2.5416666666666665,
+      "cpu_percent_valid_process_count": 1,
+      "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+      "processes": [
+        {
+          "pid": 35028,
+          "parent_pid": 38620,
+          "ownership_classification": "jarvis_root",
+          "working_set_bytes": 467828736,
+          "private_bytes": 881049600,
+          "private_bytes_source": "psutil.memory_info.private",
+          "cpu_time_user_seconds": 5.75,
+          "cpu_time_system_seconds": 2.140625,
+          "cpu_time_delta_seconds": 2.28125,
+          "cpu_percent_one_core": 30.5,
+          "cpu_percent_system_capacity": 2.5416666666666665,
+          "thread_count": 43,
+          "cpu_delta_interval_seconds": 7.48399999999674
+        }
+      ]
+    },
+    "runtime": null,
+    "event_bus": null,
+    "resource_manager": null,
+    "resource_retention": null
+  },
+  "morph_readback_changed_pixels": {
+    "uesBreath": [
+      18,
+      316
+    ],
+    "aa": [
+      13
+    ],
+    "blink": [
+      75
+    ]
+  },
+  "gpu_active_adapter": {
+    "adapter_vram_mib": 0,
+    "adapter_gpu_percent": 0
+  },
+  "local_battery_reply": true,
+  "qt_exit": 0,
+  "after": {
+    "schema_version": 2,
+    "record_type": "resource_sample",
+    "timestamp_utc": "2026-12-11T15:14:03.038423+00:00",
+    "sampling_interval_seconds": 1.1410000000032596,
+    "system": {
+      "physical_ram_total_bytes": 16395866112,
+      "physical_ram_available_bytes": 1950711808,
+      "physical_ram_used_percent": 88.1,
+      "commit_charge_bytes": 29064839168,
+      "commit_limit_bytes": 32791732224,
+      "commit_percent": 88.63465635013841,
+      "pages_per_second": null,
+      "page_reads_per_second": null,
+      "paging_activity_counters_available": false,
+      "pagefile": null,
+      "total_cpu_percent": 37.6,
+      "cpu_percent_primed": true,
+      "logical_cpu_count": 12
+    },
+    "jarvis": {
+      "root_pid": 35028,
+      "process_count": 1,
+      "thread_count": 26,
+      "working_set_bytes": 340307968,
+      "private_bytes": 690184192,
+      "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+      "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+      "cpu_time_user_seconds": 6.3125,
+      "cpu_time_system_seconds": 2.46875,
+      "cpu_percent_one_core_sum": 78.1,
+      "cpu_percent_system_capacity": 6.508333333333333,
+      "cpu_percent_valid_process_count": 1,
+      "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+      "processes": [
+        {
+          "pid": 35028,
+          "parent_pid": 38620,
+          "ownership_classification": "jarvis_root",
+          "working_set_bytes": 340307968,
+          "private_bytes": 690184192,
+          "private_bytes_source": "psutil.memory_info.private",
+          "cpu_time_user_seconds": 6.3125,
+          "cpu_time_system_seconds": 2.46875,
+          "cpu_time_delta_seconds": 0.890625,
+          "cpu_percent_one_core": 78.1,
+          "cpu_percent_system_capacity": 6.508333333333333,
+          "thread_count": 26,
+          "cpu_delta_interval_seconds": 1.1410000000032596
+        }
+      ]
+    },
+    "runtime": null,
+    "event_bus": null,
+    "resource_manager": null,
+    "resource_retention": null
+  },
+  "released": true,
+  "runtime_stopped": true,
+  "frame_interval_ms": {
+    "count": 125,
+    "median": 76.71,
+    "p95": 85.1
+  },
+  "first_observed_swap_ms": 3253.05,
+  "update_ms": {
+    "count": 164,
+    "median": 11.69,
+    "p95": 16.13
+  },
+  "gpu_adapter_before_after": [
+    {
+      "adapter_vram_mib": 0,
+      "adapter_gpu_percent": 0
+    },
+    {
+      "adapter_vram_mib": 0,
+      "adapter_gpu_percent": 0
+    }
+  ],
+  "render_images": {
+    "rest_frame": true,
+    "speech_frame": true
+  },
+  "checks": {
+    "lowered_arm": true,
+    "mouth_during_speech": true,
+    "mouth_after_speech": true,
+    "breathing_changes_skin_and_clothing": true,
+    "visible_blink_and_mouth": true,
+    "chat_works_during_embodiment": true,
+    "images_saved": true
+  }
+}

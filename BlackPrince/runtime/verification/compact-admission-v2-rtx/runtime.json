@@ -1,0 +1,5518 @@
+{
+  "schema": "mk37.black_prince_live/2",
+  "status": "RENDERED",
+  "inputs": "synthetic local presence and playback envelope",
+  "rows": [
+    {
+      "seconds": 0.0,
+      "cue": "IDLE",
+      "revision": 2,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 3.2847387046786025e-05,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.0,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 0.03956468205889273,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.06852804019207596
+    },
+    {
+      "seconds": 0.099,
+      "cue": "IDLE",
+      "revision": 3,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 3.2847387046786025e-05,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.0,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 0.03956468205889273,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.06852804019207596
+    },
+    {
+      "seconds": 0.192,
+      "cue": "IDLE",
+      "revision": 4,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 3.2847387046786025e-05,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.0,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 0.14803749444005213,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.06852804019207596
+    },
+    {
+      "seconds": 0.275,
+      "cue": "IDLE",
+      "revision": 5,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.003707503667101264,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.0,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 0.268340789379711,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.06852804019207596
+    },
+    {
+      "seconds": 0.371,
+      "cue": "IDLE",
+      "revision": 6,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.006240334827452898,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.0,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 0.45628247154487,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.06852804019207596
+    },
+    {
+      "seconds": 0.467,
+      "cue": "IDLE",
+      "revision": 8,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.0140205854550004,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.0,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 1.0286851824867818,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.10467831254882617
+    },
+    {
+      "seconds": 0.563,
+      "cue": "IDLE",
+      "revision": 9,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.019425710663199425,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.0,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 1.4270826715751446,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.10467831254882617
+    },
+    {
+      "seconds": 0.657,
+      "cue": "IDLE",
+      "revision": 10,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.02592107281088829,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.0,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 1.9048877730022127,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.22028685961951236
+    },
+    {
+      "seconds": 0.75,
+      "cue": "IDLE",
+      "revision": 11,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.03354915976524353,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.0,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 2.4670570552889237,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.22028685961951236
+    },
+    {
+      "seconds": 0.841,
+      "cue": "IDLE",
+      "revision": 12,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.04233909025788307,
+        "aa": 0.0,
+        "blink": 0.025806451216340065
+      },
+      "degrees": {
+        "joint.head": 0.0,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 3.116678154741943,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.3310219928622008
+    },
+    {
+      "seconds": 0.932,
+      "cue": "IDLE",
+      "revision": 14,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.06345801800489426,
+        "aa": 0.0,
+        "blink": 0.9677419066429138
+      },
+      "degrees": {
+        "joint.head": 0.07912936529690494,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 4.6810129341172155,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.46139982503355687
+    },
+    {
+      "seconds": 1.026,
+      "cue": "IDLE",
+      "revision": 15,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.07578429579734802,
+        "aa": 0.0,
+        "blink": 0.46451613306999207
+      },
+      "degrees": {
+        "joint.head": 0.07912936529690494,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 5.59766567586952,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.46139982503355687
+    },
+    {
+      "seconds": 1.123,
+      "cue": "IDLE",
+      "revision": 16,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.0892682671546936,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.07912936529690494,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 6.6032383555386645,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.5637105136053174
+    },
+    {
+      "seconds": 1.218,
+      "cue": "IDLE",
+      "revision": 17,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.10388202965259552,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.07912936529690494,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 7.697158959891013,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.5637105136053174
+    },
+    {
+      "seconds": 1.31,
+      "cue": "IDLE",
+      "revision": 18,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.11958819627761841,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.15825874002676765,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 8.876710571025903,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.7055404600113875
+    },
+    {
+      "seconds": 1.402,
+      "cue": "IDLE",
+      "revision": 20,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.15408502519130707,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.15825874002676765,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 11.484428433682925,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.7991690192754047
+    },
+    {
+      "seconds": 1.496,
+      "cue": "IDLE",
+      "revision": 21,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.17275962233543396,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.23738813362255598,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 12.906241688199959,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.8641077424029326
+    },
+    {
+      "seconds": 1.587,
+      "cue": "IDLE",
+      "revision": 22,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.19229578971862793,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.23738813362255598,
+        "joint.neck": 0.0,
+        "joint.left_upper_arm": 14.401506237234202,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.8641077424029326
+    },
+    {
+      "seconds": 1.681,
+      "cue": "IDLE",
+      "revision": 23,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.21261876821517944,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.23738813362255598,
+        "joint.neck": 0.05595291023658669,
+        "joint.left_upper_arm": 15.965820276588046,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.009484317609873
+    },
+    {
+      "seconds": 1.779,
+      "cue": "IDLE",
+      "revision": 24,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.23364824056625366,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.3165175555172581,
+        "joint.neck": 0.05595291023658669,
+        "joint.left_upper_arm": 17.59450827931404,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.009484317609873
+    },
+    {
+      "seconds": 1.873,
+      "cue": "IDLE",
+      "revision": 26,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.2774818241596222,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.3165175555172581,
+        "joint.neck": 0.05595291023658669,
+        "joint.left_upper_arm": 21.02367294555004,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.1521457797136967
+    },
+    {
+      "seconds": 1.971,
+      "cue": "IDLE",
+      "revision": 27,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.3001035749912262,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.41116845559372023,
+        "joint.neck": 0.05595291023658669,
+        "joint.left_upper_arm": 22.812410293631785,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.1521457797136967
+    },
+    {
+      "seconds": 2.066,
+      "cue": "IDLE",
+      "revision": 28,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.3230684995651245,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.41116845559372023,
+        "joint.neck": 0.05595291023658669,
+        "joint.left_upper_arm": 24.641602547663386,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.2660762592484713
+    },
+    {
+      "seconds": 2.161,
+      "cue": "IDLE",
+      "revision": 29,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.34627845883369446,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.41116845559372023,
+        "joint.neck": 0.05595291023658669,
+        "joint.left_upper_arm": 26.49356447553805,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.2660762592484713
+    },
+    {
+      "seconds": 2.252,
+      "cue": "IDLE",
+      "revision": 30,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.3696337938308716,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.503576592336557,
+        "joint.neck": 0.05595291023658669,
+        "joint.left_upper_arm": 28.356476945376112,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.2660762592484713
+    },
+    {
+      "seconds": 2.339,
+      "cue": "IDLE",
+      "revision": 32,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.41637763381004333,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.503576592336557,
+        "joint.neck": 0.1370560865110373,
+        "joint.left_upper_arm": 32.08256370242096,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.405529864178558
+    },
+    {
+      "seconds": 2.435,
+      "cue": "IDLE",
+      "revision": 33,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.43956467509269714,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.6000287945794391,
+        "joint.neck": 0.1370560865110373,
+        "joint.left_upper_arm": 33.929528671960284,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.405529864178558
+    },
+    {
+      "seconds": 2.53,
+      "cue": "IDLE",
+      "revision": 34,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.4624953866004944,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.6000287945794391,
+        "joint.neck": 0.1370560865110373,
+        "joint.left_upper_arm": 35.75514717357472,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.405529864178558
+    },
+    {
+      "seconds": 2.624,
+      "cue": "IDLE",
+      "revision": 35,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.4850718677043915,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.6000287945794391,
+        "joint.neck": 0.1370560865110373,
+        "joint.left_upper_arm": 37.551564594787806,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.5112575071875505
+    },
+    {
+      "seconds": 2.718,
+      "cue": "IDLE",
+      "revision": 36,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.5071985721588135,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.6921003219618239,
+        "joint.neck": 0.1370560865110373,
+        "joint.left_upper_arm": 39.31119097257609,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.5112575071875505
+    },
+    {
+      "seconds": 2.808,
+      "cue": "IDLE",
+      "revision": 38,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.5497360825538635,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.6921003219618239,
+        "joint.neck": 0.1370560865110373,
+        "joint.left_upper_arm": 42.69081933638499,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.5112575071875505
+    },
+    {
+      "seconds": 2.903,
+      "cue": "IDLE",
+      "revision": 39,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.569973349571228,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.7793353532247665,
+        "joint.neck": 0.1370560865110373,
+        "joint.left_upper_arm": 44.297260774522385,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.5112575071875505
+    },
+    {
+      "seconds": 2.994,
+      "cue": "IDLE",
+      "revision": 40,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.5894148945808411,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.7793353532247665,
+        "joint.neck": 0.1370560865110373,
+        "joint.left_upper_arm": 45.839451688710994,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.5112575071875505
+    },
+    {
+      "seconds": 3.088,
+      "cue": "IDLE",
+      "revision": 41,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6079867482185364,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.7793353532247665,
+        "joint.neck": 0.1370560865110373,
+        "joint.left_upper_arm": 47.31169814060769,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.5112575071875505
+    },
+    {
+      "seconds": 3.182,
+      "cue": "IDLE",
+      "revision": 42,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6256210207939148,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.7793353532247665,
+        "joint.neck": 0.19382658790265828,
+        "joint.left_upper_arm": 48.70876052046148,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.5112575071875505
+    },
+    {
+      "seconds": 3.283,
+      "cue": "IDLE",
+      "revision": 44,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6578404903411865,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.8775892417713462,
+        "joint.neck": 0.19382658790265828,
+        "joint.left_upper_arm": 51.25893173877691,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.5112575071875505
+    },
+    {
+      "seconds": 3.379,
+      "cue": "IDLE",
+      "revision": 45,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6723271012306213,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.8775892417713462,
+        "joint.neck": 0.19382658790265828,
+        "joint.left_upper_arm": 52.404462605735425,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.5112575071875505
+    },
+    {
+      "seconds": 3.473,
+      "cue": "IDLE",
+      "revision": 46,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6856803297996521,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.8775892417713462,
+        "joint.neck": 0.19382658790265828,
+        "joint.left_upper_arm": 53.459781932772906,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.5112575071875505
+    },
+    {
+      "seconds": 3.566,
+      "cue": "IDLE",
+      "revision": 47,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6978732347488403,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.9544878967180691,
+        "joint.neck": 0.19382658790265828,
+        "joint.left_upper_arm": 54.42286669183823,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.38984996271112
+    },
+    {
+      "seconds": 3.651,
+      "cue": "IDLE",
+      "revision": 48,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7088892459869385,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.9544878967180691,
+        "joint.neck": 0.19382658790265828,
+        "joint.left_upper_arm": 55.29258378785434,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.38984996271112
+    },
+    {
+      "seconds": 3.746,
+      "cue": "IDLE",
+      "revision": 50,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7273790240287781,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.9544878967180691,
+        "joint.neck": 0.19382658790265828,
+        "joint.left_upper_arm": 56.75132919101039,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.308037264494955
+    },
+    {
+      "seconds": 3.841,
+      "cue": "IDLE",
+      "revision": 51,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7348762154579163,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.9544878967180691,
+        "joint.neck": 0.19382658790265828,
+        "joint.left_upper_arm": 57.34246532749507,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.308037264494955
+    },
+    {
+      "seconds": 3.933,
+      "cue": "IDLE",
+      "revision": 52,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7412448525428772,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.9544878967180691,
+        "joint.neck": 0.19382658790265828,
+        "joint.left_upper_arm": 57.84446729744425,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.226510992333373
+    },
+    {
+      "seconds": 4.027,
+      "cue": "IDLE",
+      "revision": 53,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7465289235115051,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.9544878967180691,
+        "joint.neck": 0.19382658790265828,
+        "joint.left_upper_arm": 58.260857060277424,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.226510992333373
+    },
+    {
+      "seconds": 4.121,
+      "cue": "IDLE",
+      "revision": 54,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7507867217063904,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 0.9544878967180691,
+        "joint.neck": 0.19382658790265828,
+        "joint.left_upper_arm": 58.59626716628924,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.226510992333373
+    },
+    {
+      "seconds": 4.221,
+      "cue": "IDLE",
+      "revision": 56,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7565301060676575,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0302057924905221,
+        "joint.neck": 0.19382658790265828,
+        "joint.left_upper_arm": 59.048646706287975,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.1649816828610897
+    },
+    {
+      "seconds": 4.307,
+      "cue": "IDLE",
+      "revision": 57,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7565301060676575,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0302057924905221,
+        "joint.neck": 0.19382658790265828,
+        "joint.left_upper_arm": 59.1808212112445,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.1928657810103753
+    },
+    {
+      "seconds": 4.403,
+      "cue": "IDLE",
+      "revision": 58,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7592471241950989,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0302057924905221,
+        "joint.neck": 0.19382658790265828,
+        "joint.left_upper_arm": 59.26258610709345,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.2220357840502707
+    },
+    {
+      "seconds": 4.499,
+      "cue": "IDLE",
+      "revision": 59,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7592471241950989,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0302057924905221,
+        "joint.neck": 0.19382658790265828,
+        "joint.left_upper_arm": 59.26258610709345,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.2220357840502707
+    },
+    {
+      "seconds": 4.595,
+      "cue": "LISTENING",
+      "revision": 60,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7592471241950989,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0302057924905221,
+        "joint.neck": 0.19382658790265828,
+        "joint.left_upper_arm": 59.32005730993238,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.2290609384086049
+    },
+    {
+      "seconds": 4.691,
+      "cue": "LISTENING",
+      "revision": 62,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7592471241950989,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0302057924905221,
+        "joint.neck": 0.19382658790265828,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.239839704923348
+    },
+    {
+      "seconds": 4.785,
+      "cue": "LISTENING",
+      "revision": 63,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7568474411964417,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0302057924905221,
+        "joint.neck": 0.19382658790265828,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.2820489062905722
+    },
+    {
+      "seconds": 4.879,
+      "cue": "LISTENING",
+      "revision": 64,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7500702738761902,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0302057924905221,
+        "joint.neck": 0.19382658790265828,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.3533282037210619
+    },
+    {
+      "seconds": 4.963,
+      "cue": "LISTENING",
+      "revision": 65,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7380836009979248,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.1589192394285395,
+        "joint.neck": 0.2741122220371872,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.4719013667188383
+    },
+    {
+      "seconds": 5.059,
+      "cue": "LISTENING",
+      "revision": 66,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7202374339103699,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.2611209014346683,
+        "joint.neck": 0.2741122220371872,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.6418291654416222
+    },
+    {
+      "seconds": 5.155,
+      "cue": "LISTENING",
+      "revision": 68,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6665814518928528,
+        "aa": 0.0,
+        "blink": 0.8322580456733704
+      },
+      "degrees": {
+        "joint.head": 1.5766538390335771,
+        "joint.neck": 0.3669079222182352,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.2128287124629615
+    },
+    {
+      "seconds": 5.25,
+      "cue": "LISTENING",
+      "revision": 69,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6315100789070129,
+        "aa": 0.0,
+        "blink": 0.6645161509513855
+      },
+      "degrees": {
+        "joint.head": 1.789636819685296,
+        "joint.neck": 0.3669079222182352,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.6110257358039455
+    },
+    {
+      "seconds": 5.341,
+      "cue": "LISTENING",
+      "revision": 70,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.5919381380081177,
+        "aa": 0.0,
+        "blink": 0.16129031777381897
+      },
+      "degrees": {
+        "joint.head": 2.0332818116908853,
+        "joint.neck": 0.47477652193551806,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 3.0122039247577033
+    },
+    {
+      "seconds": 5.433,
+      "cue": "LISTENING",
+      "revision": 71,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.548900842666626,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.3005811495698203,
+        "joint.neck": 0.5381383480373231,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 3.386083364214227
+    },
+    {
+      "seconds": 5.525,
+      "cue": "LISTENING",
+      "revision": 72,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.503593921661377,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.5851155777310404,
+        "joint.neck": 0.5381383480373231,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 3.7137668782470636
+    },
+    {
+      "seconds": 5.622,
+      "cue": "LISTENING",
+      "revision": 74,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.4114028215408325,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 3.167747239201517,
+        "joint.neck": 0.7475539766913898,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 4.041040049123908
+    },
+    {
+      "seconds": 5.713,
+      "cue": "LISTENING",
+      "revision": 75,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.36718258261680603,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 3.44884529819015,
+        "joint.neck": 0.7475539766913898,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 4.459345648201781
+    },
+    {
+      "seconds": 5.811,
+      "cue": "LISTENING",
+      "revision": 76,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.3259028196334839,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 3.711447481597666,
+        "joint.neck": 0.8775892417713462,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 4.869394853800141
+    },
+    {
+      "seconds": 5.907,
+      "cue": "LISTENING",
+      "revision": 77,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.2886785864830017,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 3.9491391685697286,
+        "joint.neck": 0.935437525286468,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 5.238706511655112
+    },
+    {
+      "seconds": 6.002,
+      "cue": "LISTENING",
+      "revision": 78,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.2564323842525482,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.1548959768712015,
+        "joint.neck": 0.9851556675008015,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 5.557798307869852
+    },
+    {
+      "seconds": 6.099,
+      "cue": "LISTENING",
+      "revision": 80,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.20924723148345947,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.4565358145845195,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.023888520831577
+    },
+    {
+      "seconds": 6.193,
+      "cue": "LISTENING",
+      "revision": 81,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.19466005265712738,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.549893227862428,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.169918310789421
+    },
+    {
+      "seconds": 6.275,
+      "cue": "LISTENING",
+      "revision": 82,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.1856367290019989,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.549893227862428,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.261757116651088
+    },
+    {
+      "seconds": 6.371,
+      "cue": "LISTENING",
+      "revision": 83,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.18125341832637787,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.307734236866747
+    },
+    {
+      "seconds": 6.467,
+      "cue": "LISTENING",
+      "revision": 84,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.18125341832637787,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.307734236866747
+    },
+    {
+      "seconds": 6.562,
+      "cue": "PROCESSING",
+      "revision": 86,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.18125341832637787,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.326947571836348
+    },
+    {
+      "seconds": 6.657,
+      "cue": "PROCESSING",
+      "revision": 87,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.18125341832637787,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.326947571836348
+    },
+    {
+      "seconds": 6.752,
+      "cue": "PROCESSING",
+      "revision": 88,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.18992973864078522,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.326947571836348
+    },
+    {
+      "seconds": 6.848,
+      "cue": "PROCESSING",
+      "revision": 89,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.2019164115190506,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.326947571836348
+    },
+    {
+      "seconds": 6.94,
+      "cue": "PROCESSING",
+      "revision": 90,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.21976259350776672,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.326947571836348
+    },
+    {
+      "seconds": 7.027,
+      "cue": "PROCESSING",
+      "revision": 92,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.27341851592063904,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.326947571836348
+    },
+    {
+      "seconds": 7.122,
+      "cue": "PROCESSING",
+      "revision": 93,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.30848994851112366,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.326947571836348
+    },
+    {
+      "seconds": 7.218,
+      "cue": "PROCESSING",
+      "revision": 94,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.34806185960769653,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.319269240779556
+    },
+    {
+      "seconds": 7.313,
+      "cue": "PROCESSING",
+      "revision": 95,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.39109912514686584,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.319269240779556
+    },
+    {
+      "seconds": 7.406,
+      "cue": "PROCESSING",
+      "revision": 96,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.43640607595443726,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.319269240779556
+    },
+    {
+      "seconds": 7.498,
+      "cue": "PROCESSING",
+      "revision": 98,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.5285971760749817,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.319269240779556
+    },
+    {
+      "seconds": 7.587,
+      "cue": "PROCESSING",
+      "revision": 99,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.5728173851966858,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.319269240779556
+    },
+    {
+      "seconds": 7.683,
+      "cue": "PROCESSING",
+      "revision": 100,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6140971779823303,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.319269240779556
+    },
+    {
+      "seconds": 7.778,
+      "cue": "PROCESSING",
+      "revision": 101,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6513214111328125,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.319269240779556
+    },
+    {
+      "seconds": 7.87,
+      "cue": "PROCESSING",
+      "revision": 102,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6835676431655884,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.319269240779556
+    },
+    {
+      "seconds": 7.964,
+      "cue": "PROCESSING",
+      "revision": 104,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7307527661323547,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.319269240779556
+    },
+    {
+      "seconds": 8.057,
+      "cue": "PROCESSING",
+      "revision": 105,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7453399300575256,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.319269240779556
+    },
+    {
+      "seconds": 8.151,
+      "cue": "PROCESSING",
+      "revision": 106,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7543632984161377,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.324966958501183
+    },
+    {
+      "seconds": 8.258,
+      "cue": "PROCESSING",
+      "revision": 107,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7587465643882751,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.324966958501183
+    },
+    {
+      "seconds": 8.339,
+      "cue": "PROCESSING",
+      "revision": 108,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7587465643882751,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.06852804019207596
+    },
+    {
+      "seconds": 8.439,
+      "cue": "PROCESSING",
+      "revision": 110,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7587465643882751,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 14.891531108875453
+    },
+    {
+      "seconds": 8.531,
+      "cue": "SPEAKING",
+      "revision": 111,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7587465643882751,
+        "aa": 0.0,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.635804477513708,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 14.066211572053216
+    },
+    {
+      "seconds": 8.627,
+      "cue": "SPEAKING",
+      "revision": 112,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7514901757240295,
+        "aa": 0.3596031963825226,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.460398879695423,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 10.712123339957435
+    },
+    {
+      "seconds": 8.719,
+      "cue": "SPEAKING",
+      "revision": 113,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.741137683391571,
+        "aa": 0.48026615381240845,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 4.23865146001023,
+        "joint.neck": 1.0564622443560834,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 7.053066928639582
+    },
+    {
+      "seconds": 8.814,
+      "cue": "SPEAKING",
+      "revision": 114,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.725623369216919,
+        "aa": 0.5207539796829224,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 3.909292263893582,
+        "joint.neck": 0.9219529623089315,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 5.268661532410277
+    },
+    {
+      "seconds": 8.906,
+      "cue": "SPEAKING",
+      "revision": 116,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6784260272979736,
+        "aa": 0.5389299988746643,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.9412032652034084,
+        "joint.neck": 0.6852814128607521,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 5.1648028160131805
+    },
+    {
+      "seconds": 8.995,
+      "cue": "SPEAKING",
+      "revision": 117,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.647182047367096,
+        "aa": 0.5389299988746643,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.3517281529305096,
+        "joint.neck": 0.5439249590664746,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 5.361466908811492
+    },
+    {
+      "seconds": 9.091,
+      "cue": "SPEAKING",
+      "revision": 118,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6115649938583374,
+        "aa": 0.5409443974494934,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.7905113241218855,
+        "joint.neck": 0.4130676292093849,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.540919078036465
+    },
+    {
+      "seconds": 9.183,
+      "cue": "SPEAKING",
+      "revision": 119,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.5723741054534912,
+        "aa": 0.5409443974494934,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.474026886451482,
+        "joint.neck": 0.35827357805602417,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.932897981754764
+    },
+    {
+      "seconds": 9.275,
+      "cue": "SPEAKING",
+      "revision": 120,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.5305600762367249,
+        "aa": 0.5409443974494934,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.6804664105541653,
+        "joint.neck": 0.4297827061763253,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 7.038728140917909
+    },
+    {
+      "seconds": 9.369,
+      "cue": "SPEAKING",
+      "revision": 122,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.44335487484931946,
+        "aa": 0.5409443974494934,
+        "blink": 0.625806450843811
+      },
+      "degrees": {
+        "joint.head": 3.1672529808421817,
+        "joint.neck": 0.8079353397958329,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.65015434560403
+    },
+    {
+      "seconds": 9.463,
+      "cue": "SPEAKING",
+      "revision": 123,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.4002205729484558,
+        "aa": 0.5409443974494934,
+        "blink": 0.8709677457809448
+      },
+      "degrees": {
+        "joint.head": 4.064027784835758,
+        "joint.neck": 1.0302057924905221,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.7842282488151815
+    },
+    {
+      "seconds": 9.557,
+      "cue": "SPEAKING",
+      "revision": 124,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.35888755321502686,
+        "aa": 0.5409443974494934,
+        "blink": 0.3612903356552124
+      },
+      "degrees": {
+        "joint.head": 4.955141784912221,
+        "joint.neck": 1.2480194815139778,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.7842282488151815
+    },
+    {
+      "seconds": 9.651,
+      "cue": "SPEAKING",
+      "revision": 125,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.32039400935173035,
+        "aa": 0.5409443974494934,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 5.799646127976574,
+        "joint.neck": 1.4553233415004083,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 7.688198781061497
+    },
+    {
+      "seconds": 9.747,
+      "cue": "SPEAKING",
+      "revision": 126,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.28566160798072815,
+        "aa": 0.5409443974494934,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 6.568874896781056,
+        "joint.neck": 1.6437349783889907,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 8.86788011022465
+    },
+    {
+      "seconds": 9.84,
+      "cue": "SPEAKING",
+      "revision": 128,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.23031678795814514,
+        "aa": 0.5409443974494934,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 7.804482109873791,
+        "joint.neck": 1.9455439336983826,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 10.693228453442241
+    },
+    {
+      "seconds": 9.938,
+      "cue": "SPEAKING",
+      "revision": 129,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.21056336164474487,
+        "aa": 0.5409443974494934,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 8.247481153162488,
+        "joint.neck": 2.0535831168250573,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 11.347147291426685
+    },
+    {
+      "seconds": 10.035,
+      "cue": "SPEAKING",
+      "revision": 130,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.19619978964328766,
+        "aa": 0.5409443974494934,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 8.570286140540434,
+        "joint.neck": 2.1321229679507088,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 11.818259903739454
+    },
+    {
+      "seconds": 10.128,
+      "cue": "SPEAKING",
+      "revision": 131,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.1868954449892044,
+        "aa": 0.5409443974494934,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 8.779266453642038,
+        "joint.neck": 2.1321229679507088,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 12.121102416789086
+    },
+    {
+      "seconds": 10.221,
+      "cue": "SPEAKING",
+      "revision": 132,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.1819351762533188,
+        "aa": 0.5409443974494934,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 8.890997342342216,
+        "joint.neck": 2.211059385086525,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 12.275641565528671
+    },
+    {
+      "seconds": 10.318,
+      "cue": "SPEAKING",
+      "revision": 134,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.1819351762533188,
+        "aa": 0.5409443974494934,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 8.890997342342216,
+        "joint.neck": 2.211059385086525,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 12.34164558228469
+    },
+    {
+      "seconds": 10.403,
+      "cue": "SPEAKING",
+      "revision": 135,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.1819351762533188,
+        "aa": 0.5409443974494934,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 8.890997342342216,
+        "joint.neck": 2.211059385086525,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 12.33160207568872
+    },
+    {
+      "seconds": 10.499,
+      "cue": "SPEAKING",
+      "revision": 136,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.1819351762533188,
+        "aa": 0.5409443974494934,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 8.890997342342216,
+        "joint.neck": 2.211059385086525,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 12.26337029168258
+    },
+    {
+      "seconds": 10.595,
+      "cue": "IDLE",
+      "revision": 137,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.18992973864078522,
+        "aa": 0.5409443974494934,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 8.760864081592809,
+        "joint.neck": 2.211059385086525,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 12.092215303090516
+    },
+    {
+      "seconds": 10.689,
+      "cue": "IDLE",
+      "revision": 138,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.2019164115190506,
+        "aa": 0.1815968155860901,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 8.551160092559801,
+        "joint.neck": 2.211059385086525,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 11.798074133958169
+    },
+    {
+      "seconds": 10.777,
+      "cue": "IDLE",
+      "revision": 140,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.24366351962089539,
+        "aa": 0.020161783322691917,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 7.822326496971566,
+        "joint.neck": 1.9499643667677085,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 10.743249349407765
+    },
+    {
+      "seconds": 10.875,
+      "cue": "IDLE",
+      "revision": 141,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.27341851592063904,
+        "aa": 0.006765180267393589,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 7.304645479817401,
+        "joint.neck": 1.8238609680221989,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 9.983500061947032
+    },
+    {
+      "seconds": 10.962,
+      "cue": "IDLE",
+      "revision": 142,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.30848994851112366,
+        "aa": 0.002270020544528961,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 6.6962742437580225,
+        "joint.neck": 1.6753351118890853,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 9.080724624690369
+    },
+    {
+      "seconds": 11.059,
+      "cue": "IDLE",
+      "revision": 143,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.34806185960769653,
+        "aa": 0.002270020544528961,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 6.0132199382625355,
+        "joint.neck": 1.5065890512781752,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 8.093602770965651
+    },
+    {
+      "seconds": 11.154,
+      "cue": "IDLE",
+      "revision": 144,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.39109912514686584,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 5.2762350293098335,
+        "joint.neck": 1.327047187810745,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.971087325558584
+    },
+    {
+      "seconds": 11.244,
+      "cue": "IDLE",
+      "revision": 146,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.4826854169368744,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 3.743370100391427,
+        "joint.neck": 0.9503789952490361,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.232550973178852
+    },
+    {
+      "seconds": 11.34,
+      "cue": "IDLE",
+      "revision": 147,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.5285971760749817,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 3.011164277688302,
+        "joint.neck": 0.7702436036619117,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.421909085323905
+    },
+    {
+      "seconds": 11.432,
+      "cue": "IDLE",
+      "revision": 148,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.5728173851966858,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.3573795550906698,
+        "joint.neck": 0.6039293568595779,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 5.953806823545081
+    },
+    {
+      "seconds": 11.525,
+      "cue": "IDLE",
+      "revision": 149,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6140971779823303,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.8422221243962429,
+        "joint.neck": 0.47642220175613853,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 6.000836300933199
+    },
+    {
+      "seconds": 11.619,
+      "cue": "IDLE",
+      "revision": 150,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6513214111328125,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.536425836928337,
+        "joint.neck": 0.38562899939728346,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 5.96956817057726
+    },
+    {
+      "seconds": 11.717,
+      "cue": "IDLE",
+      "revision": 152,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7101649045944214,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.5816104021236088,
+        "joint.neck": 0.3732526271885324,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 5.74688706247382
+    },
+    {
+      "seconds": 11.811,
+      "cue": "IDLE",
+      "revision": 153,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7307527661323547,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.749831872080996,
+        "joint.neck": 0.4073435455705108,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 5.618887022159399
+    },
+    {
+      "seconds": 11.907,
+      "cue": "IDLE",
+      "revision": 154,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7453399300575256,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.9032434640356368,
+        "joint.neck": 0.43879381663943184,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 5.277867104864666
+    },
+    {
+      "seconds": 12.003,
+      "cue": "IDLE",
+      "revision": 155,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7543632984161377,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.008883241324384,
+        "joint.neck": 0.43879381663943184,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 4.810188419068125
+    },
+    {
+      "seconds": 12.098,
+      "cue": "IDLE",
+      "revision": 156,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7587465643882751,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.0627104437808987,
+        "joint.neck": 0.43879381663943184,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 3.883374193448281
+    },
+    {
+      "seconds": 12.186,
+      "cue": "IDLE",
+      "revision": 158,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7587465643882751,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.0627104437808987,
+        "joint.neck": 0.48132548254555524,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.2583447805874046
+    },
+    {
+      "seconds": 12.275,
+      "cue": "IDLE",
+      "revision": 159,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7587465643882751,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.0627104437808987,
+        "joint.neck": 0.48132548254555524,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.2583447805874046
+    },
+    {
+      "seconds": 12.371,
+      "cue": "IDLE",
+      "revision": 160,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7587465643882751,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.0627104437808987,
+        "joint.neck": 0.48132548254555524,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.2583447805874046
+    },
+    {
+      "seconds": 12.467,
+      "cue": "IDLE",
+      "revision": 161,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7500702738761902,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.0627104437808987,
+        "joint.neck": 0.48132548254555524,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.2350022454076006
+    },
+    {
+      "seconds": 12.56,
+      "cue": "IDLE",
+      "revision": 162,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7380836009979248,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 2.0627104437808987,
+        "joint.neck": 0.48132548254555524,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.2071618729059423
+    },
+    {
+      "seconds": 12.658,
+      "cue": "IDLE",
+      "revision": 164,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6963365077972412,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.9639631963709467,
+        "joint.neck": 0.48132548254555524,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.173570875602372
+    },
+    {
+      "seconds": 12.744,
+      "cue": "IDLE",
+      "revision": 165,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6665814518928528,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.9639631963709467,
+        "joint.neck": 0.48132548254555524,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.2071618729059423
+    },
+    {
+      "seconds": 12.851,
+      "cue": "IDLE",
+      "revision": 166,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6315100789070129,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.8481608153516937,
+        "joint.neck": 0.48132548254555524,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.2676835592207576
+    },
+    {
+      "seconds": 12.945,
+      "cue": "IDLE",
+      "revision": 167,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.5919381380081177,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.7773485823949373,
+        "joint.neck": 0.48132548254555524,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.2676835592207576
+    },
+    {
+      "seconds": 13.027,
+      "cue": "IDLE",
+      "revision": 168,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.548900842666626,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.699916183560809,
+        "joint.neck": 0.39366380764155207,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.2676835592207576
+    },
+    {
+      "seconds": 13.121,
+      "cue": "IDLE",
+      "revision": 170,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.4573145806789398,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.5359163198051005,
+        "joint.neck": 0.39366380764155207,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.214596626430966
+    },
+    {
+      "seconds": 13.219,
+      "cue": "IDLE",
+      "revision": 171,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.4114028215408325,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.453708983964905,
+        "joint.neck": 0.39366380764155207,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.214596626430966
+    },
+    {
+      "seconds": 13.315,
+      "cue": "IDLE",
+      "revision": 172,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.36718258261680603,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.3739911437061803,
+        "joint.neck": 0.31403502499694835,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 2.0271131667063633
+    },
+    {
+      "seconds": 13.408,
+      "cue": "IDLE",
+      "revision": 173,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.3259028196334839,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.3002350992604452,
+        "joint.neck": 0.31403502499694835,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.9052986285346005
+    },
+    {
+      "seconds": 13.501,
+      "cue": "IDLE",
+      "revision": 174,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.2886785864830017,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.2335106604857384,
+        "joint.neck": 0.31403502499694835,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.7694039407941218
+    },
+    {
+      "seconds": 13.594,
+      "cue": "IDLE",
+      "revision": 176,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.22983509302139282,
+        "aa": 0.0002555822138674557,
+        "blink": 0.42580646276474
+      },
+      "degrees": {
+        "joint.head": 1.1288120486767088,
+        "joint.neck": 0.31403502499694835,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.505549650857038
+    },
+    {
+      "seconds": 13.683,
+      "cue": "IDLE",
+      "revision": 177,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.20924723148345947,
+        "aa": 0.0002555822138674557,
+        "blink": 0.9290322661399841
+      },
+      "degrees": {
+        "joint.head": 1.1288120486767088,
+        "joint.neck": 0.31403502499694835,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.3556396383242382
+    },
+    {
+      "seconds": 13.778,
+      "cue": "IDLE",
+      "revision": 178,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.19466005265712738,
+        "aa": 0.0002555822138674557,
+        "blink": 0.5677419304847717
+      },
+      "degrees": {
+        "joint.head": 1.1288120486767088,
+        "joint.neck": 0.31403502499694835,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.2143256297534275
+    },
+    {
+      "seconds": 13.871,
+      "cue": "IDLE",
+      "revision": 179,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.1856367290019989,
+        "aa": 0.0002555822138674557,
+        "blink": 0.06451612710952759
+      },
+      "degrees": {
+        "joint.head": 1.0482810821257729,
+        "joint.neck": 0.31403502499694835,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.0856923817001174
+    },
+    {
+      "seconds": 13.972,
+      "cue": "IDLE",
+      "revision": 180,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.18125341832637787,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0482810821257729,
+        "joint.neck": 0.31403502499694835,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.0467867287259254
+    },
+    {
+      "seconds": 14.065,
+      "cue": "IDLE",
+      "revision": 182,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.18125341832637787,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0482810821257729,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.9039492639803952
+    },
+    {
+      "seconds": 14.15,
+      "cue": "IDLE",
+      "revision": 183,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.18125341832637787,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0482810821257729,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.8402275584337644
+    },
+    {
+      "seconds": 14.245,
+      "cue": "IDLE",
+      "revision": 184,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.18125341832637787,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0482810821257729,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.8402275584337644
+    },
+    {
+      "seconds": 14.338,
+      "cue": "IDLE",
+      "revision": 185,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.18992973864078522,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0482810821257729,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.8402275584337644
+    },
+    {
+      "seconds": 14.435,
+      "cue": "IDLE",
+      "revision": 186,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.2019164115190506,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0482810821257729,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 0.8146883779665594
+    },
+    {
+      "seconds": 14.529,
+      "cue": "IDLE",
+      "revision": 188,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.24366351962089539,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0482810821257729,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.0490274605759675
+    },
+    {
+      "seconds": 14.627,
+      "cue": "IDLE",
+      "revision": 189,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.27341851592063904,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0482810821257729,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.2220357840502707
+    },
+    {
+      "seconds": 14.723,
+      "cue": "IDLE",
+      "revision": 190,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.30848994851112366,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0482810821257729,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.4033006043398604
+    },
+    {
+      "seconds": 14.818,
+      "cue": "IDLE",
+      "revision": 191,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.34806185960769653,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0482810821257729,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.4033006043398604
+    },
+    {
+      "seconds": 14.91,
+      "cue": "IDLE",
+      "revision": 192,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.39109912514686584,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0482810821257729,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.652757581052954
+    },
+    {
+      "seconds": 14.996,
+      "cue": "IDLE",
+      "revision": 194,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.4826854169368744,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0482810821257729,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.8900374987282222
+    },
+    {
+      "seconds": 15.091,
+      "cue": "IDLE",
+      "revision": 195,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.5285971760749817,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0482810821257729,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.8900374987282222
+    },
+    {
+      "seconds": 15.188,
+      "cue": "IDLE",
+      "revision": 196,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.5728173851966858,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0482810821257729,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.8900374987282222
+    },
+    {
+      "seconds": 15.283,
+      "cue": "IDLE",
+      "revision": 197,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6140971779823303,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0482810821257729,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.8900374987282222
+    },
+    {
+      "seconds": 15.377,
+      "cue": "IDLE",
+      "revision": 198,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.6513214111328125,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0482810821257729,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.8900374987282222
+    },
+    {
+      "seconds": 15.475,
+      "cue": "IDLE",
+      "revision": 200,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7101649045944214,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0482810821257729,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.7480417275483848
+    },
+    {
+      "seconds": 15.563,
+      "cue": "IDLE",
+      "revision": 201,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7307527661323547,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0482810821257729,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.6284260276831926
+    },
+    {
+      "seconds": 15.651,
+      "cue": "IDLE",
+      "revision": 202,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7453399300575256,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0482810821257729,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.4877687522686358
+    },
+    {
+      "seconds": 15.747,
+      "cue": "IDLE",
+      "revision": 203,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7543632984161377,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0482810821257729,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.348112986468918
+    },
+    {
+      "seconds": 15.84,
+      "cue": "IDLE",
+      "revision": 204,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7587465643882751,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0482810821257729,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.2104521368248875
+    },
+    {
+      "seconds": 15.933,
+      "cue": "IDLE",
+      "revision": 206,
+      "pressure": "moderate",
+      "weights": {
+        "uesBreath": 0.7587465643882751,
+        "aa": 0.0002555822138674557,
+        "blink": 0.0
+      },
+      "degrees": {
+        "joint.head": 1.0482810821257729,
+        "joint.neck": 0.23738813362255598,
+        "joint.left_upper_arm": 59.321879210942896,
+        "joint.left_eye": 0.05595291023658669
+      },
+      "peak_hair_deg": 1.2492731551965734
+    }
+  ],
+  "resource_series": [
+    {
+      "seconds": 0.0,
+      "pressure": "moderate",
+      "timer_interval_ms": 66,
+      "resources": {
+        "schema_version": 2,
+        "record_type": "resource_sample",
+        "timestamp_utc": "2026-12-11T20:01:57.425380+00:00",
+        "sampling_interval_seconds": 2.9219999999913853,
+        "system": {
+          "physical_ram_total_bytes": 16395866112,
+          "physical_ram_available_bytes": 2084683776,
+          "physical_ram_used_percent": 87.3,
+          "commit_charge_bytes": 34311667712,
+          "commit_limit_bytes": 36046622720,
+          "commit_percent": 95.18691384356131,
+          "pages_per_second": null,
+          "page_reads_per_second": null,
+          "paging_activity_counters_available": false,
+          "pagefile": null,
+          "total_cpu_percent": 67.1,
+          "cpu_percent_primed": true,
+          "logical_cpu_count": 12
+        },
+        "jarvis": {
+          "root_pid": 32068,
+          "process_count": 1,
+          "thread_count": 74,
+          "working_set_bytes": 350691328,
+          "private_bytes": 434864128,
+          "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+          "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+          "cpu_time_user_seconds": 2.96875,
+          "cpu_time_system_seconds": 1.84375,
+          "cpu_percent_one_core_sum": 133.7,
+          "cpu_percent_system_capacity": 11.141666666666666,
+          "cpu_percent_valid_process_count": 1,
+          "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+          "processes": [
+            {
+              "pid": 32068,
+              "parent_pid": 41896,
+              "ownership_classification": "jarvis_root",
+              "working_set_bytes": 350691328,
+              "private_bytes": 434864128,
+              "private_bytes_source": "psutil.memory_info.private",
+              "cpu_time_user_seconds": 2.96875,
+              "cpu_time_system_seconds": 1.84375,
+              "cpu_time_delta_seconds": 3.90625,
+              "cpu_percent_one_core": 133.7,
+              "cpu_percent_system_capacity": 11.141666666666666,
+              "thread_count": 74,
+              "cpu_delta_interval_seconds": 2.9219999999913853
+            }
+          ]
+        },
+        "runtime": null,
+        "event_bus": null,
+        "resource_manager": null,
+        "resource_retention": null
+      },
+      "dxgi": {
+        "adapters": [
+          {
+            "adapter": "AMD Radeon 740M Graphics",
+            "index": 0,
+            "vendor_id": 4098,
+            "device_id": 6401,
+            "software": false,
+            "dedicated_capacity_bytes": 481173504,
+            "shared_capacity_bytes": 8197933056,
+            "luid": "00000000:00011e99",
+            "local": {
+              "usage_bytes": 8806400,
+              "budget_bytes": 7976715776
+            },
+            "non_local": {
+              "usage_bytes": 0,
+              "budget_bytes": 0
+            }
+          },
+          {
+            "adapter": "NVIDIA GeForce RTX 3050 Laptop GPU",
+            "index": 1,
+            "vendor_id": 4318,
+            "device_id": 9634,
+            "software": false,
+            "dedicated_capacity_bytes": 4154458112,
+            "shared_capacity_bytes": 8197933056,
+            "luid": "00000000:38d7f0b3",
+            "local": {
+              "usage_bytes": 76529664,
+              "budget_bytes": 3531289396
+            },
+            "non_local": {
+              "usage_bytes": 68087808,
+              "budget_bytes": 7519600948
+            }
+          },
+          {
+            "adapter": "Microsoft Basic Render Driver",
+            "index": 2,
+            "vendor_id": 5140,
+            "device_id": 140,
+            "software": true,
+            "dedicated_capacity_bytes": 0,
+            "shared_capacity_bytes": 8197933056,
+            "luid": "00000000:00013b5e",
+            "local": {
+              "usage_bytes": 0,
+              "budget_bytes": 7519600948
+            },
+            "non_local": {
+              "usage_bytes": 0,
+              "budget_bytes": 0
+            }
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "seconds": 5.059,
+      "pressure": "moderate",
+      "timer_interval_ms": 66,
+      "resources": {
+        "schema_version": 2,
+        "record_type": "resource_sample",
+        "timestamp_utc": "2026-12-11T20:02:02.480523+00:00",
+        "sampling_interval_seconds": 0.6400000000139698,
+        "system": {
+          "physical_ram_total_bytes": 16395866112,
+          "physical_ram_available_bytes": 2067308544,
+          "physical_ram_used_percent": 87.4,
+          "commit_charge_bytes": 34321022976,
+          "commit_limit_bytes": 36046622720,
+          "commit_percent": 95.21286707660806,
+          "pages_per_second": null,
+          "page_reads_per_second": null,
+          "paging_activity_counters_available": false,
+          "pagefile": null,
+          "total_cpu_percent": 44.9,
+          "cpu_percent_primed": true,
+          "logical_cpu_count": 12
+        },
+        "jarvis": {
+          "root_pid": 32068,
+          "process_count": 1,
+          "thread_count": 76,
+          "working_set_bytes": 354672640,
+          "private_bytes": 439058432,
+          "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+          "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+          "cpu_time_user_seconds": 4.34375,
+          "cpu_time_system_seconds": 2.15625,
+          "cpu_percent_one_core_sum": 31.7,
+          "cpu_percent_system_capacity": 2.6416666666666666,
+          "cpu_percent_valid_process_count": 1,
+          "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+          "processes": [
+            {
+              "pid": 32068,
+              "parent_pid": 41896,
+              "ownership_classification": "jarvis_root",
+              "working_set_bytes": 354672640,
+              "private_bytes": 439058432,
+              "private_bytes_source": "psutil.memory_info.private",
+              "cpu_time_user_seconds": 4.34375,
+              "cpu_time_system_seconds": 2.15625,
+              "cpu_time_delta_seconds": 0.203125,
+              "cpu_percent_one_core": 31.7,
+              "cpu_percent_system_capacity": 2.6416666666666666,
+              "thread_count": 76,
+              "cpu_delta_interval_seconds": 0.6400000000139698
+            }
+          ]
+        },
+        "runtime": null,
+        "event_bus": null,
+        "resource_manager": null,
+        "resource_retention": null
+      },
+      "dxgi": {
+        "adapters": [
+          {
+            "adapter": "AMD Radeon 740M Graphics",
+            "index": 0,
+            "vendor_id": 4098,
+            "device_id": 6401,
+            "software": false,
+            "dedicated_capacity_bytes": 481173504,
+            "shared_capacity_bytes": 8197933056,
+            "luid": "00000000:00011e99",
+            "local": {
+              "usage_bytes": 8806400,
+              "budget_bytes": 7976715776
+            },
+            "non_local": {
+              "usage_bytes": 0,
+              "budget_bytes": 0
+            }
+          },
+          {
+            "adapter": "NVIDIA GeForce RTX 3050 Laptop GPU",
+            "index": 1,
+            "vendor_id": 4318,
+            "device_id": 9634,
+            "software": false,
+            "dedicated_capacity_bytes": 4154458112,
+            "shared_capacity_bytes": 8197933056,
+            "luid": "00000000:38d7f0b3",
+            "local": {
+              "usage_bytes": 76464128,
+              "budget_bytes": 3531289396
+            },
+            "non_local": {
+              "usage_bytes": 5107712,
+              "budget_bytes": 7519600948
+            }
+          },
+          {
+            "adapter": "Microsoft Basic Render Driver",
+            "index": 2,
+            "vendor_id": 5140,
+            "device_id": 140,
+            "software": true,
+            "dedicated_capacity_bytes": 0,
+            "shared_capacity_bytes": 8197933056,
+            "luid": "00000000:00013b5e",
+            "local": {
+              "usage_bytes": 0,
+              "budget_bytes": 7519600948
+            },
+            "non_local": {
+              "usage_bytes": 0,
+              "budget_bytes": 0
+            }
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "seconds": 10.128,
+      "pressure": "moderate",
+      "timer_interval_ms": 66,
+      "resources": {
+        "schema_version": 2,
+        "record_type": "resource_sample",
+        "timestamp_utc": "2026-12-11T20:02:07.550706+00:00",
+        "sampling_interval_seconds": 5.062999999994645,
+        "system": {
+          "physical_ram_total_bytes": 16395866112,
+          "physical_ram_available_bytes": 2011303936,
+          "physical_ram_used_percent": 87.7,
+          "commit_charge_bytes": 34346840064,
+          "commit_limit_bytes": 36046622720,
+          "commit_percent": 95.28448845484517,
+          "pages_per_second": null,
+          "page_reads_per_second": null,
+          "paging_activity_counters_available": false,
+          "pagefile": null,
+          "total_cpu_percent": 57.6,
+          "cpu_percent_primed": true,
+          "logical_cpu_count": 12
+        },
+        "jarvis": {
+          "root_pid": 32068,
+          "process_count": 1,
+          "thread_count": 76,
+          "working_set_bytes": 291717120,
+          "private_bytes": 375578624,
+          "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+          "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+          "cpu_time_user_seconds": 5.71875,
+          "cpu_time_system_seconds": 2.59375,
+          "cpu_percent_one_core_sum": 35.8,
+          "cpu_percent_system_capacity": 2.983333333333333,
+          "cpu_percent_valid_process_count": 1,
+          "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+          "processes": [
+            {
+              "pid": 32068,
+              "parent_pid": 41896,
+              "ownership_classification": "jarvis_root",
+              "working_set_bytes": 291717120,
+              "private_bytes": 375578624,
+              "private_bytes_source": "psutil.memory_info.private",
+              "cpu_time_user_seconds": 5.71875,
+              "cpu_time_system_seconds": 2.59375,
+              "cpu_time_delta_seconds": 1.8125,
+              "cpu_percent_one_core": 35.8,
+              "cpu_percent_system_capacity": 2.983333333333333,
+              "thread_count": 76,
+              "cpu_delta_interval_seconds": 5.062999999994645
+            }
+          ]
+        },
+        "runtime": null,
+        "event_bus": null,
+        "resource_manager": null,
+        "resource_retention": null
+      },
+      "dxgi": {
+        "adapters": [
+          {
+            "adapter": "AMD Radeon 740M Graphics",
+            "index": 0,
+            "vendor_id": 4098,
+            "device_id": 6401,
+            "software": false,
+            "dedicated_capacity_bytes": 481173504,
+            "shared_capacity_bytes": 8197933056,
+            "luid": "00000000:00011e99",
+            "local": {
+              "usage_bytes": 8806400,
+              "budget_bytes": 7976715776
+            },
+            "non_local": {
+              "usage_bytes": 0,
+              "budget_bytes": 0
+            }
+          },
+          {
+            "adapter": "NVIDIA GeForce RTX 3050 Laptop GPU",
+            "index": 1,
+            "vendor_id": 4318,
+            "device_id": 9634,
+            "software": false,
+            "dedicated_capacity_bytes": 4154458112,
+            "shared_capacity_bytes": 8197933056,
+            "luid": "00000000:38d7f0b3",
+            "local": {
+              "usage_bytes": 76550144,
+              "budget_bytes": 3531289396
+            },
+            "non_local": {
+              "usage_bytes": 5259264,
+              "budget_bytes": 7519600948
+            }
+          },
+          {
+            "adapter": "Microsoft Basic Render Driver",
+            "index": 2,
+            "vendor_id": 5140,
+            "device_id": 140,
+            "software": true,
+            "dedicated_capacity_bytes": 0,
+            "shared_capacity_bytes": 8197933056,
+            "luid": "00000000:00013b5e",
+            "local": {
+              "usage_bytes": 0,
+              "budget_bytes": 7519600948
+            },
+            "non_local": {
+              "usage_bytes": 0,
+              "budget_bytes": 0
+            }
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "seconds": 15.188,
+      "pressure": "moderate",
+      "timer_interval_ms": 66,
+      "resources": {
+        "schema_version": 2,
+        "record_type": "resource_sample",
+        "timestamp_utc": "2026-12-11T20:02:12.614073+00:00",
+        "sampling_interval_seconds": 5.062000000005355,
+        "system": {
+          "physical_ram_total_bytes": 16395866112,
+          "physical_ram_available_bytes": 1903046656,
+          "physical_ram_used_percent": 88.4,
+          "commit_charge_bytes": 34453938176,
+          "commit_limit_bytes": 36046622720,
+          "commit_percent": 95.58159843053392,
+          "pages_per_second": null,
+          "page_reads_per_second": null,
+          "paging_activity_counters_available": false,
+          "pagefile": null,
+          "total_cpu_percent": 68.4,
+          "cpu_percent_primed": true,
+          "logical_cpu_count": 12
+        },
+        "jarvis": {
+          "root_pid": 32068,
+          "process_count": 1,
+          "thread_count": 76,
+          "working_set_bytes": 291799040,
+          "private_bytes": 375578624,
+          "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+          "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+          "cpu_time_user_seconds": 7.0625,
+          "cpu_time_system_seconds": 3.046875,
+          "cpu_percent_one_core_sum": 35.5,
+          "cpu_percent_system_capacity": 2.9583333333333335,
+          "cpu_percent_valid_process_count": 1,
+          "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+          "processes": [
+            {
+              "pid": 32068,
+              "parent_pid": 41896,
+              "ownership_classification": "jarvis_root",
+              "working_set_bytes": 291799040,
+              "private_bytes": 375578624,
+              "private_bytes_source": "psutil.memory_info.private",
+              "cpu_time_user_seconds": 7.0625,
+              "cpu_time_system_seconds": 3.046875,
+              "cpu_time_delta_seconds": 1.796875,
+              "cpu_percent_one_core": 35.5,
+              "cpu_percent_system_capacity": 2.9583333333333335,
+              "thread_count": 76,
+              "cpu_delta_interval_seconds": 5.062000000005355
+            }
+          ]
+        },
+        "runtime": null,
+        "event_bus": null,
+        "resource_manager": null,
+        "resource_retention": null
+      },
+      "dxgi": {
+        "adapters": [
+          {
+            "adapter": "AMD Radeon 740M Graphics",
+            "index": 0,
+            "vendor_id": 4098,
+            "device_id": 6401,
+            "software": false,
+            "dedicated_capacity_bytes": 481173504,
+            "shared_capacity_bytes": 8197933056,
+            "luid": "00000000:00011e99",
+            "local": {
+              "usage_bytes": 8806400,
+              "budget_bytes": 7976715776
+            },
+            "non_local": {
+              "usage_bytes": 0,
+              "budget_bytes": 0
+            }
+          },
+          {
+            "adapter": "NVIDIA GeForce RTX 3050 Laptop GPU",
+            "index": 1,
+            "vendor_id": 4318,
+            "device_id": 9634,
+            "software": false,
+            "dedicated_capacity_bytes": 4154458112,
+            "shared_capacity_bytes": 8197933056,
+            "luid": "00000000:38d7f0b3",
+            "local": {
+              "usage_bytes": 76550144,
+              "budget_bytes": 3531289396
+            },
+            "non_local": {
+              "usage_bytes": 5259264,
+              "budget_bytes": 7519600948
+            }
+          },
+          {
+            "adapter": "Microsoft Basic Render Driver",
+            "index": 2,
+            "vendor_id": 5140,
+            "device_id": 140,
+            "software": true,
+            "dedicated_capacity_bytes": 0,
+            "shared_capacity_bytes": 8197933056,
+            "luid": "00000000:00013b5e",
+            "local": {
+              "usage_bytes": 0,
+              "budget_bytes": 7519600948
+            },
+            "non_local": {
+              "usage_bytes": 0,
+              "budget_bytes": 0
+            }
+          }
+        ],
+        "error": null
+      }
+    }
+  ],
+  "steady_seconds_requested": 16,
+  "startup_samples": [
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:54.541592+00:00",
+      "sampling_interval_seconds": null,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2305486848,
+        "physical_ram_used_percent": 85.9,
+        "commit_charge_bytes": 33929404416,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 94.12644474228291,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": null,
+        "cpu_percent_primed": false,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 7,
+        "working_set_bytes": 64995328,
+        "private_bytes": 31219712,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 0.4375,
+        "cpu_time_system_seconds": 0.515625,
+        "cpu_percent_one_core_sum": null,
+        "cpu_percent_system_capacity": null,
+        "cpu_percent_valid_process_count": 0,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 64995328,
+            "private_bytes": 31219712,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 0.4375,
+            "cpu_time_system_seconds": 0.515625,
+            "cpu_time_delta_seconds": null,
+            "cpu_percent_one_core": null,
+            "cpu_percent_system_capacity": null,
+            "thread_count": 7,
+            "cpu_delta_interval_seconds": null
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:54.644576+00:00",
+      "sampling_interval_seconds": 0.11000000001513399,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2295336960,
+        "physical_ram_used_percent": 86.0,
+        "commit_charge_bytes": 33933012992,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 94.13645559968842,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 21.6,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 8,
+        "working_set_bytes": 67969024,
+        "private_bytes": 34578432,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 0.46875,
+        "cpu_time_system_seconds": 0.546875,
+        "cpu_percent_one_core_sum": 66.5,
+        "cpu_percent_system_capacity": 5.541666666666667,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 67969024,
+            "private_bytes": 34578432,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 0.46875,
+            "cpu_time_system_seconds": 0.546875,
+            "cpu_time_delta_seconds": 0.0625,
+            "cpu_percent_one_core": 66.5,
+            "cpu_percent_system_capacity": 5.541666666666667,
+            "thread_count": 8,
+            "cpu_delta_interval_seconds": 0.11000000001513399
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:54.748501+00:00",
+      "sampling_interval_seconds": 0.10899999999674037,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2293481472,
+        "physical_ram_used_percent": 86.0,
+        "commit_charge_bytes": 33940160512,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 94.15628414244962,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 40.7,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 8,
+        "working_set_bytes": 72019968,
+        "private_bytes": 38313984,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 0.484375,
+        "cpu_time_system_seconds": 0.640625,
+        "cpu_percent_one_core_sum": 100.3,
+        "cpu_percent_system_capacity": 8.358333333333333,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 72019968,
+            "private_bytes": 38313984,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 0.484375,
+            "cpu_time_system_seconds": 0.640625,
+            "cpu_time_delta_seconds": 0.109375,
+            "cpu_percent_one_core": 100.3,
+            "cpu_percent_system_capacity": 8.358333333333333,
+            "thread_count": 8,
+            "cpu_delta_interval_seconds": 0.10899999999674037
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:54.867737+00:00",
+      "sampling_interval_seconds": 0.10899999999674037,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2298011648,
+        "physical_ram_used_percent": 86.0,
+        "commit_charge_bytes": 33912311808,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 94.07902668558238,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 35.1,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 8,
+        "working_set_bytes": 80080896,
+        "private_bytes": 41775104,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 0.578125,
+        "cpu_time_system_seconds": 0.671875,
+        "cpu_percent_one_core_sum": 114.7,
+        "cpu_percent_system_capacity": 9.558333333333334,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 80080896,
+            "private_bytes": 41775104,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 0.578125,
+            "cpu_time_system_seconds": 0.671875,
+            "cpu_time_delta_seconds": 0.125,
+            "cpu_percent_one_core": 114.7,
+            "cpu_percent_system_capacity": 9.558333333333334,
+            "thread_count": 8,
+            "cpu_delta_interval_seconds": 0.10899999999674037
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:54.971540+00:00",
+      "sampling_interval_seconds": 0.10999999998603016,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2291814400,
+        "physical_ram_used_percent": 86.0,
+        "commit_charge_bytes": 33885941760,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 94.00587129400843,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 31.9,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 11,
+        "working_set_bytes": 95023104,
+        "private_bytes": 55640064,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 0.59375,
+        "cpu_time_system_seconds": 0.75,
+        "cpu_percent_one_core_sum": 85.2,
+        "cpu_percent_system_capacity": 7.1000000000000005,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 95023104,
+            "private_bytes": 55640064,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 0.59375,
+            "cpu_time_system_seconds": 0.75,
+            "cpu_time_delta_seconds": 0.09375,
+            "cpu_percent_one_core": 85.2,
+            "cpu_percent_system_capacity": 7.1000000000000005,
+            "thread_count": 11,
+            "cpu_delta_interval_seconds": 0.10999999998603016
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:55.073969+00:00",
+      "sampling_interval_seconds": 0.1090000000258442,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2289557504,
+        "physical_ram_used_percent": 86.0,
+        "commit_charge_bytes": 33887956992,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 94.01146192039153,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 37.2,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 11,
+        "working_set_bytes": 99405824,
+        "private_bytes": 58687488,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 0.640625,
+        "cpu_time_system_seconds": 0.8125,
+        "cpu_percent_one_core_sum": 100.3,
+        "cpu_percent_system_capacity": 8.358333333333333,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 99405824,
+            "private_bytes": 58687488,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 0.640625,
+            "cpu_time_system_seconds": 0.8125,
+            "cpu_time_delta_seconds": 0.109375,
+            "cpu_percent_one_core": 100.3,
+            "cpu_percent_system_capacity": 8.358333333333333,
+            "thread_count": 11,
+            "cpu_delta_interval_seconds": 0.1090000000258442
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:55.657516+00:00",
+      "sampling_interval_seconds": 0.09399999998277053,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2290634752,
+        "physical_ram_used_percent": 86.0,
+        "commit_charge_bytes": 34007269376,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 94.34245654623147,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 32.9,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 12,
+        "working_set_bytes": 108093440,
+        "private_bytes": 109600768,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 0.71875,
+        "cpu_time_system_seconds": 0.859375,
+        "cpu_percent_one_core_sum": 133.0,
+        "cpu_percent_system_capacity": 11.083333333333334,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 108093440,
+            "private_bytes": 109600768,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 0.71875,
+            "cpu_time_system_seconds": 0.859375,
+            "cpu_time_delta_seconds": 0.125,
+            "cpu_percent_one_core": 133.0,
+            "cpu_percent_system_capacity": 11.083333333333334,
+            "thread_count": 12,
+            "cpu_delta_interval_seconds": 0.09399999998277053
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:55.760810+00:00",
+      "sampling_interval_seconds": 0.5940000000118744,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2235797504,
+        "physical_ram_used_percent": 86.4,
+        "commit_charge_bytes": 34053328896,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 94.47023417565816,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 51.0,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 20,
+        "working_set_bytes": 182624256,
+        "private_bytes": 183193600,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 1.125,
+        "cpu_time_system_seconds": 1.03125,
+        "cpu_percent_one_core_sum": 97.3,
+        "cpu_percent_system_capacity": 8.108333333333333,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 182624256,
+            "private_bytes": 183193600,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 1.125,
+            "cpu_time_system_seconds": 1.03125,
+            "cpu_time_delta_seconds": 0.578125,
+            "cpu_percent_one_core": 97.3,
+            "cpu_percent_system_capacity": 8.108333333333333,
+            "thread_count": 20,
+            "cpu_delta_interval_seconds": 0.5940000000118744
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:55.863976+00:00",
+      "sampling_interval_seconds": 0.09299999999348074,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2221858816,
+        "physical_ram_used_percent": 86.4,
+        "commit_charge_bytes": 34053984256,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 94.47205226553885,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 63.2,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 21,
+        "working_set_bytes": 193998848,
+        "private_bytes": 214183936,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 1.15625,
+        "cpu_time_system_seconds": 1.109375,
+        "cpu_percent_one_core_sum": 117.6,
+        "cpu_percent_system_capacity": 9.799999999999999,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 193998848,
+            "private_bytes": 214183936,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 1.15625,
+            "cpu_time_system_seconds": 1.109375,
+            "cpu_time_delta_seconds": 0.109375,
+            "cpu_percent_one_core": 117.6,
+            "cpu_percent_system_capacity": 9.799999999999999,
+            "thread_count": 21,
+            "cpu_delta_interval_seconds": 0.09299999999348074
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:55.967976+00:00",
+      "sampling_interval_seconds": 0.10999999998603016,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2202202112,
+        "physical_ram_used_percent": 86.6,
+        "commit_charge_bytes": 34071236608,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 94.5199134816478,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 63.4,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 23,
+        "working_set_bytes": 200753152,
+        "private_bytes": 225980416,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 1.171875,
+        "cpu_time_system_seconds": 1.1875,
+        "cpu_percent_one_core_sum": 85.2,
+        "cpu_percent_system_capacity": 7.1000000000000005,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 200753152,
+            "private_bytes": 225980416,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 1.171875,
+            "cpu_time_system_seconds": 1.1875,
+            "cpu_time_delta_seconds": 0.09375,
+            "cpu_percent_one_core": 85.2,
+            "cpu_percent_system_capacity": 7.1000000000000005,
+            "thread_count": 23,
+            "cpu_delta_interval_seconds": 0.10999999998603016
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:56.071655+00:00",
+      "sampling_interval_seconds": 0.09400000001187436,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2194636800,
+        "physical_ram_used_percent": 86.6,
+        "commit_charge_bytes": 34158485504,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 94.76195806007537,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 78.8,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 59,
+        "working_set_bytes": 221908992,
+        "private_bytes": 245170176,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 1.21875,
+        "cpu_time_system_seconds": 1.28125,
+        "cpu_percent_one_core_sum": 129.0,
+        "cpu_percent_system_capacity": 10.75,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 221908992,
+            "private_bytes": 245170176,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 1.21875,
+            "cpu_time_system_seconds": 1.28125,
+            "cpu_time_delta_seconds": 0.140625,
+            "cpu_percent_one_core": 129.0,
+            "cpu_percent_system_capacity": 10.75,
+            "thread_count": 59,
+            "cpu_delta_interval_seconds": 0.09400000001187436
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:56.175245+00:00",
+      "sampling_interval_seconds": 0.10899999999674037,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2142257152,
+        "physical_ram_used_percent": 86.9,
+        "commit_charge_bytes": 34281127936,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 95.10219085512153,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 78.1,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 61,
+        "working_set_bytes": 284876800,
+        "private_bytes": 362831872,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 1.28125,
+        "cpu_time_system_seconds": 1.328125,
+        "cpu_percent_one_core_sum": 116.4,
+        "cpu_percent_system_capacity": 9.700000000000001,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 284876800,
+            "private_bytes": 362831872,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 1.28125,
+            "cpu_time_system_seconds": 1.328125,
+            "cpu_time_delta_seconds": 0.109375,
+            "cpu_percent_one_core": 116.4,
+            "cpu_percent_system_capacity": 9.700000000000001,
+            "thread_count": 61,
+            "cpu_delta_interval_seconds": 0.10899999999674037
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:56.277534+00:00",
+      "sampling_interval_seconds": 0.10899999999674037,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2099482624,
+        "physical_ram_used_percent": 87.2,
+        "commit_charge_bytes": 34327044096,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 95.22957077738683,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 58.6,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 61,
+        "working_set_bytes": 323305472,
+        "private_bytes": 413671424,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 1.3125,
+        "cpu_time_system_seconds": 1.4375,
+        "cpu_percent_one_core_sum": 129.0,
+        "cpu_percent_system_capacity": 10.75,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 323305472,
+            "private_bytes": 413671424,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 1.3125,
+            "cpu_time_system_seconds": 1.4375,
+            "cpu_time_delta_seconds": 0.140625,
+            "cpu_percent_one_core": 129.0,
+            "cpu_percent_system_capacity": 10.75,
+            "thread_count": 61,
+            "cpu_delta_interval_seconds": 0.10899999999674037
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:56.380035+00:00",
+      "sampling_interval_seconds": 0.09400000001187436,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2104537088,
+        "physical_ram_used_percent": 87.2,
+        "commit_charge_bytes": 34288848896,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 95.12361022652831,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 47.6,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 61,
+        "working_set_bytes": 326868992,
+        "private_bytes": 416346112,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 1.484375,
+        "cpu_time_system_seconds": 1.453125,
+        "cpu_percent_one_core_sum": 199.5,
+        "cpu_percent_system_capacity": 16.625,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 326868992,
+            "private_bytes": 416346112,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 1.484375,
+            "cpu_time_system_seconds": 1.453125,
+            "cpu_time_delta_seconds": 0.1875,
+            "cpu_percent_one_core": 199.5,
+            "cpu_percent_system_capacity": 16.625,
+            "thread_count": 61,
+            "cpu_delta_interval_seconds": 0.09400000001187436
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:56.483543+00:00",
+      "sampling_interval_seconds": 0.10899999999674037,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2105511936,
+        "physical_ram_used_percent": 87.2,
+        "commit_charge_bytes": 34282291200,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 95.10541796465974,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 45.8,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 61,
+        "working_set_bytes": 326586368,
+        "private_bytes": 417329152,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 1.640625,
+        "cpu_time_system_seconds": 1.453125,
+        "cpu_percent_one_core_sum": 143.3,
+        "cpu_percent_system_capacity": 11.941666666666668,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 326586368,
+            "private_bytes": 417329152,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 1.640625,
+            "cpu_time_system_seconds": 1.453125,
+            "cpu_time_delta_seconds": 0.15625,
+            "cpu_percent_one_core": 143.3,
+            "cpu_percent_system_capacity": 11.941666666666668,
+            "thread_count": 61,
+            "cpu_delta_interval_seconds": 0.10899999999674037
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:56.585909+00:00",
+      "sampling_interval_seconds": 0.09400000001187436,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2108747776,
+        "physical_ram_used_percent": 87.1,
+        "commit_charge_bytes": 34285985792,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 95.11566744636208,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 53.4,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 61,
+        "working_set_bytes": 326533120,
+        "private_bytes": 416620544,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 1.765625,
+        "cpu_time_system_seconds": 1.484375,
+        "cpu_percent_one_core_sum": 142.0,
+        "cpu_percent_system_capacity": 11.833333333333334,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 326533120,
+            "private_bytes": 416620544,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 1.765625,
+            "cpu_time_system_seconds": 1.484375,
+            "cpu_time_delta_seconds": 0.15625,
+            "cpu_percent_one_core": 142.0,
+            "cpu_percent_system_capacity": 11.833333333333334,
+            "thread_count": 61,
+            "cpu_delta_interval_seconds": 0.09400000001187436
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:56.688758+00:00",
+      "sampling_interval_seconds": 0.10999999998603016,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2102743040,
+        "physical_ram_used_percent": 87.2,
+        "commit_charge_bytes": 34288422912,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 95.12242846810588,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 48.6,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 61,
+        "working_set_bytes": 327258112,
+        "private_bytes": 417603584,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 1.875,
+        "cpu_time_system_seconds": 1.5,
+        "cpu_percent_one_core_sum": 133.0,
+        "cpu_percent_system_capacity": 11.083333333333334,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 327258112,
+            "private_bytes": 417603584,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 1.875,
+            "cpu_time_system_seconds": 1.5,
+            "cpu_time_delta_seconds": 0.125,
+            "cpu_percent_one_core": 133.0,
+            "cpu_percent_system_capacity": 11.083333333333334,
+            "thread_count": 61,
+            "cpu_delta_interval_seconds": 0.10999999998603016
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:56.791684+00:00",
+      "sampling_interval_seconds": 0.10899999999674037,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2100150272,
+        "physical_ram_used_percent": 87.2,
+        "commit_charge_bytes": 34321252352,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 95.2135034080663,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 54.0,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 61,
+        "working_set_bytes": 329670656,
+        "private_bytes": 419794944,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 2.03125,
+        "cpu_time_system_seconds": 1.53125,
+        "cpu_percent_one_core_sum": 172.0,
+        "cpu_percent_system_capacity": 14.333333333333334,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 329670656,
+            "private_bytes": 419794944,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 2.03125,
+            "cpu_time_system_seconds": 1.53125,
+            "cpu_time_delta_seconds": 0.1875,
+            "cpu_percent_one_core": 172.0,
+            "cpu_percent_system_capacity": 14.333333333333334,
+            "thread_count": 61,
+            "cpu_delta_interval_seconds": 0.10899999999674037
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:56.895134+00:00",
+      "sampling_interval_seconds": 0.09400000001187436,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2102943744,
+        "physical_ram_used_percent": 87.2,
+        "commit_charge_bytes": 34287382528,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 95.1195422504203,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 23.6,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 61,
+        "working_set_bytes": 330473472,
+        "private_bytes": 421539840,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 2.171875,
+        "cpu_time_system_seconds": 1.546875,
+        "cpu_percent_one_core_sum": 166.2,
+        "cpu_percent_system_capacity": 13.85,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 330473472,
+            "private_bytes": 421539840,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 2.171875,
+            "cpu_time_system_seconds": 1.546875,
+            "cpu_time_delta_seconds": 0.15625,
+            "cpu_percent_one_core": 166.2,
+            "cpu_percent_system_capacity": 13.85,
+            "thread_count": 61,
+            "cpu_delta_interval_seconds": 0.09400000001187436
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:56.999759+00:00",
+      "sampling_interval_seconds": 0.10899999999674037,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2100981760,
+        "physical_ram_used_percent": 87.2,
+        "commit_charge_bytes": 34286641152,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 95.11748553624277,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 44.7,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 61,
+        "working_set_bytes": 329490432,
+        "private_bytes": 419274752,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 2.28125,
+        "cpu_time_system_seconds": 1.578125,
+        "cpu_percent_one_core_sum": 129.0,
+        "cpu_percent_system_capacity": 10.75,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 329490432,
+            "private_bytes": 419274752,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 2.28125,
+            "cpu_time_system_seconds": 1.578125,
+            "cpu_time_delta_seconds": 0.140625,
+            "cpu_percent_one_core": 129.0,
+            "cpu_percent_system_capacity": 10.75,
+            "thread_count": 61,
+            "cpu_delta_interval_seconds": 0.10899999999674037
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:57.104868+00:00",
+      "sampling_interval_seconds": 0.10899999999674037,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2081902592,
+        "physical_ram_used_percent": 87.3,
+        "commit_charge_bytes": 34339667968,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 95.26459173371346,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 64.0,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 61,
+        "working_set_bytes": 358359040,
+        "private_bytes": 464179200,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 2.4375,
+        "cpu_time_system_seconds": 1.578125,
+        "cpu_percent_one_core_sum": 143.3,
+        "cpu_percent_system_capacity": 11.941666666666668,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 358359040,
+            "private_bytes": 464179200,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 2.4375,
+            "cpu_time_system_seconds": 1.578125,
+            "cpu_time_delta_seconds": 0.15625,
+            "cpu_percent_one_core": 143.3,
+            "cpu_percent_system_capacity": 11.941666666666668,
+            "thread_count": 61,
+            "cpu_delta_interval_seconds": 0.10899999999674037
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:57.209438+00:00",
+      "sampling_interval_seconds": 0.09400000001187436,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2058866688,
+        "physical_ram_used_percent": 87.4,
+        "commit_charge_bytes": 34367619072,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 95.34213326712457,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 78.8,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 75,
+        "working_set_bytes": 370130944,
+        "private_bytes": 454107136,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 2.765625,
+        "cpu_time_system_seconds": 1.765625,
+        "cpu_percent_one_core_sum": 548.5,
+        "cpu_percent_system_capacity": 45.708333333333336,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 370130944,
+            "private_bytes": 454107136,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 2.765625,
+            "cpu_time_system_seconds": 1.765625,
+            "cpu_time_delta_seconds": 0.515625,
+            "cpu_percent_one_core": 548.5,
+            "cpu_percent_system_capacity": 45.708333333333336,
+            "thread_count": 75,
+            "cpu_delta_interval_seconds": 0.09400000001187436
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:57.316108+00:00",
+      "sampling_interval_seconds": 0.10999999998603016,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2077990912,
+        "physical_ram_used_percent": 87.3,
+        "commit_charge_bytes": 34310033408,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 95.18237998192137,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 63.5,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 75,
+        "working_set_bytes": 344969216,
+        "private_bytes": 429903872,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 2.90625,
+        "cpu_time_system_seconds": 1.828125,
+        "cpu_percent_one_core_sum": 184.7,
+        "cpu_percent_system_capacity": 15.391666666666666,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 344969216,
+            "private_bytes": 429903872,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 2.90625,
+            "cpu_time_system_seconds": 1.828125,
+            "cpu_time_delta_seconds": 0.203125,
+            "cpu_percent_one_core": 184.7,
+            "cpu_percent_system_capacity": 15.391666666666666,
+            "thread_count": 75,
+            "cpu_delta_interval_seconds": 0.10999999998603016
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-11T20:01:57.419852+00:00",
+      "sampling_interval_seconds": 0.10899999999674037,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 2085781504,
+        "physical_ram_used_percent": 87.3,
+        "commit_charge_bytes": 34311823360,
+        "commit_limit_bytes": 36046622720,
+        "commit_percent": 95.18734563990799,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 51.2,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 32068,
+        "process_count": 1,
+        "thread_count": 75,
+        "working_set_bytes": 350359552,
+        "private_bytes": 434438144,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 2.953125,
+        "cpu_time_system_seconds": 1.84375,
+        "cpu_percent_one_core_sum": 57.3,
+        "cpu_percent_system_capacity": 4.7749999999999995,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 32068,
+            "parent_pid": 41896,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 350359552,
+            "private_bytes": 434438144,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 2.953125,
+            "cpu_time_system_seconds": 1.84375,
+            "cpu_time_delta_seconds": 0.0625,
+            "cpu_percent_one_core": 57.3,
+            "cpu_percent_system_capacity": 4.7749999999999995,
+            "thread_count": 75,
+            "cpu_delta_interval_seconds": 0.10899999999674037
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    }
+  ],
+  "startup_ms": {
+    "show_view": {
+      "begin": 367.37,
+      "duration": 798.99
+    },
+    "bind_rig": {
+      "begin": 2641.53,
+      "duration": 189.21
+    }
+  },
+  "compact_start_requested": true,
+  "before": {
+    "schema_version": 2,
+    "record_type": "resource_sample",
+    "timestamp_utc": "2026-12-11T20:01:54.504522+00:00",
+    "sampling_interval_seconds": null,
+    "system": {
+      "physical_ram_total_bytes": 16395866112,
+      "physical_ram_available_bytes": 2305314816,
+      "physical_ram_used_percent": 85.9,
+      "commit_charge_bytes": 33929404416,
+      "commit_limit_bytes": 36046622720,
+      "commit_percent": 94.12644474228291,
+      "pages_per_second": null,
+      "page_reads_per_second": null,
+      "paging_activity_counters_available": false,
+      "pagefile": null,
+      "total_cpu_percent": null,
+      "cpu_percent_primed": false,
+      "logical_cpu_count": 12
+    },
+    "jarvis": {
+      "root_pid": 32068,
+      "process_count": 1,
+      "thread_count": 6,
+      "working_set_bytes": 64057344,
+      "private_bytes": 32104448,
+      "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+      "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+      "cpu_time_user_seconds": 0.40625,
+      "cpu_time_system_seconds": 0.5,
+      "cpu_percent_one_core_sum": null,
+      "cpu_percent_system_capacity": null,
+      "cpu_percent_valid_process_count": 0,
+      "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+      "processes": [
+        {
+          "pid": 32068,
+          "parent_pid": 41896,
+          "ownership_classification": "jarvis_root",
+          "working_set_bytes": 64057344,
+          "private_bytes": 32104448,
+          "private_bytes_source": "psutil.memory_info.private",
+          "cpu_time_user_seconds": 0.40625,
+          "cpu_time_system_seconds": 0.5,
+          "cpu_time_delta_seconds": null,
+          "cpu_percent_one_core": null,
+          "cpu_percent_system_capacity": null,
+          "thread_count": 6,
+          "cpu_delta_interval_seconds": null
+        }
+      ]
+    },
+    "runtime": null,
+    "event_bus": null,
+    "resource_manager": null,
+    "resource_retention": null
+  },
+  "dxgi_before": {
+    "adapters": [
+      {
+        "adapter": "AMD Radeon 740M Graphics",
+        "index": 0,
+        "vendor_id": 4098,
+        "device_id": 6401,
+        "software": false,
+        "dedicated_capacity_bytes": 481173504,
+        "shared_capacity_bytes": 8197933056,
+        "luid": "00000000:00011e99",
+        "local": {
+          "usage_bytes": 0,
+          "budget_bytes": 7976715776
+        },
+        "non_local": {
+          "usage_bytes": 0,
+          "budget_bytes": 0
+        }
+      },
+      {
+        "adapter": "NVIDIA GeForce RTX 3050 Laptop GPU",
+        "index": 1,
+        "vendor_id": 4318,
+        "device_id": 9634,
+        "software": false,
+        "dedicated_capacity_bytes": 4154458112,
+        "shared_capacity_bytes": 8197933056,
+        "luid": "00000000:38d7f0b3",
+        "local": {
+          "usage_bytes": 0,
+          "budget_bytes": 3531289396
+        },
+        "non_local": {
+          "usage_bytes": 0,
+          "budget_bytes": 7519600948
+        }
+      },
+      {
+        "adapter": "Microsoft Basic Render Driver",
+        "index": 2,
+        "vendor_id": 5140,
+        "device_id": 140,
+        "software": true,
+        "dedicated_capacity_bytes": 0,
+        "shared_capacity_bytes": 8197933056,
+        "luid": "00000000:00013b5e",
+        "local": {
+          "usage_bytes": 0,
+          "budget_bytes": 7519600948
+        },
+        "non_local": {
+          "usage_bytes": 0,
+          "budget_bytes": 0
+        }
+      }
+    ],
+    "error": null
+  },
+  "requested_adapter": {
+    "adapter": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "index": 1,
+    "vendor_id": 4318,
+    "device_id": 9634,
+    "software": false,
+    "dedicated_capacity_bytes": 4154458112,
+    "shared_capacity_bytes": 8197933056,
+    "luid": "00000000:38d7f0b3",
+    "local": {
+      "usage_bytes": 0,
+      "budget_bytes": 3531289396
+    },
+    "non_local": {
+      "usage_bytes": 0,
+      "budget_bytes": 7519600948
+    }
+  },
+  "admission": {
+    "physical_mib": 2211.55859375,
+    "commit_headroom_mib": 2070.609375,
+    "pressure": "moderate",
+    "load_attempts": 1
+  },
+  "openblas_num_threads_requested": "1",
+  "compact_start_active": true,
+  "startup_lease_during_show": true,
+  "bound_ms": 2905.76,
+  "asset": "black-prince-live-v2.vrm",
+  "platform": "windows",
+  "graphics": "Direct3D11Rhi",
+  "rig_bindings": 53,
+  "live_pose_bindings": 33,
+  "render_scale": 0.75,
+  "dpr": 1.25,
+  "target_size": [
+    263,
+    384
+  ],
+  "material_lighting": {
+    "skin": 0,
+    "skinskell": 0,
+    "cloth1": 0,
+    "emote": 0,
+    "hair": 0
+  },
+  "during": {
+    "schema_version": 2,
+    "record_type": "resource_sample",
+    "timestamp_utc": "2026-12-11T20:02:01.841774+00:00",
+    "sampling_interval_seconds": 4.421999999991385,
+    "system": {
+      "physical_ram_total_bytes": 16395866112,
+      "physical_ram_available_bytes": 2080407552,
+      "physical_ram_used_percent": 87.3,
+      "commit_charge_bytes": 34321567744,
+      "commit_limit_bytes": 36046622720,
+      "commit_percent": 95.21437836382138,
+      "pages_per_second": null,
+      "page_reads_per_second": null,
+      "paging_activity_counters_available": false,
+      "pagefile": null,
+      "total_cpu_percent": 28.5,
+      "cpu_percent_primed": true,
+      "logical_cpu_count": 12
+    },
+    "jarvis": {
+      "root_pid": 32068,
+      "process_count": 1,
+      "thread_count": 76,
+      "working_set_bytes": 354422784,
+      "private_bytes": 439058432,
+      "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+      "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+      "cpu_time_user_seconds": 4.171875,
+      "cpu_time_system_seconds": 2.125,
+      "cpu_percent_one_core_sum": 33.6,
+      "cpu_percent_system_capacity": 2.8000000000000003,
+      "cpu_percent_valid_process_count": 1,
+      "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+      "processes": [
+        {
+          "pid": 32068,
+          "parent_pid": 41896,
+          "ownership_classification": "jarvis_root",
+          "working_set_bytes": 354422784,
+          "private_bytes": 439058432,
+          "private_bytes_source": "psutil.memory_info.private",
+          "cpu_time_user_seconds": 4.171875,
+          "cpu_time_system_seconds": 2.125,
+          "cpu_time_delta_seconds": 1.484375,
+          "cpu_percent_one_core": 33.6,
+          "cpu_percent_system_capacity": 2.8000000000000003,
+          "thread_count": 76,
+          "cpu_delta_interval_seconds": 4.421999999991385
+        }
+      ]
+    },
+    "runtime": null,
+    "event_bus": null,
+    "resource_manager": null,
+    "resource_retention": null
+  },
+  "active": {
+    "schema_version": 2,
+    "record_type": "resource_sample",
+    "timestamp_utc": "2026-12-11T20:02:13.355751+00:00",
+    "sampling_interval_seconds": 0.75,
+    "system": {
+      "physical_ram_total_bytes": 16395866112,
+      "physical_ram_available_bytes": 1788686336,
+      "physical_ram_used_percent": 89.1,
+      "commit_charge_bytes": 34564816896,
+      "commit_limit_bytes": 36046622720,
+      "commit_percent": 95.88919651222183,
+      "pages_per_second": null,
+      "page_reads_per_second": null,
+      "paging_activity_counters_available": false,
+      "pagefile": null,
+      "total_cpu_percent": 47.4,
+      "cpu_percent_primed": true,
+      "logical_cpu_count": 12
+    },
+    "jarvis": {
+      "root_pid": 32068,
+      "process_count": 1,
+      "thread_count": 76,
+      "working_set_bytes": 291815424,
+      "private_bytes": 375578624,
+      "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+      "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+      "cpu_time_user_seconds": 7.265625,
+      "cpu_time_system_seconds": 3.109375,
+      "cpu_percent_one_core_sum": 35.4,
+      "cpu_percent_system_capacity": 2.9499999999999997,
+      "cpu_percent_valid_process_count": 1,
+      "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+      "processes": [
+        {
+          "pid": 32068,
+          "parent_pid": 41896,
+          "ownership_classification": "jarvis_root",
+          "working_set_bytes": 291815424,
+          "private_bytes": 375578624,
+          "private_bytes_source": "psutil.memory_info.private",
+          "cpu_time_user_seconds": 7.265625,
+          "cpu_time_system_seconds": 3.109375,
+          "cpu_time_delta_seconds": 0.265625,
+          "cpu_percent_one_core": 35.4,
+          "cpu_percent_system_capacity": 2.9499999999999997,
+          "thread_count": 76,
+          "cpu_delta_interval_seconds": 0.75
+        }
+      ]
+    },
+    "runtime": null,
+    "event_bus": null,
+    "resource_manager": null,
+    "resource_retention": null
+  },
+  "morph_readback_changed_pixels": {
+    "uesBreath": [
+      19,
+      315
+    ],
+    "aa": [
+      21
+    ],
+    "blink": [
+      82
+    ]
+  },
+  "gpu_active_adapter": {
+    "adapter_vram_mib": 293,
+    "adapter_gpu_percent": 16
+  },
+  "dxgi_active": {
+    "adapters": [
+      {
+        "adapter": "AMD Radeon 740M Graphics",
+        "index": 0,
+        "vendor_id": 4098,
+        "device_id": 6401,
+        "software": false,
+        "dedicated_capacity_bytes": 481173504,
+        "shared_capacity_bytes": 8197933056,
+        "luid": "00000000:00011e99",
+        "local": {
+          "usage_bytes": 8806400,
+          "budget_bytes": 7976715776
+        },
+        "non_local": {
+          "usage_bytes": 0,
+          "budget_bytes": 0
+        }
+      },
+      {
+        "adapter": "NVIDIA GeForce RTX 3050 Laptop GPU",
+        "index": 1,
+        "vendor_id": 4318,
+        "device_id": 9634,
+        "software": false,
+        "dedicated_capacity_bytes": 4154458112,
+        "shared_capacity_bytes": 8197933056,
+        "luid": "00000000:38d7f0b3",
+        "local": {
+          "usage_bytes": 76550144,
+          "budget_bytes": 3531289396
+        },
+        "non_local": {
+          "usage_bytes": 5554176,
+          "budget_bytes": 7519600948
+        }
+      },
+      {
+        "adapter": "Microsoft Basic Render Driver",
+        "index": 2,
+        "vendor_id": 5140,
+        "device_id": 140,
+        "software": true,
+        "dedicated_capacity_bytes": 0,
+        "shared_capacity_bytes": 8197933056,
+        "luid": "00000000:00013b5e",
+        "local": {
+          "usage_bytes": 0,
+          "budget_bytes": 7519600948
+        },
+        "non_local": {
+          "usage_bytes": 0,
+          "budget_bytes": 0
+        }
+      }
+    ],
+    "error": null
+  },
+  "local_battery_reply": true,
+  "qt_exit": 0,
+  "startup_sampler_stopped": true,
+  "after": {
+    "schema_version": 2,
+    "record_type": "resource_sample",
+    "timestamp_utc": "2026-12-11T20:02:14.912880+00:00",
+    "sampling_interval_seconds": 1.5469999999913853,
+    "system": {
+      "physical_ram_total_bytes": 16395866112,
+      "physical_ram_available_bytes": 2026000384,
+      "physical_ram_used_percent": 87.6,
+      "commit_charge_bytes": 34259668992,
+      "commit_limit_bytes": 36046622720,
+      "commit_percent": 95.04265977459094,
+      "pages_per_second": null,
+      "page_reads_per_second": null,
+      "paging_activity_counters_available": false,
+      "pagefile": null,
+      "total_cpu_percent": 48.3,
+      "cpu_percent_primed": true,
+      "logical_cpu_count": 12
+    },
+    "jarvis": {
+      "root_pid": 32068,
+      "process_count": 1,
+      "thread_count": 16,
+      "working_set_bytes": 181596160,
+      "private_bytes": 241606656,
+      "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+      "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+      "cpu_time_user_seconds": 7.71875,
+      "cpu_time_system_seconds": 3.515625,
+      "cpu_percent_one_core_sum": 55.6,
+      "cpu_percent_system_capacity": 4.633333333333334,
+      "cpu_percent_valid_process_count": 1,
+      "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+      "processes": [
+        {
+          "pid": 32068,
+          "parent_pid": 41896,
+          "ownership_classification": "jarvis_root",
+          "working_set_bytes": 181596160,
+          "private_bytes": 241606656,
+          "private_bytes_source": "psutil.memory_info.private",
+          "cpu_time_user_seconds": 7.71875,
+          "cpu_time_system_seconds": 3.515625,
+          "cpu_time_delta_seconds": 0.859375,
+          "cpu_percent_one_core": 55.6,
+          "cpu_percent_system_capacity": 4.633333333333334,
+          "thread_count": 16,
+          "cpu_delta_interval_seconds": 1.5469999999913853
+        }
+      ]
+    },
+    "runtime": null,
+    "event_bus": null,
+    "resource_manager": null,
+    "resource_retention": null
+  },
+  "dxgi_after": {
+    "adapters": [
+      {
+        "adapter": "AMD Radeon 740M Graphics",
+        "index": 0,
+        "vendor_id": 4098,
+        "device_id": 6401,
+        "software": false,
+        "dedicated_capacity_bytes": 481173504,
+        "shared_capacity_bytes": 8197933056,
+        "luid": "00000000:00011e99",
+        "local": {
+          "usage_bytes": 0,
+          "budget_bytes": 7976715776
+        },
+        "non_local": {
+          "usage_bytes": 0,
+          "budget_bytes": 0
+        }
+      },
+      {
+        "adapter": "NVIDIA GeForce RTX 3050 Laptop GPU",
+        "index": 1,
+        "vendor_id": 4318,
+        "device_id": 9634,
+        "software": false,
+        "dedicated_capacity_bytes": 4154458112,
+        "shared_capacity_bytes": 8197933056,
+        "luid": "00000000:38d7f0b3",
+        "local": {
+          "usage_bytes": 0,
+          "budget_bytes": 3531289396
+        },
+        "non_local": {
+          "usage_bytes": 0,
+          "budget_bytes": 7519600948
+        }
+      },
+      {
+        "adapter": "Microsoft Basic Render Driver",
+        "index": 2,
+        "vendor_id": 5140,
+        "device_id": 140,
+        "software": true,
+        "dedicated_capacity_bytes": 0,
+        "shared_capacity_bytes": 8197933056,
+        "luid": "00000000:00013b5e",
+        "local": {
+          "usage_bytes": 0,
+          "budget_bytes": 7519600948
+        },
+        "non_local": {
+          "usage_bytes": 0,
+          "budget_bytes": 0
+        }
+      }
+    ],
+    "error": null
+  },
+  "released": true,
+  "runtime_stopped": true,
+  "startup_lease_released": true,
+  "frame_interval_ms": {
+    "count": 176,
+    "median": 78.4,
+    "p95": 86.3
+  },
+  "frame_interval_by_pressure_ms": {
+    "moderate": {
+      "count": 176,
+      "median": 78.4,
+      "p95": 86.3
+    }
+  },
+  "first_observed_swap_ms": 2618.51,
+  "update_ms": {
+    "count": 209,
+    "median": 12.18,
+    "p95": 18.19
+  },
+  "pose_callback_interval_ms": {
+    "count": 176,
+    "median": 78.38,
+    "p95": 85.02
+  },
+  "pose_callback_by_pressure_ms": {
+    "moderate": {
+      "count": 176,
+      "median": 78.38,
+      "p95": 85.02
+    }
+  },
+  "pose_components_ms": {
+    "hair_frame": {
+      "count": 209,
+      "median": 6.44,
+      "p95": 11.27
+    },
+    "motor_and_presence": {
+      "count": 209,
+      "median": 11.52,
+      "p95": 17.58
+    }
+  },
+  "render_stats_by_pressure_ms": {
+    "moderate": {
+      "renderTime": {
+        "count": 207,
+        "median": 0.03,
+        "p95": 0.06
+      },
+      "syncTime": {
+        "count": 207,
+        "median": 0.1,
+        "p95": 0.18
+      },
+      "lastCompletedGpuTime": {
+        "count": 207,
+        "median": 2.76,
+        "p95": 2.84
+      }
+    }
+  },
+  "pose_property_writes": {
+    "possible_rotations": 6897,
+    "written_rotations": 2818,
+    "possible_morph_weights": 4180,
+    "written_morph_weights": 588
+  },
+  "gpu_adapter_before_after": [
+    {
+      "adapter_vram_mib": 219,
+      "adapter_gpu_percent": 0
+    },
+    {
+      "adapter_vram_mib": 219,
+      "adapter_gpu_percent": 6
+    }
+  ],
+  "render_images": {
+    "rest_frame": true,
+    "speech_frame": true
+  },
+  "checks": {
+    "lowered_arm": true,
+    "mouth_during_speech": true,
+    "mouth_after_speech": true,
+    "breathing_changes_skin_and_clothing": true,
+    "visible_blink_and_mouth": true,
+    "chat_works_during_embodiment": true,
+    "images_saved": true,
+    "requested_hardware_has_dominant_live_allocations": true,
+    "compact_start_lease": true
+  }
+}

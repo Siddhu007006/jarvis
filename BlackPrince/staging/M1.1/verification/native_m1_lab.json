@@ -1,0 +1,25 @@
+{
+  "success": true,
+  "checks": {
+    "native_window": true,
+    "native_lab_panel": true,
+    "body_region": true,
+    "generated_review_visible_by_default": true,
+    "baseline_playback": true,
+    "live_shoulder_preset": true,
+    "live_shoulder_correction": true,
+    "interactive_residual": true,
+    "reset_controls": true,
+    "slider_path": true,
+    "adaptive_object_preset": true,
+    "object_and_contact_feedback": true,
+    "hand_camera": true,
+    "save_isolated_owner_record": true,
+    "exact_case_and_binding_saved": true,
+    "independent_combined_verdict": true,
+    "return_to_reference_disables_residual": true,
+    "grip_fixture_hidden": true
+  },
+  "error": "",
+  "native": true
+}

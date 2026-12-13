@@ -1,0 +1,398 @@
+{
+  "schema": "mk37.ues2.facial_owner/1",
+  "publication_sha256": "1eae58ddf4c368225f0d3f708cd07a4ed52358010858d1173cd6bb2b2a719286",
+  "observations": [
+    {
+      "case": "brow_raise",
+      "verdict": "PASS",
+      "note": "",
+      "recorded_utc": "2026-12-10T07:30:16.559294+00:00",
+      "trace": {
+        "case": "brow_raise",
+        "segments": [
+          {
+            "face": {
+              "schema": "mk37.ues2.facial_goal/1",
+              "intensity_unit": "normalized",
+              "left": {
+                "inner_raise": 0.95,
+                "outer_raise": 0.0,
+                "brow_lower": 0.0,
+                "brow_draw": 0.0,
+                "cheek_raise": 0.0,
+                "orbital_tighten": 0.0,
+                "cheek_compress": 0.0,
+                "cheek_lateral": 0.0,
+                "nose_wrinkle": 0.0
+              },
+              "right": {
+                "inner_raise": 0.95,
+                "outer_raise": 0.0,
+                "brow_lower": 0.0,
+                "brow_draw": 0.0,
+                "cheek_raise": 0.0,
+                "orbital_tighten": 0.0,
+                "cheek_compress": 0.0,
+                "cheek_lateral": 0.0,
+                "nose_wrinkle": 0.0
+              },
+              "speed": 0.5
+            },
+            "ocular": null,
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "5dbc2ee7c69944298ab9c5fa1c06e52c",
+              "status": "reached",
+              "pose_revision": 92,
+              "timestamp_ns": 10575169613100,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "face.left.brow",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.left.orbital",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.left.midface",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.right.brow",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.right.orbital",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.right.midface",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "activation": {
+              "schema": "mk37.ues2.facial_feedback/1",
+              "revision": 92,
+              "requested": {
+                "left": {
+                  "inner_raise": 0.9499999999999998,
+                  "outer_raise": 0.0,
+                  "brow_lower": 0.0,
+                  "brow_draw": 0.0,
+                  "cheek_raise": 0.0,
+                  "orbital_tighten": 0.0,
+                  "cheek_compress": 0.0,
+                  "cheek_lateral": 0.0,
+                  "nose_wrinkle": 0.0
+                },
+                "right": {
+                  "inner_raise": 0.9499999999999998,
+                  "outer_raise": 0.0,
+                  "brow_lower": 0.0,
+                  "brow_draw": 0.0,
+                  "cheek_raise": 0.0,
+                  "orbital_tighten": 0.0,
+                  "cheek_compress": 0.0,
+                  "cheek_lateral": 0.0,
+                  "nose_wrinkle": 0.0
+                }
+              },
+              "effective": {
+                "left": {
+                  "inner_raise": 0.9499999999999998,
+                  "outer_raise": 0.0,
+                  "brow_lower": 0.0,
+                  "brow_draw": 0.0,
+                  "cheek_raise": 0.0,
+                  "orbital_tighten": 0.0,
+                  "cheek_compress": 0.0,
+                  "cheek_lateral": 0.0,
+                  "nose_wrinkle": 0.0
+                },
+                "right": {
+                  "inner_raise": 0.9499999999999998,
+                  "outer_raise": 0.0,
+                  "brow_lower": 0.0,
+                  "brow_draw": 0.0,
+                  "cheek_raise": 0.0,
+                  "orbital_tighten": 0.0,
+                  "cheek_compress": 0.0,
+                  "cheek_lateral": 0.0,
+                  "nose_wrinkle": 0.0
+                }
+              }
+            },
+            "local_peak_mm": 2.837059736251831
+          },
+          {
+            "face": {
+              "schema": "mk37.ues2.facial_goal/1",
+              "intensity_unit": "normalized",
+              "left": {
+                "inner_raise": 0.0,
+                "outer_raise": 0.95,
+                "brow_lower": 0.0,
+                "brow_draw": 0.0,
+                "cheek_raise": 0.0,
+                "orbital_tighten": 0.0,
+                "cheek_compress": 0.0,
+                "cheek_lateral": 0.0,
+                "nose_wrinkle": 0.0
+              },
+              "right": {
+                "inner_raise": 0.0,
+                "outer_raise": 0.95,
+                "brow_lower": 0.0,
+                "brow_draw": 0.0,
+                "cheek_raise": 0.0,
+                "orbital_tighten": 0.0,
+                "cheek_compress": 0.0,
+                "cheek_lateral": 0.0,
+                "nose_wrinkle": 0.0
+              },
+              "speed": 0.5
+            },
+            "ocular": null,
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "d36b5b384f1345ec9412d79b1cec1524",
+              "status": "reached",
+              "pose_revision": 116,
+              "timestamp_ns": 10576076364300,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "face.left.brow",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.left.orbital",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.left.midface",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.right.brow",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.right.orbital",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.right.midface",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "activation": {
+              "schema": "mk37.ues2.facial_feedback/1",
+              "revision": 116,
+              "requested": {
+                "left": {
+                  "inner_raise": 0.0,
+                  "outer_raise": 0.9499999999999998,
+                  "brow_lower": 0.0,
+                  "brow_draw": 0.0,
+                  "cheek_raise": 0.0,
+                  "orbital_tighten": 0.0,
+                  "cheek_compress": 0.0,
+                  "cheek_lateral": 0.0,
+                  "nose_wrinkle": 0.0
+                },
+                "right": {
+                  "inner_raise": 0.0,
+                  "outer_raise": 0.9499999999999998,
+                  "brow_lower": 0.0,
+                  "brow_draw": 0.0,
+                  "cheek_raise": 0.0,
+                  "orbital_tighten": 0.0,
+                  "cheek_compress": 0.0,
+                  "cheek_lateral": 0.0,
+                  "nose_wrinkle": 0.0
+                }
+              },
+              "effective": {
+                "left": {
+                  "inner_raise": 0.0,
+                  "outer_raise": 0.9499999999999998,
+                  "brow_lower": 0.0,
+                  "brow_draw": 0.0,
+                  "cheek_raise": 0.0,
+                  "orbital_tighten": 0.0,
+                  "cheek_compress": 0.0,
+                  "cheek_lateral": 0.0,
+                  "nose_wrinkle": 0.0
+                },
+                "right": {
+                  "inner_raise": 0.0,
+                  "outer_raise": 0.9499999999999998,
+                  "brow_lower": 0.0,
+                  "brow_draw": 0.0,
+                  "cheek_raise": 0.0,
+                  "orbital_tighten": 0.0,
+                  "cheek_compress": 0.0,
+                  "cheek_lateral": 0.0,
+                  "nose_wrinkle": 0.0
+                }
+              }
+            },
+            "local_peak_mm": 2.9273805618286133
+          },
+          {
+            "face": {
+              "schema": "mk37.ues2.facial_goal/1",
+              "intensity_unit": "normalized",
+              "left": {
+                "inner_raise": 0.86,
+                "outer_raise": 0.0,
+                "brow_lower": 0.0,
+                "brow_draw": 0.0,
+                "cheek_raise": 0.0,
+                "orbital_tighten": 0.0,
+                "cheek_compress": 0.0,
+                "cheek_lateral": 0.0,
+                "nose_wrinkle": 0.0
+              },
+              "right": {
+                "inner_raise": 0.0,
+                "outer_raise": 0.86,
+                "brow_lower": 0.0,
+                "brow_draw": 0.0,
+                "cheek_raise": 0.0,
+                "orbital_tighten": 0.0,
+                "cheek_compress": 0.0,
+                "cheek_lateral": 0.0,
+                "nose_wrinkle": 0.0
+              },
+              "speed": 0.5
+            },
+            "ocular": null,
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "f5e9aa6f6e964e599df2d3989963bfa4",
+              "status": "reached",
+              "pose_revision": 139,
+              "timestamp_ns": 10576933390000,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "face.left.brow",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.left.orbital",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.left.midface",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.right.brow",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.right.orbital",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.right.midface",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "activation": {
+              "schema": "mk37.ues2.facial_feedback/1",
+              "revision": 139,
+              "requested": {
+                "left": {
+                  "inner_raise": 0.8600000000000004,
+                  "outer_raise": 0.0,
+                  "brow_lower": 0.0,
+                  "brow_draw": 0.0,
+                  "cheek_raise": 0.0,
+                  "orbital_tighten": 0.0,
+                  "cheek_compress": 0.0,
+                  "cheek_lateral": 0.0,
+                  "nose_wrinkle": 0.0
+                },
+                "right": {
+                  "inner_raise": 0.0,
+                  "outer_raise": 0.8600000000000004,
+                  "brow_lower": 0.0,
+                  "brow_draw": 0.0,
+                  "cheek_raise": 0.0,
+                  "orbital_tighten": 0.0,
+                  "cheek_compress": 0.0,
+                  "cheek_lateral": 0.0,
+                  "nose_wrinkle": 0.0
+                }
+              },
+              "effective": {
+                "left": {
+                  "inner_raise": 0.8600000000000004,
+                  "outer_raise": 0.0,
+                  "brow_lower": 0.0,
+                  "brow_draw": 0.0,
+                  "cheek_raise": 0.0,
+                  "orbital_tighten": 0.0,
+                  "cheek_compress": 0.0,
+                  "cheek_lateral": 0.0,
+                  "nose_wrinkle": 0.0
+                },
+                "right": {
+                  "inner_raise": 0.0,
+                  "outer_raise": 0.8600000000000004,
+                  "brow_lower": 0.0,
+                  "brow_draw": 0.0,
+                  "cheek_raise": 0.0,
+                  "orbital_tighten": 0.0,
+                  "cheek_compress": 0.0,
+                  "cheek_lateral": 0.0,
+                  "nose_wrinkle": 0.0
+                }
+              }
+            },
+            "local_peak_mm": 2.650049924850464
+          }
+        ],
+        "revision": 139
+      },
+      "view": "front",
+      "corrective_enabled": true
+    }
+  ]
+}

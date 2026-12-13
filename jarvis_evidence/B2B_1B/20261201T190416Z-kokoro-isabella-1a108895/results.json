@@ -1,0 +1,399 @@
+{
+  "run_id": "20261201T190416Z-kokoro-isabella-1a108895",
+  "command": [
+    "C:\\Program Files\\Python312\\python.exe",
+    "-I",
+    "-B",
+    ".\\benchmarks\\stt_characterization\\run_kokoro_fixture.py",
+    "--confirm-jarvis-stopped"
+  ],
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "requested": {
+    "schema": "mk37-kokoro-isabella-v1",
+    "model_id": "kokoro:v1.0:bf_isabella",
+    "assets": {
+      "kokoro-v1.0.onnx": {
+        "sha256": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+        "bytes": 325532387,
+        "identity": [
+          17623177212320158888,
+          3096224745077565,
+          325532387,
+          1779699465753735000
+        ]
+      },
+      "voices-v1.0.bin": {
+        "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+        "bytes": 28214398,
+        "identity": [
+          17623177212320158888,
+          13792273859703115,
+          28214398,
+          1779699469828219600
+        ]
+      }
+    },
+    "sentence": "The blue lantern is on the table.",
+    "voice": "bf_isabella",
+    "language": "en-gb",
+    "speed": 1.0,
+    "provider": "CPUExecutionProvider",
+    "intra_threads": 1,
+    "inter_threads": 1,
+    "execution_mode": "sequential",
+    "source_rate_hz": 24000,
+    "output_rate_hz": 16000,
+    "encoding": "pcm_s16le",
+    "channels": 1,
+    "resampling": "scipy.signal.resample_poly(2, 3), default Kaiser window",
+    "pcm_conversion": "multiply by 32768, round to nearest even, reject clipping",
+    "packages": {
+      "kokoro-onnx": "0.6.1",
+      "onnxruntime": "1.32.0",
+      "phonemizer": "3.6.0",
+      "espeakng-loader": "0.2.4",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1"
+    }
+  },
+  "requested_fingerprint": "5569451c27841913bc197f3fa872ab0faed305ba644b844eee99a6a63d709413",
+  "baseline": [
+    {
+      "monotonic": 47039.64,
+      "available_mib": 4004.8984375,
+      "commit_headroom_bytes": 11540099072,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47039.89,
+      "available_mib": 4023.80859375,
+      "commit_headroom_bytes": 11565789184,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47040.156,
+      "available_mib": 4020.890625,
+      "commit_headroom_bytes": 11563761664,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47040.421,
+      "available_mib": 4198.07421875,
+      "commit_headroom_bytes": 11728019456,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47040.687,
+      "available_mib": 4192.30859375,
+      "commit_headroom_bytes": 11694055424,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47040.953,
+      "available_mib": 4194.84375,
+      "commit_headroom_bytes": 11732303872,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47041.218,
+      "available_mib": 4195.8984375,
+      "commit_headroom_bytes": 11732770816,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47041.484,
+      "available_mib": 4198.19921875,
+      "commit_headroom_bytes": 11733528576,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47041.75,
+      "available_mib": 4233.28515625,
+      "commit_headroom_bytes": 11795898368,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47042.015,
+      "available_mib": 4292.046875,
+      "commit_headroom_bytes": 11865542656,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47042.281,
+      "available_mib": 4261.96484375,
+      "commit_headroom_bytes": 11825422336,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47042.531,
+      "available_mib": 4164.32421875,
+      "commit_headroom_bytes": 11702501376,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47042.781,
+      "available_mib": 4087.9296875,
+      "commit_headroom_bytes": 11622805504,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47043.046,
+      "available_mib": 4042.73046875,
+      "commit_headroom_bytes": 11578335232,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47043.296,
+      "available_mib": 4011.78125,
+      "commit_headroom_bytes": 11534675968,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47043.562,
+      "available_mib": 4016.11328125,
+      "commit_headroom_bytes": 11515203584,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47043.828,
+      "available_mib": 4003.3515625,
+      "commit_headroom_bytes": 11511115776,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47044.093,
+      "available_mib": 4020.88671875,
+      "commit_headroom_bytes": 11515023360,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47044.359,
+      "available_mib": 4025.578125,
+      "commit_headroom_bytes": 11537203200,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47044.625,
+      "available_mib": 4028.71875,
+      "commit_headroom_bytes": 11539423232,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47044.89,
+      "available_mib": 4032.046875,
+      "commit_headroom_bytes": 11540512768,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47045.14,
+      "available_mib": 4033.2734375,
+      "commit_headroom_bytes": 11540992000,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47045.39,
+      "available_mib": 4029.71875,
+      "commit_headroom_bytes": 11541024768,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47045.656,
+      "available_mib": 4031.51953125,
+      "commit_headroom_bytes": 11541102592,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47045.906,
+      "available_mib": 4031.8046875,
+      "commit_headroom_bytes": 11540148224,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47046.171,
+      "available_mib": 4030.33984375,
+      "commit_headroom_bytes": 11540254720,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47046.437,
+      "available_mib": 4030.28125,
+      "commit_headroom_bytes": 11532906496,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47046.703,
+      "available_mib": 4030.41796875,
+      "commit_headroom_bytes": 11531567104,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47046.968,
+      "available_mib": 4030.92578125,
+      "commit_headroom_bytes": 11530641408,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47047.234,
+      "available_mib": 4037.76171875,
+      "commit_headroom_bytes": 11530706944,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47047.5,
+      "available_mib": 4041.45703125,
+      "commit_headroom_bytes": 11531952128,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47047.75,
+      "available_mib": 4042.38671875,
+      "commit_headroom_bytes": 11533824000,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47048.015,
+      "available_mib": 4040.03515625,
+      "commit_headroom_bytes": 11531874304,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47048.281,
+      "available_mib": 4038.6171875,
+      "commit_headroom_bytes": 11531624448,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47048.546,
+      "available_mib": 4038.8984375,
+      "commit_headroom_bytes": 11534282752,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47048.812,
+      "available_mib": 4039.37109375,
+      "commit_headroom_bytes": 11535622144,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47049.078,
+      "available_mib": 4041.37890625,
+      "commit_headroom_bytes": 11536863232,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47049.328,
+      "available_mib": 4038.67578125,
+      "commit_headroom_bytes": 11537252352,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47049.593,
+      "available_mib": 4040.78515625,
+      "commit_headroom_bytes": 11540594688,
+      "pressure": "normal"
+    },
+    {
+      "monotonic": 47049.859,
+      "available_mib": 4041.0078125,
+      "commit_headroom_bytes": 11540037632,
+      "pressure": "normal"
+    }
+  ],
+  "admission": {
+    "reason": "ADMITTED_CHARACTERIZATION",
+    "ceiling_bytes": 2147483648,
+    "page_size": 4096,
+    "model_id": "kokoro:v1.0:bf_isabella",
+    "cap_bytes": 673873920,
+    "lease_id": "0eaceda6f07f4002905f65911ae4013e",
+    "physical_floor_bytes": 3523944448,
+    "commit_floor_bytes": 3575652352,
+    "work_deadline": 47221.875,
+    "deadline": 47229.875
+  },
+  "synthesis": {
+    "runtime": {
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "intra_threads": 1,
+      "inter_threads": 1,
+      "execution_mode": "sequential",
+      "source_rate_hz": 24000
+    },
+    "synthesis_elapsed_ns": 1938000000,
+    "source_samples": 49664,
+    "fixture": {
+      "sha256": "e4a0211a22769bd06941dcc6c7196696acbddef549887dddbc04a6f2c903271f",
+      "bytes": 66220,
+      "samples": 33110,
+      "duration_seconds": 2.069375,
+      "peak_absolute_sample": 25038,
+      "clipping_rail_samples": 0,
+      "encoding": "pcm_s16le",
+      "rate_hz": 16000,
+      "channels": 1
+    },
+    "load_elapsed_ns": 1703000000,
+    "observed_fingerprint": "98f3acf04a6a725da930af6d1252458ab86c067c041207b67b755a32203f0edb"
+  },
+  "revocation": {
+    "reason": null,
+    "monotonic": null
+  },
+  "worker": {
+    "state": "STOPPED",
+    "failure": null,
+    "shutdown_error": null,
+    "cleanup_verified": true,
+    "cleanup_errors": [],
+    "stop_mode": "graceful",
+    "job_empty_verified": true,
+    "job_peak_commit_bytes": 574525440,
+    "characterization_identity": {
+      "launcher": {
+        "pid": 10296,
+        "image": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+        "created_filetime": 134406254674351917
+      },
+      "interpreter": {
+        "pid": 8188,
+        "image": "C:\\Program Files\\Python312\\python.exe",
+        "created_filetime": 134406254674656782
+      },
+      "job_pids_at_ready": [
+        10296,
+        25372,
+        8188
+      ],
+      "job_flags": 8704,
+      "verified_commit_limit_bytes": 673873920,
+      "native_command_line": "\"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe\" -I -B -u \"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\benchmarks\\stt_characterization\\run_kokoro_fixture.py\" --worker --pipe-handles 764 804 820"
+    },
+    "close_monotonic": 47055.203,
+    "exits": {
+      "10296": {
+        "exit_code": 0,
+        "observed_monotonic": 47055.203
+      },
+      "8188": {
+        "exit_code": 0,
+        "observed_monotonic": 47055.203
+      },
+      "25372": {
+        "exit_code": 0,
+        "observed_monotonic": 47055.203
+      }
+    },
+    "diagnostics": "",
+    "diagnostic_bytes": 0,
+    "io_threads_alive": 0
+  },
+  "lease_released": true,
+  "lease_finished_monotonic": 47055.203,
+  "active_leases_after": 0,
+  "cleanup_verified": true,
+  "post_execution_assets_verified": true,
+  "status": "CANDIDATE_READY_FOR_LISTENING",
+  "exit_code": 0
+}

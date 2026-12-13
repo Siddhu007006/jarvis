@@ -1,0 +1,333 @@
+{
+  "schema": "mk37.ues2.profile_catalog/1",
+  "source_master_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+  "canonical_manifest_sha256": "d531e3f0e6b2b12a5f8851819cee65d31eec49e069d8ca2b421676b4adeb557b",
+  "units": {
+    "angle": "rad",
+    "velocity": "rad/s",
+    "acceleration": "rad/s^2"
+  },
+  "production_enabled": false,
+  "original_profile": "UES-1 signed local post-bind rotation-vector diagnostic",
+  "reference_neutral": "pinned artistic bind",
+  "profiles": {
+    "left_wrist": {
+      "key": "left_wrist",
+      "label": "Left wrist",
+      "region": "hand",
+      "side": "left",
+      "channels": [
+        {
+          "key": "flexion",
+          "name": "Flexion / extension",
+          "joint": "joint.left_hand",
+          "local_axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "active_rad": [
+            -0.06981317007977318,
+            0.06981317007977318
+          ],
+          "passive_rad": [
+            -0.10471975511965978,
+            0.10471975511965978
+          ],
+          "velocity_rad_s": 0.32,
+          "acceleration_rad_s2": 1.25,
+          "neutral_rad": 0.0,
+          "preferred_rad": 0.0
+        },
+        {
+          "key": "deviation",
+          "name": "Radial / ulnar deviation",
+          "joint": "joint.left_hand",
+          "local_axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "active_rad": [
+            -0.06981317007977318,
+            0.06981317007977318
+          ],
+          "passive_rad": [
+            -0.10471975511965978,
+            0.10471975511965978
+          ],
+          "velocity_rad_s": 0.32,
+          "acceleration_rad_s2": 1.25,
+          "neutral_rad": 0.0,
+          "preferred_rad": 0.0
+        }
+      ],
+      "couplings": [],
+      "ranges": [
+        {
+          "channels": [
+            [
+              "flexion",
+              0.08726646259971647
+            ],
+            [
+              "deviation",
+              0.08726646259971647
+            ]
+          ]
+        }
+      ],
+      "qualification": "EXPERIMENTAL DIAGNOSTIC"
+    },
+    "left_ankle": {
+      "key": "left_ankle",
+      "label": "Left ankle",
+      "region": "foot",
+      "side": "left",
+      "channels": [
+        {
+          "key": "dorsiflexion",
+          "name": "Dorsiflexion / plantarflexion",
+          "joint": "joint.left_foot",
+          "local_axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "active_rad": [
+            -0.06981317007977318,
+            0.06981317007977318
+          ],
+          "passive_rad": [
+            -0.10471975511965978,
+            0.10471975511965978
+          ],
+          "velocity_rad_s": 0.32,
+          "acceleration_rad_s2": 1.25,
+          "neutral_rad": 0.0,
+          "preferred_rad": 0.0
+        }
+      ],
+      "couplings": [],
+      "ranges": [],
+      "qualification": "EXPERIMENTAL DIAGNOSTIC"
+    },
+    "right_wrist": {
+      "key": "right_wrist",
+      "label": "Right wrist",
+      "region": "hand",
+      "side": "right",
+      "channels": [
+        {
+          "key": "flexion",
+          "name": "Flexion / extension",
+          "joint": "joint.right_hand",
+          "local_axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "active_rad": [
+            -0.06981317007977318,
+            0.06981317007977318
+          ],
+          "passive_rad": [
+            -0.10471975511965978,
+            0.10471975511965978
+          ],
+          "velocity_rad_s": 0.32,
+          "acceleration_rad_s2": 1.25,
+          "neutral_rad": 0.0,
+          "preferred_rad": 0.0
+        },
+        {
+          "key": "deviation",
+          "name": "Radial / ulnar deviation",
+          "joint": "joint.right_hand",
+          "local_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "active_rad": [
+            -0.06981317007977318,
+            0.06981317007977318
+          ],
+          "passive_rad": [
+            -0.10471975511965978,
+            0.10471975511965978
+          ],
+          "velocity_rad_s": 0.32,
+          "acceleration_rad_s2": 1.25,
+          "neutral_rad": 0.0,
+          "preferred_rad": 0.0
+        }
+      ],
+      "couplings": [],
+      "ranges": [
+        {
+          "channels": [
+            [
+              "flexion",
+              0.08726646259971647
+            ],
+            [
+              "deviation",
+              0.08726646259971647
+            ]
+          ]
+        }
+      ],
+      "qualification": "EXPERIMENTAL DIAGNOSTIC"
+    },
+    "right_ankle": {
+      "key": "right_ankle",
+      "label": "Right ankle",
+      "region": "foot",
+      "side": "right",
+      "channels": [
+        {
+          "key": "dorsiflexion",
+          "name": "Dorsiflexion / plantarflexion",
+          "joint": "joint.right_foot",
+          "local_axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "active_rad": [
+            -0.06981317007977318,
+            0.06981317007977318
+          ],
+          "passive_rad": [
+            -0.10471975511965978,
+            0.10471975511965978
+          ],
+          "velocity_rad_s": 0.32,
+          "acceleration_rad_s2": 1.25,
+          "neutral_rad": 0.0,
+          "preferred_rad": 0.0
+        }
+      ],
+      "couplings": [],
+      "ranges": [],
+      "qualification": "EXPERIMENTAL DIAGNOSTIC"
+    },
+    "cervical": {
+      "key": "cervical",
+      "label": "Cervical support",
+      "region": "neck_head",
+      "side": "midline",
+      "channels": [
+        {
+          "key": "flexion",
+          "name": "Flexion / extension",
+          "joint": "joint.neck",
+          "local_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "active_rad": [
+            -0.06981317007977318,
+            0.06981317007977318
+          ],
+          "passive_rad": [
+            -0.10471975511965978,
+            0.10471975511965978
+          ],
+          "velocity_rad_s": 0.32,
+          "acceleration_rad_s2": 1.25,
+          "neutral_rad": 0.0,
+          "preferred_rad": 0.0
+        },
+        {
+          "key": "lateral_bend",
+          "name": "Lateral bend",
+          "joint": "joint.neck",
+          "local_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "active_rad": [
+            -0.06981317007977318,
+            0.06981317007977318
+          ],
+          "passive_rad": [
+            -0.10471975511965978,
+            0.10471975511965978
+          ],
+          "velocity_rad_s": 0.32,
+          "acceleration_rad_s2": 1.25,
+          "neutral_rad": 0.0,
+          "preferred_rad": 0.0
+        },
+        {
+          "key": "axial_rotation",
+          "name": "Axial rotation",
+          "joint": "joint.neck",
+          "local_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "active_rad": [
+            -0.06981317007977318,
+            0.06981317007977318
+          ],
+          "passive_rad": [
+            -0.10471975511965978,
+            0.10471975511965978
+          ],
+          "velocity_rad_s": 0.32,
+          "acceleration_rad_s2": 1.25,
+          "neutral_rad": 0.0,
+          "preferred_rad": 0.0
+        }
+      ],
+      "couplings": [
+        {
+          "source": "flexion",
+          "joint": "joint.head",
+          "local_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "fraction": 0.25
+        }
+      ],
+      "ranges": [
+        {
+          "channels": [
+            [
+              "flexion",
+              0.10471975511965978
+            ],
+            [
+              "lateral_bend",
+              0.10471975511965978
+            ]
+          ]
+        }
+      ],
+      "qualification": "EXPERIMENTAL DIAGNOSTIC"
+    }
+  },
+  "anatomical_provenance": {
+    "wrist": [
+      "pinned left/right wrist and thumb bind positions",
+      "https://doi.org/10.1016/j.jbiomech.2004.05.042"
+    ],
+    "ankle": [
+      "mapped foot bind basis",
+      "https://pubmed.ncbi.nlm.nih.gov/11934426/"
+    ],
+    "cervical": [
+      "mapped neck and head bind axes",
+      "25% UX coupling witness; regional proportions unmeasured"
+    ]
+  },
+  "limit_provenance": "Small engineering specimen within prior motor bounds; clinical active/passive ranges unmeasured"
+}

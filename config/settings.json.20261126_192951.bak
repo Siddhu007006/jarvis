@@ -1,0 +1,21 @@
+﻿{
+    "llm_provider":  "ollama",
+    "llm_model":  "jarvis",
+    "ollama_url":  "http://localhost:11434",
+    "planner_provider":  "ollama",
+    "planner_model":  "jarvis",
+    "vision_provider":  "ollama",
+    "vision_model":  "moondream",
+    "tts_provider":  "kokoro",
+    "tts_voice":  "en-US-JennyNeural",
+    "kokoro_voice":  "af_heart",
+    "stt_provider":  "faster-whisper",
+    "stt_model":  "base",
+    "groq_model":  "llama-3.3-70b-versatile",
+    "screen_watcher_enabled":  true,
+    "proactive_agent_enabled":  true,
+    "fallback_to_gemini":  true,
+    "fallback_to_ollama":  true,
+    "ollama_model":  "jarvis",
+    "fast_ollama_model":  "jarvis"
+}

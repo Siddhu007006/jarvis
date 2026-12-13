@@ -1,0 +1,7 @@
+# UES-2.2 scoped closure
+
+**Provisionally accepted for functional articulation on 2026-12-09.** The owner reported movement in all six guided cases and authorized UES-2.3. The saved owner file matches the UES-2.2 publication. It contains four PASS rows, all repeating the same right-elbow run with the same seven reached segment IDs. The view is dressed, three-quarter, with the arm corrective enabled. The only distinct case independently attributable to the saved owner file is **Right elbow range**. [Saved owner file](../UES-2.2/owner/ues22-b08b30f18b8a49cf91e135a51f1983d3.json) · [Read-only audit](ues22_owner_audit.json)
+
+The other five movements are supported by the owner's direct report and the independent native automated checks. There are no separate saved manual verdicts for their appearance, skin-only inspection, comparison toggle, manual sliders or individual control operation. The functional closure does not promote the candidate or qualify anatomy. [Prior native evidence](../UES-2.2/verification/native.json)
+
+Deep-elbow compression, wrist creasing, combined-pose local compression, elbow and forearm deformation fidelity and physical contact or collision qualification remain unresolved. All UES-2.1 shoulder defects remain deferred, including girdle realism, independent scapular articulation, twisting, rear axillary folding, flesh and volume, garment separation and collision qualification. [Shoulder closure](../UES-2.2/UES-2.1-CLOSURE.md) · [Arm evidence](../UES-2.2/README.md)

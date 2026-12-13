@@ -1,0 +1,157 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "numpy": "2.5.5",
+  "conditions": "Existing Windows workstation. Deterministic virtual 30 Hz, unpaced. No renderer or Jarvis.",
+  "compile": {
+    "n": 25,
+    "p50_ms": 0.19119999979011482,
+    "p95_ms": 0.6413000000975444,
+    "max_ms": 0.7939999995869584
+  },
+  "motor_tick_plus_anatomical_feedback": {
+    "n": 507,
+    "p50_ms": 3.338100000291888,
+    "p95_ms": 5.076999999801046,
+    "max_ms": 17.996499999753723
+  },
+  "cpu_seconds": 1.484375,
+  "wall_seconds": 2.483356599999752,
+  "memory_after_import": {
+    "working_set_bytes": 34811904,
+    "private_bytes": 22654976,
+    "threads": 4
+  },
+  "memory_after_initialization": {
+    "working_set_bytes": 35512320,
+    "private_bytes": 23957504,
+    "threads": 4
+  },
+  "memory_samples": [
+    {
+      "working_set_bytes": 35885056,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35889152,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35889152,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35889152,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35889152,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35889152,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35889152,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35889152,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35889152,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35893248,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35905536,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35905536,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35905536,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35905536,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35905536,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35905536,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35905536,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35905536,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35905536,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35905536,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35905536,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35905536,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35909632,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35909632,
+      "private_bytes": 23957504,
+      "threads": 4
+    },
+    {
+      "working_set_bytes": 35913728,
+      "private_bytes": 23957504,
+      "threads": 4
+    }
+  ]
+}

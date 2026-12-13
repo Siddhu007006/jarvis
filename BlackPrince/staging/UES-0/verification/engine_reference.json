@@ -1,0 +1,39 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "architecture": "AMD64",
+  "versions": {
+    "numpy": "2.5.5"
+  },
+  "memory_initial": {
+    "working_set_bytes": 28762112,
+    "peak_working_set_bytes": 28991488,
+    "private_bytes": 16293888
+  },
+  "external_scope": "synthetic joints/inertia, no rendering, contacts or stepping",
+  "standard_library_fk": {
+    "count": 300,
+    "p50_ms": 1.37555,
+    "p95_ms": 2.0834,
+    "max_ms": 2.5386,
+    "batch_cpu_ms": 453.125
+  },
+  "memory_after_stdlib": {
+    "working_set_bytes": 29548544,
+    "peak_working_set_bytes": 30687232,
+    "private_bytes": 17256448
+  },
+  "numpy_fk": {
+    "count": 300,
+    "p50_ms": 0.383,
+    "p95_ms": 0.6009,
+    "max_ms": 0.8618,
+    "batch_cpu_ms": 125.0,
+    "position_parity_m": 6.713178136967714e-16
+  },
+  "memory_after_numpy": {
+    "working_set_bytes": 38346752,
+    "peak_working_set_bytes": 38346752,
+    "private_bytes": 394383360
+  }
+}

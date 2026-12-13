@@ -1,0 +1,1681 @@
+{
+  "schema": "mk37.ues2.facial_verification/1",
+  "master_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+  "articulation": "PASS",
+  "neutral": {
+    "patch_area_ratio_p05": 1.0,
+    "patch_area_ratio_p95": 1.0,
+    "cheek_mean_depth_mm": 0.0,
+    "mouth_peak_delta_mm": 0.0,
+    "eye_rim_overlap_candidates": 40,
+    "non_adjacent_face_overlap_candidates": 376
+  },
+  "neutral_max_error_m": 0.0,
+  "inherited_ocular_mesh_max_error_m": 1.1920928955078125e-07,
+  "support": {
+    "left": {
+      "inner_raise": 238,
+      "outer_raise": 392,
+      "brow_lower": 278,
+      "brow_draw": 278,
+      "cheek_raise": 358,
+      "orbital_tighten": 365,
+      "cheek_compress": 356,
+      "cheek_lateral": 356,
+      "nose_wrinkle": 99
+    },
+    "right": {
+      "inner_raise": 238,
+      "outer_raise": 392,
+      "brow_lower": 278,
+      "brow_draw": 278,
+      "cheek_raise": 358,
+      "orbital_tighten": 365,
+      "cheek_compress": 356,
+      "cheek_lateral": 356,
+      "nose_wrinkle": 99
+    }
+  },
+  "samples": 667,
+  "timing_ms": {
+    "median": 13.00239999909536,
+    "p95": 22.92964000080245,
+    "max": 65.66340000063065
+  },
+  "cases": {
+    "left-inner_raise": {
+      "samples": 26,
+      "max_applied_local_mm": 2.9863758087158203,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.9985522031784058,
+        "patch_area_ratio_p95": 1.0579562187194824,
+        "cheek_mean_depth_mm": -0.0001340374001301825,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 40,
+        "non_adjacent_face_overlap_candidates": 378
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 51,
+        "requested": {
+          "left": {
+            "inner_raise": 1.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 1.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        }
+      }
+    },
+    "left-outer_raise": {
+      "samples": 26,
+      "max_applied_local_mm": 3.081451892852783,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 1.0,
+        "patch_area_ratio_p95": 1.0662870407104492,
+        "cheek_mean_depth_mm": -1.6435105010259576e-07,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 28,
+        "non_adjacent_face_overlap_candidates": 376
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 78,
+        "requested": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 1.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 1.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        }
+      }
+    },
+    "left-brow_lower": {
+      "samples": 26,
+      "max_applied_local_mm": 3.0139060020446777,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.9199817180633545,
+        "patch_area_ratio_p95": 1.0002844333648682,
+        "cheek_mean_depth_mm": 0.0,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 41,
+        "non_adjacent_face_overlap_candidates": 375
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 105,
+        "requested": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 1.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 1.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        }
+      }
+    },
+    "left-brow_draw": {
+      "samples": 26,
+      "max_applied_local_mm": 2.874208927154541,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.9684064388275146,
+        "patch_area_ratio_p95": 1.030706763267517,
+        "cheek_mean_depth_mm": 0.0,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 40,
+        "non_adjacent_face_overlap_candidates": 378
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 132,
+        "requested": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 1.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 1.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        }
+      }
+    },
+    "left-cheek_raise": {
+      "samples": 26,
+      "max_applied_local_mm": 3.3081281185150146,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.9350723028182983,
+        "patch_area_ratio_p95": 1.0030109882354736,
+        "cheek_mean_depth_mm": -0.19812634587287903,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 49,
+        "non_adjacent_face_overlap_candidates": 376
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 159,
+        "requested": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 1.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 1.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        }
+      }
+    },
+    "left-orbital_tighten": {
+      "samples": 26,
+      "max_applied_local_mm": 1.6539897918701172,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.976797878742218,
+        "patch_area_ratio_p95": 1.0668048858642578,
+        "cheek_mean_depth_mm": -0.01857130415737629,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 39,
+        "non_adjacent_face_overlap_candidates": 376
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 186,
+        "requested": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 1.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 1.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        }
+      }
+    },
+    "left-cheek_compress": {
+      "samples": 26,
+      "max_applied_local_mm": 2.6474263668060303,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.9800113439559937,
+        "patch_area_ratio_p95": 1.007980465888977,
+        "cheek_mean_depth_mm": 0.4717293381690979,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 55,
+        "non_adjacent_face_overlap_candidates": 374
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 213,
+        "requested": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 1.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 1.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        }
+      }
+    },
+    "left-cheek_lateral": {
+      "samples": 26,
+      "max_applied_local_mm": 2.713366985321045,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.9576933979988098,
+        "patch_area_ratio_p95": 1.0380589962005615,
+        "cheek_mean_depth_mm": 0.04717298597097397,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 49,
+        "non_adjacent_face_overlap_candidates": 376
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 240,
+        "requested": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 1.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 1.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        }
+      }
+    },
+    "left-nose_wrinkle": {
+      "samples": 26,
+      "max_applied_local_mm": 1.9589120149612427,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.9960492849349976,
+        "patch_area_ratio_p95": 1.0001866817474365,
+        "cheek_mean_depth_mm": -0.002990549663081765,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 40,
+        "non_adjacent_face_overlap_candidates": 376
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 267,
+        "requested": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 1.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 1.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        }
+      }
+    },
+    "right-inner_raise": {
+      "samples": 26,
+      "max_applied_local_mm": 2.9863784313201904,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.9985514879226685,
+        "patch_area_ratio_p95": 1.0579549074172974,
+        "cheek_mean_depth_mm": -0.0001340374001301825,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 38,
+        "non_adjacent_face_overlap_candidates": 378
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 294,
+        "requested": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 1.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 1.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        }
+      }
+    },
+    "right-outer_raise": {
+      "samples": 26,
+      "max_applied_local_mm": 3.081453561782837,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 1.0,
+        "patch_area_ratio_p95": 1.0662870407104492,
+        "cheek_mean_depth_mm": -1.6435105010259576e-07,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 28,
+        "non_adjacent_face_overlap_candidates": 376
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 321,
+        "requested": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 1.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 1.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        }
+      }
+    },
+    "right-brow_lower": {
+      "samples": 26,
+      "max_applied_local_mm": 3.0139076709747314,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.9199821352958679,
+        "patch_area_ratio_p95": 1.0002844333648682,
+        "cheek_mean_depth_mm": 0.0,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 41,
+        "non_adjacent_face_overlap_candidates": 375
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 348,
+        "requested": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 1.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 1.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        }
+      }
+    },
+    "right-brow_draw": {
+      "samples": 26,
+      "max_applied_local_mm": 2.8742105960845947,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.9684069752693176,
+        "patch_area_ratio_p95": 1.030706763267517,
+        "cheek_mean_depth_mm": 0.0,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 40,
+        "non_adjacent_face_overlap_candidates": 378
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 375,
+        "requested": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 1.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 1.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        }
+      }
+    },
+    "right-cheek_raise": {
+      "samples": 26,
+      "max_applied_local_mm": 3.3081281185150146,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.9350723028182983,
+        "patch_area_ratio_p95": 1.0030100345611572,
+        "cheek_mean_depth_mm": -0.19812631607055664,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 49,
+        "non_adjacent_face_overlap_candidates": 376
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 402,
+        "requested": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 1.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 1.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        }
+      }
+    },
+    "right-orbital_tighten": {
+      "samples": 26,
+      "max_applied_local_mm": 1.6539897918701172,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.976797878742218,
+        "patch_area_ratio_p95": 1.06680428981781,
+        "cheek_mean_depth_mm": -0.018571265041828156,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 39,
+        "non_adjacent_face_overlap_candidates": 376
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 429,
+        "requested": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 1.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 1.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        }
+      }
+    },
+    "right-cheek_compress": {
+      "samples": 26,
+      "max_applied_local_mm": 2.6474263668060303,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.9800119400024414,
+        "patch_area_ratio_p95": 1.007979393005371,
+        "cheek_mean_depth_mm": 0.4717293381690979,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 51,
+        "non_adjacent_face_overlap_candidates": 374
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 456,
+        "requested": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 1.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 1.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        }
+      }
+    },
+    "right-cheek_lateral": {
+      "samples": 26,
+      "max_applied_local_mm": 2.713366985321045,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.9576933979988098,
+        "patch_area_ratio_p95": 1.0380593538284302,
+        "cheek_mean_depth_mm": 0.04717298597097397,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 38,
+        "non_adjacent_face_overlap_candidates": 376
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 483,
+        "requested": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 1.0,
+            "nose_wrinkle": 0.0
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 1.0,
+            "nose_wrinkle": 0.0
+          }
+        }
+      }
+    },
+    "right-nose_wrinkle": {
+      "samples": 26,
+      "max_applied_local_mm": 1.9589120149612427,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.9960492253303528,
+        "patch_area_ratio_p95": 1.0001866817474365,
+        "cheek_mean_depth_mm": -0.0029905682895332575,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 40,
+        "non_adjacent_face_overlap_candidates": 376
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 510,
+        "requested": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 1.0
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 1.0
+          }
+        }
+      }
+    },
+    "unseen-0": {
+      "samples": 25,
+      "max_applied_local_mm": 2.817173719406128,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.9216288924217224,
+        "patch_area_ratio_p95": 1.0695585012435913,
+        "cheek_mean_depth_mm": 0.36863142251968384,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 72,
+        "non_adjacent_face_overlap_candidates": 378
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 536,
+        "requested": {
+          "left": {
+            "inner_raise": 0.38915904517716804,
+            "outer_raise": 0.568176840640099,
+            "brow_lower": 0.7851978066563194,
+            "brow_draw": 0.13476620030071615,
+            "cheek_raise": 0.1004858699675219,
+            "orbital_tighten": 0.733568244828221,
+            "cheek_compress": 0.7968504061741857,
+            "cheek_lateral": 0.2937118340668585,
+            "nose_wrinkle": 0.5136281955134269
+          },
+          "right": {
+            "inner_raise": 0.5274468185813317,
+            "outer_raise": 0.5687249631163076,
+            "brow_lower": 0.2598258230620739,
+            "brow_draw": 0.7599447980046248,
+            "cheek_raise": 0.722924749750621,
+            "orbital_tighten": 0.3780450357028829,
+            "cheek_compress": 0.3897430324365101,
+            "cheek_lateral": 0.8198178094438223,
+            "nose_wrinkle": 0.37623600470739377
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.08359221646358816,
+            "outer_raise": 0.12204563157657612,
+            "brow_lower": 0.33906659759279656,
+            "brow_draw": 0.1003092350403469,
+            "cheek_raise": 0.1004858699675219,
+            "orbital_tighten": 0.733568244828221,
+            "cheek_compress": 0.7306785222987914,
+            "cheek_lateral": 0.2693214777012086,
+            "nose_wrinkle": 0.5136281955134269
+          },
+          "right": {
+            "inner_raise": 0.3904025148219648,
+            "outer_raise": 0.4209555314786653,
+            "brow_lower": 0.11205639142443166,
+            "brow_draw": 0.5654549882576002,
+            "cheek_raise": 0.6566254217892445,
+            "orbital_tighten": 0.3433745782107555,
+            "cheek_compress": 0.3222186259193312,
+            "cheek_lateral": 0.6777813740806689,
+            "nose_wrinkle": 0.37623600470739377
+          }
+        }
+      }
+    },
+    "unseen-1": {
+      "samples": 26,
+      "max_applied_local_mm": 2.07277774810791,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.9358571767807007,
+        "patch_area_ratio_p95": 1.0721391439437866,
+        "cheek_mean_depth_mm": -0.01343808975070715,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 45,
+        "non_adjacent_face_overlap_candidates": 378
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 563,
+        "requested": {
+          "left": {
+            "inner_raise": 0.3200487360290841,
+            "outer_raise": 0.7879532443410746,
+            "brow_lower": 0.2650572067849017,
+            "brow_draw": 0.10037518418471826,
+            "cheek_raise": 0.13486368307669697,
+            "orbital_tighten": 0.33845079368436765,
+            "cheek_compress": 0.051681316762611555,
+            "cheek_lateral": 0.6786640213892189,
+            "nose_wrinkle": 0.7042428018675619
+          },
+          "right": {
+            "inner_raise": 0.18224381146316698,
+            "outer_raise": 0.21478828097102878,
+            "brow_lower": 0.5184476741623889,
+            "brow_draw": 0.13997555095622588,
+            "cheek_raise": 0.5597668770204404,
+            "orbital_tighten": 0.1633171499803531,
+            "cheek_compress": 0.13391445849747494,
+            "cheek_lateral": 0.3920142413355215,
+            "nose_wrinkle": 0.8037309326916019
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.23521751202217675,
+            "outer_raise": 0.5791005583189281,
+            "brow_lower": 0.05620452076275531,
+            "brow_draw": 0.0647842557713615,
+            "cheek_raise": 0.13486368307669697,
+            "orbital_tighten": 0.33845079368436765,
+            "cheek_compress": 0.051681316762611555,
+            "cheek_lateral": 0.6786640213892189,
+            "nose_wrinkle": 0.7042428018675619
+          },
+          "right": {
+            "inner_raise": 0.08775993127959915,
+            "outer_raise": 0.10343179626426122,
+            "brow_lower": 0.40709118945562134,
+            "brow_draw": 0.1264462523706887,
+            "cheek_raise": 0.5597668770204404,
+            "orbital_tighten": 0.1633171499803531,
+            "cheek_compress": 0.13391445849747494,
+            "cheek_lateral": 0.3920142413355215,
+            "nose_wrinkle": 0.8037309326916019
+          }
+        }
+      }
+    },
+    "unseen-2": {
+      "samples": 24,
+      "max_applied_local_mm": 2.353109121322632,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.9367097020149231,
+        "patch_area_ratio_p95": 1.0683903694152832,
+        "cheek_mean_depth_mm": 0.24169626832008362,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 56,
+        "non_adjacent_face_overlap_candidates": 378
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 588,
+        "requested": {
+          "left": {
+            "inner_raise": 0.802446701453718,
+            "outer_raise": 0.20206569199580027,
+            "brow_lower": 0.04849932779533913,
+            "brow_draw": 0.4827225315695689,
+            "cheek_raise": 0.4587437180825104,
+            "orbital_tighten": 0.3951463216544395,
+            "cheek_compress": 0.46556262145949506,
+            "cheek_lateral": 0.7930207420602208,
+            "nose_wrinkle": 0.5641986542080505
+          },
+          "right": {
+            "inner_raise": 0.3628461894662651,
+            "outer_raise": 0.5605990960697894,
+            "brow_lower": 0.7140611080870611,
+            "brow_draw": 0.17430501122543368,
+            "cheek_raise": 0.13981907825704587,
+            "orbital_tighten": 0.49745260047602247,
+            "cheek_compress": 0.33202218498322683,
+            "cheek_lateral": 0.3814102393393638,
+            "nose_wrinkle": 0.05681138541644906
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.7635285758416255,
+            "outer_raise": 0.19226564176350391,
+            "brow_lower": 0.009581202183246625,
+            "brow_draw": 0.3084109351406439,
+            "cheek_raise": 0.4587437180825104,
+            "orbital_tighten": 0.3951463216544395,
+            "cheek_compress": 0.36991003929808575,
+            "cheek_lateral": 0.6300899607019141,
+            "nose_wrinkle": 0.5641986542080505
+          },
+          "right": {
+            "inner_raise": 0.10375183735081613,
+            "outer_raise": 0.16029708433759074,
+            "brow_lower": 0.3137590963548625,
+            "brow_draw": 0.13033315694539802,
+            "cheek_raise": 0.13981907825704587,
+            "orbital_tighten": 0.49745260047602247,
+            "cheek_compress": 0.33202218498322683,
+            "cheek_lateral": 0.3814102393393638,
+            "nose_wrinkle": 0.05681138541644906
+          }
+        }
+      }
+    },
+    "unseen-3": {
+      "samples": 26,
+      "max_applied_local_mm": 2.2527081966400146,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.9244967103004456,
+        "patch_area_ratio_p95": 1.0645815134048462,
+        "cheek_mean_depth_mm": 0.5357468724250793,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 70,
+        "non_adjacent_face_overlap_candidates": 378
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 615,
+        "requested": {
+          "left": {
+            "inner_raise": 0.15623864534382473,
+            "outer_raise": 0.4728104942636505,
+            "brow_lower": 0.5619175987140828,
+            "brow_draw": 0.5146078491349333,
+            "cheek_raise": 0.39933698120938077,
+            "orbital_tighten": 0.7440170057229384,
+            "cheek_compress": 0.8438566584929091,
+            "cheek_lateral": 0.4927472395581249,
+            "nose_wrinkle": 0.21208917662243168
+          },
+          "right": {
+            "inner_raise": 0.4427973145653327,
+            "outer_raise": 0.7034136606914679,
+            "brow_lower": 0.8255485893681669,
+            "brow_draw": 0.04247246848825478,
+            "cheek_raise": 0.12982369083212558,
+            "orbital_tighten": 0.7076924180002226,
+            "cheek_compress": 0.7696203219106815,
+            "cheek_lateral": 0.3371985662612723,
+            "nose_wrinkle": 0.3513723992724197
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.06844540092588153,
+            "outer_raise": 0.20712995668020143,
+            "brow_lower": 0.29623706113063364,
+            "brow_draw": 0.4051174529592844,
+            "cheek_raise": 0.3492680182808682,
+            "orbital_tighten": 0.6507319817191317,
+            "cheek_compress": 0.6313438556653747,
+            "cheek_lateral": 0.3686561443346254,
+            "nose_wrinkle": 0.21208917662243168
+          },
+          "right": {
+            "inner_raise": 0.07724661614990984,
+            "outer_raise": 0.1227115053653282,
+            "brow_lower": 0.24484643404202716,
+            "brow_draw": 0.029028396946187942,
+            "cheek_raise": 0.12982369083212558,
+            "orbital_tighten": 0.7076924180002226,
+            "cheek_compress": 0.6953444056071388,
+            "cheek_lateral": 0.30465559439286116,
+            "nose_wrinkle": 0.3513723992724197
+          }
+        }
+      }
+    },
+    "unseen-4": {
+      "samples": 27,
+      "max_applied_local_mm": 2.0863707065582275,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.9483146071434021,
+        "patch_area_ratio_p95": 1.0361601114273071,
+        "cheek_mean_depth_mm": 0.22482657432556152,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 53,
+        "non_adjacent_face_overlap_candidates": 380
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 643,
+        "requested": {
+          "left": {
+            "inner_raise": 0.7645964796233561,
+            "outer_raise": 0.5386529105771412,
+            "brow_lower": 0.7610404020796432,
+            "brow_draw": 0.7257470623334584,
+            "cheek_raise": 0.2767016917065328,
+            "orbital_tighten": 0.15861259493116525,
+            "cheek_compress": 0.13410069850263479,
+            "cheek_lateral": 0.03673673492920535,
+            "nose_wrinkle": 0.41777771825286214
+          },
+          "right": {
+            "inner_raise": 0.0730762853868179,
+            "outer_raise": 0.0957511975059219,
+            "brow_lower": 0.1367370421457872,
+            "brow_draw": 0.19200209310617325,
+            "cheek_raise": 0.3624421302956954,
+            "orbital_tighten": 0.03594565174948478,
+            "cheek_compress": 0.8007247223667613,
+            "cheek_lateral": 0.5813698353869307,
+            "nose_wrinkle": 0.5955300063888758
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.18270766734211746,
+            "outer_raise": 0.12871628293014356,
+            "brow_lower": 0.17915158979840456,
+            "brow_draw": 0.4760404203027388,
+            "cheek_raise": 0.2767016917065328,
+            "orbital_tighten": 0.15861259493116525,
+            "cheek_compress": 0.13410069850263479,
+            "cheek_lateral": 0.03673673492920535,
+            "nose_wrinkle": 0.41777771825286214
+          },
+          "right": {
+            "inner_raise": 0.063084050272023,
+            "outer_raise": 0.08265846197704506,
+            "brow_lower": 0.12364430661691037,
+            "brow_draw": 0.18372909945382143,
+            "cheek_raise": 0.3624421302956954,
+            "orbital_tighten": 0.03594565174948478,
+            "cheek_compress": 0.5793559622057793,
+            "cheek_lateral": 0.4206440377942206,
+            "nose_wrinkle": 0.5955300063888758
+          }
+        }
+      }
+    },
+    "ocular-composition": {
+      "samples": 29,
+      "max_applied_local_mm": 2.090463161468506,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.5883699655532837,
+        "patch_area_ratio_p95": 1.347353458404541,
+        "cheek_mean_depth_mm": 0.7966794371604919,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 145,
+        "non_adjacent_face_overlap_candidates": 220
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 673,
+        "requested": {
+          "left": {
+            "inner_raise": 0.7,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 1.0,
+            "orbital_tighten": 0.85,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.5500000000000003
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.5999999999999999,
+            "brow_lower": 0.0,
+            "brow_draw": 0.75,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.75,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.7,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.5405405405405405,
+            "orbital_tighten": 0.45945945945945943,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.5500000000000003
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.5999999999999999,
+            "brow_lower": 0.0,
+            "brow_draw": 0.5475,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.75,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        }
+      },
+      "same_pose_unlimited": {
+        "patch_area_ratio_p05": 0.5883653163909912,
+        "patch_area_ratio_p95": 1.3445396423339844,
+        "cheek_mean_depth_mm": 0.7986372113227844,
+        "mouth_peak_delta_mm": 0.0,
+        "eye_rim_overlap_candidates": 149,
+        "non_adjacent_face_overlap_candidates": 217
+      },
+      "same_pose_difference_peak_mm": 0.5651970505714417
+    },
+    "head-arm-composition": {
+      "samples": 42,
+      "max_applied_local_mm": 2.090463161468506,
+      "corrective_scale": 1.0,
+      "surface": {
+        "patch_area_ratio_p05": 0.9560683369636536,
+        "patch_area_ratio_p95": 1.0624738931655884,
+        "cheek_mean_depth_mm": 19.018142700195312,
+        "mouth_peak_delta_mm": 26.642166137695312,
+        "eye_rim_overlap_candidates": 36,
+        "non_adjacent_face_overlap_candidates": 380
+      },
+      "controls": {
+        "schema": "mk37.ues2.facial_feedback/1",
+        "revision": 716,
+        "requested": {
+          "left": {
+            "inner_raise": 0.7,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 1.0,
+            "orbital_tighten": 0.85,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.5500000000000003
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.5999999999999999,
+            "brow_lower": 0.0,
+            "brow_draw": 0.75,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.75,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        },
+        "effective": {
+          "left": {
+            "inner_raise": 0.7,
+            "outer_raise": 0.0,
+            "brow_lower": 0.0,
+            "brow_draw": 0.0,
+            "cheek_raise": 0.5405405405405405,
+            "orbital_tighten": 0.45945945945945943,
+            "cheek_compress": 0.0,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.5500000000000003
+          },
+          "right": {
+            "inner_raise": 0.0,
+            "outer_raise": 0.5999999999999999,
+            "brow_lower": 0.0,
+            "brow_draw": 0.5475,
+            "cheek_raise": 0.0,
+            "orbital_tighten": 0.0,
+            "cheek_compress": 0.75,
+            "cheek_lateral": 0.0,
+            "nose_wrinkle": 0.0
+          }
+        }
+      }
+    }
+  }
+}

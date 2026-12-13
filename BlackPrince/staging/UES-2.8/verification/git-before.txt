@@ -1,0 +1,117 @@
+ D .orchids/orchids.json
+ M actions/app_launcher.py
+ M actions/system_control.py
+MM config/settings.template.json
+ M core/accessibility_observer.py
+ M core/automation.py
+ M core/engine.py
+ M core/events.py
+ M core/execution_graph.py
+ M core/executor.py
+ M core/intent_router.py
+ M core/memory.py
+ M core/providers.py
+ M core/resource_manager.py
+ M core/state.py
+ M core/stt.py
+ M core/terminal_observer.py
+ M core/tts.py
+ M core/validator.py
+ M core/verification.py
+ M core/wake_word.py
+ M core/world_state.py
+ M docs/RESOURCE_BASELINE.md
+MM docs/TEST_RESULTS.md
+ M main.py
+ M requirements.txt
+MM screen/vision.py
+AM tests/test_vision_lifecycle.py
+ M ui/animations.py
+ M ui/dynamic_island.py
+ M verify_local.py
+?? AGENTS.md
+?? BP7_20261206T175957941Z/
+?? BP7_R5_20261207T043446644Z/
+?? BP7_R6_20261207T045057913Z/
+?? BP8_20261207T083525389Z/
+?? BlackPrince/
+?? actions/desktop_accessibility.py
+?? actions/media_session.py
+?? benchmarks/RESOURCE_BASELINE_STAGE1B_V2.md
+?? benchmarks/RESOURCE_BENCHMARK_STAGE1B.md
+?? benchmarks/conversation_preview_io.py
+?? benchmarks/conversation_preview_live.py
+?? benchmarks/isolated_worker_acceptance/
+?? benchmarks/resource_benchmark.py
+?? benchmarks/resource_telemetry.schema.json
+?? benchmarks/results/
+?? benchmarks/stt_characterization/
+?? benchmarks/voice_approval_preview.py
+?? config/settings.json.20261126_192951.bak
+?? core/action_gateway.py
+?? core/approval.py
+?? core/avatar_asset.py
+?? core/conversation_ports.py
+?? core/desktop_conversation.py
+?? core/desktop_tools.py
+?? core/desktop_wake.py
+?? core/execution_outcome.py
+?? core/file_cleanup.py
+?? core/groq_stt.py
+?? core/isolated_worker/
+?? core/providers.py.20261126_192951.bak
+?? core/runtime.py
+?? core/speech_input.py
+?? core/task_contract.py
+?? core/task_lifecycle_adapter.py
+?? core/task_store.py
+?? core/telemetry.py
+?? core/voice_approval.py
+?? docs/ACTION_EXECUTION_GATEWAY.md
+?? docs/B2B_CHECKPOINT_1A.md
+?? docs/B2B_CHECKPOINT_1B.md
+?? docs/B2B_CHECKPOINT_2.md
+?? docs/PROJECT_PORTFOLIO.md
+?? docs/RESOURCE_MEASUREMENT_PROTOCOL.md
+?? docs/TASK_STORE_PROTOCOL.md
+?? jarvis_evidence/
+?? requirements.txt.20261126_192951.bak
+?? resources/
+?? tests/test_action_gateway.py
+?? tests/test_approval_core.py
+?? tests/test_avatar_and_voice.py
+?? tests/test_beam5_comparison.py
+?? tests/test_characterization_admission.py
+?? tests/test_checkpoint2_benchmark.py
+?? tests/test_conversation_preview_live.py
+?? tests/test_conversation_preview_voice.py
+?? tests/test_desktop_mvp.py
+?? tests/test_desktop_tools.py
+?? tests/test_desktop_wake.py
+?? tests/test_event_bus.py
+?? tests/test_execution_outcome.py
+?? tests/test_file_cleanup_proposal.py
+?? tests/test_groq_stt.py
+?? tests/test_isolated_worker_containment.py
+?? tests/test_isolated_worker_lifecycle.py
+?? tests/test_isolated_worker_protocol.py
+?? tests/test_kokoro_fixture_diagnostic.py
+?? tests/test_main_event_bus_lifecycle.py
+?? tests/test_microphone_comparison.py
+?? tests/test_resource_admission.py
+?? tests/test_runtime.py
+?? tests/test_runtime_dependency_shutdown.py
+?? tests/test_small_comparison.py
+?? tests/test_stt_confirmation.py
+?? tests/test_stt_lifecycle.py
+?? tests/test_task_contract.py
+?? tests/test_task_store.py
+?? tests/test_telemetry.py
+?? tests/test_terminal_observer_lifecycle.py
+?? tests/test_voice_approval.py
+?? tests/test_voice_approval_preview.py
+?? tests/test_whisper_characterization_worker.py
+?? tools/build_avatar_asset.py
+?? ui/avatar.py
+?? ui/avatar_scene.qml
+?? ui/desktop_mvp.py

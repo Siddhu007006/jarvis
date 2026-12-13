@@ -1,0 +1,2924 @@
+{
+  "schema": "mk37.ues2.facial_rig_audit/1",
+  "blender": "5.3.0",
+  "master_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+  "skin_vertices": 10038,
+  "skin_triangles": 15336,
+  "face_boundary_edges": 1464,
+  "regions": {
+    "forehead": {
+      "vertices": 205,
+      "median_xyz_m": [
+        -5.820766091346741e-11,
+        -0.09366953372955322,
+        1.5936840772628784
+      ],
+      "triangles_touching_region": 430,
+      "vertex_weight_groups": {
+        "head": 205
+      }
+    },
+    "brow": {
+      "vertices": 360,
+      "median_xyz_m": [
+        0.0,
+        -0.0873756930232048,
+        1.5761158466339111
+      ],
+      "triangles_touching_region": 690,
+      "vertex_weight_groups": {
+        "head": 342,
+        "eyeR_L": 9,
+        "eyeR_R": 9
+      }
+    },
+    "orbital": {
+      "vertices": 1777,
+      "median_xyz_m": [
+        0.019544346258044243,
+        -0.08176356554031372,
+        1.555284857749939
+      ],
+      "triangles_touching_region": 2034,
+      "vertex_weight_groups": {
+        "head": 786,
+        "eyeR_L": 506,
+        "eyeR_R": 485
+      }
+    },
+    "cheek": {
+      "vertices": 395,
+      "median_xyz_m": [
+        0.014329354278743267,
+        -0.08284514397382736,
+        1.5391488075256348
+      ],
+      "triangles_touching_region": 690,
+      "vertex_weight_groups": {
+        "head": 268,
+        "eyeR_L": 64,
+        "eyeR_R": 63
+      }
+    },
+    "nose": {
+      "vertices": 112,
+      "median_xyz_m": [
+        0.0,
+        -0.10582799091935158,
+        1.5350868105888367
+      ],
+      "triangles_touching_region": 264,
+      "vertex_weight_groups": {
+        "head": 112
+      }
+    },
+    "mouth": {
+      "vertices": 696,
+      "median_xyz_m": [
+        0.0,
+        -0.09050360321998596,
+        1.4960967302322388
+      ],
+      "triangles_touching_region": 1244,
+      "vertex_weight_groups": {
+        "head": 696
+      }
+    }
+  },
+  "source_deltas": {
+    "怒り眉": {
+      "regions": {
+        "forehead": {
+          "moved": 92,
+          "peak_mm": 15.81570659135564,
+          "mean_xyz_mm": [
+            0.0,
+            3.5214315613974696,
+            -7.769294407056726
+          ]
+        },
+        "brow": {
+          "moved": 92,
+          "peak_mm": 15.81570659135564,
+          "mean_xyz_mm": [
+            0.0,
+            3.5214315613974696,
+            -7.769294407056726
+          ]
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        }
+      },
+      "peak_mm": 15.81570659135564,
+      "relative_to": "Basis"
+    },
+    "困り眉": {
+      "regions": {
+        "forehead": {
+          "moved": 92,
+          "peak_mm": 13.128976803453575,
+          "mean_xyz_mm": [
+            0.0,
+            1.5880575646524844,
+            -4.595901655114215
+          ]
+        },
+        "brow": {
+          "moved": 92,
+          "peak_mm": 13.128976803453575,
+          "mean_xyz_mm": [
+            0.0,
+            1.5880575646524844,
+            -4.595901655114215
+          ]
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        }
+      },
+      "peak_mm": 13.128976803453575,
+      "relative_to": "Basis"
+    },
+    "びっくり眉": {
+      "regions": {
+        "forehead": {
+          "moved": 92,
+          "peak_mm": 2.965916645315822,
+          "mean_xyz_mm": [
+            0.0,
+            -0.8310507173123567,
+            1.4353524083676545
+          ]
+        },
+        "brow": {
+          "moved": 92,
+          "peak_mm": 2.965916645315822,
+          "mean_xyz_mm": [
+            0.0,
+            -0.8310507173123567,
+            1.4353524083676545
+          ]
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        }
+      },
+      "peak_mm": 2.965916645315822,
+      "relative_to": "Basis"
+    },
+    "ほんわか眉": {
+      "regions": {
+        "forehead": {
+          "moved": 92,
+          "peak_mm": 7.7644769477812865,
+          "mean_xyz_mm": [
+            0.0,
+            0.40507543346156244,
+            1.4046223267264988
+          ]
+        },
+        "brow": {
+          "moved": 92,
+          "peak_mm": 7.7644769477812865,
+          "mean_xyz_mm": [
+            0.0,
+            0.40507543346156244,
+            1.4046223267264988
+          ]
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        }
+      },
+      "peak_mm": 7.7644769477812865,
+      "relative_to": "Basis"
+    },
+    "怒り眉L": {
+      "regions": {
+        "forehead": {
+          "moved": 46,
+          "peak_mm": 15.81570659135564,
+          "mean_xyz_mm": [
+            0.0,
+            3.5214315613974696,
+            -7.769294407056726
+          ]
+        },
+        "brow": {
+          "moved": 46,
+          "peak_mm": 15.81570659135564,
+          "mean_xyz_mm": [
+            0.0,
+            3.5214315613974696,
+            -7.769294407056726
+          ]
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        }
+      },
+      "peak_mm": 15.81570659135564,
+      "relative_to": "Basis"
+    },
+    "怒り眉R": {
+      "regions": {
+        "forehead": {
+          "moved": 46,
+          "peak_mm": 15.81570659135564,
+          "mean_xyz_mm": [
+            0.0,
+            3.5214315613974696,
+            -7.769294407056726
+          ]
+        },
+        "brow": {
+          "moved": 46,
+          "peak_mm": 15.81570659135564,
+          "mean_xyz_mm": [
+            0.0,
+            3.5214315613974696,
+            -7.769294407056726
+          ]
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        }
+      },
+      "peak_mm": 15.81570659135564,
+      "relative_to": "Basis"
+    },
+    "困り眉L": {
+      "regions": {
+        "forehead": {
+          "moved": 46,
+          "peak_mm": 13.128976803453575,
+          "mean_xyz_mm": [
+            0.0,
+            1.5880575646524844,
+            -4.595901655114215
+          ]
+        },
+        "brow": {
+          "moved": 46,
+          "peak_mm": 13.128976803453575,
+          "mean_xyz_mm": [
+            0.0,
+            1.5880575646524844,
+            -4.595901655114215
+          ]
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        }
+      },
+      "peak_mm": 13.128976803453575,
+      "relative_to": "Basis"
+    },
+    "困り眉R": {
+      "regions": {
+        "forehead": {
+          "moved": 46,
+          "peak_mm": 13.128976803453575,
+          "mean_xyz_mm": [
+            0.0,
+            1.5880575646524844,
+            -4.595901655114215
+          ]
+        },
+        "brow": {
+          "moved": 46,
+          "peak_mm": 13.128976803453575,
+          "mean_xyz_mm": [
+            0.0,
+            1.5880575646524844,
+            -4.595901655114215
+          ]
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        }
+      },
+      "peak_mm": 13.128976803453575,
+      "relative_to": "Basis"
+    },
+    "びっくり眉L": {
+      "regions": {
+        "forehead": {
+          "moved": 46,
+          "peak_mm": 2.965916645315822,
+          "mean_xyz_mm": [
+            0.0,
+            -0.8310507173123567,
+            1.4353524083676545
+          ]
+        },
+        "brow": {
+          "moved": 46,
+          "peak_mm": 2.965916645315822,
+          "mean_xyz_mm": [
+            0.0,
+            -0.8310507173123567,
+            1.4353524083676545
+          ]
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        }
+      },
+      "peak_mm": 2.965916645315822,
+      "relative_to": "Basis"
+    },
+    "びっくり眉R": {
+      "regions": {
+        "forehead": {
+          "moved": 46,
+          "peak_mm": 2.965916645315822,
+          "mean_xyz_mm": [
+            0.0,
+            -0.8310507173123567,
+            1.4353524083676545
+          ]
+        },
+        "brow": {
+          "moved": 46,
+          "peak_mm": 2.965916645315822,
+          "mean_xyz_mm": [
+            0.0,
+            -0.8310507173123567,
+            1.4353524083676545
+          ]
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        }
+      },
+      "peak_mm": 2.965916645315822,
+      "relative_to": "Basis"
+    },
+    "ほんわか眉L": {
+      "regions": {
+        "forehead": {
+          "moved": 46,
+          "peak_mm": 7.7644769477812865,
+          "mean_xyz_mm": [
+            0.0,
+            0.40507543346156244,
+            1.4046223267264988
+          ]
+        },
+        "brow": {
+          "moved": 46,
+          "peak_mm": 7.7644769477812865,
+          "mean_xyz_mm": [
+            0.0,
+            0.40507543346156244,
+            1.4046223267264988
+          ]
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        }
+      },
+      "peak_mm": 7.7644769477812865,
+      "relative_to": "Basis"
+    },
+    "ほんわか眉R": {
+      "regions": {
+        "forehead": {
+          "moved": 46,
+          "peak_mm": 7.7644769477812865,
+          "mean_xyz_mm": [
+            0.0,
+            0.40507543346156244,
+            1.4046223267264988
+          ]
+        },
+        "brow": {
+          "moved": 46,
+          "peak_mm": 7.7644769477812865,
+          "mean_xyz_mm": [
+            0.0,
+            0.40507543346156244,
+            1.4046223267264988
+          ]
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        }
+      },
+      "peak_mm": 7.7644769477812865,
+      "relative_to": "Basis"
+    },
+    "blink": {
+      "regions": {
+        "forehead": {
+          "moved": 76,
+          "peak_mm": 25.235320650471234,
+          "mean_xyz_mm": [
+            -1.9606791044536389e-07,
+            0.9700710836209749,
+            -6.777181437141017
+          ]
+        },
+        "brow": {
+          "moved": 256,
+          "peak_mm": 38.058071765776106,
+          "mean_xyz_mm": [
+            -1.3096723705530167e-07,
+            1.341511873761192,
+            -18.93570041283965
+          ]
+        },
+        "orbital": {
+          "moved": 934,
+          "peak_mm": 38.058071765776106,
+          "mean_xyz_mm": [
+            -2.7919734570913705e-08,
+            0.20532715642860666,
+            -12.046084541835418
+          ]
+        },
+        "cheek": {
+          "moved": 148,
+          "peak_mm": 9.771457942338834,
+          "mean_xyz_mm": [
+            0.0,
+            0.04789041909011635,
+            -0.8238376797856511
+          ]
+        },
+        "nose": {
+          "moved": 10,
+          "peak_mm": 3.4988632242833977,
+          "mean_xyz_mm": [
+            0.0,
+            0.016003847122192383,
+            -1.4198064804077148
+          ]
+        },
+        "mouth": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        }
+      },
+      "peak_mm": 38.058071765776106,
+      "relative_to": "Basis"
+    },
+    "smile": {
+      "regions": {
+        "forehead": {
+          "moved": 76,
+          "peak_mm": 15.676827742871492,
+          "mean_xyz_mm": [
+            -4.6566128730773926e-07,
+            0.9789696257365378,
+            -3.9386906121906478
+          ]
+        },
+        "brow": {
+          "moved": 238,
+          "peak_mm": 17.12091837622474,
+          "mean_xyz_mm": [
+            -3.130496049127659e-07,
+            0.8920337535253092,
+            -9.914410715343571
+          ]
+        },
+        "orbital": {
+          "moved": 742,
+          "peak_mm": 17.12091837622474,
+          "mean_xyz_mm": [
+            -7.02884961973946e-08,
+            0.06313788681981376,
+            -3.251198488425694
+          ]
+        },
+        "cheek": {
+          "moved": 140,
+          "peak_mm": 17.11585041218608,
+          "mean_xyz_mm": [
+            0.0,
+            -0.6767887089933668,
+            10.116348947797503
+          ]
+        },
+        "nose": {
+          "moved": 8,
+          "peak_mm": 2.327977827094445,
+          "mean_xyz_mm": [
+            1.1641532182693481e-07,
+            0.5282945930957794,
+            -0.7100105285644531
+          ]
+        },
+        "mouth": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        }
+      },
+      "peak_mm": 17.12091837622474,
+      "relative_to": "Basis"
+    },
+    "あ": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 36,
+          "peak_mm": 4.951628586793591,
+          "mean_xyz_mm": [
+            -5.1740143034193246e-08,
+            -1.6060041056738958,
+            0.38575463824801975
+          ]
+        },
+        "nose": {
+          "moved": 5,
+          "peak_mm": 0.38683414459228516,
+          "mean_xyz_mm": [
+            1.354472090042691e-12,
+            0.0019729137420654297,
+            0.3283977508544922
+          ]
+        },
+        "mouth": {
+          "moved": 686,
+          "peak_mm": 17.485742018879808,
+          "mean_xyz_mm": [
+            -6.108710078589639e-09,
+            2.2546310662006848,
+            -5.475313948472804
+          ]
+        }
+      },
+      "peak_mm": 17.485742018879808,
+      "relative_to": "Basis"
+    },
+    "い": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 38,
+          "peak_mm": 5.214369754117706,
+          "mean_xyz_mm": [
+            -2.9410186566804584e-07,
+            -1.0680256313399266,
+            -1.5091896057128906
+          ]
+        },
+        "nose": {
+          "moved": 5,
+          "peak_mm": 0.23543834686279297,
+          "mean_xyz_mm": [
+            1.354472090042691e-12,
+            0.001201033592224121,
+            0.19862651824951172
+          ]
+        },
+        "mouth": {
+          "moved": 570,
+          "peak_mm": 7.495849042135247,
+          "mean_xyz_mm": [
+            -3.308595992208914e-08,
+            -0.10237238909068862,
+            -2.5531061908655
+          ]
+        }
+      },
+      "peak_mm": 7.495849042135247,
+      "relative_to": "Basis"
+    },
+    "う": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 44,
+          "peak_mm": 4.028865308366638,
+          "mean_xyz_mm": [
+            0.0,
+            -0.8338686417449604,
+            -0.6895959377288818
+          ]
+        },
+        "nose": {
+          "moved": 1,
+          "peak_mm": 0.15354156494140625,
+          "mean_xyz_mm": [
+            6.772360450213455e-12,
+            0.0,
+            0.15354156494140625
+          ]
+        },
+        "mouth": {
+          "moved": 694,
+          "peak_mm": 9.366294311569124,
+          "mean_xyz_mm": [
+            -4.776741762302201e-09,
+            0.3793884380062994,
+            -3.925787784180655
+          ]
+        }
+      },
+      "peak_mm": 9.366294311569124,
+      "relative_to": "Basis"
+    },
+    "え": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 36,
+          "peak_mm": 4.991463609107493,
+          "mean_xyz_mm": [
+            2.5870071517096623e-08,
+            -1.7491703232129414,
+            -0.1761913299560547
+          ]
+        },
+        "nose": {
+          "moved": 5,
+          "peak_mm": 0.2974271774291992,
+          "mean_xyz_mm": [
+            1.354472090042691e-12,
+            0.0015169382095336914,
+            0.2516508102416992
+          ]
+        },
+        "mouth": {
+          "moved": 682,
+          "peak_mm": 11.007137372817908,
+          "mean_xyz_mm": [
+            7.447171707916978e-09,
+            0.9519414883380062,
+            -4.202517596158114
+          ]
+        }
+      },
+      "peak_mm": 11.007137372817908,
+      "relative_to": "Basis"
+    },
+    "お": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 40,
+          "peak_mm": 2.4277301257394446,
+          "mean_xyz_mm": [
+            -9.313225746154785e-08,
+            -0.6238661706447601,
+            -0.06575286388397217
+          ]
+        },
+        "nose": {
+          "moved": 5,
+          "peak_mm": 0.38683414459228516,
+          "mean_xyz_mm": [
+            1.354472090042691e-12,
+            0.0019729137420654297,
+            0.3216981887817383
+          ]
+        },
+        "mouth": {
+          "moved": 694,
+          "peak_mm": 14.202696230229588,
+          "mean_xyz_mm": [
+            -1.0575316239108726e-08,
+            2.128159310615028,
+            -5.771646410312708
+          ]
+        }
+      },
+      "peak_mm": 14.202696230229588,
+      "relative_to": "Basis"
+    },
+    "△": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 40,
+          "peak_mm": 6.846398938890424,
+          "mean_xyz_mm": [
+            -4.6566128730773926e-08,
+            -1.0199422016739845,
+            1.543349027633667
+          ]
+        },
+        "nose": {
+          "moved": 5,
+          "peak_mm": 0.38683414459228516,
+          "mean_xyz_mm": [
+            1.354472090042691e-12,
+            0.00011622905731201172,
+            0.3123044967651367
+          ]
+        },
+        "mouth": {
+          "moved": 692,
+          "peak_mm": 13.488436876919701,
+          "mean_xyz_mm": [
+            -2.3457059051258756e-08,
+            1.3953107274595025,
+            -4.363984558623651
+          ]
+        }
+      },
+      "peak_mm": 13.488436876919701,
+      "relative_to": "Basis"
+    },
+    "おー": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 44,
+          "peak_mm": 4.50061127166973,
+          "mean_xyz_mm": [
+            8.466568860140714e-08,
+            -0.9221370247277347,
+            0.2124092795632102
+          ]
+        },
+        "nose": {
+          "moved": 5,
+          "peak_mm": 0.38683414459228516,
+          "mean_xyz_mm": [
+            1.354472090042691e-12,
+            0.0007361173629760742,
+            0.31359195709228516
+          ]
+        },
+        "mouth": {
+          "moved": 694,
+          "peak_mm": 11.299659071179395,
+          "mean_xyz_mm": [
+            2.8059093633264513e-09,
+            0.8787697487073262,
+            -4.155406003726663
+          ]
+        }
+      },
+      "peak_mm": 11.299659071179395,
+      "relative_to": "Basis"
+    },
+    "わーん": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 38,
+          "peak_mm": 3.459334373474121,
+          "mean_xyz_mm": [
+            0.0,
+            0.1487743697668377,
+            0.6595410798725329
+          ]
+        },
+        "nose": {
+          "moved": 3,
+          "peak_mm": 0.20563602447509766,
+          "mean_xyz_mm": [
+            2.257453483404485e-12,
+            0.0017484029134114583,
+            0.17754236857096353
+          ]
+        },
+        "mouth": {
+          "moved": 680,
+          "peak_mm": 11.299659071179395,
+          "mean_xyz_mm": [
+            -7.18980447966933e-09,
+            2.1565847811015213,
+            -4.218473855186911
+          ]
+        }
+      },
+      "peak_mm": 11.299659071179395,
+      "relative_to": "Basis"
+    },
+    "舌出し大": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 24,
+          "peak_mm": 1.819552107314369,
+          "mean_xyz_mm": [
+            -7.761021455128987e-08,
+            0.46567774067322415,
+            -0.13584395249684653
+          ]
+        },
+        "nose": {
+          "moved": 5,
+          "peak_mm": 0.2974271774291992,
+          "mean_xyz_mm": [
+            1.354472090042691e-12,
+            0.0015169382095336914,
+            0.25093555450439453
+          ]
+        },
+        "mouth": {
+          "moved": 595,
+          "peak_mm": 25.334594910070116,
+          "mean_xyz_mm": [
+            -6.2604390625801735e-09,
+            -2.6877156701408516,
+            -5.150005396674661
+          ]
+        }
+      },
+      "peak_mm": 25.334594910070116,
+      "relative_to": "Basis"
+    },
+    "舌出し小": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 22,
+          "peak_mm": 0.9348525793505281,
+          "mean_xyz_mm": [
+            8.466568860140714e-08,
+            0.21274963563138788,
+            -0.06770545786077327
+          ]
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.14328956604003906,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 571,
+          "peak_mm": 12.923614253686468,
+          "mean_xyz_mm": [
+            -1.2639984505654006e-08,
+            -1.4034051141471662,
+            -2.211540467684824
+          ]
+        }
+      },
+      "peak_mm": 12.923614253686468,
+      "relative_to": "Basis"
+    },
+    "白目": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 18,
+          "peak_mm": 61.238165947719494,
+          "mean_xyz_mm": [
+            0.0,
+            61.238162426484955,
+            0.0005960464477539062
+          ]
+        },
+        "orbital": {
+          "moved": 194,
+          "peak_mm": 61.238175260942185,
+          "mean_xyz_mm": [
+            0.0,
+            61.23816099056264,
+            0.0005960464477539062
+          ]
+        },
+        "cheek": {
+          "moved": 20,
+          "peak_mm": 61.23816594771644,
+          "mean_xyz_mm": [
+            0.0,
+            61.238158494234085,
+            0.0005960464477539062
+          ]
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        }
+      },
+      "peak_mm": 61.238175260942185,
+      "relative_to": "Basis"
+    },
+    "ハイライトなし": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 797,
+          "peak_mm": 51.354814324263835,
+          "mean_xyz_mm": [
+            5.842676126822325e-07,
+            51.35479715502023,
+            0.0005960464477539062
+          ]
+        },
+        "cheek": {
+          "moved": 107,
+          "peak_mm": 51.354803148395646,
+          "mean_xyz_mm": [
+            5.535711751920041e-06,
+            51.354792839455826,
+            0.0005960464477539062
+          ]
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        }
+      },
+      "peak_mm": 51.354814324263835,
+      "relative_to": "Basis"
+    },
+    "ん": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 24,
+          "peak_mm": 2.130270004272461,
+          "mean_xyz_mm": [
+            0.0,
+            0.0,
+            -0.9415547053019205
+          ]
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.028371810913085938,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 317,
+          "peak_mm": 4.099488258361816,
+          "mean_xyz_mm": [
+            2.353514096935214e-13,
+            -1.1751704411551779e-07,
+            -1.8110290310736334
+          ]
+        }
+      },
+      "peak_mm": 4.099488258361816,
+      "relative_to": "Basis"
+    },
+    "口角上げ": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 22,
+          "peak_mm": 0.674128532409668,
+          "mean_xyz_mm": [
+            0.0,
+            0.0,
+            0.3225424072959206
+          ]
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.00667572021484375,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 222,
+          "peak_mm": 1.3099908828735352,
+          "mean_xyz_mm": [
+            0.0,
+            0.0,
+            0.7328084997228674
+          ]
+        }
+      },
+      "peak_mm": 1.3099908828735352,
+      "relative_to": "Basis"
+    },
+    "口角下げ": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 24,
+          "peak_mm": 1.6739368438720703,
+          "mean_xyz_mm": [
+            0.0,
+            0.0,
+            -0.6693949302037557
+          ]
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.012993812561035156,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 268,
+          "peak_mm": 3.8063526153564453,
+          "mean_xyz_mm": [
+            0.0,
+            -5.5601347738237525e-08,
+            -1.6464822327912745
+          ]
+        }
+      },
+      "peak_mm": 3.8063526153564453,
+      "relative_to": "Basis"
+    },
+    "大開口": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 42,
+          "peak_mm": 5.357489653685649,
+          "mean_xyz_mm": [
+            -4.4348694029308495e-08,
+            -0.8581190236977169,
+            1.9093723524184454
+          ]
+        },
+        "nose": {
+          "moved": 7,
+          "peak_mm": 0.4318134378871605,
+          "mean_xyz_mm": [
+            9.674800643162078e-13,
+            0.005334615707397461,
+            0.3017016819545201
+          ]
+        },
+        "mouth": {
+          "moved": 580,
+          "peak_mm": 15.074138530341866,
+          "mean_xyz_mm": [
+            -2.1837835467145305e-08,
+            2.1243271899634397,
+            -3.3488672355125693
+          ]
+        }
+      },
+      "peak_mm": 15.074138530341866,
+      "relative_to": "Basis"
+    },
+    "vrc.v_sil": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 24,
+          "peak_mm": 2.934003196289028,
+          "mean_xyz_mm": [
+            3.8805107275644936e-08,
+            -0.5185985937714577,
+            -0.24677813053131104
+          ]
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.07653178081544378,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 368,
+          "peak_mm": 5.894930114113387,
+          "mean_xyz_mm": [
+            -2.3295510900735235e-08,
+            -0.9137699582978436,
+            -0.47186179005581397
+          ]
+        }
+      },
+      "peak_mm": 5.894930114113387,
+      "relative_to": "Basis"
+    },
+    "vrc.v_sil2": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 0,
+          "peak_mm": 0.0,
+          "mean_xyz_mm": null
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.0,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 0,
+          "peak_mm": 0.0,
+          "mean_xyz_mm": null
+        }
+      },
+      "peak_mm": 0.0,
+      "relative_to": "Basis"
+    },
+    "vrc.v_pp": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 24,
+          "peak_mm": 2.130270004272461,
+          "mean_xyz_mm": [
+            0.0,
+            0.0,
+            -0.9415547053019205
+          ]
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.028371810913085938,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 317,
+          "peak_mm": 4.099488258361816,
+          "mean_xyz_mm": [
+            2.353514096935214e-13,
+            -1.1751704411551779e-07,
+            -1.8110290310736334
+          ]
+        }
+      },
+      "peak_mm": 4.099488258361816,
+      "relative_to": "Basis"
+    },
+    "vrc.v_ff": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078136,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 20,
+          "peak_mm": 2.3159793782050793,
+          "mean_xyz_mm": [
+            4.6566128730773926e-08,
+            -0.622142106294632,
+            -1.498645544052124
+          ]
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.07724761962890625,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 656,
+          "peak_mm": 5.038042328903594,
+          "mean_xyz_mm": [
+            9.871824724575152e-09,
+            0.4698690594878139,
+            -1.8039147664860982
+          ]
+        }
+      },
+      "peak_mm": 5.038042328903594,
+      "relative_to": "Basis"
+    },
+    "vrc.v_th": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015625,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 30,
+          "peak_mm": 2.6597513862751216,
+          "mean_xyz_mm": [
+            9.313225746154785e-08,
+            -0.9801109631856282,
+            -0.6254037221272786
+          ]
+        },
+        "nose": {
+          "moved": 3,
+          "peak_mm": 0.1933574676513672,
+          "mean_xyz_mm": [
+            1.9752717979789245e-12,
+            0.0016440947850545247,
+            0.18095970153808594
+          ]
+        },
+        "mouth": {
+          "moved": 678,
+          "peak_mm": 8.742871009439904,
+          "mean_xyz_mm": [
+            1.1268561168101105e-08,
+            1.1399190290487622,
+            -3.260707960719556
+          ]
+        }
+      },
+      "peak_mm": 8.742871009439904,
+      "relative_to": "Basis"
+    },
+    "vrc.v_dd": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078139,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 24,
+          "peak_mm": 2.7015519218822193,
+          "mean_xyz_mm": [
+            3.8805107275644936e-08,
+            -1.0980864365895588,
+            -1.0466078917185466
+          ]
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.12218952178955078,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 674,
+          "peak_mm": 5.64219227948437,
+          "mean_xyz_mm": [
+            2.699279186255393e-09,
+            0.39571250625816934,
+            -2.1887630312662094
+          ]
+        }
+      },
+      "peak_mm": 5.64219227948437,
+      "relative_to": "Basis"
+    },
+    "vrc.v_kk": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.00023841857910156255,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 34,
+          "peak_mm": 3.1194804313463966,
+          "mean_xyz_mm": [
+            -8.217552128960104e-08,
+            -0.9934724692036124,
+            -0.8552810725043801
+          ]
+        },
+        "nose": {
+          "moved": 1,
+          "peak_mm": 0.15878677368164062,
+          "mean_xyz_mm": [
+            6.5503158452884236e-12,
+            0.0,
+            0.15878677368164062
+          ]
+        },
+        "mouth": {
+          "moved": 680,
+          "peak_mm": 6.679376971121628,
+          "mean_xyz_mm": [
+            -9.993232181302587e-09,
+            0.510111396365306,
+            -2.8619250830482033
+          ]
+        }
+      },
+      "peak_mm": 6.679376971121628,
+      "relative_to": "Basis"
+    },
+    "vrc.v_ch": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 38,
+          "peak_mm": 5.423024754385132,
+          "mean_xyz_mm": [
+            -2.9410186566804584e-07,
+            -1.213378027865761,
+            -1.4736338665610866
+          ]
+        },
+        "nose": {
+          "moved": 5,
+          "peak_mm": 0.27251243591308594,
+          "mean_xyz_mm": [
+            1.3863910020006642e-12,
+            0.0013887882232666016,
+            0.23012161254882812
+          ]
+        },
+        "mouth": {
+          "moved": 684,
+          "peak_mm": 8.676349421425574,
+          "mean_xyz_mm": [
+            -3.540059011038478e-08,
+            0.13151616729490936,
+            -2.65404913160536
+          ]
+        }
+      },
+      "peak_mm": 8.676349421425574,
+      "relative_to": "Basis"
+    },
+    "vrc.v_ss": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078141,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 32,
+          "peak_mm": 3.406512476028526,
+          "mean_xyz_mm": [
+            -2.9103830456733704e-08,
+            -1.0138284415006638,
+            -1.0014846920967102
+          ]
+        },
+        "nose": {
+          "moved": 1,
+          "peak_mm": 0.16391277313232422,
+          "mean_xyz_mm": [
+            6.099287741534454e-12,
+            0.0,
+            0.16391277313232422
+          ]
+        },
+        "mouth": {
+          "moved": 678,
+          "peak_mm": 5.421658139722233,
+          "mean_xyz_mm": [
+            -4.0730463904935903e-10,
+            0.320133821802505,
+            -2.332787246479046
+          ]
+        }
+      },
+      "peak_mm": 5.421658139722233,
+      "relative_to": "Basis"
+    },
+    "vrc.v_nn": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078139,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 24,
+          "peak_mm": 2.5330160054241326,
+          "mean_xyz_mm": [
+            3.8805107275644936e-08,
+            -1.0980864365895588,
+            -0.8884767691294352
+          ]
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.12218952178955078,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 674,
+          "peak_mm": 5.3746056637399935,
+          "mean_xyz_mm": [
+            2.699279186255393e-09,
+            0.39571250625816934,
+            -2.115562867693802
+          ]
+        }
+      },
+      "peak_mm": 5.3746056637399935,
+      "relative_to": "Basis"
+    },
+    "vrc.v_rr ": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.00011920928955078139,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 22,
+          "peak_mm": 1.7928162843774107,
+          "mean_xyz_mm": [
+            -4.233284430070357e-08,
+            -0.7792650298638778,
+            -0.7789351723410867
+          ]
+        },
+        "nose": {
+          "moved": 0,
+          "peak_mm": 0.10907649993896484,
+          "mean_xyz_mm": null
+        },
+        "mouth": {
+          "moved": 666,
+          "peak_mm": 5.409420613360763,
+          "mean_xyz_mm": [
+            5.878053810527516e-09,
+            0.6539339798169809,
+            -2.022948529985216
+          ]
+        }
+      },
+      "peak_mm": 5.409420613360763,
+      "relative_to": "Basis"
+    },
+    "vrc.v_aa": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 36,
+          "peak_mm": 4.951628586793591,
+          "mean_xyz_mm": [
+            -5.1740143034193246e-08,
+            -1.6060041056738958,
+            0.38575463824801975
+          ]
+        },
+        "nose": {
+          "moved": 5,
+          "peak_mm": 0.38683414459228516,
+          "mean_xyz_mm": [
+            1.354472090042691e-12,
+            0.0019729137420654297,
+            0.3283977508544922
+          ]
+        },
+        "mouth": {
+          "moved": 686,
+          "peak_mm": 17.485742018879808,
+          "mean_xyz_mm": [
+            -6.108710078589639e-09,
+            2.2546310662006848,
+            -5.475313948472804
+          ]
+        }
+      },
+      "peak_mm": 17.485742018879808,
+      "relative_to": "Basis"
+    },
+    "vrc.v_e": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 36,
+          "peak_mm": 4.9815625009370095,
+          "mean_xyz_mm": [
+            0.0,
+            -1.7491697023312252,
+            -0.05416406525505913
+          ]
+        },
+        "nose": {
+          "moved": 5,
+          "peak_mm": 0.2974271774291992,
+          "mean_xyz_mm": [
+            1.354472090042691e-12,
+            0.0015169382095336914,
+            0.2516508102416992
+          ]
+        },
+        "mouth": {
+          "moved": 682,
+          "peak_mm": 11.007137372817908,
+          "mean_xyz_mm": [
+            -4.096174869643069e-09,
+            0.9519416194332659,
+            -4.11878443183787
+          ]
+        }
+      },
+      "peak_mm": 11.007137372817908,
+      "relative_to": "Basis"
+    },
+    "vrc.v_ih": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 38,
+          "peak_mm": 5.423024754385132,
+          "mean_xyz_mm": [
+            -2.9410186566804584e-07,
+            -1.213378027865761,
+            -1.4736338665610866
+          ]
+        },
+        "nose": {
+          "moved": 5,
+          "peak_mm": 0.27251243591308594,
+          "mean_xyz_mm": [
+            1.3863910020006642e-12,
+            0.0013887882232666016,
+            0.23012161254882812
+          ]
+        },
+        "mouth": {
+          "moved": 684,
+          "peak_mm": 8.676349421425574,
+          "mean_xyz_mm": [
+            -3.540059011038478e-08,
+            0.13151616729490936,
+            -2.65404913160536
+          ]
+        }
+      },
+      "peak_mm": 8.676349421425574,
+      "relative_to": "Basis"
+    },
+    "vrc.v_oh": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 40,
+          "peak_mm": 2.381606277535205,
+          "mean_xyz_mm": [
+            -9.313225746154785e-08,
+            -0.6238661706447601,
+            -0.1893371343612671
+          ]
+        },
+        "nose": {
+          "moved": 5,
+          "peak_mm": 0.38683414459228516,
+          "mean_xyz_mm": [
+            1.354472090042691e-12,
+            0.0019729137420654297,
+            0.3216981887817383
+          ]
+        },
+        "mouth": {
+          "moved": 694,
+          "peak_mm": 14.202696230229588,
+          "mean_xyz_mm": [
+            -1.0575316239108726e-08,
+            2.1281592891436145,
+            -5.749231628450949
+          ]
+        }
+      },
+      "peak_mm": 14.202696230229588,
+      "relative_to": "Basis"
+    },
+    "vrc.v_ou": {
+      "regions": {
+        "forehead": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        },
+        "brow": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "orbital": {
+          "moved": 0,
+          "peak_mm": 0.0007166997698692504,
+          "mean_xyz_mm": null
+        },
+        "cheek": {
+          "moved": 44,
+          "peak_mm": 4.028865308366638,
+          "mean_xyz_mm": [
+            -2.1166422150351784e-08,
+            -0.8338684724135833,
+            -0.5772466009313411
+          ]
+        },
+        "nose": {
+          "moved": 1,
+          "peak_mm": 0.15354156494140625,
+          "mean_xyz_mm": [
+            6.772360450213455e-12,
+            0.0,
+            0.15354156494140625
+          ]
+        },
+        "mouth": {
+          "moved": 694,
+          "peak_mm": 9.366294311569124,
+          "mean_xyz_mm": [
+            -9.431660223877677e-09,
+            0.3793885346276616,
+            -4.036784343829416
+          ]
+        }
+      },
+      "peak_mm": 9.366294311569124,
+      "relative_to": "Basis"
+    },
+    "vrc.v_blink": {
+      "regions": {
+        "forehead": {
+          "moved": 76,
+          "peak_mm": 25.235320650471234,
+          "mean_xyz_mm": [
+            -1.9606791044536389e-07,
+            0.9700710836209749,
+            -6.777181437141017
+          ]
+        },
+        "brow": {
+          "moved": 256,
+          "peak_mm": 38.058071765776106,
+          "mean_xyz_mm": [
+            -1.3096723705530167e-07,
+            1.341511873761192,
+            -18.93570041283965
+          ]
+        },
+        "orbital": {
+          "moved": 934,
+          "peak_mm": 38.058071765776106,
+          "mean_xyz_mm": [
+            -2.7919734570913705e-08,
+            0.20532715642860666,
+            -12.046084541835418
+          ]
+        },
+        "cheek": {
+          "moved": 148,
+          "peak_mm": 9.771457942338834,
+          "mean_xyz_mm": [
+            0.0,
+            0.04789041909011635,
+            -0.8238376797856511
+          ]
+        },
+        "nose": {
+          "moved": 10,
+          "peak_mm": 3.4988632242833977,
+          "mean_xyz_mm": [
+            0.0,
+            0.016003847122192383,
+            -1.4198064804077148
+          ]
+        },
+        "mouth": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        }
+      },
+      "peak_mm": 38.058071765776106,
+      "relative_to": "Basis"
+    },
+    "ウインク1L": {
+      "regions": {
+        "forehead": {
+          "moved": 38,
+          "peak_mm": 25.235084281959146,
+          "mean_xyz_mm": [
+            -0.18319085632499896,
+            0.9700712796888853,
+            -6.777192416944001
+          ]
+        },
+        "brow": {
+          "moved": 128,
+          "peak_mm": 38.058071765776106,
+          "mean_xyz_mm": [
+            -0.13032200513407588,
+            1.3415117864497006,
+            -18.935702741146088
+          ]
+        },
+        "orbital": {
+          "moved": 467,
+          "peak_mm": 38.058071765776106,
+          "mean_xyz_mm": [
+            -0.8777854824538404,
+            0.205327096600604,
+            -12.046088243194514
+          ]
+        },
+        "cheek": {
+          "moved": 74,
+          "peak_mm": 9.771457942338834,
+          "mean_xyz_mm": [
+            -0.01674271314530759,
+            0.04789041909011635,
+            -0.8238473454037228
+          ]
+        },
+        "nose": {
+          "moved": 5,
+          "peak_mm": 3.4988632242833977,
+          "mean_xyz_mm": [
+            0.0,
+            0.016002357006072998,
+            -1.4198064804077148
+          ]
+        },
+        "mouth": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        }
+      },
+      "peak_mm": 38.058071765776106,
+      "relative_to": "Basis"
+    },
+    "ウインク1R": {
+      "regions": {
+        "forehead": {
+          "moved": 38,
+          "peak_mm": 25.235320650471234,
+          "mean_xyz_mm": [
+            0.1831904641891781,
+            0.9700708875530645,
+            -6.777170457338032
+          ]
+        },
+        "brow": {
+          "moved": 128,
+          "peak_mm": 38.058071765776106,
+          "mean_xyz_mm": [
+            0.13032174319960177,
+            1.3415119610726833,
+            -18.935698084533215
+          ]
+        },
+        "orbital": {
+          "moved": 467,
+          "peak_mm": 38.058071765776106,
+          "mean_xyz_mm": [
+            0.8777854266143713,
+            0.20532721625660932,
+            -12.04608084047632
+          ]
+        },
+        "cheek": {
+          "moved": 74,
+          "peak_mm": 9.771457942338834,
+          "mean_xyz_mm": [
+            0.01674271314530759,
+            0.04789041909011635,
+            -0.8238280141675794
+          ]
+        },
+        "nose": {
+          "moved": 5,
+          "peak_mm": 3.498744124549694,
+          "mean_xyz_mm": [
+            0.0,
+            0.016005337238311768,
+            -1.4198064804077148
+          ]
+        },
+        "mouth": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        }
+      },
+      "peak_mm": 38.058071765776106,
+      "relative_to": "Basis"
+    },
+    "ウインク2L": {
+      "regions": {
+        "forehead": {
+          "moved": 38,
+          "peak_mm": 15.67670815585549,
+          "mean_xyz_mm": [
+            -0.11600534382619355,
+            0.9789697237704929,
+            -3.938681200930947
+          ]
+        },
+        "brow": {
+          "moved": 119,
+          "peak_mm": 17.12091837622474,
+          "mean_xyz_mm": [
+            -0.15962815710476466,
+            0.8920337222203487,
+            -9.914417226775354
+          ]
+        },
+        "orbital": {
+          "moved": 371,
+          "peak_mm": 17.12091837622474,
+          "mean_xyz_mm": [
+            -0.4322041990863024,
+            0.06313802739680617,
+            -3.25120427216481
+          ]
+        },
+        "cheek": {
+          "moved": 70,
+          "peak_mm": 17.115731642247404,
+          "mean_xyz_mm": [
+            0.02694624875273023,
+            -0.676788283245904,
+            10.116335323878697
+          ]
+        },
+        "nose": {
+          "moved": 4,
+          "peak_mm": 2.327977827094445,
+          "mean_xyz_mm": [
+            0.4819873720407486,
+            0.5282927304506302,
+            -0.7100403308868408
+          ]
+        },
+        "mouth": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        }
+      },
+      "peak_mm": 17.12091837622474,
+      "relative_to": "Basis"
+    },
+    "ウインク2R": {
+      "regions": {
+        "forehead": {
+          "moved": 38,
+          "peak_mm": 15.676827742871492,
+          "mean_xyz_mm": [
+            0.11600441250361894,
+            0.9789695277025825,
+            -3.938700023450349
+          ]
+        },
+        "brow": {
+          "moved": 119,
+          "peak_mm": 17.120799351771485,
+          "mean_xyz_mm": [
+            0.15962753100555485,
+            0.8920337848302696,
+            -9.91440420391179
+          ]
+        },
+        "orbital": {
+          "moved": 371,
+          "peak_mm": 17.120799351771485,
+          "mean_xyz_mm": [
+            0.43220405850931,
+            0.06313774624282138,
+            -3.2511927046865785
+          ]
+        },
+        "cheek": {
+          "moved": 70,
+          "peak_mm": 17.11585041218608,
+          "mean_xyz_mm": [
+            -0.02694624875273023,
+            -0.6767891347408295,
+            10.116362571716309
+          ]
+        },
+        "nose": {
+          "moved": 4,
+          "peak_mm": 2.3278958003105488,
+          "mean_xyz_mm": [
+            -0.48198713921010494,
+            0.5282964557409286,
+            -0.7099807262420654
+          ]
+        },
+        "mouth": {
+          "moved": 0,
+          "peak_mm": 0.0002384185791015626,
+          "mean_xyz_mm": null
+        }
+      },
+      "peak_mm": 17.120799351771485,
+      "relative_to": "Basis"
+    }
+  },
+  "facial_bones": [
+    {
+      "id": "helper.eye_l",
+      "bone": "eye_L",
+      "parent": "joint.head",
+      "weighted": {}
+    },
+    {
+      "id": "joint.left_eye",
+      "bone": "eyeR_L",
+      "parent": "helper.eye_l",
+      "weighted": {
+        "body": 506,
+        "emote": 69
+      }
+    },
+    {
+      "id": "helper.eye_r",
+      "bone": "eye_R",
+      "parent": "joint.head",
+      "weighted": {}
+    },
+    {
+      "id": "joint.right_eye",
+      "bone": "eyeR_R",
+      "parent": "helper.eye_r",
+      "weighted": {
+        "body": 485,
+        "emote": 69
+      }
+    },
+    {
+      "id": "joint.tongue",
+      "bone": "tongue",
+      "parent": "joint.head",
+      "weighted": {}
+    }
+  ],
+  "head_constraints": [],
+  "vrm1_expressions": {
+    "happy": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "あ",
+        0.5
+      ],
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "ウインク2L",
+        1.0
+      ],
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "ほんわか眉",
+        1.0
+      ]
+    ],
+    "angry": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "口角下げ",
+        0.20000000298023224
+      ],
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "怒り眉",
+        1.0
+      ]
+    ],
+    "sad": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "ん",
+        0.3499999940395355
+      ],
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "困り眉",
+        1.0
+      ]
+    ],
+    "relaxed": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "ほんわか眉",
+        0.5
+      ],
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "口角上げ",
+        0.5
+      ]
+    ],
+    "surprised": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "びっくり眉",
+        1.0
+      ],
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "大開口",
+        0.5
+      ]
+    ],
+    "neutral": [],
+    "aa": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "vrc.v_aa",
+        1.0
+      ]
+    ],
+    "ih": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "vrc.v_ih",
+        1.0
+      ]
+    ],
+    "ou": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "vrc.v_ou",
+        1.0
+      ]
+    ],
+    "ee": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "vrc.v_e",
+        1.0
+      ]
+    ],
+    "oh": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "vrc.v_oh",
+        1.0
+      ]
+    ],
+    "blink": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "vrc.v_blink",
+        1.0
+      ]
+    ],
+    "blinkLeft": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "ウインク1L",
+        1.0
+      ]
+    ],
+    "blinkRight": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "ウインク1R",
+        1.0
+      ]
+    ],
+    "lookUp": [],
+    "lookDown": [],
+    "lookLeft": [],
+    "lookRight": [],
+    "guruguru_BP": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "口角下げ",
+        0.6600000262260437
+      ],
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "困り眉",
+        1.0
+      ],
+      [
+        [
+          "OBJECT",
+          "emote"
+        ],
+        "ぐるぐる",
+        1.0
+      ]
+    ],
+    "jitome_BP": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "blink",
+        0.3100000023841858
+      ],
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "ハイライトなし",
+        1.0
+      ],
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "ん",
+        0.3499999940395355
+      ],
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "怒り眉",
+        1.0
+      ]
+    ],
+    "viseme_aa": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "vrc.v_aa",
+        1.0
+      ]
+    ],
+    "viseme_ch": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "vrc.v_ch",
+        1.0
+      ]
+    ],
+    "viseme_dd": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "vrc.v_dd",
+        1.0
+      ]
+    ],
+    "viseme_e": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "vrc.v_e",
+        1.0
+      ]
+    ],
+    "viseme_ff": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "vrc.v_ff",
+        1.0
+      ]
+    ],
+    "viseme_ih": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "vrc.v_ih",
+        1.0
+      ]
+    ],
+    "viseme_kk": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "vrc.v_kk",
+        1.0
+      ]
+    ],
+    "viseme_nn": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "vrc.v_nn",
+        1.0
+      ]
+    ],
+    "viseme_oh": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "vrc.v_oh",
+        1.0
+      ]
+    ],
+    "viseme_ou": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "vrc.v_ou",
+        1.0
+      ]
+    ],
+    "viseme_pp": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "vrc.v_pp",
+        1.0
+      ]
+    ],
+    "viseme_rr": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "vrc.v_rr ",
+        1.0
+      ]
+    ],
+    "viseme_sil": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "vrc.v_sil",
+        1.0
+      ]
+    ],
+    "viseme_ss": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "vrc.v_ss",
+        1.0
+      ]
+    ],
+    "viseme_th": [
+      [
+        [
+          "OBJECT",
+          "body"
+        ],
+        "vrc.v_th",
+        1.0
+      ]
+    ]
+  }
+}

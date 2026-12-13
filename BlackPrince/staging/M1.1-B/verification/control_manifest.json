@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "scope": [
+    "left elbow",
+    "right elbow",
+    "forearm",
+    "wrist"
+  ],
+  "contract": "Existing body Command with joints and wrist_targets. Blender DistalController.execute.",
+  "axes": {
+    "elbow": {
+      "degrees": [
+        0,
+        138
+      ],
+      "direction": "Positive flex toward the anterior direction in the humerus frame"
+    },
+    "twist": {
+      "degrees": [
+        -75,
+        75
+      ],
+      "direction": "Positive pronation and negative supination about the elbow-to-wrist axis, from thumb-up"
+    },
+    "wrist": {
+      "degrees": [
+        -62,
+        68
+      ],
+      "direction": "Positive flex toward the palm, following forearm rotation"
+    },
+    "dev": {
+      "degrees": [
+        -19,
+        32
+      ],
+      "direction": "Negative radial deviation toward the index/thumb side; positive ulnar deviation"
+    }
+  },
+  "sides": [
+    "L",
+    "R"
+  ],
+  "target": {
+    "coordinates": "World-space metres",
+    "scope": "Fixed shoulder and upper arm, wrist center on elbow hinge arc",
+    "tolerance_mm": 12
+  },
+  "feedback": {
+    "status": [
+      "REACHED",
+      "LIMITED",
+      "UNREACHABLE"
+    ],
+    "fields": [
+      "requested and accepted angles",
+      "independently measured angles",
+      "wrist position",
+      "wrist long axis",
+      "target error",
+      "limited axes",
+      "corrective bind displacement"
+    ]
+  },
+  "exclusions": [
+    "shoulder and clavicle control updates",
+    "finger and gripping commands",
+    "collision resolution",
+    "runtime deployment"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "native": true,
+  "checks": {
+    "Pinned lab independently reopened": true,
+    "Native eye review opens": true,
+    "Only ocular review can write": true,
+    "Available close-up views": true,
+    "Blocks unseen PASS": true,
+    "Start left": true,
+    "Evaluated native motion left": true,
+    "Reached all segments left": true,
+    "Verdict persisted left": true,
+    "Verdict trace match left": true,
+    "Start right": true,
+    "Evaluated native motion right": true,
+    "Reached all segments right": true,
+    "Verdict persisted right": true,
+    "Verdict trace match right": true,
+    "Start gaze": true,
+    "Evaluated native motion gaze": true,
+    "Reached all segments gaze": true,
+    "Verdict persisted gaze": true,
+    "Verdict trace match gaze": true,
+    "Start distance": true,
+    "Evaluated native motion distance": true,
+    "Reached all segments distance": true,
+    "Viewport target drawn distance": true,
+    "Verdict persisted distance": true,
+    "Verdict trace match distance": true,
+    "Start lids": true,
+    "Evaluated native motion lids": true,
+    "Reached all segments lids": true,
+    "Verdict persisted lids": true,
+    "Verdict trace match lids": true,
+    "Start one_lid": true,
+    "Evaluated native motion one_lid": true,
+    "Reached all segments one_lid": true,
+    "Verdict persisted one_lid": true,
+    "Verdict trace match one_lid": true,
+    "Start lids_gaze": true,
+    "Evaluated native motion lids_gaze": true,
+    "Reached all segments lids_gaze": true,
+    "Verdict persisted lids_gaze": true,
+    "Verdict trace match lids_gaze": true,
+    "Start pursuit": true,
+    "Evaluated native motion pursuit": true,
+    "Reached all segments pursuit": true,
+    "Viewport target drawn pursuit": true,
+    "Verdict persisted pursuit": true,
+    "Verdict trace match pursuit": true,
+    "Start head": true
+  },
+  "cases": {
+    "left": {
+      "peak_mesh_delta_m": 0.006779944524168968,
+      "viewport_marker_draws": 0,
+      "revisions": 15
+    },
+    "right": {
+      "peak_mesh_delta_m": 0.006779931485652924,
+      "viewport_marker_draws": 0,
+      "revisions": 15
+    },
+    "gaze": {
+      "peak_mesh_delta_m": 0.006476162932813168,
+      "viewport_marker_draws": 0,
+      "revisions": 30
+    },
+    "distance": {
+      "peak_mesh_delta_m": 0.004712067544460297,
+      "viewport_marker_draws": 65,
+      "revisions": 13
+    },
+    "lids": {
+      "peak_mesh_delta_m": 0.038058072328567505,
+      "viewport_marker_draws": 0,
+      "revisions": 16
+    },
+    "one_lid": {
+      "peak_mesh_delta_m": 0.038058072328567505,
+      "viewport_marker_draws": 0,
+      "revisions": 20
+    },
+    "lids_gaze": {
+      "peak_mesh_delta_m": 0.032925866544246674,
+      "viewport_marker_draws": 0,
+      "revisions": 18
+    },
+    "pursuit": {
+      "peak_mesh_delta_m": 0.0069085992872715,
+      "viewport_marker_draws": 99,
+      "revisions": 12
+    }
+  },
+  "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\BlackPrince\\eye25\\native_smoke.py\", line 78, in run\n    raise AssertionError(review.status)\nAssertionError: Target cannot be held within both eye envelopes\n",
+  "run_id": "261846a0a2e04956bbc96d772d12ed55",
+  "scratch": "C:\\Users\\Siddharth Reddy\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{afd8cb7e-ae6c-4bc9-b49e-4a77eba8ebed}\\Temp\\blackprince-ues25-ppdxd5jn",
+  "publication_sha256": "c67bfe6298262004badd82179fb89bd00ee03c3827ed3588f190eac6b3f3725d",
+  "automated_verdict_file": "ues25-04542e78465743e7b4784c7f628acffa.json"
+}

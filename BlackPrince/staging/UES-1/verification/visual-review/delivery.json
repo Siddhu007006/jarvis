@@ -1,0 +1,62 @@
+{
+  "protected_hashes_matched": 124,
+  "git_before_after_match": true,
+  "git_head": "0a50a7190935f73447c1b46bc03173501e92e429",
+  "existing_staged_paths": [
+    "config/settings.template.json",
+    "docs/TEST_RESULTS.md",
+    "screen/vision.py",
+    "tests/test_vision_lifecycle.py"
+  ],
+  "compiled_python_files": 14,
+  "pip_check": "PASS",
+  "git_diff_check": "PASS",
+  "ues_unit_passes": 36,
+  "native_checks_passed": 46,
+  "headless_regressions": {
+    "r6_frames_each": 337,
+    "independent_assets": 2,
+    "bp8_clips": 294,
+    "bp8_frames": 11593
+  },
+  "evaluated_bones_recorded_per_key_sample": 166,
+  "paused_pose_exact_for_samples": 28,
+  "reset_hold_observed_s": 4.4742694000015035,
+  "reset_world_difference_mm": 0.0,
+  "pair_bone_origin_travel_mm": {
+    "joint.left_hand": 43.62624134576697,
+    "joint.right_foot": 87.27097542621158
+  },
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1600,
+        "height": 826,
+        "r_frame_rate": "24/1",
+        "nb_read_frames": "2882"
+      }
+    ],
+    "format": {
+      "duration": "120.083333",
+      "size": "2365962"
+    }
+  },
+  "ffmpeg_full_decoding": "PASS",
+  "all_demos_visible": "PASS for the recorded diagnostic viewport",
+  "owner_verification": "PENDING",
+  "UES-2": "NOT STARTED",
+  "temporary_capture_and_smoke_removed": true,
+  "scope_existing": [
+    "BlackPrince/ues1/review.py",
+    "BlackPrince/ues1/lab.py",
+    "BlackPrince/ues1/publication.py",
+    "BlackPrince/ues1/tests/test_review.py",
+    "BlackPrince/staging/UES-1/README.md",
+    "BlackPrince/staging/UES-1/publication.json",
+    "BlackPrince/capabilities/phases.json"
+  ],
+  "scope_new_evidence": "BlackPrince/staging/UES-1/verification/visual-review"
+}

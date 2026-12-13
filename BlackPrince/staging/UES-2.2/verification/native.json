@@ -1,0 +1,80 @@
+{
+  "native": true,
+  "checks": {
+    "Pinned independently reopened scratch": true,
+    "Arm review opens": true,
+    "Exclusive motor": true,
+    "Skin, dressed and close-up": true,
+    "Unobserved guide cannot be credited": true,
+    "left starts": true,
+    "Pause guide": true,
+    "Paused viewport holds pose": true,
+    "Resume guide": true,
+    "left visibly changes evaluated mesh": true,
+    "left reaches each segment": true,
+    "left isolated evidence": true,
+    "right starts": true,
+    "right visibly changes evaluated mesh": true,
+    "right reaches each segment": true,
+    "right isolated evidence": true,
+    "roll starts": true,
+    "roll visibly changes evaluated mesh": true,
+    "roll reaches each segment": true,
+    "roll isolated evidence": true,
+    "depth starts": true,
+    "depth visibly changes evaluated mesh": true,
+    "depth reaches each segment": true,
+    "Corrective comparison retains pose": true,
+    "Arm corrective visibly changes skin": true,
+    "depth isolated evidence": true,
+    "shoulder starts": true,
+    "shoulder visibly changes evaluated mesh": true,
+    "shoulder reaches each segment": true,
+    "Both arm and shoulder goals reached": true,
+    "shoulder isolated evidence": true,
+    "asymmetric starts": true,
+    "asymmetric visibly changes evaluated mesh": true,
+    "asymmetric reaches each segment": true,
+    "asymmetric isolated evidence": true,
+    "Bind reset restores evaluated coordinates": true,
+    "Reset invalidates prior verdict": true,
+    "Prior Labs restored and temporary shape removed": true,
+    "Original scratch bytes preserved": true
+  },
+  "cases": {
+    "left": {
+      "revisions": 40,
+      "peak_vertex_displacement_m": 0.7428348064422607,
+      "terminal_segments": 6
+    },
+    "right": {
+      "revisions": 46,
+      "peak_vertex_displacement_m": 0.7428708076477051,
+      "terminal_segments": 7
+    },
+    "roll": {
+      "revisions": 58,
+      "peak_vertex_displacement_m": 0.5941434502601624,
+      "terminal_segments": 5
+    },
+    "depth": {
+      "revisions": 70,
+      "peak_vertex_displacement_m": 0.594143271446228,
+      "terminal_segments": 7
+    },
+    "shoulder": {
+      "revisions": 58,
+      "peak_vertex_displacement_m": 0.7431996464729309,
+      "terminal_segments": 5
+    },
+    "asymmetric": {
+      "revisions": 73,
+      "peak_vertex_displacement_m": 0.84089195728302,
+      "terminal_segments": 6
+    }
+  },
+  "error": null,
+  "scratch": "C:\\Users\\Siddharth Reddy\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{76839cfe-bff8-4e68-8a92-40b836160b5d}\\Temp\\blackprince-ues22-_mm8ihb4",
+  "run_id": "466df6d0ff9b4bdf9bf2a245d07c534d",
+  "publication_sha256": "85da9c5530d3b7f9c025fb14d45e1e4e1a05d13be48b8dcab407b28ae91c8d1b"
+}

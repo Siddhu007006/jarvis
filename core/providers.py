@@ -115,17 +115,17 @@ def _load_settings() -> dict:
 
     defaults = {
         "llm_provider": "groq",
-        "llm_model": "llama-3.3-70b-versatile",
+        "llm_model": "qwen/qwen3.8-27b",
         "ollama_url": "http://localhost:11434",
         "planner_provider": "groq",
-        "planner_model": "llama-3.3-70b-versatile",
+        "planner_model": "qwen/qwen3.8-27b",
         "vision_provider": "ollama",
         "vision_model": "moondream",
-        "groq_model": "llama-3.3-70b-versatile",
+        "groq_model": "qwen/qwen3.8-27b",
         "fallback_to_gemini": True,
-        "fallback_to_ollama": True,
-        "ollama_model": "qwen2.5-coder:3b",
-        "fast_ollama_model": "qwen2.5-coder:3b",
+        "fallback_to_ollama": False,
+        "ollama_model": "jarvis:latest",
+        "fast_ollama_model": "jarvis:latest",
     }
 
     with _settings_lock:
@@ -133,7 +133,7 @@ def _load_settings() -> dict:
             mtime = SETTINGS_PATH.stat().st_mtime
             if _settings_cache is not None and mtime == _settings_mtime:
                 return _settings_cache
-            data = json.loads(SETTINGS_PATH.read_text(encoding="utf-8"))
+            data = json.loads(SETTINGS_PATH.read_text(encoding="utf-8-sig"))
             # Strip any accidental key leaks from old settings files
             data.pop("groq_api_key", None)
             data.pop("gemini_api_key", None)
@@ -152,6 +152,7 @@ def _ollama_options(temperature: float, num_predict: int) -> dict:
         "top_p": 0.9,
         "top_k": 40,
         "repeat_penalty": 1.1,
+        "num_ctx": 2048,
         "num_predict": num_predict,
     }
 
@@ -179,7 +180,7 @@ def _get_groq_key() -> str:
         if not key:
             # 2. Legacy JSON fallback (read once, log deprecation warning)
             try:
-                raw = json.loads(SETTINGS_PATH.read_text(encoding="utf-8"))
+                raw = json.loads(SETTINGS_PATH.read_text(encoding="utf-8-sig"))
                 key = raw.get("groq_api_key", "").strip()
                 if key:
                     log.warning(
@@ -246,7 +247,8 @@ def _get_gemini_client():
 
 def _ollama_generate(prompt: str, system: str = "", model: str = "",
                      format_json: bool = False, images: list = None,
-                     temperature: float = 0.3) -> str:
+                     temperature: float = 0.3, keep_alive: str | None = None,
+                     timeout: float = 180.0) -> str:
     """
     Call Ollama's local HTTP API at localhost:11434.
     Used as offline fallback when cloud APIs are unavailable.
@@ -256,7 +258,7 @@ def _ollama_generate(prompt: str, system: str = "", model: str = "",
     settings = _load_settings()
     url = settings.get("ollama_url", "http://localhost:11434")
     if not model:
-        model = settings.get("ollama_model", settings.get("llm_model", "qwen2.5-coder:3b"))
+        model = settings.get("ollama_model", settings.get("llm_model", "jarvis:latest"))
 
     payload = {
         "model": model,
@@ -274,13 +276,15 @@ def _ollama_generate(prompt: str, system: str = "", model: str = "",
         payload["format"] = "json"
     if images:
         payload["images"] = images
+    if keep_alive is not None:
+        payload["keep_alive"] = keep_alive
 
     try:
         t0 = time.time()
         resp = httpx.post(
             f"{url}/api/generate",
             json=payload,
-            timeout=180.0,
+            timeout=timeout,
         )
         resp.raise_for_status()
         data = resp.json()
@@ -295,6 +299,33 @@ def _ollama_generate(prompt: str, system: str = "", model: str = "",
     except Exception as e:
         log.error("Ollama generate failed: %s", e)
         raise
+
+
+def vision_describe(image_bytes: bytes, prompt: str) -> str:
+    """Describe an image with the configured vision provider.
+
+    The Ollama generate API accepts base64 image data and ``keep_alive: 0``
+    requests immediate model unloading after each on-demand vision task.
+    """
+    import base64
+
+    settings = _load_settings()
+    provider = settings.get("vision_provider", "ollama").lower()
+    model = settings.get("vision_model", "moondream")
+    timeout = float(settings.get("vision_timeout_seconds", 60))
+    image = base64.b64encode(image_bytes).decode("ascii")
+
+    if provider != "ollama":
+        raise ValueError(f"Unsupported configured vision provider: {provider}")
+
+    return _ollama_generate(
+        prompt=prompt,
+        model=model,
+        images=[image],
+        temperature=0.1,
+        keep_alive="0",
+        timeout=timeout,
+    )
 
 
 # ── Groq Provider (Fastest Free Cloud) ─────────────────────────
@@ -326,7 +357,7 @@ def _groq_generate(prompt: str, system: str = "", model: str = "",
         "model": model,
         "messages": messages,
         "temperature": temperature,
-        "max_tokens": 2048,
+        "max_completion_tokens": 2048,
     }
     if format_json:
         payload["response_format"] = {"type": "json_object"}
@@ -356,7 +387,7 @@ def _groq_generate(prompt: str, system: str = "", model: str = "",
 
 # ── Gemini Provider (Fast Cloud, Free Tier) ────────────────────
 
-def _gemini_generate(prompt: str, system: str = "", model: str = "gemini-2.5-flash",
+def _gemini_generate(prompt: str, system: str = "", model: str = "gemini-3.8-flash",
                      format_json: bool = False, temperature: float = 0.3,
                      images: list = None) -> str:
     """
@@ -417,7 +448,7 @@ def _ollama_stream(prompt: str, system: str = "", model: str = "",
     settings = _load_settings()
     url = settings.get("ollama_url", "http://localhost:11434")
     if not model:
-        model = settings.get("ollama_model", settings.get("llm_model", "qwen2.5-coder:3b"))
+        model = settings.get("ollama_model", settings.get("llm_model", "jarvis:latest"))
 
     payload = {
         "model": model,
@@ -480,7 +511,7 @@ def _groq_stream(prompt: str, system: str = "", model: str = "",
         "model": model,
         "messages": messages,
         "temperature": temperature,
-        "max_tokens": 2048,
+        "max_completion_tokens": 2048,
         "stream": True,
     }
 
@@ -517,7 +548,7 @@ def _groq_stream(prompt: str, system: str = "", model: str = "",
     log.info("⚡ Groq stream [%s]: %d tokens in %.1fs", model, total_tokens, elapsed)
 
 
-def _gemini_stream(prompt: str, system: str = "", model: str = "gemini-2.5-flash",
+def _gemini_stream(prompt: str, system: str = "", model: str = "gemini-3.8-flash",
                    temperature: float = 0.3):
     """
     Stream tokens from Gemini API using google.genai streaming.
@@ -683,7 +714,7 @@ def _groq_with_tools(messages: list, tools: list, system: str = "",
         "tools": tools,
         "tool_choice": "auto",
         "temperature": temperature,
-        "max_tokens": 2048,
+        "max_completion_tokens": 2048,
     }
 
     try:
@@ -732,7 +763,7 @@ def _groq_with_tools(messages: list, tools: list, system: str = "",
 
 
 def _gemini_with_tools(messages: list, declarations: list, system: str = "",
-                       model: str = "gemini-2.5-flash",
+                       model: str = "gemini-3.8-flash",
                        temperature: float = 0.3) -> dict:
     """
     Call Gemini with native function calling.
@@ -828,7 +859,7 @@ def _ollama_with_tools(messages: list, tools: list, system: str = "",
     settings = _load_settings()
     url = settings.get("ollama_url", "http://localhost:11434")
     if not model:
-        model = settings.get("ollama_model", settings.get("llm_model", "qwen2.5-coder:3b"))
+        model = settings.get("ollama_model", settings.get("llm_model", "jarvis:latest"))
 
     full_messages = []
     if system:
@@ -955,7 +986,7 @@ def llm_with_tools(messages: list, system: str = "", provider: str = "",
 
     if provider != "groq" and _get_groq_key():
         providers_to_try.append(("groq", ""))
-    if provider != "gemini" and _get_gemini_key():
+    if provider != "gemini" and settings.get("fallback_to_gemini", True) and _get_gemini_key():
         providers_to_try.append(("gemini", ""))
     if provider != "ollama" and settings.get("fallback_to_ollama"):
         providers_to_try.append(("ollama", ""))
@@ -971,7 +1002,7 @@ def llm_with_tools(messages: list, system: str = "", provider: str = "",
             elif prov == "gemini":
                 return _gemini_with_tools(
                     messages, tool_declarations, system,
-                    mdl or "gemini-2.5-flash",
+                    mdl or "gemini-3.8-flash",
                     temperature=temperature,
                 )
             elif prov == "ollama":
@@ -1038,7 +1069,7 @@ def llm_generate(prompt: str, system: str = "", provider: str = "",
     # Add fallbacks
     if provider != "groq" and _get_groq_key():
         providers_to_try.append(("groq", ""))
-    if provider != "gemini" and _get_gemini_key():
+    if provider != "gemini" and settings.get("fallback_to_gemini", True) and _get_gemini_key():
         providers_to_try.append(("gemini", ""))
     if provider != "ollama" and settings.get("fallback_to_ollama"):
         providers_to_try.append(("ollama", ""))
@@ -1050,7 +1081,7 @@ def llm_generate(prompt: str, system: str = "", provider: str = "",
             if prov == "groq":
                 result = _groq_generate(prompt, system, mdl, temperature=temperature)
             elif prov == "gemini":
-                result = _gemini_generate(prompt, system, mdl or "gemini-2.5-flash", temperature=temperature)
+                result = _gemini_generate(prompt, system, mdl or "gemini-3.8-flash", temperature=temperature)
             elif prov == "ollama":
                 result = _ollama_generate(prompt, system, mdl, temperature=temperature)
             else:
@@ -1097,7 +1128,7 @@ def llm_stream(prompt: str, system: str = "", provider: str = "",
 
     if provider != "groq" and _get_groq_key():
         providers_to_try.append(("groq", ""))
-    if provider != "gemini" and _get_gemini_key():
+    if provider != "gemini" and settings.get("fallback_to_gemini", True) and _get_gemini_key():
         providers_to_try.append(("gemini", ""))
     if provider != "ollama" and settings.get("fallback_to_ollama"):
         providers_to_try.append(("ollama", ""))
@@ -1109,7 +1140,7 @@ def llm_stream(prompt: str, system: str = "", provider: str = "",
                 yield from _groq_stream(prompt, system, mdl, temperature=temperature)
                 return
             elif prov == "gemini":
-                yield from _gemini_stream(prompt, system, mdl or "gemini-2.5-flash", temperature=temperature)
+                yield from _gemini_stream(prompt, system, mdl or "gemini-3.8-flash", temperature=temperature)
                 return
             elif prov == "ollama":
                 yield from _ollama_stream(prompt, system, mdl, temperature=temperature)
@@ -1146,7 +1177,7 @@ def llm_generate_json(prompt: str, system: str = "", provider: str = "",
     # Add fallbacks
     if provider != "groq" and _get_groq_key():
         providers_to_try.append(("groq", ""))
-    if provider != "gemini" and _get_gemini_key():
+    if provider != "gemini" and settings.get("fallback_to_gemini", True) and _get_gemini_key():
         providers_to_try.append(("gemini", ""))
     if provider != "ollama" and settings.get("fallback_to_ollama"):
         providers_to_try.append(("ollama", ""))
@@ -1159,7 +1190,7 @@ def llm_generate_json(prompt: str, system: str = "", provider: str = "",
             if prov == "groq":
                 text = _groq_generate(prompt, system, mdl, format_json=True, temperature=temperature)
             elif prov == "gemini":
-                text = _gemini_generate(prompt, system, mdl or "gemini-2.5-flash",
+                text = _gemini_generate(prompt, system, mdl or "gemini-3.8-flash",
                                         format_json=True, temperature=temperature)
             elif prov == "ollama":
                 text = _ollama_generate(prompt, system, mdl, format_json=True, temperature=temperature)
@@ -1213,7 +1244,7 @@ def vision_find(image_bytes: bytes, description: str) -> tuple | None:
         elif provider == "gemini":
             text = _gemini_generate(
                 prompt=prompt,
-                model="gemini-2.5-flash",
+                model="gemini-3.8-flash",
                 images=[img_b64],
                 temperature=0.1,
             )

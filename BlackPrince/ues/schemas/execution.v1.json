@@ -1,0 +1,164 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "mk37.ues.execution/1"
+        },
+        "command_id": {
+          "type": "string",
+          "pattern": "\\S",
+          "maxLength": 128
+        },
+        "timestamp_ns": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "status": {
+          "enum": [
+            "accepted",
+            "executing",
+            "reached",
+            "limited",
+            "unreachable",
+            "cancelled",
+            "failed"
+          ]
+        },
+        "messages": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S",
+            "maxLength": 128
+          }
+        },
+        "residuals": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/feedback"
+          }
+        }
+      },
+      "required": [
+        "schema",
+        "command_id",
+        "timestamp_ns",
+        "revision",
+        "status",
+        "messages",
+        "residuals"
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "mk37.ues.action/1"
+        },
+        "operation": {
+          "enum": [
+            "cancel",
+            "reset"
+          ]
+        },
+        "command_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S",
+              "maxLength": 128
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema",
+        "operation",
+        "command_id"
+      ]
+    }
+  ],
+  "$defs": {
+    "joint": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "orientation_xyzw": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 4,
+          "maxItems": 4
+        }
+      },
+      "required": [
+        "orientation_xyzw"
+      ]
+    },
+    "transform": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "position_m": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "orientation_xyzw": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 4,
+          "maxItems": 4
+        }
+      },
+      "required": [
+        "position_m",
+        "orientation_xyzw"
+      ]
+    },
+    "feedback": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "joint": {
+          "type": "string",
+          "pattern": "^(joint|helper)\\.[a-z0-9_]+$"
+        },
+        "position_error_m": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "orientation_error_rad": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "joint",
+        "position_error_m",
+        "orientation_error_rad"
+      ]
+    }
+  }
+}

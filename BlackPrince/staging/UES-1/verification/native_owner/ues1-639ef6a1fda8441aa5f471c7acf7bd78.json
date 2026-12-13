@@ -1,0 +1,37 @@
+{
+  "schema": "mk37.ues1.owner/1",
+  "source_master": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+  "observations": [
+    {
+      "verdict": "NOT TESTED",
+      "note": "Automated native smoke, owner verdict pending",
+      "mode": "TARGETS",
+      "target_a": "joint.left_hand",
+      "target_b": "joint.right_foot",
+      "joint": "joint.neck",
+      "speed": 0.6499999761581421,
+      "feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "f286896d4870449e94151c3e05442808",
+        "status": "cancelled",
+        "pose_revision": 14,
+        "timestamp_ns": 36110709070300,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.left_hand",
+            "position_m": 0.026599013945535755,
+            "orientation_rad": null
+          },
+          {
+            "segment": "joint.right_foot",
+            "position_m": 0.04569279228498505,
+            "orientation_rad": null
+          }
+        ],
+        "clearance": [],
+        "reason": ""
+      }
+    }
+  ]
+}

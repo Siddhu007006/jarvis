@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "assistant_id": "mk37-assistant",
+  "display_name": "Jarvis",
+  "name_aliases": [],
+  "wake_word": "jarvis",
+  "wake_aliases": [
+    "hey jarvis",
+    "okay jarvis"
+  ],
+  "wake_model": {
+    "provider": "vosk",
+    "model_id": "vosk-small-en-us",
+    "path": "",
+    "manifest": {}
+  },
+  "previous_wake_model": null
+}

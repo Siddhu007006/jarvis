@@ -1,0 +1,28 @@
+00:20.000  blend            | Read blend: "C:\Users\Siddharth Reddy\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{6f44f3c8-8f56-43c0-9ef2-0295a0ea0aad}\Temp\blackprince-ues20-qw1_2_9n\BlackPrince_MovementLab.blend"
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\BlackPrince\ues2\lab.py", line 492, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\BlackPrince\ues2\lab.py", line 479, in main
+    LEGACY["main"]()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\BlackPrince\ues1\lab.py", line 678, in main
+    bpy.utils.register_class(cls)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+ValueError: expected Operator, LabCommand class "poll" function to have 2 args, found 3
+
+Error: script failed, file: 'C:\Users\Siddharth Reddy\projects\jarvis\BlackPrince\ues2\lab.py', exiting.
+
+Blender quit
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Siddharth Reddy\projects\jarvis\BlackPrince\ues2\publication.py", line 76, in <module>
+    main()
+  File "C:\Users\Siddharth Reddy\projects\jarvis\BlackPrince\ues2\publication.py", line 72, in main
+    open_lab(args.blender,args.smoke)
+  File "C:\Users\Siddharth Reddy\projects\jarvis\BlackPrince\ues2\publication.py", line 56, in open_lab
+    subprocess.run(args,check=True,env=env,timeout=95 if smoke else None)
+  File "C:\Program Files\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe', '--enable-event-simulate', '--factory-startup', '--disable-autoexec', '--threads', '4', 'C:\\Users\\Siddharth Reddy\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{6f44f3c8-8f56-43c0-9ef2-0295a0ea0aad}\\Temp\\blackprince-ues20-qw1_2_9n\\BlackPrince_MovementLab.blend', '--python-exit-code', '19', '--python', 'C:\\Users\\Siddharth Reddy\\projects\\jarvis\\BlackPrince\\ues2\\lab.py', '--python', 'C:\\Users\\Siddharth Reddy\\projects\\jarvis\\BlackPrince\\ues2\\native_smoke.py']' returned non-zero exit status 19.

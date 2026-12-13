@@ -1,0 +1,160 @@
+{
+  "schema": "mk37.ues2.owner/1",
+  "publication_sha256": "a5e2a313c5553c859bd363daff65bc718cefb4fe26f9ca1d7781f33606d58b78",
+  "observations": [
+    {
+      "test": "wrist",
+      "profile": "left_wrist",
+      "status": "PASS",
+      "note": "",
+      "motor_feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "ed47ecda427045c48cf30c6c29cc1100",
+        "status": "reached",
+        "pose_revision": 515,
+        "timestamp_ns": 7532410133900,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.left_hand",
+            "position_m": null,
+            "orientation_rad": 0.0
+          }
+        ],
+        "clearance": [],
+        "reason": ""
+      },
+      "mesh": null
+    },
+    {
+      "test": "ankle",
+      "profile": "left_ankle",
+      "status": "PASS",
+      "note": "",
+      "motor_feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "5cc10502210d41ac978806a321edb83b",
+        "status": "reached",
+        "pose_revision": 632,
+        "timestamp_ns": 7539212110800,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.left_foot",
+            "position_m": null,
+            "orientation_rad": 0.0
+          }
+        ],
+        "clearance": [],
+        "reason": ""
+      },
+      "mesh": null
+    },
+    {
+      "test": "cervical",
+      "profile": "left_ankle",
+      "status": "PASS",
+      "note": "",
+      "motor_feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "5cc10502210d41ac978806a321edb83b",
+        "status": "reached",
+        "pose_revision": 632,
+        "timestamp_ns": 7539212110800,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.left_foot",
+            "position_m": null,
+            "orientation_rad": 0.0
+          }
+        ],
+        "clearance": [],
+        "reason": ""
+      },
+      "mesh": null
+    },
+    {
+      "test": "cervical",
+      "profile": "cervical",
+      "status": "PASS",
+      "note": "",
+      "motor_feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "c704e570554741e6ab00e24fbfa89957",
+        "status": "executing",
+        "pose_revision": 678,
+        "timestamp_ns": 7545206611200,
+        "progress": 0.9209454625228374,
+        "residuals": [
+          {
+            "segment": "joint.head",
+            "position_m": null,
+            "orientation_rad": 3.2057728955644946e-05
+          },
+          {
+            "segment": "joint.neck",
+            "position_m": null,
+            "orientation_rad": 0.0001282309158225793
+          }
+        ],
+        "clearance": [],
+        "reason": ""
+      },
+      "mesh": null
+    },
+    {
+      "test": "combined",
+      "profile": "left_wrist",
+      "status": "PASS",
+      "note": "",
+      "motor_feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "63a09f078fbe412a92a0fc6356ac8221",
+        "status": "executing",
+        "pose_revision": 753,
+        "timestamp_ns": 7548028319600,
+        "progress": 0.817210433023199,
+        "residuals": [
+          {
+            "segment": "joint.left_hand",
+            "position_m": null,
+            "orientation_rad": 0.0025141464082107496
+          },
+          {
+            "segment": "joint.right_hand",
+            "position_m": null,
+            "orientation_rad": 0.0025141464082107496
+          }
+        ],
+        "clearance": [],
+        "reason": ""
+      },
+      "mesh": null
+    },
+    {
+      "test": "witness",
+      "profile": "left_wrist",
+      "status": "PASS",
+      "note": "",
+      "motor_feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "ac36031c0d6a4f28b1537946659912c8",
+        "status": "reached",
+        "pose_revision": 807,
+        "timestamp_ns": 7584642816000,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.left_hand",
+            "position_m": null,
+            "orientation_rad": 0.0
+          }
+        ],
+        "clearance": [],
+        "reason": ""
+      },
+      "mesh": null
+    }
+  ]
+}

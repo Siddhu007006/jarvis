@@ -1,0 +1,82 @@
+"C:\Users\Siddharth Reddy\projects\jarvis\.venv\Scripts\python.exe" -B -m unittest discover -s tests -p test_kokoro_fixture_diagnostic.py -v
+test_allowlist_shared_slot_limits_and_whisper_default (test_kokoro_fixture_diagnostic.KokoroDiagnosticTests.test_allowlist_shared_slot_limits_and_whisper_default) ... ok
+test_exact_synthesis_configuration_one_call (test_kokoro_fixture_diagnostic.KokoroDiagnosticTests.test_exact_synthesis_configuration_one_call) ... ok
+test_native_worker_handshake_and_cleanup_without_synthesis (test_kokoro_fixture_diagnostic.KokoroDiagnosticTests.test_native_worker_handshake_and_cleanup_without_synthesis) ... ok
+test_resamples_then_verifies_duration_and_samples (test_kokoro_fixture_diagnostic.KokoroDiagnosticTests.test_resamples_then_verifies_duration_and_samples) ... ok
+test_validates_cpu_fingerprint_and_pcm_before_publication (test_kokoro_fixture_diagnostic.KokoroDiagnosticTests.test_validates_cpu_fingerprint_and_pcm_before_publication) ... ok
+test_watchdog_abort_and_cleanup_requirement (test_kokoro_fixture_diagnostic.KokoroDiagnosticTests.test_watchdog_abort_and_cleanup_requirement) ... ok
+test_worker_does_not_start_when_admission_is_denied (test_kokoro_fixture_diagnostic.KokoroDiagnosticTests.test_worker_does_not_start_when_admission_is_denied) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.586s
+
+OK
+
+exit=0
+
+"C:\Users\Siddharth Reddy\projects\jarvis\.venv\Scripts\python.exe" -B -m unittest discover -s tests -p test_characterization_admission.py -v
+test_admission_fails_closed (test_characterization_admission.CharacterizationAdmissionTests.test_admission_fails_closed) ... ok
+test_binding_and_release_require_exact_fingerprint_cap_and_cleanup (test_characterization_admission.CharacterizationAdmissionTests.test_binding_and_release_require_exact_fingerprint_cap_and_cleanup) ... ok
+test_dynamic_minimum_fluctuation_and_page_rounding (test_characterization_admission.CharacterizationAdmissionTests.test_dynamic_minimum_fluctuation_and_page_rounding) ... ok
+test_freshness_deadline_and_pressure_are_independent_gates (test_characterization_admission.CharacterizationAdmissionTests.test_freshness_deadline_and_pressure_are_independent_gates) ... ok
+test_provisional_and_ordinary_share_slot_without_profile_registration (test_characterization_admission.CharacterizationAdmissionTests.test_provisional_and_ordinary_share_slot_without_profile_registration) ... ok
+test_watchdog_revokes_while_safety_sampler_is_blocked (test_characterization_admission.CharacterizationAdmissionTests.test_watchdog_revokes_while_safety_sampler_is_blocked) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.125s
+
+OK
+
+exit=0
+
+"C:\Users\Siddharth Reddy\projects\jarvis\.venv\Scripts\python.exe" -B -m unittest discover -s tests -p test_resource_admission.py -v
+test_commit_headroom_independently_denies_admission (test_resource_admission.ResourceAdmissionTests.test_commit_headroom_independently_denies_admission) ... ok
+test_context_manager_releases_lease_after_failure (test_resource_admission.ResourceAdmissionTests.test_context_manager_releases_lease_after_failure) ... ok
+test_high_and_critical_pressure_deny_even_with_a_profile (test_resource_admission.ResourceAdmissionTests.test_high_and_critical_pressure_deny_even_with_a_profile) ... ok
+test_insufficient_physical_headroom_denies_even_under_moderate_pressure (test_resource_admission.ResourceAdmissionTests.test_insufficient_physical_headroom_denies_even_under_moderate_pressure) ... ok
+test_legacy_unprofiled_admission_api_fails_closed (test_resource_admission.ResourceAdmissionTests.test_legacy_unprofiled_admission_api_fails_closed) ... ok
+test_moderate_pressure_can_only_admit_explicitly_profiled_safe_work (test_resource_admission.ResourceAdmissionTests.test_moderate_pressure_can_only_admit_explicitly_profiled_safe_work) ... ok
+test_only_one_heavy_lease_and_duplicate_task_are_rejected (test_resource_admission.ResourceAdmissionTests.test_only_one_heavy_lease_and_duplicate_task_are_rejected) ... ok
+test_uncharacterized_or_missing_profile_fails_closed (test_resource_admission.ResourceAdmissionTests.test_uncharacterized_or_missing_profile_fails_closed) ... ok
+test_unknown_commit_headroom_fails_closed (test_resource_admission.ResourceAdmissionTests.test_unknown_commit_headroom_fails_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.001s
+
+OK
+
+exit=0
+
+"C:\Users\Siddharth Reddy\projects\jarvis\.venv\Scripts\python.exe" -I -B -m pip check
+No broken requirements found.
+
+exit=0
+
+git --no-optional-locks diff --check
+warning: in the working copy of 'config/settings.template.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'core/accessibility_observer.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'core/automation.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'core/engine.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'core/events.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'core/execution_graph.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'core/executor.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'core/providers.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'core/resource_manager.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'core/terminal_observer.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'core/verification.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'core/world_state.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/RESOURCE_BASELINE.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/TEST_RESULTS.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'main.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'requirements.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'screen/vision.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/test_vision_lifecycle.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'ui/dynamic_island.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'verify_local.py', LF will be replaced by CRLF the next time Git touches it
+
+exit=0
+
+git --no-optional-locks diff --cached --check
+
+exit=0
+

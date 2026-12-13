@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\benchmarks\isolated_worker_acceptance\run_acceptance.py", line 865, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\benchmarks\isolated_worker_acceptance\run_acceptance.py", line 842, in main
+    if api.raw("GetNamedPipeInfo", value, None, None, None, None)[0]]
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\containment.py", line 142, in raw
+    value = fn(*args)
+            ^^^^^^^^^
+OSError: [WinError -1073741816] Windows Error 0xc0000008
+
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\worker.py", line 207, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\worker.py", line 191, in main
+    descendant(args)
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\worker.py", line 73, in descendant
+    if api.raw("GetNamedPipeInfo", value, None, None, None, None)[0]]
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\containment.py", line 142, in raw
+    value = fn(*args)
+            ^^^^^^^^^
+OSError: [WinError -1073741816] Windows Error 0xc0000008
+

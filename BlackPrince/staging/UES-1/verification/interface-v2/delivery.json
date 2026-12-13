@@ -1,0 +1,44 @@
+{
+  "protected_hashes_matched": 107,
+  "before_after_git_status_match": true,
+  "git_head": "0a50a7190935f73447c1b46bc03173501e92e429",
+  "git_branch": "codex/mk37-phase0-audit",
+  "previous_staged_paths": [
+    "config/settings.template.json",
+    "docs/TEST_RESULTS.md",
+    "screen/vision.py",
+    "tests/test_vision_lifecycle.py"
+  ],
+  "ues1_tests_passed": 16,
+  "ues0_tests_passed": 20,
+  "native_blender_checks_passed": 46,
+  "generated_demo_count": 7,
+  "compiled_python_files": 12,
+  "pip_check": "PASS",
+  "git_diff_check": "PASS",
+  "launcher_parse": "PASS",
+  "verified_actuators": 14,
+  "headless_replay": {
+    "r6": 337,
+    "r6_assets": 2,
+    "bp8_clips": 294,
+    "bp8_frames": 11593
+  },
+  "native_scratch_removed": true,
+  "real_owner_verification": "PENDING",
+  "UES-2": "NOT STARTED",
+  "modified_existing": [
+    "BlackPrince/ues1/lab.py",
+    "BlackPrince/ues1/motion.py",
+    "BlackPrince/ues1/publication.py",
+    "BlackPrince/ues1/verify_blender.py",
+    "BlackPrince/capabilities/phases.json",
+    "BlackPrince/staging/UES-1/README.md",
+    "BlackPrince/staging/UES-1/publication.json"
+  ],
+  "new_code": [
+    "BlackPrince/ues1/review.py",
+    "BlackPrince/ues1/native_review_smoke.py",
+    "BlackPrince/ues1/tests/test_review.py"
+  ]
+}

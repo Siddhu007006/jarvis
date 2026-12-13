@@ -1,0 +1,33 @@
+{
+  "shoulders": {
+    "APPROXIMATED": 15,
+    "FAIL": 17,
+    "PASS": 8
+  },
+  "forearms": {
+    "FAIL": 14,
+    "APPROXIMATED": 12
+  },
+  "wrists": {
+    "FAIL": 18
+  },
+  "left_fingers": {
+    "FAIL": 51,
+    "UNSUPPORTED": 1
+  },
+  "right_fingers": {
+    "FAIL": 51,
+    "UNSUPPORTED": 1
+  },
+  "gestures": {
+    "FAIL": 64,
+    "PASS": 2
+  },
+  "bilateral": {
+    "FAIL": 18,
+    "APPROXIMATED": 2
+  },
+  "stress": {
+    "FAIL": 20
+  }
+}

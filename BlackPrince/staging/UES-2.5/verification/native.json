@@ -1,0 +1,118 @@
+{
+  "native": true,
+  "checks": {
+    "Pinned lab independently reopened": true,
+    "Native eye review opens": true,
+    "Only ocular review can write": true,
+    "Available close-up views": true,
+    "Blocks unseen PASS": true,
+    "Start left": true,
+    "Evaluated native motion left": true,
+    "Reached all segments left": true,
+    "Verdict persisted left": true,
+    "Verdict trace match left": true,
+    "Start right": true,
+    "Evaluated native motion right": true,
+    "Reached all segments right": true,
+    "Verdict persisted right": true,
+    "Verdict trace match right": true,
+    "Start gaze": true,
+    "Evaluated native motion gaze": true,
+    "Reached all segments gaze": true,
+    "Verdict persisted gaze": true,
+    "Verdict trace match gaze": true,
+    "Start distance": true,
+    "Evaluated native motion distance": true,
+    "Reached all segments distance": true,
+    "Viewport target drawn distance": true,
+    "Verdict persisted distance": true,
+    "Verdict trace match distance": true,
+    "Start lids": true,
+    "Evaluated native motion lids": true,
+    "Reached all segments lids": true,
+    "Verdict persisted lids": true,
+    "Verdict trace match lids": true,
+    "Start one_lid": true,
+    "Evaluated native motion one_lid": true,
+    "Reached all segments one_lid": true,
+    "Verdict persisted one_lid": true,
+    "Verdict trace match one_lid": true,
+    "Start lids_gaze": true,
+    "Evaluated native motion lids_gaze": true,
+    "Reached all segments lids_gaze": true,
+    "Verdict persisted lids_gaze": true,
+    "Verdict trace match lids_gaze": true,
+    "Start pursuit": true,
+    "Evaluated native motion pursuit": true,
+    "Reached all segments pursuit": true,
+    "Viewport target drawn pursuit": true,
+    "Verdict persisted pursuit": true,
+    "Verdict trace match pursuit": true,
+    "Start head": true,
+    "Evaluated native motion head": true,
+    "Reached all segments head": true,
+    "Viewport target drawn head": true,
+    "Verdict persisted head": true,
+    "Verdict trace match head": true,
+    "Neutral mesh restored": true,
+    "Joint slider command": true,
+    "Live target after eye-led shift": true,
+    "Pause command": true,
+    "Paused pose is stable": true,
+    "Resume command": true,
+    "Live target reached": true,
+    "Exit restores previous mode and removes scratch lid shapes": true
+  },
+  "cases": {
+    "left": {
+      "peak_mesh_delta_m": 0.006779944524168968,
+      "viewport_marker_draws": 0,
+      "revisions": 16
+    },
+    "right": {
+      "peak_mesh_delta_m": 0.006779931485652924,
+      "viewport_marker_draws": 0,
+      "revisions": 15
+    },
+    "gaze": {
+      "peak_mesh_delta_m": 0.006476144772022963,
+      "viewport_marker_draws": 0,
+      "revisions": 31
+    },
+    "distance": {
+      "peak_mesh_delta_m": 0.004675200209021568,
+      "viewport_marker_draws": 204,
+      "revisions": 13
+    },
+    "lids": {
+      "peak_mesh_delta_m": 0.038057591766119,
+      "viewport_marker_draws": 0,
+      "revisions": 17
+    },
+    "one_lid": {
+      "peak_mesh_delta_m": 0.03805433586239815,
+      "viewport_marker_draws": 0,
+      "revisions": 20
+    },
+    "lids_gaze": {
+      "peak_mesh_delta_m": 0.032917432487010956,
+      "viewport_marker_draws": 0,
+      "revisions": 18
+    },
+    "pursuit": {
+      "peak_mesh_delta_m": 0.00681352661922574,
+      "viewport_marker_draws": 147,
+      "revisions": 12
+    },
+    "head": {
+      "peak_mesh_delta_m": 0.01925847865641117,
+      "viewport_marker_draws": 200,
+      "revisions": 16
+    }
+  },
+  "error": null,
+  "run_id": "521ad5cc97e046ce9f6819b60c80db18",
+  "scratch": "C:\\Users\\Siddharth Reddy\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{d2b0fff3-195c-47a4-b0be-060387dfc908}\\Temp\\blackprince-ues25-ipmbw9r4",
+  "publication_sha256": "e7d096b1a7c18ffc35036255ec5eb9d0775052ee2dd81537cf28985d977d95ce",
+  "automated_verdict_file": "ues25-0ba7e29a49a54d1591df9cafc0edb569.json"
+}

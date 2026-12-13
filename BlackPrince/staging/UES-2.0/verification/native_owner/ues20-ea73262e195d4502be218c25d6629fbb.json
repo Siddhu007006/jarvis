@@ -1,0 +1,160 @@
+{
+  "schema": "mk37.ues2.owner/1",
+  "publication_sha256": "1f157b69c663519af157a4e507cb001efb7b81f4ff2fa71876367028dbb81a2f",
+  "observations": [
+    {
+      "test": "wrist",
+      "profile": "left_wrist",
+      "status": "NOT TESTED",
+      "note": "Automated smoke. Owner review remains separate.",
+      "motor_feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "912cc44f942e49718abaf6592345f961",
+        "status": "reached",
+        "pose_revision": 85,
+        "timestamp_ns": 5306939372500,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.left_hand",
+            "position_m": null,
+            "orientation_rad": 0.0
+          }
+        ],
+        "clearance": [],
+        "reason": ""
+      },
+      "mesh": null
+    },
+    {
+      "test": "ankle",
+      "profile": "left_ankle",
+      "status": "NOT TESTED",
+      "note": "Automated smoke. Owner review remains separate.",
+      "motor_feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "0d0b3d11171f4ad1831525138f92ac47",
+        "status": "reached",
+        "pose_revision": 186,
+        "timestamp_ns": 5312232292900,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.left_foot",
+            "position_m": null,
+            "orientation_rad": 0.0
+          }
+        ],
+        "clearance": [],
+        "reason": ""
+      },
+      "mesh": null
+    },
+    {
+      "test": "cervical",
+      "profile": "cervical",
+      "status": "NOT TESTED",
+      "note": "Automated smoke. Owner review remains separate.",
+      "motor_feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "61a90a0916624b70a2f06882c328d0d9",
+        "status": "reached",
+        "pose_revision": 286,
+        "timestamp_ns": 5317929338500,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.head",
+            "position_m": null,
+            "orientation_rad": 0.0
+          },
+          {
+            "segment": "joint.neck",
+            "position_m": null,
+            "orientation_rad": 0.0
+          }
+        ],
+        "clearance": [],
+        "reason": ""
+      },
+      "mesh": null
+    },
+    {
+      "test": "combined",
+      "profile": "left_wrist",
+      "status": "NOT TESTED",
+      "note": "Automated smoke. Owner review remains separate.",
+      "motor_feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "baa379a1a0a6475e936ae7c8806cbc5e",
+        "status": "reached",
+        "pose_revision": 318,
+        "timestamp_ns": 5319352632300,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.left_hand",
+            "position_m": null,
+            "orientation_rad": 0.0
+          },
+          {
+            "segment": "joint.right_hand",
+            "position_m": null,
+            "orientation_rad": 0.0
+          }
+        ],
+        "clearance": [],
+        "reason": ""
+      },
+      "mesh": null
+    },
+    {
+      "test": "constraint",
+      "profile": "right_ankle",
+      "status": "NOT TESTED",
+      "note": "Automated smoke. Owner review remains separate.",
+      "motor_feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "75b5b66b97544aeda52e261eca2ec425",
+        "status": "unreachable",
+        "pose_revision": 319,
+        "timestamp_ns": 5319727110600,
+        "progress": 0.0,
+        "residuals": [
+          {
+            "segment": "joint.right_foot",
+            "position_m": null,
+            "orientation_rad": 0.0
+          }
+        ],
+        "clearance": [],
+        "reason": "blocked by diagnostic obstacle at path endpoint (-0.002094 m)"
+      },
+      "mesh": null
+    },
+    {
+      "test": "witness",
+      "profile": "left_wrist",
+      "status": "NOT TESTED",
+      "note": "Automated smoke. Owner review remains separate.",
+      "motor_feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "4b87f6b68dfd491bb79d1685b6f2f3b3",
+        "status": "reached",
+        "pose_revision": 351,
+        "timestamp_ns": 5321913074000,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.left_hand",
+            "position_m": null,
+            "orientation_rad": 0.0
+          }
+        ],
+        "clearance": [],
+        "reason": ""
+      },
+      "mesh": null
+    }
+  ]
+}

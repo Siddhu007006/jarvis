@@ -101,11 +101,14 @@ class ValidationEngine:
             if self._bus:
                 from core.events import Event
                 event = Event.VALIDATION_PASSED if result["verified"] else Event.VALIDATION_FAILED
-                self._bus.emit_async(event, {
+                accepted = self._bus.emit_async(event, {
                     "action": action_type,
                     "params": params,
                     "result": result,
                 })
+                if not accepted:
+                    log.error("Validation event rejected; action=%s verified=%s",
+                              action_type, result.get("verified"))
             return result
         except Exception as e:
             log.warning("Verification error for %s: %s", action_type, e)

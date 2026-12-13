@@ -1,0 +1,11 @@
+test_original_asset_exposes_runtime_rig_and_bounds (test_avatar_and_voice.AvatarAssetTests.test_original_asset_exposes_runtime_rig_and_bounds) ... ok
+test_playback_envelope_only_responds_to_output_samples (test_avatar_and_voice.AvatarAssetTests.test_playback_envelope_only_responds_to_output_samples) ... ok
+test_pressure_degrades_active_renderer_and_defers_a_cold_start (test_avatar_and_voice.AvatarAssetTests.test_pressure_degrades_active_renderer_and_defers_a_cold_start) ... ok
+test_remote_image_uri_is_rejected_before_rendering (test_avatar_and_voice.AvatarAssetTests.test_remote_image_uri_is_rejected_before_rendering) ... ok
+test_quiet_command_starting_before_visual_cue_is_detected (test_avatar_and_voice.CommandSpeechTests.test_quiet_command_starting_before_visual_cue_is_detected) ... ok
+test_room_noise_without_speech_is_not_a_cloud_candidate (test_avatar_and_voice.CommandSpeechTests.test_room_noise_without_speech_is_not_a_cloud_candidate) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.323s
+
+OK

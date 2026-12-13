@@ -1,0 +1,50 @@
+{
+  "status": "MEASURED",
+  "engine": "vosk-heap-reclaim",
+  "pid": 37416,
+  "init_ms": 1315.89,
+  "memory": {
+    "before": {
+      "rss_bytes": 27136000,
+      "private_bytes": 16908288,
+      "threads": 4
+    },
+    "loaded": {
+      "rss_bytes": 159830016,
+      "private_bytes": 1233702912,
+      "threads": 4
+    },
+    "after_release": {
+      "rss_bytes": 43274240,
+      "private_bytes": 1107095552,
+      "threads": 4
+    },
+    "after_heapmin": {
+      "rss_bytes": 43220992,
+      "private_bytes": 1107013632,
+      "threads": 4
+    },
+    "after_compact": {
+      "rss_bytes": 43233280,
+      "private_bytes": 1107013632,
+      "threads": 4
+    }
+  },
+  "rows": [],
+  "heapmin_result": 0,
+  "heap_compact_largest_free_bytes": 7647232,
+  "heap_compact_last_error": 0,
+  "reclaim_ms": 1.07,
+  "scope": "Disposable worker after model release; not continuous wake or live application.",
+  "containment": {
+    "mode": "job_list",
+    "commit_cap_bytes": 1610612736,
+    "verified_worker": true,
+    "native_peak_job_commit_bytes": 1235742720,
+    "all_owned_processes_exited": true
+  },
+  "starting_headroom": {
+    "available_mib": 2534.94140625,
+    "commit_headroom_bytes": 9001885696
+  }
+}

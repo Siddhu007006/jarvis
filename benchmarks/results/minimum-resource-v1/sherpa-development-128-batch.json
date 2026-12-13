@@ -1,0 +1,17 @@
+{
+  "status": "WORKER_FAILED",
+  "engine": "sherpa",
+  "exit": 1,
+  "diagnostics": "\u001b[1;31m2026-12-12 19:39:06.1806429 [E:onnxruntime:, sequential_executor.cc:671 onnxruntime::ExecuteKernel] Non-zero status code returned while running Reshape node. Name:'/downsample/Reshape_1' Status Message: D:\\a\\onnxruntime-libs\\onnxruntime-libs\\onnxruntime\\core\\providers\\cpu\\tensor\\reshape_helper.h:57 onnxruntime::ReshapeHelper::ReshapeHelper input_shape_size == requested_shape_size was false. The input tensor cannot be reshaped to the requested shape. Input shape:{17,1,128}, requested shape:{8,2,1,128}\r\n\u001b[m\r\nTraceback (most recent call last):\r\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"<local path>\\benchmarks\\wake_word_compare.py\", line 451, in <module>\r\n    raise SystemExit(main())\r\n                     ^^^^^^\r\n  File \"<local path>\\benchmarks\\wake_word_compare.py\", line 399, in main\r\n    output.write_text(json.dumps(evaluate(corpus, sys.argv[6], model)), encoding=\"utf-8\")\r\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<local path>\\benchmarks\\wake_word_compare.py\", line 248, in evaluate\r\n    activations = replay(probe, pcm, continuous=spec[\"variant\"] in CONTINUOUS_NEGATIVES)\r\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<local path>\\benchmarks\\wake_word_compare.py\", line 213, in replay\r\n    if probe.accept(pcm[offset:offset + BLOCK * 2]):\r\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<local path>\\benchmarks\\wake_word_compare.py\", line 201, in accept\r\n    self.spotter.decode_streams([self.stream])\r\n  File \"<local path>\\AppData\\Local\\Temp\\mk37-phase2-next-5bf1124b9c854ab7b21920329c300f11\\packages\\sherpa_onnx\\keyword_spotter.py\", line 235, in decode_streams\r\n    self.keyword_spotter.decode_streams(ss)\r\nRuntimeError: Non-zero status code returned while running Reshape node. Name:'/downsample/Reshape_1' Status Message: D:\\a\\onnxruntime-libs\\onnxruntime-libs\\onnxruntime\\core\\providers\\cpu\\tensor\\reshape_helper.h:57 onnxruntime::ReshapeHelper::ReshapeHelper input_shape_size == requested_shape_size was false. The input tensor cannot be reshaped to the requested shape. Input shape:{17,1,128}, requested shape:{8,2,1,128}",
+  "containment": {
+    "mode": "job_list",
+    "commit_cap_bytes": 134217728,
+    "verified_worker": true,
+    "native_peak_job_commit_bytes": 57294848,
+    "all_owned_processes_exited": true
+  },
+  "starting_headroom": {
+    "available_mib": 1797.9296875,
+    "commit_headroom_bytes": 5171687424
+  }
+}

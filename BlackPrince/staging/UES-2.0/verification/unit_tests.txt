@@ -1,0 +1,12 @@
+test_closed_volume_open_surface_and_split_seam (test_ues20.Deformation.test_closed_volume_open_surface_and_split_seam) ... ok
+test_smooth_bounded_pose_rule_and_reset (test_ues20.Deformation.test_smooth_bounded_pose_rule_and_reset) ... ok
+test_all_profiles_generated_sweeps_preserve_continuous_constraints (test_ues20.Profiles.test_all_profiles_generated_sweeps_preserve_continuous_constraints) ... ok
+test_combined_symmetry_on_real_bind (test_ues20.Profiles.test_combined_symmetry_on_real_bind) ... ok
+test_coupling_rejects_an_independent_reference_pose (test_ues20.Profiles.test_coupling_rejects_an_independent_reference_pose) ... ok
+test_passive_values_and_dependent_range_are_rejected (test_ues20.Profiles.test_passive_values_and_dependent_range_are_rejected) ... ok
+test_rejects_unsupported_wire_conflicts_and_active_request (test_ues20.Profiles.test_rejects_unsupported_wire_conflicts_and_active_request) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.003s
+
+OK

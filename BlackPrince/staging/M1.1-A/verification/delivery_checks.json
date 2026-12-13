@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "source_hashes": 7,
+  "compiled_sources": 23,
+  "native_checks": 23,
+  "owner_scenarios_pending": 12,
+  "motion_samples": 3513,
+  "low_side_samples_preserved": 4120,
+  "max_sample_step_mm": [
+    4.96073,
+    {
+      "case": "R_forward",
+      "sample": 93
+    }
+  ],
+  "remaining_garment_landmark_max_mm": [
+    12.75071,
+    {
+      "case": "L_forward",
+      "side": "L",
+      "angle": 78.0,
+      "sample": 78
+    }
+  ],
+  "caption": "Automated preservation and motion checks. No owner visual approval recorded."
+}

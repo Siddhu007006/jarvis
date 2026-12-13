@@ -1,0 +1,421 @@
+{
+  "schema": "mk37.black_prince_live/2",
+  "status": "DEFERRED",
+  "inputs": "synthetic local presence and playback envelope",
+  "rows": [],
+  "resource_series": [],
+  "steady_seconds_requested": 12,
+  "startup_samples": [
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-12T15:53:25.330006+00:00",
+      "sampling_interval_seconds": null,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 1393299456,
+        "physical_ram_used_percent": 91.5,
+        "commit_charge_bytes": 28549566464,
+        "commit_limit_bytes": 35449733120,
+        "commit_percent": 80.53534949715299,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": null,
+        "cpu_percent_primed": false,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 34424,
+        "process_count": 1,
+        "thread_count": 7,
+        "working_set_bytes": 61616128,
+        "private_bytes": 31662080,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 0.34375,
+        "cpu_time_system_seconds": 0.4375,
+        "cpu_percent_one_core_sum": null,
+        "cpu_percent_system_capacity": null,
+        "cpu_percent_valid_process_count": 0,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 34424,
+            "parent_pid": 28812,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 61616128,
+            "private_bytes": 31662080,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 0.34375,
+            "cpu_time_system_seconds": 0.4375,
+            "cpu_time_delta_seconds": null,
+            "cpu_percent_one_core": null,
+            "cpu_percent_system_capacity": null,
+            "thread_count": 7,
+            "cpu_delta_interval_seconds": null
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    },
+    {
+      "schema_version": 2,
+      "record_type": "resource_sample",
+      "timestamp_utc": "2026-12-12T15:53:25.441100+00:00",
+      "sampling_interval_seconds": 0.11000000000058208,
+      "system": {
+        "physical_ram_total_bytes": 16395866112,
+        "physical_ram_available_bytes": 1389768704,
+        "physical_ram_used_percent": 91.5,
+        "commit_charge_bytes": 28553646080,
+        "commit_limit_bytes": 35449733120,
+        "commit_percent": 80.54685766841678,
+        "pages_per_second": null,
+        "page_reads_per_second": null,
+        "paging_activity_counters_available": false,
+        "pagefile": null,
+        "total_cpu_percent": 28.2,
+        "cpu_percent_primed": true,
+        "logical_cpu_count": 12
+      },
+      "jarvis": {
+        "root_pid": 34424,
+        "process_count": 1,
+        "thread_count": 18,
+        "working_set_bytes": 74850304,
+        "private_bytes": 36528128,
+        "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+        "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+        "cpu_time_user_seconds": 0.40625,
+        "cpu_time_system_seconds": 0.484375,
+        "cpu_percent_one_core_sum": 87.5,
+        "cpu_percent_system_capacity": 7.291666666666667,
+        "cpu_percent_valid_process_count": 1,
+        "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+        "processes": [
+          {
+            "pid": 34424,
+            "parent_pid": 28812,
+            "ownership_classification": "jarvis_root",
+            "working_set_bytes": 74850304,
+            "private_bytes": 36528128,
+            "private_bytes_source": "psutil.memory_info.private",
+            "cpu_time_user_seconds": 0.40625,
+            "cpu_time_system_seconds": 0.484375,
+            "cpu_time_delta_seconds": 0.109375,
+            "cpu_percent_one_core": 87.5,
+            "cpu_percent_system_capacity": 7.291666666666667,
+            "thread_count": 18,
+            "cpu_delta_interval_seconds": 0.11000000000058208
+          }
+        ]
+      },
+      "runtime": null,
+      "event_bus": null,
+      "resource_manager": null,
+      "resource_retention": null
+    }
+  ],
+  "startup_ms": {},
+  "compact_start_requested": true,
+  "visual_sequence": [],
+  "stance_sequence": [],
+  "size_samples": [],
+  "step_sequence": [],
+  "before": {
+    "schema_version": 2,
+    "record_type": "resource_sample",
+    "timestamp_utc": "2026-12-12T15:53:25.299590+00:00",
+    "sampling_interval_seconds": null,
+    "system": {
+      "physical_ram_total_bytes": 16395866112,
+      "physical_ram_available_bytes": 1394991104,
+      "physical_ram_used_percent": 91.5,
+      "commit_charge_bytes": 28549570560,
+      "commit_limit_bytes": 35449733120,
+      "commit_percent": 80.53536105154181,
+      "pages_per_second": null,
+      "page_reads_per_second": null,
+      "paging_activity_counters_available": false,
+      "pagefile": null,
+      "total_cpu_percent": null,
+      "cpu_percent_primed": false,
+      "logical_cpu_count": 12
+    },
+    "jarvis": {
+      "root_pid": 34424,
+      "process_count": 1,
+      "thread_count": 6,
+      "working_set_bytes": 60477440,
+      "private_bytes": 30806016,
+      "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+      "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+      "cpu_time_user_seconds": 0.328125,
+      "cpu_time_system_seconds": 0.421875,
+      "cpu_percent_one_core_sum": null,
+      "cpu_percent_system_capacity": null,
+      "cpu_percent_valid_process_count": 0,
+      "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+      "processes": [
+        {
+          "pid": 34424,
+          "parent_pid": 28812,
+          "ownership_classification": "jarvis_root",
+          "working_set_bytes": 60477440,
+          "private_bytes": 30806016,
+          "private_bytes_source": "psutil.memory_info.private",
+          "cpu_time_user_seconds": 0.328125,
+          "cpu_time_system_seconds": 0.421875,
+          "cpu_time_delta_seconds": null,
+          "cpu_percent_one_core": null,
+          "cpu_percent_system_capacity": null,
+          "thread_count": 6,
+          "cpu_delta_interval_seconds": null
+        }
+      ]
+    },
+    "runtime": null,
+    "event_bus": null,
+    "resource_manager": null,
+    "resource_retention": null
+  },
+  "dxgi_before": {
+    "adapters": [
+      {
+        "adapter": "AMD Radeon 740M Graphics",
+        "index": 0,
+        "vendor_id": 4098,
+        "device_id": 6401,
+        "software": false,
+        "dedicated_capacity_bytes": 481173504,
+        "shared_capacity_bytes": 8197933056,
+        "luid": "00000000:00011c51",
+        "local": {
+          "usage_bytes": 0,
+          "budget_bytes": 7976715776
+        },
+        "non_local": {
+          "usage_bytes": 0,
+          "budget_bytes": 0
+        }
+      },
+      {
+        "adapter": "NVIDIA GeForce RTX 3050 Laptop GPU",
+        "index": 1,
+        "vendor_id": 4318,
+        "device_id": 9634,
+        "software": false,
+        "dedicated_capacity_bytes": 4154458112,
+        "shared_capacity_bytes": 8197933056,
+        "luid": "00000000:0001397c",
+        "local": {
+          "usage_bytes": 0,
+          "budget_bytes": 3531289396
+        },
+        "non_local": {
+          "usage_bytes": 0,
+          "budget_bytes": 7519600948
+        }
+      },
+      {
+        "adapter": "Microsoft Basic Render Driver",
+        "index": 2,
+        "vendor_id": 5140,
+        "device_id": 140,
+        "software": true,
+        "dedicated_capacity_bytes": 0,
+        "shared_capacity_bytes": 8197933056,
+        "luid": "00000000:00013918",
+        "local": {
+          "usage_bytes": 0,
+          "budget_bytes": 7519600948
+        },
+        "non_local": {
+          "usage_bytes": 0,
+          "budget_bytes": 0
+        }
+      }
+    ],
+    "error": null
+  },
+  "requested_adapter": {
+    "adapter": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "index": 1,
+    "vendor_id": 4318,
+    "device_id": 9634,
+    "software": false,
+    "dedicated_capacity_bytes": 4154458112,
+    "shared_capacity_bytes": 8197933056,
+    "luid": "00000000:0001397c",
+    "local": {
+      "usage_bytes": 0,
+      "budget_bytes": 3531289396
+    },
+    "non_local": {
+      "usage_bytes": 0,
+      "budget_bytes": 7519600948
+    }
+  },
+  "frame_timer_type": "PreciseTimer",
+  "diagnostic": "Black Prince’s 3D renderer is deferred. ResourceManager found insufficient physical headroom for compact 3D. Her low-memory portrait is visible. Jarvis checks every 5 seconds and will restore 3D when admitted.",
+  "admission": {
+    "physical_mib": 1330.53125,
+    "commit_headroom_mib": 6614.03125,
+    "pressure": "high",
+    "load_attempts": 0
+  },
+  "qt_exit": 0,
+  "startup_sampler_stopped": true,
+  "after": {
+    "schema_version": 2,
+    "record_type": "resource_sample",
+    "timestamp_utc": "2026-12-12T15:53:25.519049+00:00",
+    "sampling_interval_seconds": 0.21899999999732245,
+    "system": {
+      "physical_ram_total_bytes": 16395866112,
+      "physical_ram_available_bytes": 1361846272,
+      "physical_ram_used_percent": 91.7,
+      "commit_charge_bytes": 28668547072,
+      "commit_limit_bytes": 35449733120,
+      "commit_percent": 80.87098138356873,
+      "pages_per_second": null,
+      "page_reads_per_second": null,
+      "paging_activity_counters_available": false,
+      "pagefile": null,
+      "total_cpu_percent": 53.2,
+      "cpu_percent_primed": true,
+      "logical_cpu_count": 12
+    },
+    "jarvis": {
+      "root_pid": 34424,
+      "process_count": 1,
+      "thread_count": 14,
+      "working_set_bytes": 76247040,
+      "private_bytes": 36970496,
+      "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+      "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+      "cpu_time_user_seconds": 0.421875,
+      "cpu_time_system_seconds": 0.5,
+      "cpu_percent_one_core_sum": 73.1,
+      "cpu_percent_system_capacity": 6.091666666666666,
+      "cpu_percent_valid_process_count": 1,
+      "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+      "processes": [
+        {
+          "pid": 34424,
+          "parent_pid": 28812,
+          "ownership_classification": "jarvis_root",
+          "working_set_bytes": 76247040,
+          "private_bytes": 36970496,
+          "private_bytes_source": "psutil.memory_info.private",
+          "cpu_time_user_seconds": 0.421875,
+          "cpu_time_system_seconds": 0.5,
+          "cpu_time_delta_seconds": 0.171875,
+          "cpu_percent_one_core": 73.1,
+          "cpu_percent_system_capacity": 6.091666666666666,
+          "thread_count": 14,
+          "cpu_delta_interval_seconds": 0.21899999999732245
+        }
+      ]
+    },
+    "runtime": null,
+    "event_bus": null,
+    "resource_manager": null,
+    "resource_retention": null
+  },
+  "dxgi_after": {
+    "adapters": [
+      {
+        "adapter": "AMD Radeon 740M Graphics",
+        "index": 0,
+        "vendor_id": 4098,
+        "device_id": 6401,
+        "software": false,
+        "dedicated_capacity_bytes": 481173504,
+        "shared_capacity_bytes": 8197933056,
+        "luid": "00000000:00011c51",
+        "local": {
+          "usage_bytes": 0,
+          "budget_bytes": 7976715776
+        },
+        "non_local": {
+          "usage_bytes": 0,
+          "budget_bytes": 0
+        }
+      },
+      {
+        "adapter": "NVIDIA GeForce RTX 3050 Laptop GPU",
+        "index": 1,
+        "vendor_id": 4318,
+        "device_id": 9634,
+        "software": false,
+        "dedicated_capacity_bytes": 4154458112,
+        "shared_capacity_bytes": 8197933056,
+        "luid": "00000000:0001397c",
+        "local": {
+          "usage_bytes": 0,
+          "budget_bytes": 3531289396
+        },
+        "non_local": {
+          "usage_bytes": 0,
+          "budget_bytes": 7519600948
+        }
+      },
+      {
+        "adapter": "Microsoft Basic Render Driver",
+        "index": 2,
+        "vendor_id": 5140,
+        "device_id": 140,
+        "software": true,
+        "dedicated_capacity_bytes": 0,
+        "shared_capacity_bytes": 8197933056,
+        "luid": "00000000:00013918",
+        "local": {
+          "usage_bytes": 0,
+          "budget_bytes": 7519600948
+        },
+        "non_local": {
+          "usage_bytes": 0,
+          "budget_bytes": 0
+        }
+      }
+    ],
+    "error": null
+  },
+  "released": true,
+  "runtime_stopped": true,
+  "startup_lease_released": true,
+  "frame_interval_ms": null,
+  "frame_interval_by_pressure_ms": {},
+  "first_observed_swap_ms": null,
+  "update_ms": null,
+  "pose_callback_interval_ms": null,
+  "pose_callback_by_pressure_ms": {},
+  "pose_components_ms": {},
+  "render_stats_by_pressure_ms": {},
+  "pose_property_writes": {
+    "possible_rotations": 0,
+    "written_rotations": 0,
+    "possible_morph_weights": 0,
+    "written_morph_weights": 0
+  },
+  "gpu_adapter_before_after": [
+    {
+      "adapter_vram_mib": 0,
+      "adapter_gpu_percent": 0
+    },
+    {
+      "adapter_vram_mib": 0,
+      "adapter_gpu_percent": 0
+    }
+  ],
+  "render_images": {
+    "rest_frame": false,
+    "speech_frame": false
+  }
+}

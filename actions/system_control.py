@@ -37,13 +37,16 @@ def _ps(cmd: str, timeout: int = 10) -> str:
 # COM interfaces. A single COM call sets the exact scalar volume level.
 # No keystrokes, no focus changes, no 200ms roundtrip through a shell.
 
-def _get_volume_interface():
+def _get_volume_interface(devices=None):
     """Return the IAudioEndpointVolume COM interface (cached per-call)."""
     from pycaw.pycaw import AudioUtilities, IAudioEndpointVolume
     from ctypes import cast, POINTER
     from comtypes import CLSCTX_ALL
 
-    devices   = AudioUtilities.GetSpeakers()
+    if devices is None:
+        devices = AudioUtilities.GetSpeakers()
+    if hasattr(devices, "EndpointVolume"):
+        return devices.EndpointVolume
     interface = devices.Activate(IAudioEndpointVolume._iid_, CLSCTX_ALL, None)
     return cast(interface, POINTER(IAudioEndpointVolume))
 

@@ -1,0 +1,12 @@
+{
+  "native": true,
+  "checks": {
+    "Hash-pinned independent reopen": true,
+    "Open Shoulder Lab": false
+  },
+  "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\BlackPrince\\shoulder21\\native_smoke.py\", line 53, in step\n    check(\"Open Shoulder Lab\",action(\"enter\")=={\"FINISHED\"} and lab.active())\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\BlackPrince\\shoulder21\\native_smoke.py\", line 23, in check\n    raise AssertionError(name)\nAssertionError: Open Shoulder Lab\n",
+  "scratch": "C:\\Users\\Siddharth Reddy\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{1181fcff-b96b-4b4b-805f-52fa8aa6a386}\\Temp\\blackprince-ues21-v1q4yij6",
+  "distinct_pose_revisions": 0,
+  "observed_skin_delta_m": 0.0,
+  "draws": 0
+}

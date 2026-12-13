@@ -1,0 +1,26 @@
+{
+  "schema": "mk37.ues2.cervical_publication/1",
+  "disposition": "STAGED_OWNER_REVIEW",
+  "prior_sha256": "66c48ae63322a9f42020d43b7c007887ae8a1ed2e6be628b738682ae15e72c07",
+  "assets": {
+    "BlackPrince_Master.blend": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+    "BlackPrince_MovementLab.blend": "9567eab587fe19b60b15c80e0893d24d457a3eacdb53a002cf03cd89fe177271"
+  },
+  "source": {
+    "__init__.py": "5ebf54af22953a966971c3eb961f6c1aca491533c3d8733a4b4941ff6ef5a434",
+    "profile.py": "7defed5632a8ed76a819eca349c9c30d6fddd1e735f1e923df7cb7df3110934f",
+    "surface.py": "3d3881f538430471eedc51088d8fff62f470fc2ffeb01fe3b005714d5de4608e",
+    "lab.py": "c1d9cfc6ccaf48afc14fc2560fb03ddca5f21b68118c14fe3ddd793e82e4cf2a",
+    "audit.py": "6241ed3569a9235427c139b529e91943b2d086cdca41b5632e08d65125538e9b",
+    "verify.py": "9204cd36b8f143ba380f40323e59aabd85cbd8cdcc6f203f47c437822088c265",
+    "replay.py": "fafb873325c39eb5d97ce73aa16221bd0f4a2fd739bcf5df2b0a4ebca49299eb",
+    "publication.py": "9b91e17e1a699ebd7cabe6a67ede0b1d317847343d6169c156bb2e940ab4dd31",
+    "native_smoke.py": "1b0d8ae4c092156c9bbfc44bdf3b06fd5058eec57525d8e33b457252c5f88053",
+    "tests/test_cervical.py": "c8ea208bc661587d6f7fb70c9f6e4c572aa9e5e6867636c7b23929cb84dde133"
+  },
+  "evidence": {
+    "rig.json": "7d5f949d0aed5187e8d6fb017caa97c548a4de2c826b707db12a3d8b0278fe11",
+    "cervical.json": "6c08491a7bd9f1027e47efa5e9c0077996c359ef40313d0659943c5d565c3fd3",
+    "blender_regression.json": "e8a528a14706c22029a9f3e5782273bb5577104131ff91e31deb6c1a15a5434b"
+  }
+}

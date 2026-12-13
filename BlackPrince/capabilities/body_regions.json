@@ -1,0 +1,245 @@
+{
+  "scope": "Consolidation inventory, no new anatomical implementation",
+  "regions": [
+    {
+      "region": "hair_scalp",
+      "classes": [
+        "skeletal_articulation",
+        "deformation"
+      ],
+      "present": "Weighted front, side and back hair chains; head-weighted scalp/hair base.",
+      "limits": "No configured VRM spring or collider sets. Hair dynamics and automatic settling are pending.",
+      "bones": [
+        "hairroot",
+        "hair1",
+        "hairback1_L",
+        "hairback1_R",
+        "hairside1",
+        "hairside2"
+      ],
+      "physical_simulation": "NOT CONFIGURED",
+      "manual": "INSPECTION ONLY",
+      "automated": "NOT TESTED",
+      "owner": "NOT TESTED"
+    },
+    {
+      "region": "head_neck",
+      "classes": [
+        "skeletal_articulation",
+        "deformation"
+      ],
+      "present": "Mapped and weighted head and neck bones; skin/garment weights and inherited head pose.",
+      "limits": "Anatomical range, combinations and head motor control are unverified. No head/neck changes in consolidation.",
+      "bones": [
+        "head",
+        "neck"
+      ],
+      "physical_simulation": "NOT CONFIGURED",
+      "manual": "INSPECTION ONLY",
+      "automated": "NOT TESTED",
+      "owner": "NOT TESTED"
+    },
+    {
+      "region": "eyes_lids",
+      "classes": [
+        "skeletal_articulation",
+        "deformation"
+      ],
+      "present": "Eye pairs use mapped eyeR_L/R with weighted eye surfaces. Blink, sided winks and eyelid morphs are bound.",
+      "limits": "Look expressions are empty; coordinated gaze, convergence and blink behavior are pending.",
+      "bones": [
+        "eyeR_L",
+        "eyeR_R",
+        "eye_L",
+        "eye_R"
+      ],
+      "physical_simulation": "NOT CONFIGURED",
+      "manual": "INSPECTION ONLY",
+      "automated": "NOT TESTED",
+      "owner": "NOT TESTED"
+    },
+    {
+      "region": "brows_forehead",
+      "classes": [
+        "deformation"
+      ],
+      "present": "Side-specific and combined expression brow shapes on body, with VRM expression binds.",
+      "limits": "No independent forehead skeleton or general brow motor control.",
+      "bones": [],
+      "physical_simulation": "NOT CONFIGURED",
+      "manual": "INSPECTION ONLY",
+      "automated": "NOT TESTED",
+      "owner": "NOT TESTED"
+    },
+    {
+      "region": "mouth_jaw",
+      "classes": [
+        "skeletal_articulation",
+        "deformation"
+      ],
+      "present": "Vowel, phoneme, lip-corner, tongue-out and open-mouth shapes. An unweighted tongue bone is present.",
+      "limits": "No dedicated weighted jaw or tongue skeletal articulation. Tongue and jaw appearance are approximated by morphs.",
+      "bones": [
+        "tongue"
+      ],
+      "physical_simulation": "NOT CONFIGURED",
+      "manual": "INSPECTION ONLY",
+      "automated": "NOT TESTED",
+      "owner": "NOT TESTED"
+    },
+    {
+      "region": "face",
+      "classes": [
+        "deformation"
+      ],
+      "present": "30 nonempty VRM1 expression entries, including emotions, blinks and 15 explicit viseme entries. Emote geometry and material variants are retained.",
+      "limits": "No verified continuous blending, lip-sync or face motor controller.",
+      "bones": [],
+      "physical_simulation": "NOT CONFIGURED",
+      "manual": "INSPECTION ONLY",
+      "automated": "NOT TESTED",
+      "owner": "NOT TESTED"
+    },
+    {
+      "region": "chest",
+      "classes": [
+        "skeletal_articulation",
+        "deformation"
+      ],
+      "present": "Chest bone and weighted chest auxiliaries, ribbon chains.",
+      "limits": "No authored respiratory controller or verified dedicated breathing morph.",
+      "bones": [
+        "chest",
+        "breasts_L",
+        "breasts_R"
+      ],
+      "physical_simulation": "NOT CONFIGURED",
+      "manual": "INSPECTION ONLY",
+      "automated": "NOT TESTED",
+      "owner": "NOT TESTED"
+    },
+    {
+      "region": "spine",
+      "classes": [
+        "skeletal_articulation",
+        "deformation"
+      ],
+      "present": "Weighted spine and chest above the pelvis, with host and garment skinning.",
+      "limits": "No distributed spine controller, independent waist mechanism or motor tests.",
+      "bones": [
+        "spine",
+        "chest",
+        "hips"
+      ],
+      "physical_simulation": "NOT CONFIGURED",
+      "manual": "INSPECTION ONLY",
+      "automated": "NOT TESTED",
+      "owner": "NOT TESTED"
+    },
+    {
+      "region": "upper_limbs",
+      "classes": [
+        "skeletal_articulation",
+        "deformation",
+        "motor_control"
+      ],
+      "present": "Bilateral clavicle through digits, 30 weighted finger mappings, upper/lower arm helpers, eight local shoulder seam morphs and BP7 correction keys. BP8 manual controls are available.",
+      "limits": "No active arm IK, automatic twist constraint, independent scapula or non-thumb metacarpals. Helper twist, thumb opposition and palm cup use proxies. Whole-pose BP8 tests retain 253 failures; no new formal qualification.",
+      "bones": [
+        "shoulder_L",
+        "shoulder_R",
+        "arm_Upper_L",
+        "arm_Upper_R",
+        "arm_Lower_L",
+        "arm_Lower_R",
+        "hand_L",
+        "hand_R"
+      ],
+      "physical_simulation": "NOT CONFIGURED",
+      "manual": "SUPPORTED FOR DIAGNOSTICS",
+      "automated": "BP8 HISTORICAL RESULTS PRESERVED",
+      "owner": "NOT TESTED"
+    },
+    {
+      "region": "pelvis",
+      "classes": [
+        "skeletal_articulation",
+        "deformation"
+      ],
+      "present": "Weighted pelvis, bilateral hip articulation and root.",
+      "limits": "No balance, grounded weight shifts or dynamic pelvis controller.",
+      "bones": [
+        "root",
+        "hips",
+        "leg_Upper_L",
+        "leg_Upper_R"
+      ],
+      "physical_simulation": "NOT CONFIGURED",
+      "manual": "INSPECTION ONLY",
+      "automated": "NOT TESTED",
+      "owner": "NOT TESTED"
+    },
+    {
+      "region": "legs",
+      "classes": [
+        "skeletal_articulation",
+        "deformation"
+      ],
+      "present": "Mapped thighs and lower legs, weighted limb joints and lower-leg helpers. Current rig does not retain the older source’s cyclic leg/arm pose constraints.",
+      "limits": "No active IK, stride generation or verified dynamic range. Earlier constraints remain recoverable in the older source backup.",
+      "bones": [
+        "leg_Upper_L",
+        "leg_Upper_R",
+        "leg_Lower_L",
+        "leg_Lower_R",
+        "leg_LowerD_L",
+        "leg_LowerD_R"
+      ],
+      "physical_simulation": "NOT CONFIGURED",
+      "manual": "INSPECTION ONLY",
+      "automated": "NOT TESTED",
+      "owner": "NOT TESTED"
+    },
+    {
+      "region": "feet",
+      "classes": [
+        "skeletal_articulation",
+        "deformation"
+      ],
+      "present": "Mapped bilateral ankles and toe groups. Named foot/toe IK controls exist without active constraints.",
+      "limits": "No individual toe chains, planted-foot controller or locomotion verification.",
+      "bones": [
+        "leg_foot_L",
+        "leg_foot_R",
+        "leg_tose_L",
+        "leg_tose_R",
+        "leg_footIK_L",
+        "leg_footIK_R"
+      ],
+      "physical_simulation": "NOT CONFIGURED",
+      "manual": "INSPECTION ONLY",
+      "automated": "NOT TESTED",
+      "owner": "NOT TESTED"
+    },
+    {
+      "region": "clothing",
+      "classes": [
+        "skeletal_articulation",
+        "deformation",
+        "physical_simulation"
+      ],
+      "present": "Weighted cloth, metal, skirt, and ribbon chains; packed material textures.",
+      "limits": "Physical simulation is missing. No configured cloth dynamics or VRM springs/colliders. Existing shapes are skeletal deformation.",
+      "bones": [
+        "skirt1",
+        "skirtroot",
+        "chestribbon1_L",
+        "chestribbon1_R"
+      ],
+      "physical_simulation": "NOT CONFIGURED",
+      "manual": "INSPECTION ONLY",
+      "automated": "NOT TESTED",
+      "owner": "NOT TESTED"
+    }
+  ]
+}

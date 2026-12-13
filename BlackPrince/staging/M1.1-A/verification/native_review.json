@@ -1,0 +1,32 @@
+{
+  "checks": {
+    "native_panel": true,
+    "shoulder_mode_default": true,
+    "left_slider_independent": true,
+    "lowered_side_no_corrective": true,
+    "right_slider_independent": true,
+    "live_structural_shape": true,
+    "local_weld_live": true,
+    "compare_same_angles": true,
+    "skin_isolation": true,
+    "view_Front": true,
+    "view_Rear": true,
+    "view_Side": true,
+    "view_Three-quarter": true,
+    "sweep_starts": true,
+    "sweep_advanced": true,
+    "sweep_paused": true,
+    "peak_reaches_test_limit": true,
+    "garment_restored": true,
+    "owner_report_saved": true,
+    "owner_report_contents": true,
+    "approved_neutral_reset": true,
+    "neutral_dormant": true,
+    "historical_library_load": true
+  },
+  "success": true,
+  "error": "",
+  "blender": "5.3.0",
+  "native": true,
+  "saved_asset_unchanged": true
+}

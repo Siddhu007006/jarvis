@@ -1,0 +1,4246 @@
+{
+  "schema": "mk37.ues2.shoulder_verification/1",
+  "master_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+  "blender": "5.3.0",
+  "frames": 2306,
+  "revisions": 2306,
+  "rim_active_frames": 785,
+  "motor_mirror_corrective_ms": {
+    "samples": 2306,
+    "median": 12.303099999371625,
+    "p95": 17.04487499955576,
+    "max": 73.90899999882095
+  },
+  "sampled_process_memory": [
+    {
+      "frame": 25,
+      "working_set_bytes": 355717120,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 50,
+      "working_set_bytes": 356827136,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 75,
+      "working_set_bytes": 356859904,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 100,
+      "working_set_bytes": 357007360,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 125,
+      "working_set_bytes": 357470208,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 150,
+      "working_set_bytes": 357494784,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 175,
+      "working_set_bytes": 357535744,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 200,
+      "working_set_bytes": 357543936,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 225,
+      "working_set_bytes": 358199296,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 250,
+      "working_set_bytes": 358211584,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 275,
+      "working_set_bytes": 358211584,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 300,
+      "working_set_bytes": 358223872,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 325,
+      "working_set_bytes": 358223872,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 350,
+      "working_set_bytes": 358223872,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 375,
+      "working_set_bytes": 358223872,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 400,
+      "working_set_bytes": 358260736,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 425,
+      "working_set_bytes": 358260736,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 450,
+      "working_set_bytes": 358260736,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 475,
+      "working_set_bytes": 358260736,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 500,
+      "working_set_bytes": 358260736,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 525,
+      "working_set_bytes": 358260736,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 550,
+      "working_set_bytes": 358260736,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 575,
+      "working_set_bytes": 358260736,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 600,
+      "working_set_bytes": 358342656,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 625,
+      "working_set_bytes": 358592512,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 650,
+      "working_set_bytes": 358604800,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 675,
+      "working_set_bytes": 358690816,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 700,
+      "working_set_bytes": 358690816,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 725,
+      "working_set_bytes": 358727680,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 750,
+      "working_set_bytes": 358940672,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 775,
+      "working_set_bytes": 359022592,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 800,
+      "working_set_bytes": 359153664,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 825,
+      "working_set_bytes": 359153664,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 850,
+      "working_set_bytes": 359153664,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 875,
+      "working_set_bytes": 359153664,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 900,
+      "working_set_bytes": 359174144,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 925,
+      "working_set_bytes": 359174144,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 950,
+      "working_set_bytes": 359174144,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 975,
+      "working_set_bytes": 359174144,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 1000,
+      "working_set_bytes": 359219200,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 1025,
+      "working_set_bytes": 359383040,
+      "private_bytes": 376664064
+    },
+    {
+      "frame": 1050,
+      "working_set_bytes": 782049280,
+      "private_bytes": 1263587328
+    },
+    {
+      "frame": 1075,
+      "working_set_bytes": 782049280,
+      "private_bytes": 1263587328
+    },
+    {
+      "frame": 1100,
+      "working_set_bytes": 782049280,
+      "private_bytes": 1263587328
+    },
+    {
+      "frame": 1125,
+      "working_set_bytes": 782053376,
+      "private_bytes": 1263587328
+    },
+    {
+      "frame": 1150,
+      "working_set_bytes": 782102528,
+      "private_bytes": 1263587328
+    },
+    {
+      "frame": 1175,
+      "working_set_bytes": 782102528,
+      "private_bytes": 1263587328
+    },
+    {
+      "frame": 1200,
+      "working_set_bytes": 782209024,
+      "private_bytes": 1028259840
+    },
+    {
+      "frame": 1225,
+      "working_set_bytes": 782209024,
+      "private_bytes": 1028259840
+    },
+    {
+      "frame": 1250,
+      "working_set_bytes": 782209024,
+      "private_bytes": 1028259840
+    },
+    {
+      "frame": 1275,
+      "working_set_bytes": 782209024,
+      "private_bytes": 1028259840
+    },
+    {
+      "frame": 1300,
+      "working_set_bytes": 782209024,
+      "private_bytes": 1028259840
+    },
+    {
+      "frame": 1325,
+      "working_set_bytes": 782209024,
+      "private_bytes": 1028259840
+    },
+    {
+      "frame": 1350,
+      "working_set_bytes": 782209024,
+      "private_bytes": 1028259840
+    },
+    {
+      "frame": 1375,
+      "working_set_bytes": 782209024,
+      "private_bytes": 1028259840
+    },
+    {
+      "frame": 1400,
+      "working_set_bytes": 782209024,
+      "private_bytes": 1028259840
+    },
+    {
+      "frame": 1425,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1297240064
+    },
+    {
+      "frame": 1450,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1297240064
+    },
+    {
+      "frame": 1475,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1297240064
+    },
+    {
+      "frame": 1500,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1297240064
+    },
+    {
+      "frame": 1525,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1297240064
+    },
+    {
+      "frame": 1550,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1297240064
+    },
+    {
+      "frame": 1575,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1297240064
+    },
+    {
+      "frame": 1600,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1196388352
+    },
+    {
+      "frame": 1625,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1061912576
+    },
+    {
+      "frame": 1650,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1061912576
+    },
+    {
+      "frame": 1675,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1061912576
+    },
+    {
+      "frame": 1700,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1061912576
+    },
+    {
+      "frame": 1725,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1061912576
+    },
+    {
+      "frame": 1750,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1061912576
+    },
+    {
+      "frame": 1775,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1061912576
+    },
+    {
+      "frame": 1800,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1061912576
+    },
+    {
+      "frame": 1825,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1061912576
+    },
+    {
+      "frame": 1850,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1061912576
+    },
+    {
+      "frame": 1875,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1061912576
+    },
+    {
+      "frame": 1900,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1061912576
+    },
+    {
+      "frame": 1925,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1061912576
+    },
+    {
+      "frame": 1950,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1061912576
+    },
+    {
+      "frame": 1975,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1061912576
+    },
+    {
+      "frame": 2000,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1061912576
+    },
+    {
+      "frame": 2025,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1061912576
+    },
+    {
+      "frame": 2050,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1061912576
+    },
+    {
+      "frame": 2075,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1061912576
+    },
+    {
+      "frame": 2100,
+      "working_set_bytes": 804552704,
+      "private_bytes": 1061912576
+    },
+    {
+      "frame": 2125,
+      "working_set_bytes": 804544512,
+      "private_bytes": 1061867520
+    },
+    {
+      "frame": 2150,
+      "working_set_bytes": 804544512,
+      "private_bytes": 1061867520
+    },
+    {
+      "frame": 2175,
+      "working_set_bytes": 804544512,
+      "private_bytes": 1061867520
+    },
+    {
+      "frame": 2200,
+      "working_set_bytes": 804544512,
+      "private_bytes": 1061867520
+    },
+    {
+      "frame": 2225,
+      "working_set_bytes": 804544512,
+      "private_bytes": 1061867520
+    },
+    {
+      "frame": 2250,
+      "working_set_bytes": 804544512,
+      "private_bytes": 1061867520
+    },
+    {
+      "frame": 2275,
+      "working_set_bytes": 804544512,
+      "private_bytes": 1061867520
+    },
+    {
+      "frame": 2300,
+      "working_set_bytes": 804544512,
+      "private_bytes": 1061867520
+    }
+  ],
+  "control_errors": {
+    "position_m": 1.371868500670049e-07,
+    "angular_deg": 0.0012774036714233716,
+    "mesh_support_m": 0.0,
+    "max_step_m": 0.02398616261780262,
+    "rms_step_m": 0.011098270304501057
+  },
+  "neutral_max_skin_error_m": 0.0,
+  "neutral_max_garment_error_m": 0.0,
+  "neutral": {
+    "front_rim_gaps_m": {
+      "left": [
+        0.0010448828106746078,
+        0.004589416552335024,
+        0.014491397887468338
+      ],
+      "right": [
+        0.0010429344838485122,
+        0.0045732553116977215,
+        0.014422880485653877
+      ]
+    },
+    "regions": {
+      "left": {
+        "skin_triangles": 790,
+        "cloth_triangles": 4106,
+        "skin_area_ratio_p05": 1.0,
+        "skin_area_ratio_min": 1.0,
+        "skin_area_under_half_count": 0,
+        "skin_self_surface_candidate_pairs": 0,
+        "skin_cloth_surface_candidate_pairs": 183
+      },
+      "right": {
+        "skin_triangles": 789,
+        "cloth_triangles": 4106,
+        "skin_area_ratio_p05": 1.0,
+        "skin_area_ratio_min": 1.0,
+        "skin_area_under_half_count": 0,
+        "skin_self_surface_candidate_pairs": 0,
+        "skin_cloth_surface_candidate_pairs": 181
+      }
+    }
+  },
+  "cases": [
+    {
+      "case": "lateral_25",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 80,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 25.0,
+              "plane_deg": 90.0,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 25.001247374137826,
+            "clavicle_xyzw": [
+              -0.08026429957820487,
+              -0.11976519124397825,
+              -0.4561389340925984,
+              0.8781521587882031
+            ],
+            "virtual_scapula_xyzw": [
+              -0.06300572297231707,
+              0.012231073037672305,
+              -0.7090596982169556,
+              0.7022214921871609
+            ],
+            "scapular_upward_component_deg": -4.96792535355008,
+            "glenoid_to_humerus_axis_angle_deg": 58.92616695736667
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 25.0,
+              "plane_deg": 90.0,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 25.001246732663322,
+            "clavicle_xyzw": [
+              -0.08026423122545126,
+              0.1197651576245721,
+              0.45613884271691874,
+              0.878152217084156
+            ],
+            "virtual_scapula_xyzw": [
+              -0.06300569141469997,
+              -0.01223110829703037,
+              0.709059694838028,
+              0.702221497816312
+            ],
+            "scapular_upward_component_deg": -4.96792535355008,
+            "glenoid_to_humerus_axis_angle_deg": 58.92616723615029
+          }
+        }
+      },
+      "corrective": {
+        "applied": 0,
+        "scale": 0.0
+      },
+      "max_displacement_m": 0.0,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0013783060712739825,
+            0.004395457915961742,
+            0.012453868985176086
+          ],
+          "right": [
+            0.0013760605361312628,
+            0.004381587728857994,
+            0.01240051630884409
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9114556908607483,
+            "skin_area_ratio_min": 0.38521674275398254,
+            "skin_area_under_half_count": 6,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 177
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9188511967658997,
+            "skin_area_ratio_min": 0.37536680698394775,
+            "skin_area_under_half_count": 5,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 175
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0013783060712739825,
+            0.004395457915961742,
+            0.012453868985176086
+          ],
+          "right": [
+            0.0013760605361312628,
+            0.004381587728857994,
+            0.01240051630884409
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9114556908607483,
+            "skin_area_ratio_min": 0.38521674275398254,
+            "skin_area_under_half_count": 6,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 177
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9188511967658997,
+            "skin_area_ratio_min": 0.37536680698394775,
+            "skin_area_under_half_count": 5,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 175
+          }
+        }
+      }
+    },
+    {
+      "case": "forward_25",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 156,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 25.0,
+              "plane_deg": 1.4210854715202004e-14,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 25.000000028752318,
+            "clavicle_xyzw": [
+              -0.08026429957820487,
+              -0.11976519124397825,
+              -0.4561389340925984,
+              0.8781521587882031
+            ],
+            "virtual_scapula_xyzw": [
+              -0.06300572297231707,
+              0.012231073037672305,
+              -0.7090596982169556,
+              0.7022214921871609
+            ],
+            "scapular_upward_component_deg": -4.96792535355008,
+            "glenoid_to_humerus_axis_angle_deg": 84.16697691111625
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 25.0,
+              "plane_deg": 1.4210854715202004e-14,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 25.000000028734977,
+            "clavicle_xyzw": [
+              -0.08026423122545126,
+              0.1197651576245721,
+              0.45613884271691874,
+              0.878152217084156
+            ],
+            "virtual_scapula_xyzw": [
+              -0.06300569141469997,
+              -0.01223110829703037,
+              0.709059694838028,
+              0.702221497816312
+            ],
+            "scapular_upward_component_deg": -4.96792535355008,
+            "glenoid_to_humerus_axis_angle_deg": 84.16697711032162
+          }
+        }
+      },
+      "corrective": {
+        "applied": 0,
+        "scale": 0.0
+      },
+      "max_displacement_m": 0.0,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0012496869312599301,
+            0.0026081965770572424,
+            0.008341827429831028
+          ],
+          "right": [
+            0.0012479033321142197,
+            0.002602057997137308,
+            0.00831296294927597
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.8769151568412781,
+            "skin_area_ratio_min": 0.10053153336048126,
+            "skin_area_under_half_count": 9,
+            "skin_self_surface_candidate_pairs": 21,
+            "skin_cloth_surface_candidate_pairs": 176
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.8740320801734924,
+            "skin_area_ratio_min": 0.08185342699289322,
+            "skin_area_under_half_count": 10,
+            "skin_self_surface_candidate_pairs": 20,
+            "skin_cloth_surface_candidate_pairs": 174
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0012496869312599301,
+            0.0026081965770572424,
+            0.008341827429831028
+          ],
+          "right": [
+            0.0012479033321142197,
+            0.002602057997137308,
+            0.00831296294927597
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.8769151568412781,
+            "skin_area_ratio_min": 0.10053153336048126,
+            "skin_area_under_half_count": 9,
+            "skin_self_surface_candidate_pairs": 21,
+            "skin_cloth_surface_candidate_pairs": 176
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.8740320801734924,
+            "skin_area_ratio_min": 0.08185342699289322,
+            "skin_area_under_half_count": 10,
+            "skin_self_surface_candidate_pairs": 20,
+            "skin_cloth_surface_candidate_pairs": 174
+          }
+        }
+      }
+    },
+    {
+      "case": "lateral_30",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 233,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 29.999999999999986,
+              "plane_deg": 90.0,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 30.001247374137787,
+            "clavicle_xyzw": [
+              -0.08026429957820487,
+              -0.11976519124397825,
+              -0.4561389340925984,
+              0.8781521587882031
+            ],
+            "virtual_scapula_xyzw": [
+              -0.06300572297231707,
+              0.012231073037672305,
+              -0.7090596982169556,
+              0.7022214921871609
+            ],
+            "scapular_upward_component_deg": -4.96792535355008,
+            "glenoid_to_humerus_axis_angle_deg": 53.92682141347137
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 29.999999999999986,
+              "plane_deg": 90.0,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 30.001246732663233,
+            "clavicle_xyzw": [
+              -0.08026423122545126,
+              0.1197651576245721,
+              0.45613884271691874,
+              0.878152217084156
+            ],
+            "virtual_scapula_xyzw": [
+              -0.06300569141469997,
+              -0.01223110829703037,
+              0.709059694838028,
+              0.702221497816312
+            ],
+            "scapular_upward_component_deg": -4.96792535355008,
+            "glenoid_to_humerus_axis_angle_deg": 53.92682169246077
+          }
+        }
+      },
+      "corrective": {
+        "applied": 0,
+        "scale": 0.0
+      },
+      "max_displacement_m": 0.0,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.00133939937222749,
+            0.004366517998278141,
+            0.012674997560679913
+          ],
+          "right": [
+            0.0013372019166126847,
+            0.004352576564997435,
+            0.012619992718100548
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9093076586723328,
+            "skin_area_ratio_min": 0.43451181054115295,
+            "skin_area_under_half_count": 5,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 177
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9170085787773132,
+            "skin_area_ratio_min": 0.40752890706062317,
+            "skin_area_under_half_count": 5,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 175
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.00133939937222749,
+            0.004366517998278141,
+            0.012674997560679913
+          ],
+          "right": [
+            0.0013372019166126847,
+            0.004352576564997435,
+            0.012619992718100548
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9093076586723328,
+            "skin_area_ratio_min": 0.43451181054115295,
+            "skin_area_under_half_count": 5,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 177
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9170085787773132,
+            "skin_area_ratio_min": 0.40752890706062317,
+            "skin_area_under_half_count": 5,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 175
+          }
+        }
+      }
+    },
+    {
+      "case": "forward_30",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 309,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 29.99999999999998,
+              "plane_deg": -2.842170943040401e-14,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 30.000000023151973,
+            "clavicle_xyzw": [
+              -0.08026429957820487,
+              -0.11976519124397825,
+              -0.4561389340925984,
+              0.8781521587882031
+            ],
+            "virtual_scapula_xyzw": [
+              -0.06300572297231707,
+              0.012231073037672305,
+              -0.7090596982169556,
+              0.7022214921871609
+            ],
+            "scapular_upward_component_deg": -4.96792535355008,
+            "glenoid_to_humerus_axis_angle_deg": 84.35249910466653
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 29.99999999999998,
+              "plane_deg": -2.842170943040401e-14,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 30.000000023140334,
+            "clavicle_xyzw": [
+              -0.08026423122545126,
+              0.1197651576245721,
+              0.45613884271691874,
+              0.878152217084156
+            ],
+            "virtual_scapula_xyzw": [
+              -0.06300569141469997,
+              -0.01223110829703037,
+              0.709059694838028,
+              0.702221497816312
+            ],
+            "scapular_upward_component_deg": -4.96792535355008,
+            "glenoid_to_humerus_axis_angle_deg": 84.35249928298981
+          }
+        }
+      },
+      "corrective": {
+        "applied": 0,
+        "scale": 0.0
+      },
+      "max_displacement_m": 0.0,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0011786696268245578,
+            0.0021732833702117205,
+            0.00814747717231512
+          ],
+          "right": [
+            0.0011770076816901565,
+            0.002168847480788827,
+            0.008118872530758381
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.8356279730796814,
+            "skin_area_ratio_min": 0.14631445705890656,
+            "skin_area_under_half_count": 9,
+            "skin_self_surface_candidate_pairs": 21,
+            "skin_cloth_surface_candidate_pairs": 176
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.8323726654052734,
+            "skin_area_ratio_min": 0.127668097615242,
+            "skin_area_under_half_count": 8,
+            "skin_self_surface_candidate_pairs": 20,
+            "skin_cloth_surface_candidate_pairs": 174
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0011786696268245578,
+            0.0021732833702117205,
+            0.00814747717231512
+          ],
+          "right": [
+            0.0011770076816901565,
+            0.002168847480788827,
+            0.008118872530758381
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.8356279730796814,
+            "skin_area_ratio_min": 0.14631445705890656,
+            "skin_area_under_half_count": 9,
+            "skin_self_surface_candidate_pairs": 21,
+            "skin_cloth_surface_candidate_pairs": 176
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.8323726654052734,
+            "skin_area_ratio_min": 0.127668097615242,
+            "skin_area_under_half_count": 8,
+            "skin_self_surface_candidate_pairs": 20,
+            "skin_cloth_surface_candidate_pairs": 174
+          }
+        }
+      }
+    },
+    {
+      "case": "lateral_60",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 394,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 59.999999999999986,
+              "plane_deg": 90.0,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 60.001247374137826,
+            "clavicle_xyzw": [
+              -0.08026429957820487,
+              -0.11976519124397825,
+              -0.4561389340925984,
+              0.8781521587882031
+            ],
+            "virtual_scapula_xyzw": [
+              -0.06300572297231707,
+              0.012231073037672305,
+              -0.7090596982169556,
+              0.7022214921871609
+            ],
+            "scapular_upward_component_deg": -4.96792535355008,
+            "glenoid_to_humerus_axis_angle_deg": 23.934749197778892
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 59.999999999999986,
+              "plane_deg": 90.0,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 60.00124673266336,
+            "clavicle_xyzw": [
+              -0.08026423122545126,
+              0.1197651576245721,
+              0.45613884271691874,
+              0.878152217084156
+            ],
+            "virtual_scapula_xyzw": [
+              -0.06300569141469997,
+              -0.01223110829703037,
+              0.709059694838028,
+              0.702221497816312
+            ],
+            "scapular_upward_component_deg": -4.96792535355008,
+            "glenoid_to_humerus_axis_angle_deg": 23.93474947919699
+          }
+        }
+      },
+      "corrective": {
+        "applied": 0,
+        "scale": 0.0
+      },
+      "max_displacement_m": 0.0,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0011365980608388782,
+            0.004366433713585138,
+            0.01392265036702156
+          ],
+          "right": [
+            0.0011346704559400678,
+            0.0043515427969396114,
+            0.013858972117304802
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9414746761322021,
+            "skin_area_ratio_min": 0.6966065168380737,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 178
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9446025490760803,
+            "skin_area_ratio_min": 0.6696524620056152,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 176
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0011365980608388782,
+            0.004366433713585138,
+            0.01392265036702156
+          ],
+          "right": [
+            0.0011346704559400678,
+            0.0043515427969396114,
+            0.013858972117304802
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9414746761322021,
+            "skin_area_ratio_min": 0.6966065168380737,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 178
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9446025490760803,
+            "skin_area_ratio_min": 0.6696524620056152,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 176
+          }
+        }
+      }
+    },
+    {
+      "case": "forward_60",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 470,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 59.99999999999999,
+              "plane_deg": 1.4210854715202004e-14,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 60.000000007473254,
+            "clavicle_xyzw": [
+              -0.08026429957820487,
+              -0.11976519124397825,
+              -0.4561389340925984,
+              0.8781521587882031
+            ],
+            "virtual_scapula_xyzw": [
+              -0.06300572297231707,
+              0.012231073037672305,
+              -0.7090596982169556,
+              0.7022214921871609
+            ],
+            "scapular_upward_component_deg": -4.96792535355008,
+            "glenoid_to_humerus_axis_angle_deg": 86.29652301965015
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 59.99999999999999,
+              "plane_deg": 1.4210854715202004e-14,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 60.00000000747776,
+            "clavicle_xyzw": [
+              -0.08026423122545126,
+              0.1197651576245721,
+              0.45613884271691874,
+              0.878152217084156
+            ],
+            "virtual_scapula_xyzw": [
+              -0.06300569141469997,
+              -0.01223110829703037,
+              0.709059694838028,
+              0.702221497816312
+            ],
+            "scapular_upward_component_deg": -4.96792535355008,
+            "glenoid_to_humerus_axis_angle_deg": 86.29652305067766
+          }
+        }
+      },
+      "corrective": {
+        "applied": 0,
+        "scale": 0.0
+      },
+      "max_displacement_m": 0.0,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0007574789924547076,
+            0.0006245707627385855,
+            0.010460225865244865
+          ],
+          "right": [
+            0.0007566869026049972,
+            0.000621170038357377,
+            0.01041344366967678
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.7214347720146179,
+            "skin_area_ratio_min": 0.14812862873077393,
+            "skin_area_under_half_count": 12,
+            "skin_self_surface_candidate_pairs": 21,
+            "skin_cloth_surface_candidate_pairs": 176
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.7408624887466431,
+            "skin_area_ratio_min": 0.15032805502414703,
+            "skin_area_under_half_count": 14,
+            "skin_self_surface_candidate_pairs": 22,
+            "skin_cloth_surface_candidate_pairs": 174
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0007574789924547076,
+            0.0006245707627385855,
+            0.010460225865244865
+          ],
+          "right": [
+            0.0007566869026049972,
+            0.000621170038357377,
+            0.01041344366967678
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.7214347720146179,
+            "skin_area_ratio_min": 0.14812862873077393,
+            "skin_area_under_half_count": 12,
+            "skin_self_surface_candidate_pairs": 21,
+            "skin_cloth_surface_candidate_pairs": 176
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.7408624887466431,
+            "skin_area_ratio_min": 0.15032805502414703,
+            "skin_area_under_half_count": 14,
+            "skin_self_surface_candidate_pairs": 22,
+            "skin_cloth_surface_candidate_pairs": 174
+          }
+        }
+      }
+    },
+    {
+      "case": "lateral_90",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 555,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 90.0,
+              "plane_deg": 90.0,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 90.00124737413789,
+            "clavicle_xyzw": [
+              -0.06345437279174677,
+              -0.12275507987599683,
+              -0.4547648384726426,
+              0.879825934277454
+            ],
+            "virtual_scapula_xyzw": [
+              2.176805351670336e-05,
+              6.3737750542504365e-06,
+              -0.7071069883544213,
+              0.7071065736548255
+            ],
+            "scapular_upward_component_deg": 0.0,
+            "glenoid_to_humerus_axis_angle_deg": 0.0
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 90.0,
+              "plane_deg": 90.0,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 90.0012467326634,
+            "clavicle_xyzw": [
+              -0.0634543079214244,
+              0.12275504612360207,
+              0.4547647444489668,
+              0.8798259922641927
+            ],
+            "virtual_scapula_xyzw": [
+              2.1795686619155433e-05,
+              -6.4093250731027404e-06,
+              0.7071069813493279,
+              0.7071065806587504
+            ],
+            "scapular_upward_component_deg": 0.0,
+            "glenoid_to_humerus_axis_angle_deg": 0.0
+          }
+        }
+      },
+      "corrective": {
+        "applied": 0,
+        "scale": 0.0
+      },
+      "max_displacement_m": 0.0,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0010448828106746078,
+            0.004589416552335024,
+            0.014491397887468338
+          ],
+          "right": [
+            0.0010429344838485122,
+            0.0045732553116977215,
+            0.014422880485653877
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 1.0,
+            "skin_area_ratio_min": 1.0,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 183
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 1.0,
+            "skin_area_ratio_min": 1.0,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 181
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0010448828106746078,
+            0.004589416552335024,
+            0.014491397887468338
+          ],
+          "right": [
+            0.0010429344838485122,
+            0.0045732553116977215,
+            0.014422880485653877
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 1.0,
+            "skin_area_ratio_min": 1.0,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 183
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 1.0,
+            "skin_area_ratio_min": 1.0,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 181
+          }
+        }
+      }
+    },
+    {
+      "case": "forward_90",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 631,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 90.0,
+              "plane_deg": 1.4210854715202004e-14,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 89.99999999963396,
+            "clavicle_xyzw": [
+              -0.06675492526971828,
+              -0.12171229521883058,
+              -0.4641407315293942,
+              0.8748161398146226
+            ],
+            "virtual_scapula_xyzw": [
+              -0.007542076556879836,
+              0.001547733678970916,
+              -0.7241699188605681,
+              0.6895786033652342
+            ],
+            "scapular_upward_component_deg": -0.5961510424260097,
+            "glenoid_to_humerus_axis_angle_deg": 87.19383030502473
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 90.0,
+              "plane_deg": 1.4210854715202004e-14,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 89.99999999964649,
+            "clavicle_xyzw": [
+              -0.06675485962754532,
+              0.12171226216586396,
+              0.4641406384294271,
+              0.8748161988171564
+            ],
+            "virtual_scapula_xyzw": [
+              -0.007542047603336902,
+              -0.001547768528501061,
+              0.7241699124336882,
+              0.6895786103529569
+            ],
+            "scapular_upward_component_deg": -0.5961510424260097,
+            "glenoid_to_humerus_axis_angle_deg": 87.19383028807005
+          }
+        }
+      },
+      "corrective": {
+        "applied": 0,
+        "scale": 0.0
+      },
+      "max_displacement_m": 0.0,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.000573644763790071,
+            0.0028428349178284407,
+            0.014193449169397354
+          ],
+          "right": [
+            0.0005726228118874133,
+            0.002829642267897725,
+            0.014126494526863098
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6782582402229309,
+            "skin_area_ratio_min": 0.22132901847362518,
+            "skin_area_under_half_count": 19,
+            "skin_self_surface_candidate_pairs": 12,
+            "skin_cloth_surface_candidate_pairs": 185
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.673478364944458,
+            "skin_area_ratio_min": 0.2228718400001526,
+            "skin_area_under_half_count": 19,
+            "skin_self_surface_candidate_pairs": 13,
+            "skin_cloth_surface_candidate_pairs": 184
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.000573644763790071,
+            0.0028428349178284407,
+            0.014193449169397354
+          ],
+          "right": [
+            0.0005726228118874133,
+            0.002829642267897725,
+            0.014126494526863098
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6782582402229309,
+            "skin_area_ratio_min": 0.22132901847362518,
+            "skin_area_under_half_count": 19,
+            "skin_self_surface_candidate_pairs": 12,
+            "skin_cloth_surface_candidate_pairs": 185
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.673478364944458,
+            "skin_area_ratio_min": 0.2228718400001526,
+            "skin_area_under_half_count": 19,
+            "skin_self_surface_candidate_pairs": 13,
+            "skin_cloth_surface_candidate_pairs": 184
+          }
+        }
+      }
+    },
+    {
+      "case": "lateral_120",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 716,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 120.00000000000001,
+              "plane_deg": 90.0,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 120.00124737413789,
+            "clavicle_xyzw": [
+              -0.01923240154700351,
+              -0.12983546419907044,
+              -0.448405867563084,
+              0.8841408512798992
+            ],
+            "virtual_scapula_xyzw": [
+              0.16245841893621005,
+              -0.03352098540612711,
+              -0.6907442739335765,
+              0.7038152837798605
+            ],
+            "scapular_upward_component_deg": 12.93774602711766,
+            "glenoid_to_humerus_axis_angle_deg": 14.045082794974737
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 120.00000000000001,
+              "plane_deg": 90.0,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 120.00124673266342,
+            "clavicle_xyzw": [
+              -0.019232346124897826,
+              0.1298354302495928,
+              0.4484057672235689,
+              0.8841409083596787
+            ],
+            "virtual_scapula_xyzw": [
+              0.16245843579646313,
+              0.0335209504500198,
+              0.6907442597966623,
+              0.7038152954273266
+            ],
+            "scapular_upward_component_deg": 12.93774602711766,
+            "glenoid_to_humerus_axis_angle_deg": 14.045083434171492
+          }
+        }
+      },
+      "corrective": {
+        "applied": 0,
+        "scale": 0.0
+      },
+      "max_displacement_m": 0.0,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0011074028443545103,
+            0.0049210404977202415,
+            0.014136186800897121
+          ],
+          "right": [
+            0.0011052120244130492,
+            0.004903989378362894,
+            0.01406740304082632
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.8193691968917847,
+            "skin_area_ratio_min": 0.650374710559845,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 227
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.8205310106277466,
+            "skin_area_ratio_min": 0.6527426242828369,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 226
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0011074028443545103,
+            0.0049210404977202415,
+            0.014136186800897121
+          ],
+          "right": [
+            0.0011052120244130492,
+            0.004903989378362894,
+            0.01406740304082632
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.8193691968917847,
+            "skin_area_ratio_min": 0.650374710559845,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 227
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.8205310106277466,
+            "skin_area_ratio_min": 0.6527426242828369,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 226
+          }
+        }
+      }
+    },
+    {
+      "case": "forward_120",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 792,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 120.0,
+              "plane_deg": 1.4210854715202004e-14,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 119.99999999179464,
+            "clavicle_xyzw": [
+              -0.031445505067396906,
+              -0.1276357024731336,
+              -0.48273397973298043,
+              0.8658453744615171
+            ],
+            "virtual_scapula_xyzw": [
+              0.13582273527898125,
+              -0.031863569185250656,
+              -0.7528444472623238,
+              0.6432434498433693
+            ],
+            "scapular_upward_component_deg": 10.789065461437527,
+            "glenoid_to_humerus_axis_angle_deg": 74.99197734815007
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 120.0,
+              "plane_deg": 1.4210854715202004e-14,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 119.9999999918152,
+            "clavicle_xyzw": [
+              -0.031445446801563366,
+              0.12763567071544407,
+              0.4827338826119075,
+              0.8658454354068641
+            ],
+            "virtual_scapula_xyzw": [
+              0.13582275700728,
+              0.031863535792134315,
+              0.7528444348373604,
+              0.6432434614515566
+            ],
+            "scapular_upward_component_deg": 10.789065461437527,
+            "glenoid_to_humerus_axis_angle_deg": 74.9919779603898
+          }
+        }
+      },
+      "corrective": {
+        "applied": 2,
+        "scale": 1.0
+      },
+      "max_displacement_m": 0.0005875937058590353,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0008147606276907027,
+            0.004392188973724842,
+            0.015479059889912605
+          ],
+          "right": [
+            0.0008125560125336051,
+            0.004374421667307615,
+            0.015407048165798187
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.7202349305152893,
+            "skin_area_ratio_min": 0.20237122476100922,
+            "skin_area_under_half_count": 21,
+            "skin_self_surface_candidate_pairs": 5,
+            "skin_cloth_surface_candidate_pairs": 215
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.7190272212028503,
+            "skin_area_ratio_min": 0.20250847935676575,
+            "skin_area_under_half_count": 21,
+            "skin_self_surface_candidate_pairs": 5,
+            "skin_cloth_surface_candidate_pairs": 214
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0008147606276907027,
+            0.004392188973724842,
+            0.014891467057168484
+          ],
+          "right": [
+            0.0008125560125336051,
+            0.004374421667307615,
+            0.014822917990386486
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.7202349305152893,
+            "skin_area_ratio_min": 0.20237122476100922,
+            "skin_area_under_half_count": 21,
+            "skin_self_surface_candidate_pairs": 5,
+            "skin_cloth_surface_candidate_pairs": 215
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.7190272212028503,
+            "skin_area_ratio_min": 0.20250847935676575,
+            "skin_area_under_half_count": 21,
+            "skin_self_surface_candidate_pairs": 5,
+            "skin_cloth_surface_candidate_pairs": 214
+          }
+        }
+      }
+    },
+    {
+      "case": "lateral_135",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 871,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 135.0,
+              "plane_deg": 90.0,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 135.00124737413793,
+            "clavicle_xyzw": [
+              0.0018477300760218,
+              -0.13282935469839824,
+              -0.44398618234069254,
+              0.8861316032703668
+            ],
+            "virtual_scapula_xyzw": [
+              0.23704692226755472,
+              -0.050885718294299866,
+              -0.6775667250943387,
+              0.6943505838998668
+            ],
+            "scapular_upward_component_deg": 19.064149292899838,
+            "glenoid_to_humerus_axis_angle_deg": 21.59520294906313
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 135.0,
+              "plane_deg": 90.0,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 135.00124673266342,
+            "clavicle_xyzw": [
+              0.0018477808509507335,
+              0.13282932073468506,
+              0.44398607931407646,
+              0.8861316598758922
+            ],
+            "virtual_scapula_xyzw": [
+              0.23704693396093818,
+              0.05088568418230451,
+              0.6775667088504004,
+              0.6943505982590166
+            ],
+            "scapular_upward_component_deg": 19.064149292899838,
+            "glenoid_to_humerus_axis_angle_deg": 21.595203802146724
+          }
+        }
+      },
+      "corrective": {
+        "applied": 2,
+        "scale": 1.0
+      },
+      "max_displacement_m": 0.00012332058395259082,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.001188071328215301,
+            0.005112744402140379,
+            0.013829723000526428
+          ],
+          "right": [
+            0.0011856297496706247,
+            0.0050953458994627,
+            0.013761796057224274
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.7426125407218933,
+            "skin_area_ratio_min": 0.472076416015625,
+            "skin_area_under_half_count": 1,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 238
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.7450072765350342,
+            "skin_area_ratio_min": 0.4743816554546356,
+            "skin_area_under_half_count": 1,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 239
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.001188071328215301,
+            0.00498942332342267,
+            0.013829723000526428
+          ],
+          "right": [
+            0.0011856297496706247,
+            0.004973309580236673,
+            0.013761796057224274
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.7426125407218933,
+            "skin_area_ratio_min": 0.472076416015625,
+            "skin_area_under_half_count": 1,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 238
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.7450072765350342,
+            "skin_area_ratio_min": 0.4743816554546356,
+            "skin_area_under_half_count": 1,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 239
+          }
+        }
+      }
+    },
+    {
+      "case": "forward_135",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 947,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 135.0,
+              "plane_deg": 4.263256414560601e-14,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 134.99999998605574,
+            "clavicle_xyzw": [
+              -0.014722829343264097,
+              -0.13087153144294622,
+              -0.4903994375330795,
+              0.8614895659386397
+            ],
+            "virtual_scapula_xyzw": [
+              0.20203693228262726,
+              -0.05088051169774998,
+              -0.7605704326628763,
+              0.6149185868732584
+            ],
+            "scapular_upward_component_deg": 16.18030033532585,
+            "glenoid_to_humerus_axis_angle_deg": 66.47769814782866
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 135.0,
+              "plane_deg": 4.263256414560601e-14,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 134.99999998608223,
+            "clavicle_xyzw": [
+              -0.014722774717217802,
+              0.13087150020348967,
+              0.4903993387525848,
+              0.8614896278482647
+            ],
+            "virtual_scapula_xyzw": [
+              0.2020369504952721,
+              0.05088047911316422,
+              0.7605704184626201,
+              0.6149186011492744
+            ],
+            "scapular_upward_component_deg": 16.18030033532585,
+            "glenoid_to_humerus_axis_angle_deg": 66.4776991623722
+          }
+        }
+      },
+      "corrective": {
+        "applied": 2,
+        "scale": 1.0
+      },
+      "max_displacement_m": 0.00032452886807732284,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.001009145169518888,
+            0.004920116625726223,
+            0.01521599106490612
+          ],
+          "right": [
+            0.001006712089292705,
+            0.004901167005300522,
+            0.015145943500101566
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6582697629928589,
+            "skin_area_ratio_min": 0.18958429992198944,
+            "skin_area_under_half_count": 23,
+            "skin_self_surface_candidate_pairs": 2,
+            "skin_cloth_surface_candidate_pairs": 222
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6519016027450562,
+            "skin_area_ratio_min": 0.1921321451663971,
+            "skin_area_under_half_count": 23,
+            "skin_self_surface_candidate_pairs": 2,
+            "skin_cloth_surface_candidate_pairs": 221
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.001009145169518888,
+            0.004920116625726223,
+            0.01489146240055561
+          ],
+          "right": [
+            0.001006712089292705,
+            0.004901167005300522,
+            0.014822900295257568
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6582697629928589,
+            "skin_area_ratio_min": 0.18958429992198944,
+            "skin_area_under_half_count": 23,
+            "skin_self_surface_candidate_pairs": 2,
+            "skin_cloth_surface_candidate_pairs": 222
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6519016027450562,
+            "skin_area_ratio_min": 0.1921321451663971,
+            "skin_area_under_half_count": 23,
+            "skin_self_surface_candidate_pairs": 2,
+            "skin_cloth_surface_candidate_pairs": 221
+          }
+        }
+      }
+    },
+    {
+      "case": "lateral_150",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 1026,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 150.0,
+              "plane_deg": 90.0,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 150.00124737413807,
+            "clavicle_xyzw": [
+              0.015878184470175635,
+              -0.13469121243946858,
+              -0.4405473660910515,
+              0.8874255905594306
+            ],
+            "virtual_scapula_xyzw": [
+              0.28529845862887104,
+              -0.06315884061300926,
+              -0.6670131480012358,
+              0.6853533473689998
+            ],
+            "scapular_upward_component_deg": 23.135734072022164,
+            "glenoid_to_humerus_axis_angle_deg": 31.707208860379286
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 150.0,
+              "plane_deg": 90.0,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 150.00124673266342,
+            "clavicle_xyzw": [
+              0.015878232101380063,
+              0.13469117849557122,
+              0.4405472613900155,
+              0.8874256468361539
+            ],
+            "virtual_scapula_xyzw": [
+              0.2852984669375195,
+              0.06315880721758467,
+              0.667013130834081,
+              0.6853533636955979
+            ],
+            "scapular_upward_component_deg": 23.135734072022164,
+            "glenoid_to_humerus_axis_angle_deg": 31.707209848981403
+          }
+        }
+      },
+      "corrective": {
+        "applied": 2,
+        "scale": 1.0
+      },
+      "max_displacement_m": 0.0003215869073756039,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0012898261193186045,
+            0.005311089567840099,
+            0.013516063801944256
+          ],
+          "right": [
+            0.0012872380902990699,
+            0.005293467082083225,
+            0.013449539430439472
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6816095113754272,
+            "skin_area_ratio_min": 0.3623255789279938,
+            "skin_area_under_half_count": 9,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 252
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6804405450820923,
+            "skin_area_ratio_min": 0.36204299330711365,
+            "skin_area_under_half_count": 9,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 252
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0012898261193186045,
+            0.004989502485841513,
+            0.013516063801944256
+          ],
+          "right": [
+            0.0012872380902990699,
+            0.004973252769559622,
+            0.013449539430439472
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6816095113754272,
+            "skin_area_ratio_min": 0.3623255789279938,
+            "skin_area_under_half_count": 9,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 252
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6804405450820923,
+            "skin_area_ratio_min": 0.36204299330711365,
+            "skin_area_under_half_count": 9,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 252
+          }
+        }
+      }
+    },
+    {
+      "case": "forward_150",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 1102,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 150.00000000000003,
+              "plane_deg": -2.842170943040401e-14,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 149.9999999761159,
+            "clavicle_xyzw": [
+              -0.0036292401442672003,
+              -0.13317488280654222,
+              -0.49508764276678613,
+              0.8585682880150338
+            ],
+            "virtual_scapula_xyzw": [
+              0.24505413760699654,
+              -0.0647562777460385,
+              -0.7635013217354629,
+              0.593987227002711
+            ],
+            "scapular_upward_component_deg": 19.763294940953493,
+            "glenoid_to_humerus_axis_angle_deg": 61.26757179094471
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 150.00000000000003,
+              "plane_deg": -2.842170943040401e-14,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 149.9999999761527,
+            "clavicle_xyzw": [
+              -0.0036291879848100545,
+              0.13317485187632622,
+              0.49508754297296204,
+              0.8585683505786159
+            ],
+            "virtual_scapula_xyzw": [
+              0.24505415349629522,
+              0.06475624571628696,
+              0.7635013067565722,
+              0.5939872431929432
+            ],
+            "scapular_upward_component_deg": 19.763294940953493,
+            "glenoid_to_humerus_axis_angle_deg": 61.267573015870184
+          }
+        }
+      },
+      "corrective": {
+        "applied": 2,
+        "scale": 1.0
+      },
+      "max_displacement_m": 0.0003577500756364316,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0012175282463431358,
+            0.005347183905541897,
+            0.014652905985713005
+          ],
+          "right": [
+            0.0012147078523412347,
+            0.005327728111296892,
+            0.014585579745471478
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6726415157318115,
+            "skin_area_ratio_min": 0.07707101851701736,
+            "skin_area_under_half_count": 26,
+            "skin_self_surface_candidate_pairs": 6,
+            "skin_cloth_surface_candidate_pairs": 233
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6717477440834045,
+            "skin_area_ratio_min": 0.08062278479337692,
+            "skin_area_under_half_count": 26,
+            "skin_self_surface_candidate_pairs": 6,
+            "skin_cloth_surface_candidate_pairs": 233
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0012175282463431358,
+            0.004989433567970991,
+            0.014652905985713005
+          ],
+          "right": [
+            0.0012147078523412347,
+            0.004973139148205519,
+            0.014585579745471478
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6726415157318115,
+            "skin_area_ratio_min": 0.07707101851701736,
+            "skin_area_under_half_count": 26,
+            "skin_self_surface_candidate_pairs": 6,
+            "skin_cloth_surface_candidate_pairs": 233
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6717477440834045,
+            "skin_area_ratio_min": 0.08062278479337692,
+            "skin_area_under_half_count": 26,
+            "skin_self_surface_candidate_pairs": 6,
+            "skin_cloth_surface_candidate_pairs": 233
+          }
+        }
+      }
+    },
+    {
+      "case": "lateral_155",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 1179,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 155.0,
+              "plane_deg": 90.0,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 155.00124737413773,
+            "clavicle_xyzw": [
+              0.01816613403011534,
+              -0.13498508634180148,
+              -0.43994878161645057,
+              0.8876339828971719
+            ],
+            "virtual_scapula_xyzw": [
+              0.29304818103710584,
+              -0.06522185308003799,
+              -0.6651627444603393,
+              0.6836866218185336
+            ],
+            "scapular_upward_component_deg": 23.799533459688,
+            "glenoid_to_humerus_axis_angle_deg": 35.902649858863725
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 155.0,
+              "plane_deg": 90.0,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 155.0012467326634,
+            "clavicle_xyzw": [
+              0.01816618114484107,
+              0.13498505240338754,
+              0.43994867665097803,
+              0.8876340391193437
+            ],
+            "virtual_scapula_xyzw": [
+              0.29304818880017713,
+              0.0652218198115415,
+              0.6651627271793766,
+              0.6836866384775268
+            ],
+            "scapular_upward_component_deg": 23.799533459688,
+            "glenoid_to_humerus_axis_angle_deg": 35.90265087820335
+          }
+        }
+      },
+      "corrective": {
+        "applied": 2,
+        "scale": 1.0
+      },
+      "max_displacement_m": 0.0003885968471877277,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0013271378120407462,
+            0.005377981811761856,
+            0.013415762223303318
+          ],
+          "right": [
+            0.0013243881985545158,
+            0.0053601348772645,
+            0.01334993913769722
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6723830699920654,
+            "skin_area_ratio_min": 0.3574589788913727,
+            "skin_area_under_half_count": 18,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 257
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6703654527664185,
+            "skin_area_ratio_min": 0.35631898045539856,
+            "skin_area_under_half_count": 17,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 256
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0013271378120407462,
+            0.004989385139197111,
+            0.013415762223303318
+          ],
+          "right": [
+            0.0013243881985545158,
+            0.004973271396011114,
+            0.01334993913769722
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6723830699920654,
+            "skin_area_ratio_min": 0.3574589788913727,
+            "skin_area_under_half_count": 18,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 257
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6703654527664185,
+            "skin_area_ratio_min": 0.35631898045539856,
+            "skin_area_under_half_count": 17,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 256
+          }
+        }
+      }
+    },
+    {
+      "case": "forward_155",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 1255,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 155.0,
+              "plane_deg": 1.4210854715202004e-14,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 154.9999999705155,
+            "clavicle_xyzw": [
+              -0.0018229131302562739,
+              -0.13356193822150356,
+              -0.49582120385146033,
+              0.8580904494617821
+            ],
+            "virtual_scapula_xyzw": [
+              0.2519784363213177,
+              -0.06711478694406121,
+              -0.7638091246868598,
+              0.5904219627076976
+            ],
+            "scapular_upward_component_deg": 20.34743840209943,
+            "glenoid_to_humerus_axis_angle_deg": 60.87378890821171
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 155.0,
+              "plane_deg": 1.4210854715202004e-14,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 154.99999997055798,
+            "clavicle_xyzw": [
+              -0.001822861376368278,
+              0.1335619073389973,
+              0.4958211038992904,
+              0.8580905121328755
+            ],
+            "virtual_scapula_xyzw": [
+              0.25197845183453843,
+              0.06711475500527729,
+              0.7638091096119672,
+              0.59042197921946
+            ],
+            "scapular_upward_component_deg": 20.34743840209943,
+            "glenoid_to_humerus_axis_angle_deg": 60.87379013400657
+          }
+        }
+      },
+      "corrective": {
+        "applied": 2,
+        "scale": 1.0
+      },
+      "max_displacement_m": 0.0004847582895308733,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0012867354089394212,
+            0.005474155768752098,
+            0.014448164962232113
+          ],
+          "right": [
+            0.0012838788097724319,
+            0.005454521160572767,
+            0.014381656423211098
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6539676189422607,
+            "skin_area_ratio_min": 0.023244012147188187,
+            "skin_area_under_half_count": 26,
+            "skin_self_surface_candidate_pairs": 7,
+            "skin_cloth_surface_candidate_pairs": 237
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6501268148422241,
+            "skin_area_ratio_min": 0.028374724090099335,
+            "skin_area_under_half_count": 26,
+            "skin_self_surface_candidate_pairs": 7,
+            "skin_cloth_surface_candidate_pairs": 236
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0012867354089394212,
+            0.0049893977120518684,
+            0.014448164962232113
+          ],
+          "right": [
+            0.0012838788097724319,
+            0.004973287228494883,
+            0.014381656423211098
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6539676189422607,
+            "skin_area_ratio_min": 0.023244012147188187,
+            "skin_area_under_half_count": 26,
+            "skin_self_surface_candidate_pairs": 7,
+            "skin_cloth_surface_candidate_pairs": 237
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6501268148422241,
+            "skin_area_ratio_min": 0.028374724090099335,
+            "skin_area_under_half_count": 26,
+            "skin_self_surface_candidate_pairs": 7,
+            "skin_cloth_surface_candidate_pairs": 236
+          }
+        }
+      }
+    },
+    {
+      "case": "lateral_160",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 1332,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 160.0,
+              "plane_deg": 90.0,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 160.00124737413796,
+            "clavicle_xyzw": [
+              0.018967649148108206,
+              -0.13508739530280744,
+              -0.43973657139515565,
+              0.8877068050284003
+            ],
+            "virtual_scapula_xyzw": [
+              0.2957548010505807,
+              -0.06594887343511868,
+              -0.6645061084691657,
+              0.6830896541123539
+            ],
+            "scapular_upward_component_deg": 24.03207464644992,
+            "glenoid_to_humerus_axis_angle_deg": 40.60721630943028
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 160.0,
+              "plane_deg": 90.0,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 160.0012467326633,
+            "clavicle_xyzw": [
+              0.018967696081647,
+              0.13508736136646485,
+              0.4397364663376163,
+              0.8877068612314016
+            ],
+            "virtual_scapula_xyzw": [
+              0.2957548086230155,
+              0.0659488402117058,
+              0.6645060911507811,
+              0.6830896708885327
+            ],
+            "scapular_upward_component_deg": 24.03207464644992,
+            "glenoid_to_humerus_axis_angle_deg": 40.60721734947322
+          }
+        }
+      },
+      "corrective": {
+        "applied": 2,
+        "scale": 1.0
+      },
+      "max_displacement_m": 0.0004557430511340499,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0013656229712069035,
+            0.0054451166652143,
+            0.013319635763764381
+          ],
+          "right": [
+            0.001362814917229116,
+            0.005427096039056778,
+            0.01325423177331686
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6513177752494812,
+            "skin_area_ratio_min": 0.3142261803150177,
+            "skin_area_under_half_count": 21,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 263
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6491568684577942,
+            "skin_area_ratio_min": 0.31541624665260315,
+            "skin_area_under_half_count": 21,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 263
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0013656229712069035,
+            0.004989373963326216,
+            0.013319635763764381
+          ],
+          "right": [
+            0.001362814917229116,
+            0.004973245784640312,
+            0.01325423177331686
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6513177752494812,
+            "skin_area_ratio_min": 0.3142261803150177,
+            "skin_area_under_half_count": 21,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 259
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6491568684577942,
+            "skin_area_ratio_min": 0.31541624665260315,
+            "skin_area_under_half_count": 21,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 259
+          }
+        }
+      }
+    },
+    {
+      "case": "forward_160",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 1408,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 160.0,
+              "plane_deg": 1.4210854715202004e-14,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 159.9999999623282,
+            "clavicle_xyzw": [
+              -0.0011902977692096004,
+              -0.13369829440695363,
+              -0.4960761436753406,
+              0.8579229621242775
+            ],
+            "virtual_scapula_xyzw": [
+              0.25439782606588435,
+              -0.06794746914721006,
+              -0.763905599672598,
+              0.5891630693774763
+            ],
+            "scapular_upward_component_deg": 20.55207464644992,
+            "glenoid_to_humerus_axis_angle_deg": 61.27273950930756
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 160.0,
+              "plane_deg": 1.4210854715202004e-14,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 159.99999996237912,
+            "clavicle_xyzw": [
+              -0.0011902461576226986,
+              0.13369826354098033,
+              0.4960760436681564,
+              0.8579230248330908
+            ],
+            "virtual_scapula_xyzw": [
+              0.2543978414475895,
+              0.06794743724030436,
+              0.7639055845661393,
+              0.5891630860024639
+            ],
+            "scapular_upward_component_deg": 20.55207464644992,
+            "glenoid_to_humerus_axis_angle_deg": 61.272740699766224
+          }
+        }
+      },
+      "corrective": {
+        "applied": 2,
+        "scale": 1.0
+      },
+      "max_displacement_m": 0.0006053296383470297,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0013545226538553834,
+            0.005594702437520027,
+            0.014250924810767174
+          ],
+          "right": [
+            0.0013515489408746362,
+            0.005574858281761408,
+            0.014185304753482342
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6360688209533691,
+            "skin_area_ratio_min": 0.10702042281627655,
+            "skin_area_under_half_count": 26,
+            "skin_self_surface_candidate_pairs": 1,
+            "skin_cloth_surface_candidate_pairs": 238
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6255361437797546,
+            "skin_area_ratio_min": 0.10505452007055283,
+            "skin_area_under_half_count": 26,
+            "skin_self_surface_candidate_pairs": 1,
+            "skin_cloth_surface_candidate_pairs": 237
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0013545226538553834,
+            0.004989373032003641,
+            0.014250924810767174
+          ],
+          "right": [
+            0.0013515489408746362,
+            0.004973333794623613,
+            0.014185304753482342
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6360688209533691,
+            "skin_area_ratio_min": 0.10702042281627655,
+            "skin_area_under_half_count": 26,
+            "skin_self_surface_candidate_pairs": 1,
+            "skin_cloth_surface_candidate_pairs": 238
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.6255361437797546,
+            "skin_area_ratio_min": 0.10505452007055283,
+            "skin_area_under_half_count": 26,
+            "skin_self_surface_candidate_pairs": 1,
+            "skin_cloth_surface_candidate_pairs": 237
+          }
+        }
+      }
+    },
+    {
+      "case": "left",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 1523,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 105.0,
+              "plane_deg": 37.99999999999999,
+              "external_deg": 16.999999999999996,
+              "girdle_lift_deg": 4.0,
+              "girdle_forward_deg": -2.9999999999999996,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 105.0007679576543,
+            "clavicle_xyzw": [
+              -0.026982726789755638,
+              -0.1567008523461364,
+              -0.4469943910282832,
+              0.8802913095778226
+            ],
+            "virtual_scapula_xyzw": [
+              0.09478580556121033,
+              -0.04102915774880239,
+              -0.7114246987216887,
+              0.6951310360840541
+            ],
+            "scapular_upward_component_deg": 5.614725918525404,
+            "glenoid_to_humerus_axis_angle_deg": 49.021949750115134
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 90.0,
+              "plane_deg": 90.0,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 90.0012467326634,
+            "clavicle_xyzw": [
+              -0.0634543079214244,
+              0.12275504612360207,
+              0.4547647444489668,
+              0.8798259922641927
+            ],
+            "virtual_scapula_xyzw": [
+              2.1795686619155433e-05,
+              -6.4093250731027404e-06,
+              0.7071069813493279,
+              0.7071065806587504
+            ],
+            "scapular_upward_component_deg": 0.0,
+            "glenoid_to_humerus_axis_angle_deg": 0.0
+          }
+        }
+      },
+      "corrective": {
+        "applied": 0,
+        "scale": 0.0
+      },
+      "max_displacement_m": 0.0,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.000543692905921489,
+            0.004002309404313564,
+            0.014253868721425533
+          ],
+          "right": [
+            0.0010429344838485122,
+            0.0045732553116977215,
+            0.014422880485653877
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.7952865958213806,
+            "skin_area_ratio_min": 0.3263837993144989,
+            "skin_area_under_half_count": 2,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 200
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 1.0,
+            "skin_area_ratio_min": 0.8568724989891052,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 181
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.000543692905921489,
+            0.004002309404313564,
+            0.014253868721425533
+          ],
+          "right": [
+            0.0010429344838485122,
+            0.0045732553116977215,
+            0.014422880485653877
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.7952865958213806,
+            "skin_area_ratio_min": 0.3263837993144989,
+            "skin_area_under_half_count": 2,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 200
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 1.0,
+            "skin_area_ratio_min": 0.8568724989891052,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 181
+          }
+        }
+      }
+    },
+    {
+      "case": "right",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 1595,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 90.0,
+              "plane_deg": 90.0,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 90.00124737413789,
+            "clavicle_xyzw": [
+              -0.06345437279174677,
+              -0.12275507987599683,
+              -0.4547648384726426,
+              0.879825934277454
+            ],
+            "virtual_scapula_xyzw": [
+              2.176805351670336e-05,
+              6.3737750542504365e-06,
+              -0.7071069883544213,
+              0.7071065736548255
+            ],
+            "scapular_upward_component_deg": 0.0,
+            "glenoid_to_humerus_axis_angle_deg": 0.0
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 118.0,
+              "plane_deg": 66.99999999999999,
+              "external_deg": -18.0,
+              "girdle_lift_deg": -2.0,
+              "girdle_forward_deg": 7.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 118.00114762222844,
+            "clavicle_xyzw": [
+              -0.03950449108196377,
+              0.11137160572448543,
+              0.5137541789749939,
+              0.8497602039448746
+            ],
+            "virtual_scapula_xyzw": [
+              0.1405877719252191,
+              0.01460014589445246,
+              0.7564918473818161,
+              0.6385467868291336
+            ],
+            "scapular_upward_component_deg": 11.877002246654122,
+            "glenoid_to_humerus_axis_angle_deg": 19.94134778097299
+          }
+        }
+      },
+      "corrective": {
+        "applied": 0,
+        "scale": 0.0
+      },
+      "max_displacement_m": 0.0,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0010448828106746078,
+            0.004589416552335024,
+            0.014491397887468338
+          ],
+          "right": [
+            0.00068095134338364,
+            0.0036479588598012924,
+            0.013474088162183762
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 1.0,
+            "skin_area_ratio_min": 1.0,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 183
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.8501348495483398,
+            "skin_area_ratio_min": 0.6438042521476746,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 238
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0010448828106746078,
+            0.004589416552335024,
+            0.014491397887468338
+          ],
+          "right": [
+            0.00068095134338364,
+            0.0036479588598012924,
+            0.013474088162183762
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 1.0,
+            "skin_area_ratio_min": 1.0,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 183
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.8501348495483398,
+            "skin_area_ratio_min": 0.6438042521476746,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 238
+          }
+        }
+      }
+    },
+    {
+      "case": "extension",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 1678,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 50.0,
+              "plane_deg": 117.0,
+              "external_deg": 11.999999999999998,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 50.00111142100935,
+            "clavicle_xyzw": [
+              -0.08026429957820487,
+              -0.11976519124397825,
+              -0.4561389340925984,
+              0.8781521587882031
+            ],
+            "virtual_scapula_xyzw": [
+              -0.06300572297231707,
+              0.012231073037672305,
+              -0.7090596982169556,
+              0.7022214921871609
+            ],
+            "scapular_upward_component_deg": -4.96792535355008,
+            "glenoid_to_humerus_axis_angle_deg": 42.0969979051011
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 58.0,
+              "plane_deg": 111.0,
+              "external_deg": -15.999999999999998,
+              "girdle_lift_deg": 0.0,
+              "girdle_forward_deg": 0.0,
+              "girdle_roll_deg": 0.0
+            },
+            "measured_elevation_deg": 58.00116392642681,
+            "clavicle_xyzw": [
+              -0.08026423122545126,
+              0.1197651576245721,
+              0.45613884271691874,
+              0.878152217084156
+            ],
+            "virtual_scapula_xyzw": [
+              -0.06300569141469997,
+              -0.01223110829703037,
+              0.709059694838028,
+              0.702221497816312
+            ],
+            "scapular_upward_component_deg": -4.96792535355008,
+            "glenoid_to_humerus_axis_angle_deg": 32.9441197330903
+          }
+        }
+      },
+      "corrective": {
+        "applied": 4,
+        "scale": 1.0
+      },
+      "max_displacement_m": 0.0006472677923738956,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0014166873879730701,
+            0.005367955192923546,
+            0.015538707375526428
+          ],
+          "right": [
+            0.0014679519226774573,
+            0.005299379117786884,
+            0.013959648087620735
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9229395985603333,
+            "skin_area_ratio_min": 0.4876263439655304,
+            "skin_area_under_half_count": 1,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 180
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9150108695030212,
+            "skin_area_ratio_min": 0.5854623913764954,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 174
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0014166873879730701,
+            0.004989470820873976,
+            0.01489144004881382
+          ],
+          "right": [
+            0.0014429797884076834,
+            0.004973271396011114,
+            0.013959648087620735
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9229395985603333,
+            "skin_area_ratio_min": 0.4876263439655304,
+            "skin_area_under_half_count": 1,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 180
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9150108695030212,
+            "skin_area_ratio_min": 0.5854623913764954,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 175
+          }
+        }
+      }
+    },
+    {
+      "case": "girdle",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 1827,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 90.0,
+              "plane_deg": 90.0,
+              "external_deg": 0.0,
+              "girdle_lift_deg": 6.999999999999999,
+              "girdle_forward_deg": 9.0,
+              "girdle_roll_deg": 7.999999999999999
+            },
+            "measured_elevation_deg": 90.00124737413788,
+            "clavicle_xyzw": [
+              -0.012570327110684426,
+              -0.11443909452904408,
+              -0.5268530591703755,
+              0.8421232300337756
+            ],
+            "virtual_scapula_xyzw": [
+              0.056614638028696485,
+              0.02120488735836952,
+              -0.7567549337317616,
+              0.650897154537977
+            ],
+            "scapular_upward_component_deg": 0.0,
+            "glenoid_to_humerus_axis_angle_deg": 9.053705497608355
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 90.0,
+              "plane_deg": 90.0,
+              "external_deg": 0.0,
+              "girdle_lift_deg": -6.999999999999999,
+              "girdle_forward_deg": -9.0,
+              "girdle_roll_deg": -7.999999999999999
+            },
+            "measured_elevation_deg": 90.0012467326634,
+            "clavicle_xyzw": [
+              -0.11165996087673598,
+              0.13961934414326216,
+              0.3722836814179061,
+              0.9107378066314925
+            ],
+            "virtual_scapula_xyzw": [
+              -0.052558089179880065,
+              0.02978396906889806,
+              0.6456158491389238,
+              0.7612691625101391
+            ],
+            "scapular_upward_component_deg": 0.0,
+            "glenoid_to_humerus_axis_angle_deg": 9.562610732627475
+          }
+        }
+      },
+      "corrective": {
+        "applied": 0,
+        "scale": 0.0
+      },
+      "max_displacement_m": 0.0,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0011139516718685627,
+            0.004793086089193821,
+            0.014612209051847458
+          ],
+          "right": [
+            0.0010166107676923275,
+            0.004417323507368565,
+            0.014559497125446796
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9878619313240051,
+            "skin_area_ratio_min": 0.7449944019317627,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 258
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.7711523771286011,
+            "skin_area_ratio_min": 0.4339635968208313,
+            "skin_area_under_half_count": 9,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 170
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0011139516718685627,
+            0.004793086089193821,
+            0.014612209051847458
+          ],
+          "right": [
+            0.0010166107676923275,
+            0.004417323507368565,
+            0.014559497125446796
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9878619313240051,
+            "skin_area_ratio_min": 0.7449944019317627,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 258
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.7711523771286011,
+            "skin_area_ratio_min": 0.4339635968208313,
+            "skin_area_under_half_count": 9,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 170
+          }
+        }
+      }
+    },
+    {
+      "case": "generated_1",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 1990,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 104.76693147230533,
+              "plane_deg": 23.54493172430955,
+              "external_deg": -11.483795577188772,
+              "girdle_lift_deg": -0.9924720396330623,
+              "girdle_forward_deg": 2.572848558888997,
+              "girdle_roll_deg": -2.6036630295157
+            },
+            "measured_elevation_deg": 104.76742975515198,
+            "clavicle_xyzw": [
+              -0.06586966002466171,
+              -0.1354138521377147,
+              -0.48899228651493837,
+              0.8591919577523714
+            ],
+            "virtual_scapula_xyzw": [
+              0.05561582967608125,
+              -0.02912371198004255,
+              -0.752011836874978,
+              0.6561530965330165
+            ],
+            "scapular_upward_component_deg": 5.2304197646067365,
+            "glenoid_to_humerus_axis_angle_deg": 57.902381529849954
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 92.59632104863617,
+              "plane_deg": 47.58820064472397,
+              "external_deg": -13.947318811451211,
+              "girdle_lift_deg": -0.6061901814479137,
+              "girdle_forward_deg": -2.0817002353575633,
+              "girdle_roll_deg": 3.386865998628748
+            },
+            "measured_elevation_deg": 92.59724153136547,
+            "clavicle_xyzw": [
+              -0.048909248396516024,
+              0.09295159068152704,
+              0.44719781813389303,
+              0.8882465866342224
+            ],
+            "virtual_scapula_xyzw": [
+              0.01091671717422851,
+              -0.030823700768089612,
+              0.706872394133117,
+              0.7065848449900496
+            ],
+            "scapular_upward_component_deg": 0.7658021100941637,
+            "glenoid_to_humerus_axis_angle_deg": 42.63332696345395
+          }
+        }
+      },
+      "corrective": {
+        "applied": 0,
+        "scale": 0.0
+      },
+      "max_displacement_m": 0.0,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.00022286052990239114,
+            0.0025635631754994392,
+            0.012928064912557602
+          ],
+          "right": [
+            0.00031557356123812497,
+            0.0020869586151093245,
+            0.012844192795455456
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.7917208075523376,
+            "skin_area_ratio_min": 0.4119824767112732,
+            "skin_area_under_half_count": 3,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 179
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.8666624426841736,
+            "skin_area_ratio_min": 0.574738621711731,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 206
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.00022286052990239114,
+            0.0025635631754994392,
+            0.012928064912557602
+          ],
+          "right": [
+            0.00031557356123812497,
+            0.0020869586151093245,
+            0.012844192795455456
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.7917208075523376,
+            "skin_area_ratio_min": 0.4119824767112732,
+            "skin_area_under_half_count": 3,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 179
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.8666624426841736,
+            "skin_area_ratio_min": 0.574738621711731,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 206
+          }
+        }
+      }
+    },
+    {
+      "case": "generated_2",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 2049,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 92.69886274476406,
+              "plane_deg": 64.05976391599015,
+              "external_deg": 2.122551979100873,
+              "girdle_lift_deg": -0.6950534968637773,
+              "girdle_forward_deg": 2.196584774377883,
+              "girdle_roll_deg": 2.8164264591902057
+            },
+            "measured_elevation_deg": 92.699984446688,
+            "clavicle_xyzw": [
+              -0.05427849028754547,
+              -0.09496254858366927,
+              -0.4771296472399861,
+              0.8719995754490051
+            ],
+            "virtual_scapula_xyzw": [
+              0.012444808101382165,
+              0.026281711759357562,
+              -0.7281834878791253,
+              0.6847650738454095
+            ],
+            "scapular_upward_component_deg": 0.9184055003734046,
+            "glenoid_to_humerus_axis_angle_deg": 22.78591673842683
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 87.00366763762898,
+              "plane_deg": 64.27663870990727,
+              "external_deg": -15.83284345327373,
+              "girdle_lift_deg": 0.07146212754450332,
+              "girdle_forward_deg": -2.3232903873835853,
+              "girdle_roll_deg": 3.5999618227315815
+            },
+            "measured_elevation_deg": 87.00479081922781,
+            "clavicle_xyzw": [
+              -0.05087615721675584,
+              0.09585235586120773,
+              0.44224909508935756,
+              0.8903031396077161
+            ],
+            "virtual_scapula_xyzw": [
+              -0.00807131679859085,
+              -0.03340272982308837,
+              0.6991363953501915,
+              0.7141620349628248
+            ],
+            "scapular_upward_component_deg": -1.0682757953195265,
+            "glenoid_to_humerus_axis_angle_deg": 26.96268391787067
+          }
+        }
+      },
+      "corrective": {
+        "applied": 1,
+        "scale": 1.0
+      },
+      "max_displacement_m": 0.00021729106083512306,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0006139851175248623,
+            0.003654035273939371,
+            0.015108596533536911
+          ],
+          "right": [
+            0.0006264442927204072,
+            0.002617951249703765,
+            0.012255926616489887
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9182491302490234,
+            "skin_area_ratio_min": 0.7163122296333313,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 217
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9051984548568726,
+            "skin_area_ratio_min": 0.6808348894119263,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 206
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0006139851175248623,
+            0.003654035273939371,
+            0.0148913050070405
+          ],
+          "right": [
+            0.0006264442927204072,
+            0.002617951249703765,
+            0.012255926616489887
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9182491302490234,
+            "skin_area_ratio_min": 0.7163122296333313,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 217
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9051984548568726,
+            "skin_area_ratio_min": 0.6808348894119263,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 206
+          }
+        }
+      }
+    },
+    {
+      "case": "generated_3",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 2113,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 118.00359334408898,
+              "plane_deg": 16.709528518662623,
+              "external_deg": 2.843184944479688,
+              "girdle_lift_deg": 2.1920305580392716,
+              "girdle_forward_deg": 4.228938484109064,
+              "girdle_roll_deg": -1.4265164568032547
+            },
+            "measured_elevation_deg": 118.00395198188419,
+            "clavicle_xyzw": [
+              -0.035038364115806624,
+              -0.15418124506612182,
+              -0.5114838383262431,
+              0.8446210628684332
+            ],
+            "virtual_scapula_xyzw": [
+              0.14297132023935682,
+              -0.0552586688739519,
+              -0.7714384784838028,
+              0.6175664782174379
+            ],
+            "scapular_upward_component_deg": 10.586652938921027,
+            "glenoid_to_humerus_axis_angle_deg": 56.20340724672954
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 90.58433860026524,
+              "plane_deg": 14.664013501757296,
+              "external_deg": -7.385588952499648,
+              "girdle_lift_deg": 1.0362842502548364,
+              "girdle_forward_deg": -0.9607361384113741,
+              "girdle_roll_deg": -2.068840320689672
+            },
+            "measured_elevation_deg": 90.5846542106291,
+            "clavicle_xyzw": [
+              -0.06873601006901726,
+              0.1462493161110923,
+              0.45614737756323975,
+              0.875109175131314
+            ],
+            "virtual_scapula_xyzw": [
+              -0.00022846758480747165,
+              0.023561634763713216,
+              0.7181508630287216,
+              0.6954884147855566
+            ],
+            "scapular_upward_component_deg": -0.2548972200164019,
+            "glenoid_to_humerus_axis_angle_deg": 73.52092895372587
+          }
+        }
+      },
+      "corrective": {
+        "applied": 0,
+        "scale": 0.0
+      },
+      "max_displacement_m": 0.0,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0006764420541003346,
+            0.0040489681996405125,
+            0.014070268720388412
+          ],
+          "right": [
+            0.00031430175295099616,
+            0.002000802895054221,
+            0.011931255459785461
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.754565417766571,
+            "skin_area_ratio_min": 0.38775742053985596,
+            "skin_area_under_half_count": 12,
+            "skin_self_surface_candidate_pairs": 1,
+            "skin_cloth_surface_candidate_pairs": 214
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.7538418769836426,
+            "skin_area_ratio_min": 0.32560116052627563,
+            "skin_area_under_half_count": 10,
+            "skin_self_surface_candidate_pairs": 3,
+            "skin_cloth_surface_candidate_pairs": 161
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0006764420541003346,
+            0.0040489681996405125,
+            0.014070268720388412
+          ],
+          "right": [
+            0.00031430175295099616,
+            0.002000802895054221,
+            0.011931255459785461
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.754565417766571,
+            "skin_area_ratio_min": 0.38775742053985596,
+            "skin_area_under_half_count": 12,
+            "skin_self_surface_candidate_pairs": 1,
+            "skin_cloth_surface_candidate_pairs": 214
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.7538418769836426,
+            "skin_area_ratio_min": 0.32560116052627563,
+            "skin_area_under_half_count": 10,
+            "skin_self_surface_candidate_pairs": 3,
+            "skin_cloth_surface_candidate_pairs": 161
+          }
+        }
+      }
+    },
+    {
+      "case": "generated_4",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 2176,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 127.59304815858621,
+              "plane_deg": 60.03828594749531,
+              "external_deg": -14.32504020308584,
+              "girdle_lift_deg": 2.5579719352823873,
+              "girdle_forward_deg": 1.1467734203311504,
+              "girdle_roll_deg": 2.2747163956436
+            },
+            "measured_elevation_deg": 127.59412883000375,
+            "clavicle_xyzw": [
+              0.0059407007091565895,
+              -0.13345280308212112,
+              -0.47479356767095826,
+              0.8699000664000963
+            ],
+            "virtual_scapula_xyzw": [
+              0.21760617291880444,
+              -0.0419891670725403,
+              -0.7210420401240961,
+              0.656492832961539
+            ],
+            "scapular_upward_component_deg": 15.870877439637248,
+            "glenoid_to_humerus_axis_angle_deg": 25.60299022790834
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 69.42855032430606,
+              "plane_deg": 64.9848751881524,
+              "external_deg": 0.7004433475215744,
+              "girdle_lift_deg": 2.4768493488719163,
+              "girdle_forward_deg": -1.4724468696153523,
+              "girdle_roll_deg": -0.7320902452152117
+            },
+            "measured_elevation_deg": 69.42968010946089,
+            "clavicle_xyzw": [
+              -0.07102523915681284,
+              0.14541653697400114,
+              0.4461047900179039,
+              0.8802272220854613
+            ],
+            "virtual_scapula_xyzw": [
+              -0.04614375369419978,
+              0.009301113291081261,
+              0.7004409205749003,
+              0.7121564154529129
+            ],
+            "scapular_upward_component_deg": -4.786804735588675,
+            "glenoid_to_humerus_axis_angle_deg": 30.69208196872238
+          }
+        }
+      },
+      "corrective": {
+        "applied": 0,
+        "scale": 0.0
+      },
+      "max_displacement_m": 0.0,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.000665477360598743,
+            0.0035901914816349745,
+            0.011994261294603348
+          ],
+          "right": [
+            0.0007092644809745252,
+            0.003038555383682251,
+            0.011868569999933243
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.7921598553657532,
+            "skin_area_ratio_min": 0.5947847366333008,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 244
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9377632141113281,
+            "skin_area_ratio_min": 0.7314633131027222,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 173
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.000665477360598743,
+            0.0035901914816349745,
+            0.011994261294603348
+          ],
+          "right": [
+            0.0007092644809745252,
+            0.003038555383682251,
+            0.011868569999933243
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.7921598553657532,
+            "skin_area_ratio_min": 0.5947847366333008,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 244
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9377632141113281,
+            "skin_area_ratio_min": 0.7314633131027222,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 173
+          }
+        }
+      }
+    },
+    {
+      "case": "generated_5",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 2258,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 77.89139097068656,
+              "plane_deg": 57.22058677425226,
+              "external_deg": 4.5010085330797365,
+              "girdle_lift_deg": 1.9691917315655658,
+              "girdle_forward_deg": 1.4804743249922492,
+              "girdle_roll_deg": 0.20931852593611477
+            },
+            "measured_elevation_deg": 77.89243971510524,
+            "clavicle_xyzw": [
+              -0.06880772115336842,
+              -0.1331804052850944,
+              -0.4698765999482152,
+              0.8699106034408841
+            ],
+            "virtual_scapula_xyzw": [
+              -0.032800089847676864,
+              -0.0020870135831254823,
+              -0.7207406073130045,
+              0.6924252851032879
+            ],
+            "scapular_upward_component_deg": -3.5386645333008544,
+            "glenoid_to_humerus_axis_angle_deg": 31.649815736080537
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 75.17702519432244,
+              "plane_deg": 70.38057103698716,
+              "external_deg": -7.611684643935359,
+              "girdle_lift_deg": 1.1977904482655155,
+              "girdle_forward_deg": -1.8038504255902952,
+              "girdle_roll_deg": 2.6069524477459844
+            },
+            "measured_elevation_deg": 75.17819954652049,
+            "clavicle_xyzw": [
+              -0.06038798540010129,
+              0.11047723418135884,
+              0.4449058737831038,
+              0.8866830524038718
+            ],
+            "virtual_scapula_xyzw": [
+              -0.04005968748016031,
+              -0.025514845033943974,
+              0.6996099613875851,
+              0.7129446795152815
+            ],
+            "scapular_upward_component_deg": -4.047268230035146,
+            "glenoid_to_humerus_axis_angle_deg": 22.412189879512884
+          }
+        }
+      },
+      "corrective": {
+        "applied": 0,
+        "scale": 0.0
+      },
+      "max_displacement_m": 0.0,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0005176415434107184,
+            0.003012611996382475,
+            0.013125589117407799
+          ],
+          "right": [
+            0.0007857333985157311,
+            0.003149190451949835,
+            0.012559419497847557
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9331994652748108,
+            "skin_area_ratio_min": 0.7404747009277344,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 173
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9351039528846741,
+            "skin_area_ratio_min": 0.7911406755447388,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 181
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0005176415434107184,
+            0.003012611996382475,
+            0.013125589117407799
+          ],
+          "right": [
+            0.0007857333985157311,
+            0.003149190451949835,
+            0.012559419497847557
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9331994652748108,
+            "skin_area_ratio_min": 0.7404747009277344,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 173
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9351039528846741,
+            "skin_area_ratio_min": 0.7911406755447388,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 181
+          }
+        }
+      }
+    },
+    {
+      "case": "generated_6",
+      "feedback": {
+        "schema": "mk37.ues2.shoulder_feedback/1",
+        "pose_revision": 2306,
+        "qualification": "EXPERIMENTAL",
+        "sides": {
+          "left": {
+            "goal": {
+              "elevation_deg": 69.14093234874355,
+              "plane_deg": 71.38181365413209,
+              "external_deg": -9.897085296926408,
+              "girdle_lift_deg": -0.8850667697644817,
+              "girdle_forward_deg": -1.2461710938877135,
+              "girdle_roll_deg": 1.8754575224990069
+            },
+            "measured_elevation_deg": 69.14211444461196,
+            "clavicle_xyzw": [
+              -0.07465597424974589,
+              -0.09945383102853037,
+              -0.44727278661886755,
+              0.8857101531272872
+            ],
+            "virtual_scapula_xyzw": [
+              -0.06362210918603906,
+              0.033700488928522,
+              -0.7018923341024208,
+              0.7086350651759715
+            ],
+            "scapular_upward_component_deg": -4.808438411972094,
+            "glenoid_to_humerus_axis_angle_deg": 22.46453459440477
+          },
+          "right": {
+            "goal": {
+              "elevation_deg": 73.5276015767472,
+              "plane_deg": 47.21808678341161,
+              "external_deg": -13.798621978742258,
+              "girdle_lift_deg": 0.41329893294535447,
+              "girdle_forward_deg": -2.5935800349947704,
+              "girdle_roll_deg": -1.2397132401647752
+            },
+            "measured_elevation_deg": 73.52851661070156,
+            "clavicle_xyzw": [
+              -0.07852336658016341,
+              0.1345626640433581,
+              0.436298420047755,
+              0.8862114076281709
+            ],
+            "virtual_scapula_xyzw": [
+              -0.05361913525631134,
+              0.0018854918780159084,
+              0.6940443594907676,
+              0.7179302614556604
+            ],
+            "scapular_upward_component_deg": -4.329904957429099,
+            "glenoid_to_humerus_axis_angle_deg": 45.369514524087094
+          }
+        }
+      },
+      "corrective": {
+        "applied": 0,
+        "scale": 0.0
+      },
+      "max_displacement_m": 0.0,
+      "plain": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0008653269032947719,
+            0.0032338022720068693,
+            0.01289067417383194
+          ],
+          "right": [
+            0.0005471050390042365,
+            0.001767431036569178,
+            0.010371713899075985
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9195479154586792,
+            "skin_area_ratio_min": 0.7843924760818481,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 179
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.8792476654052734,
+            "skin_area_ratio_min": 0.605613648891449,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 172
+          }
+        }
+      },
+      "corrected": {
+        "front_rim_gaps_m": {
+          "left": [
+            0.0008653269032947719,
+            0.0032338022720068693,
+            0.01289067417383194
+          ],
+          "right": [
+            0.0005471050390042365,
+            0.001767431036569178,
+            0.010371713899075985
+          ]
+        },
+        "regions": {
+          "left": {
+            "skin_triangles": 790,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.9195479154586792,
+            "skin_area_ratio_min": 0.7843924760818481,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 179
+          },
+          "right": {
+            "skin_triangles": 789,
+            "cloth_triangles": 4106,
+            "skin_area_ratio_p05": 0.8792476654052734,
+            "skin_area_ratio_min": 0.605613648891449,
+            "skin_area_under_half_count": 0,
+            "skin_self_surface_candidate_pairs": 0,
+            "skin_cloth_surface_candidate_pairs": 172
+          }
+        }
+      }
+    }
+  ],
+  "interpretation": "BVH triangle-pair candidates, not penetration depth or continuous collision clearance"
+}

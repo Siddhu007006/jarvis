@@ -1,0 +1,43 @@
+{
+  "checks": {
+    "targeted": 0,
+    "whitespace": 0,
+    "staged-whitespace": 0,
+    "runner-plan": 0,
+    "recorder-plan": 0
+  },
+  "prior_files_verified": 369,
+  "contract_sha256": "13522e5915bb405a8043cf5b1ef92c90b8d951a1d03c30515bc46c062f551b5b",
+  "contract_differences": {
+    "classification": {
+      "before": null,
+      "after": "pending slots or invalid evidence are inconclusive; on-time lower bound proves a pass; upper bound below 95% proves a miss"
+    },
+    "cluster": {
+      "before": "clip_id within condition for latency, clip_id within corpus strata for WER",
+      "after": "clip bootstrap for process-cold; crossed clip and physical session bootstrap for warm; clip within corpus strata for WER"
+    },
+    "counting": {
+      "before": "all planned measured slots; warmups separate; strict on-time comparison; unknown cannot pass as timely",
+      "after": "all planned measured slots; pending slots absent from the outcomes ledger; warmups separate; strict on-time comparison"
+    },
+    "progress": {
+      "before": null,
+      "after": "frozen schedule; immutable attempted outcomes; resume only from a hash-verified cleanup boundary"
+    },
+    "rollover": {
+      "before": null,
+      "after": "reserve full 45s staging+decode plus existing cleanup reserve; new lease and warmup for pending warm slots"
+    },
+    "version": {
+      "before": "checkpoint2-prospective-v1",
+      "after": "checkpoint2-statistical-v2"
+    }
+  },
+  "after": {
+    "benchmarks/stt_characterization/run_checkpoint2.py": "5f6b116156fcdb6b64d7a1d77207f5717c543d69dc62df1c3a7d6f464b2afaad",
+    "benchmarks/stt_characterization/checkpoint2_metrics.py": "a49f52d303315f6c9fa33c80521e06eed8bd1774da3145b148502591798fe463",
+    "tests/test_checkpoint2_benchmark.py": "4d5263fc674d4c1106c48ab707c99d08610a2c2251d30c4f2fac928866f7f275",
+    "docs/B2B_CHECKPOINT_2.md": "be7019aeb84f9aa901a77c393589e8ed41d73f1c05cfc908303b16ed59427b24"
+  }
+}

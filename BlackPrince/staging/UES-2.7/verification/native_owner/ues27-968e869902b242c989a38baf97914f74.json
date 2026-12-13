@@ -1,0 +1,3491 @@
+{
+  "schema": "mk37.ues2.oral_owner/1",
+  "publication_sha256": "9636a30d635741f1765cb6a3502bf2cd9703f7e1fcc1cefe4c4c49a73e6affc3",
+  "observations": [
+    {
+      "case": "opening",
+      "verdict": "PASS",
+      "note": "Automated native Blender smoke only",
+      "recorded_utc": "2026-12-10T16:49:17.858761+00:00",
+      "view": "front",
+      "hair_hidden": false,
+      "oral_comparison": false,
+      "trace": {
+        "id": "7098f95d34d144cd80b08ae79856c939",
+        "case": "opening",
+        "mode": "guide",
+        "segments": [
+          {
+            "oral": {
+              "schema": "mk37.ues2.oral_goal/1",
+              "unit": "normalized",
+              "goal": {
+                "opening": 1.0,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "speed": 0.5
+            },
+            "face": null,
+            "eyes": null,
+            "head": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "0bc20803bfbe4a4bbd11475aa3a85fe6",
+              "status": "reached",
+              "pose_revision": 20,
+              "timestamp_ns": 44122393929800,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "oral.jaw",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.lips",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.corners",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue_shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "feedback": {
+              "schema": "mk37.ues2.oral_feedback/1",
+              "revision": 20,
+              "requested": {
+                "opening": 1.0,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "effective": {
+                "opening": 1.0,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              }
+            },
+            "landmarks": {
+              "centre_lip_gap_mm": 22.345346450805664,
+              "seam_max_mm": 22.345346450805664,
+              "seam_pair_count": 12,
+              "upper_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "lower_teeth_xyz_mm": [
+                0.0,
+                3.631823778152466,
+                -10.05397891998291
+              ],
+              "upper_lip_xyz_mm": [
+                6.127122365029436e-09,
+                1.3864080905914307,
+                4.054248809814453
+              ],
+              "lower_lip_xyz_mm": [
+                -4.3826943851854594e-08,
+                5.586113929748535,
+                -8.907027244567871
+              ],
+              "tongue_xyz_mm": [
+                0.0,
+                2.9501404762268066,
+                -8.728055000305176
+              ],
+              "tongue_front_y_mm": -88.64261627197266,
+              "cavity_boundary_edges": 32
+            }
+          },
+          {
+            "oral": {
+              "schema": "mk37.ues2.oral_goal/1",
+              "unit": "normalized",
+              "goal": {
+                "opening": 0.25,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 1.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "speed": 0.5
+            },
+            "face": null,
+            "eyes": null,
+            "head": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "12167ac53f474596ba184a915b957b77",
+              "status": "reached",
+              "pose_revision": 40,
+              "timestamp_ns": 44123474180400,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "oral.jaw",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.lips",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.corners",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue_shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "feedback": {
+              "schema": "mk37.ues2.oral_feedback/1",
+              "revision": 40,
+              "requested": {
+                "opening": 0.25,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 1.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "effective": {
+                "opening": 0.25,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 1.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              }
+            },
+            "landmarks": {
+              "centre_lip_gap_mm": 0.0,
+              "seam_max_mm": 0.0,
+              "seam_pair_count": 12,
+              "upper_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "lower_teeth_xyz_mm": [
+                0.0,
+                1.0430924892425537,
+                -2.640624523162842
+              ],
+              "upper_lip_xyz_mm": [
+                0.0,
+                0.02498854137957096,
+                0.0010854318970814347
+              ],
+              "lower_lip_xyz_mm": [
+                3.1226699093167554e-07,
+                -0.03848452493548393,
+                0.003936711233109236
+              ],
+              "tongue_xyz_mm": [
+                0.0,
+                0.8989577293395996,
+                -2.296205759048462
+              ],
+              "tongue_front_y_mm": -91.61399841308594,
+              "cavity_boundary_edges": 32
+            }
+          }
+        ],
+        "revision": 40
+      }
+    },
+    {
+      "case": "jaw",
+      "verdict": "PASS",
+      "note": "Automated native Blender smoke only",
+      "recorded_utc": "2026-12-10T16:49:23.251761+00:00",
+      "view": "front",
+      "hair_hidden": false,
+      "oral_comparison": false,
+      "trace": {
+        "id": "a51cecc1ac0f405582f1013a9a7ee6e1",
+        "case": "jaw",
+        "mode": "guide",
+        "segments": [
+          {
+            "oral": {
+              "schema": "mk37.ues2.oral_goal/1",
+              "unit": "normalized",
+              "goal": {
+                "opening": 0.17,
+                "glide": 1.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "speed": 0.5
+            },
+            "face": null,
+            "eyes": null,
+            "head": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "d09980d4f7d3410cab98858b62f7ed9d",
+              "status": "reached",
+              "pose_revision": 61,
+              "timestamp_ns": 44124593848800,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "oral.jaw",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.lips",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.corners",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue_shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "feedback": {
+              "schema": "mk37.ues2.oral_feedback/1",
+              "revision": 61,
+              "requested": {
+                "opening": 0.17,
+                "glide": 1.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "effective": {
+                "opening": 0.17,
+                "glide": 0.915,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              }
+            },
+            "landmarks": {
+              "centre_lip_gap_mm": 3.7260239124298096,
+              "seam_max_mm": 3.7260239124298096,
+              "seam_pair_count": 12,
+              "upper_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "lower_teeth_xyz_mm": [
+                0.0,
+                -2.922701358795166,
+                -1.8040674924850464
+              ],
+              "upper_lip_xyz_mm": [
+                0.0,
+                -1.5299898386001587,
+                0.643023669719696
+              ],
+              "lower_lip_xyz_mm": [
+                1.6435105720802312e-08,
+                -1.1231268644332886,
+                -1.5704801082611084
+              ],
+              "tongue_xyz_mm": [
+                0.0,
+                -3.0187535285949707,
+                -1.5690361261367798
+              ],
+              "tongue_front_y_mm": -95.60966491699219,
+              "cavity_boundary_edges": 32
+            }
+          },
+          {
+            "oral": {
+              "schema": "mk37.ues2.oral_goal/1",
+              "unit": "normalized",
+              "goal": {
+                "opening": 0.17,
+                "glide": -1.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "speed": 0.5
+            },
+            "face": null,
+            "eyes": null,
+            "head": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "ebb7526459184091b482fa015a55fb44",
+              "status": "reached",
+              "pose_revision": 93,
+              "timestamp_ns": 44126110128200,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "oral.jaw",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.lips",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.corners",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue_shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "feedback": {
+              "schema": "mk37.ues2.oral_feedback/1",
+              "revision": 93,
+              "requested": {
+                "opening": 0.17,
+                "glide": -1.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "effective": {
+                "opening": 0.17,
+                "glide": -0.915,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              }
+            },
+            "landmarks": {
+              "centre_lip_gap_mm": 3.6478545665740967,
+              "seam_max_mm": 3.6478545665740967,
+              "seam_pair_count": 12,
+              "upper_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "lower_teeth_xyz_mm": [
+                0.0,
+                4.397299289703369,
+                -1.8040674924850464
+              ],
+              "upper_lip_xyz_mm": [
+                0.0,
+                2.0682895183563232,
+                0.643023669719696
+              ],
+              "lower_lip_xyz_mm": [
+                1.6435105720802312e-08,
+                3.1146655082702637,
+                -1.5704801082611084
+              ],
+              "tongue_xyz_mm": [
+                0.0,
+                4.301248073577881,
+                -1.5690361261367798
+              ],
+              "tongue_front_y_mm": -88.28966522216797,
+              "cavity_boundary_edges": 32
+            }
+          },
+          {
+            "oral": {
+              "schema": "mk37.ues2.oral_goal/1",
+              "unit": "normalized",
+              "goal": {
+                "opening": 0.18,
+                "glide": 0.0,
+                "lateral": -1.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "speed": 0.5
+            },
+            "face": null,
+            "eyes": null,
+            "head": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "df2583e1d6774646ac3e242b26f2647f",
+              "status": "reached",
+              "pose_revision": 116,
+              "timestamp_ns": 44127316192700,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "oral.jaw",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.lips",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.corners",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue_shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "feedback": {
+              "schema": "mk37.ues2.oral_feedback/1",
+              "revision": 116,
+              "requested": {
+                "opening": 0.18000000000000002,
+                "glide": 0.0,
+                "lateral": -1.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "effective": {
+                "opening": 0.18000000000000002,
+                "glide": 0.0,
+                "lateral": -0.874,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              }
+            },
+            "landmarks": {
+              "centre_lip_gap_mm": 3.907674551010132,
+              "seam_max_mm": 3.907674551010132,
+              "seam_pair_count": 12,
+              "upper_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "lower_teeth_xyz_mm": [
+                -1.044448733329773,
+                0.8032536506652832,
+                -1.9090739488601685
+              ],
+              "upper_lip_xyz_mm": [
+                -0.23309607803821564,
+                0.3011857271194458,
+                0.6813752055168152
+              ],
+              "lower_lip_xyz_mm": [
+                -0.3476595878601074,
+                1.0720970630645752,
+                -1.6622207164764404
+              ],
+              "tongue_xyz_mm": [
+                -1.2675520181655884,
+                0.6974888443946838,
+                -1.660331130027771
+              ],
+              "tongue_front_y_mm": -91.8741226196289,
+              "cavity_boundary_edges": 32
+            }
+          },
+          {
+            "oral": {
+              "schema": "mk37.ues2.oral_goal/1",
+              "unit": "normalized",
+              "goal": {
+                "opening": 0.18,
+                "glide": 0.0,
+                "lateral": 1.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "speed": 0.5
+            },
+            "face": null,
+            "eyes": null,
+            "head": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "73923ac0331943a2b3241b3e9338cf8c",
+              "status": "reached",
+              "pose_revision": 148,
+              "timestamp_ns": 44128831593800,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "oral.jaw",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.lips",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.corners",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue_shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "feedback": {
+              "schema": "mk37.ues2.oral_feedback/1",
+              "revision": 148,
+              "requested": {
+                "opening": 0.18000000000000002,
+                "glide": 0.0,
+                "lateral": 1.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "effective": {
+                "opening": 0.18000000000000002,
+                "glide": 0.0,
+                "lateral": 0.874,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              }
+            },
+            "landmarks": {
+              "centre_lip_gap_mm": 3.907674551010132,
+              "seam_max_mm": 3.907674551010132,
+              "seam_pair_count": 12,
+              "upper_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "lower_teeth_xyz_mm": [
+                1.0444488525390625,
+                0.8032538890838623,
+                -1.9090739488601685
+              ],
+              "upper_lip_xyz_mm": [
+                0.2330961525440216,
+                0.3011859655380249,
+                0.6813752055168152
+              ],
+              "lower_lip_xyz_mm": [
+                0.3476596176624298,
+                1.072096824645996,
+                -1.6622207164764404
+              ],
+              "tongue_xyz_mm": [
+                1.2675517797470093,
+                0.6974888443946838,
+                -1.660331130027771
+              ],
+              "tongue_front_y_mm": -91.8741226196289,
+              "cavity_boundary_edges": 32
+            }
+          }
+        ],
+        "revision": 148
+      }
+    },
+    {
+      "case": "lips",
+      "verdict": "PASS",
+      "note": "Automated native Blender smoke only",
+      "recorded_utc": "2026-12-10T16:49:25.516411+00:00",
+      "view": "front",
+      "hair_hidden": false,
+      "oral_comparison": false,
+      "trace": {
+        "id": "f64602bc2ecf4895af5fb28d2be512ef",
+        "case": "lips",
+        "mode": "guide",
+        "segments": [
+          {
+            "oral": {
+              "schema": "mk37.ues2.oral_goal/1",
+              "unit": "normalized",
+              "goal": {
+                "opening": 0.15,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 1.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "speed": 0.5
+            },
+            "face": null,
+            "eyes": null,
+            "head": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "a9ce4a0445434548b662e2671bd9ea2a",
+              "status": "reached",
+              "pose_revision": 168,
+              "timestamp_ns": 44129977127600,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "oral.jaw",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.lips",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.corners",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue_shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "feedback": {
+              "schema": "mk37.ues2.oral_feedback/1",
+              "revision": 168,
+              "requested": {
+                "opening": 0.15,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 1.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "effective": {
+                "opening": 0.15,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 1.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              }
+            },
+            "landmarks": {
+              "centre_lip_gap_mm": 3.5898303985595703,
+              "seam_max_mm": 4.322164535522461,
+              "seam_pair_count": 12,
+              "upper_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "lower_teeth_xyz_mm": [
+                0.0,
+                0.6583002805709839,
+                -1.5936591625213623
+              ],
+              "upper_lip_xyz_mm": [
+                -1.4705093143163595e-08,
+                0.24074982106685638,
+                2.9296109676361084
+              ],
+              "lower_lip_xyz_mm": [
+                0.0,
+                0.882606565952301,
+                -1.3867813348770142
+              ],
+              "tongue_xyz_mm": [
+                0.0,
+                0.5739827156066895,
+                -1.3860981464385986
+              ],
+              "tongue_front_y_mm": -92.03567504882812,
+              "cavity_boundary_edges": 32
+            }
+          },
+          {
+            "oral": {
+              "schema": "mk37.ues2.oral_goal/1",
+              "unit": "normalized",
+              "goal": {
+                "opening": 0.15,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 1.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "speed": 0.5
+            },
+            "face": null,
+            "eyes": null,
+            "head": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "a6dc8e67ca7d457591266becf850d347",
+              "status": "reached",
+              "pose_revision": 191,
+              "timestamp_ns": 44131164802400,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "oral.jaw",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.lips",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.corners",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue_shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "feedback": {
+              "schema": "mk37.ues2.oral_feedback/1",
+              "revision": 191,
+              "requested": {
+                "opening": 0.15,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 1.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "effective": {
+                "opening": 0.15,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 1.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              }
+            },
+            "landmarks": {
+              "centre_lip_gap_mm": 5.652266502380371,
+              "seam_max_mm": 5.652266502380371,
+              "seam_pair_count": 12,
+              "upper_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "lower_teeth_xyz_mm": [
+                0.0,
+                0.6583002805709839,
+                -1.5936591625213623
+              ],
+              "upper_lip_xyz_mm": [
+                -1.4705093143163595e-08,
+                0.24074982106685638,
+                0.5665138959884644
+              ],
+              "lower_lip_xyz_mm": [
+                0.0,
+                0.882606565952301,
+                -3.0706207752227783
+              ],
+              "tongue_xyz_mm": [
+                0.0,
+                0.5739827156066895,
+                -1.3860981464385986
+              ],
+              "tongue_front_y_mm": -92.03567504882812,
+              "cavity_boundary_edges": 32
+            }
+          }
+        ],
+        "revision": 191
+      }
+    },
+    {
+      "case": "shape",
+      "verdict": "PASS",
+      "note": "Automated native Blender smoke only",
+      "recorded_utc": "2026-12-10T16:49:28.985276+00:00",
+      "view": "front",
+      "hair_hidden": false,
+      "oral_comparison": false,
+      "trace": {
+        "id": "438c43b396cf42c5a6ed4e5aca271b73",
+        "case": "shape",
+        "mode": "guide",
+        "segments": [
+          {
+            "oral": {
+              "schema": "mk37.ues2.oral_goal/1",
+              "unit": "normalized",
+              "goal": {
+                "opening": 0.18,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.94,
+                "spread": 0.0,
+                "lip_reach": 0.48,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "speed": 0.5
+            },
+            "face": null,
+            "eyes": null,
+            "head": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "c0fdd629de6340c39ef651908fdf9aef",
+              "status": "reached",
+              "pose_revision": 213,
+              "timestamp_ns": 44132305900300,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "oral.jaw",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.lips",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.corners",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue_shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "feedback": {
+              "schema": "mk37.ues2.oral_feedback/1",
+              "revision": 213,
+              "requested": {
+                "opening": 0.18000000000000002,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.94,
+                "spread": 0.0,
+                "lip_reach": 0.4799999999999999,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "effective": {
+                "opening": 0.18000000000000002,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.94,
+                "spread": 0.0,
+                "lip_reach": 0.4799999999999999,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              }
+            },
+            "landmarks": {
+              "centre_lip_gap_mm": 3.908151865005493,
+              "seam_max_mm": 3.908151865005493,
+              "seam_pair_count": 12,
+              "upper_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "lower_teeth_xyz_mm": [
+                0.0,
+                0.7763640880584717,
+                -1.9090739488601685
+              ],
+              "upper_lip_xyz_mm": [
+                8.45542871275029e-08,
+                -5.245242595672607,
+                0.6813752055168152
+              ],
+              "lower_lip_xyz_mm": [
+                -8.765388770370919e-08,
+                -4.272057056427002,
+                -1.6622207164764404
+              ],
+              "tongue_xyz_mm": [
+                0.0,
+                0.6744028329849243,
+                -1.660331130027771
+              ],
+              "tongue_front_y_mm": -91.90702819824219,
+              "cavity_boundary_edges": 32
+            }
+          },
+          {
+            "oral": {
+              "schema": "mk37.ues2.oral_goal/1",
+              "unit": "normalized",
+              "goal": {
+                "opening": 0.18,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 1.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "speed": 0.5
+            },
+            "face": null,
+            "eyes": null,
+            "head": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "f3a3684e79f74be5b0324245bebfebb4",
+              "status": "reached",
+              "pose_revision": 236,
+              "timestamp_ns": 44133528700900,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "oral.jaw",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.lips",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.corners",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue_shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "feedback": {
+              "schema": "mk37.ues2.oral_feedback/1",
+              "revision": 236,
+              "requested": {
+                "opening": 0.18000000000000002,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 1.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "effective": {
+                "opening": 0.18000000000000002,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 1.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              }
+            },
+            "landmarks": {
+              "centre_lip_gap_mm": 3.9081549644470215,
+              "seam_max_mm": 3.9081549644470215,
+              "seam_pair_count": 12,
+              "upper_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "lower_teeth_xyz_mm": [
+                0.0,
+                0.7763640880584717,
+                -1.9090739488601685
+              ],
+              "upper_lip_xyz_mm": [
+                1.3969838619232178e-07,
+                0.2831900417804718,
+                0.6813752055168152
+              ],
+              "lower_lip_xyz_mm": [
+                -6.574042288320925e-08,
+                1.0521498918533325,
+                -1.6622207164764404
+              ],
+              "tongue_xyz_mm": [
+                0.0,
+                0.6744028329849243,
+                -1.660331130027771
+              ],
+              "tongue_front_y_mm": -91.90702819824219,
+              "cavity_boundary_edges": 32
+            }
+          },
+          {
+            "oral": {
+              "schema": "mk37.ues2.oral_goal/1",
+              "unit": "normalized",
+              "goal": {
+                "opening": 0.0,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": -0.35,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.85,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "speed": 0.5
+            },
+            "face": null,
+            "eyes": null,
+            "head": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "04b67d64e11f4d3a943824334c49e2e9",
+              "status": "reached",
+              "pose_revision": 257,
+              "timestamp_ns": 44134636352700,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "oral.jaw",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.lips",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.corners",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue_shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "feedback": {
+              "schema": "mk37.ues2.oral_feedback/1",
+              "revision": 257,
+              "requested": {
+                "opening": 0.0,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": -0.35,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.85,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "effective": {
+                "opening": 0.0,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": -0.35,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.85,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              }
+            },
+            "landmarks": {
+              "centre_lip_gap_mm": 1.1806340217590332,
+              "seam_max_mm": 1.216088056564331,
+              "seam_pair_count": 12,
+              "upper_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "lower_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "upper_lip_xyz_mm": [
+                0.0,
+                2.2726902961730957,
+                -0.555573046207428
+              ],
+              "lower_lip_xyz_mm": [
+                0.0,
+                2.188735008239746,
+                0.39588281512260437
+              ],
+              "tongue_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "tongue_front_y_mm": -92.74078369140625,
+              "cavity_boundary_edges": 32
+            }
+          }
+        ],
+        "revision": 257
+      }
+    },
+    {
+      "case": "corners",
+      "verdict": "PASS",
+      "note": "Automated native Blender smoke only",
+      "recorded_utc": "2026-12-10T16:49:31.500580+00:00",
+      "view": "front",
+      "hair_hidden": false,
+      "oral_comparison": false,
+      "trace": {
+        "id": "5a90bd414d924be3af550b5572509231",
+        "case": "corners",
+        "mode": "guide",
+        "segments": [
+          {
+            "oral": {
+              "schema": "mk37.ues2.oral_goal/1",
+              "unit": "normalized",
+              "goal": {
+                "opening": 0.0,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 1.0,
+                "right_corner": -0.2,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "speed": 0.5
+            },
+            "face": null,
+            "eyes": null,
+            "head": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "df6df02469284d169491277a8a146cd7",
+              "status": "reached",
+              "pose_revision": 278,
+              "timestamp_ns": 44135725964400,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "oral.jaw",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.lips",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.corners",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue_shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "feedback": {
+              "schema": "mk37.ues2.oral_feedback/1",
+              "revision": 278,
+              "requested": {
+                "opening": 0.0,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 1.0,
+                "right_corner": -0.2,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "effective": {
+                "opening": 0.0,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 1.0,
+                "right_corner": -0.2,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              }
+            },
+            "landmarks": {
+              "centre_lip_gap_mm": 0.6509636044502258,
+              "seam_max_mm": 0.6524936556816101,
+              "seam_pair_count": 12,
+              "upper_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "lower_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "upper_lip_xyz_mm": [
+                0.0,
+                0.0,
+                0.48738279938697815
+              ],
+              "lower_lip_xyz_mm": [
+                0.0,
+                0.0,
+                0.5903917551040649
+              ],
+              "tongue_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "tongue_front_y_mm": -92.74078369140625,
+              "cavity_boundary_edges": 32
+            }
+          },
+          {
+            "oral": {
+              "schema": "mk37.ues2.oral_goal/1",
+              "unit": "normalized",
+              "goal": {
+                "opening": 0.0,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": -0.2,
+                "right_corner": 1.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "speed": 0.5
+            },
+            "face": null,
+            "eyes": null,
+            "head": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "86156c3ed79c410fb3436b6333b7f7ba",
+              "status": "reached",
+              "pose_revision": 306,
+              "timestamp_ns": 44137084326900,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "oral.jaw",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.lips",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.corners",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue_shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "feedback": {
+              "schema": "mk37.ues2.oral_feedback/1",
+              "revision": 306,
+              "requested": {
+                "opening": 0.0,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": -0.2,
+                "right_corner": 1.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "effective": {
+                "opening": 0.0,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": -0.2,
+                "right_corner": 1.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              }
+            },
+            "landmarks": {
+              "centre_lip_gap_mm": 0.6509636044502258,
+              "seam_max_mm": 0.6524936556816101,
+              "seam_pair_count": 12,
+              "upper_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "lower_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "upper_lip_xyz_mm": [
+                0.0,
+                0.0,
+                0.48738279938697815
+              ],
+              "lower_lip_xyz_mm": [
+                0.0,
+                0.0,
+                0.5903917551040649
+              ],
+              "tongue_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "tongue_front_y_mm": -92.74078369140625,
+              "cavity_boundary_edges": 32
+            }
+          }
+        ],
+        "revision": 306
+      }
+    },
+    {
+      "case": "tongue",
+      "verdict": "PASS",
+      "note": "Automated native Blender smoke only",
+      "recorded_utc": "2026-12-10T16:49:34.197759+00:00",
+      "view": "front",
+      "hair_hidden": false,
+      "oral_comparison": false,
+      "trace": {
+        "id": "6802a741f8d24641abd070f425768ad7",
+        "case": "tongue",
+        "mode": "guide",
+        "segments": [
+          {
+            "oral": {
+              "schema": "mk37.ues2.oral_goal/1",
+              "unit": "normalized",
+              "goal": {
+                "opening": 0.7,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": -0.8,
+                "tip": 0.6,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "speed": 0.5
+            },
+            "face": null,
+            "eyes": null,
+            "head": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "4c021c04fcd64c87a8ccf23ec0cb3770",
+              "status": "reached",
+              "pose_revision": 326,
+              "timestamp_ns": 44138220512700,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "oral.jaw",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.lips",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.corners",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue_shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "feedback": {
+              "schema": "mk37.ues2.oral_feedback/1",
+              "revision": 326,
+              "requested": {
+                "opening": 0.7,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": -0.7999999999999999,
+                "tip": 0.5999999999999999,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "effective": {
+                "opening": 0.7,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": -0.7999999999999999,
+                "tip": 0.5999999999999999,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              }
+            },
+            "landmarks": {
+              "centre_lip_gap_mm": 15.58552074432373,
+              "seam_max_mm": 15.58552074432373,
+              "seam_pair_count": 12,
+              "upper_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "lower_teeth_xyz_mm": [
+                0.0,
+                2.6198689937591553,
+                -7.186588287353516
+              ],
+              "upper_lip_xyz_mm": [
+                -2.4508490792385373e-09,
+                0.9707132577896118,
+                2.764099597930908
+              ],
+              "lower_lip_xyz_mm": [
+                -2.739183990740912e-08,
+                3.920652389526367,
+                -6.324344158172607
+              ],
+              "tongue_xyz_mm": [
+                0.0,
+                3.8599977493286133,
+                -4.9327569007873535
+              ],
+              "tongue_front_y_mm": -87.00043487548828,
+              "cavity_boundary_edges": 32
+            }
+          },
+          {
+            "oral": {
+              "schema": "mk37.ues2.oral_goal/1",
+              "unit": "normalized",
+              "goal": {
+                "opening": 0.77,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.9,
+                "tip": 0.15,
+                "tongue_side": -0.6,
+                "body": 0.3,
+                "curl": 0.24
+              },
+              "speed": 0.5
+            },
+            "face": null,
+            "eyes": null,
+            "head": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "934f598685fc4ee39abb300f0df58a60",
+              "status": "reached",
+              "pose_revision": 356,
+              "timestamp_ns": 44139647228500,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "oral.jaw",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.lips",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.corners",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue_shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "feedback": {
+              "schema": "mk37.ues2.oral_feedback/1",
+              "revision": 356,
+              "requested": {
+                "opening": 0.77,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.9,
+                "tip": 0.15,
+                "tongue_side": -0.6,
+                "body": 0.3000000000000001,
+                "curl": 0.24000000000000005
+              },
+              "effective": {
+                "opening": 0.77,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.9,
+                "tip": 0.15,
+                "tongue_side": -0.6,
+                "body": 0.3000000000000001,
+                "curl": 0.24000000000000005
+              }
+            },
+            "landmarks": {
+              "centre_lip_gap_mm": 17.162151336669922,
+              "seam_max_mm": 17.162151336669922,
+              "seam_pair_count": 12,
+              "upper_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "lower_teeth_xyz_mm": [
+                0.0,
+                2.856396436691284,
+                -7.86787748336792
+              ],
+              "upper_lip_xyz_mm": [
+                -3.6762732857908986e-09,
+                1.0650057792663574,
+                3.0589141845703125
+              ],
+              "lower_lip_xyz_mm": [
+                2.739183990740912e-09,
+                4.306858062744141,
+                -6.934440612792969
+              ],
+              "tongue_xyz_mm": [
+                -1.0495741367340088,
+                -15.225249290466309,
+                -5.585488796234131
+              ],
+              "tongue_front_y_mm": -104.48587036132812,
+              "cavity_boundary_edges": 32
+            }
+          }
+        ],
+        "revision": 356
+      }
+    },
+    {
+      "case": "speech",
+      "verdict": "PASS",
+      "note": "Automated native Blender smoke only",
+      "recorded_utc": "2026-12-10T16:49:37.315821+00:00",
+      "view": "front",
+      "hair_hidden": false,
+      "oral_comparison": false,
+      "trace": {
+        "id": "e648526166fe4066af3326e00797ea6d",
+        "case": "speech",
+        "mode": "guide",
+        "segments": [
+          {
+            "oral": {
+              "schema": "mk37.ues2.oral_goal/1",
+              "unit": "normalized",
+              "goal": {
+                "opening": 0.65,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.25,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "speed": 0.5
+            },
+            "face": null,
+            "eyes": null,
+            "head": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "2b457a9c3ce841f1a21a344a73aac9d4",
+              "status": "reached",
+              "pose_revision": 375,
+              "timestamp_ns": 44140813053400,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "oral.jaw",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.lips",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.corners",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue_shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "feedback": {
+              "schema": "mk37.ues2.oral_feedback/1",
+              "revision": 375,
+              "requested": {
+                "opening": 0.65,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.25,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "effective": {
+                "opening": 0.65,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.25,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              }
+            },
+            "landmarks": {
+              "centre_lip_gap_mm": 15.070080757141113,
+              "seam_max_mm": 15.070080757141113,
+              "seam_pair_count": 12,
+              "upper_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "lower_teeth_xyz_mm": [
+                0.0,
+                2.450348138809204,
+                -6.6955156326293945
+              ],
+              "upper_lip_xyz_mm": [
+                -9.80339631695415e-09,
+                0.904163658618927,
+                2.555757999420166
+              ],
+              "lower_lip_xyz_mm": [
+                -1.9174288823364805e-08,
+                3.645441770553589,
+                -6.306850433349609
+              ],
+              "tongue_xyz_mm": [
+                0.0,
+                2.038698434829712,
+                -5.817085266113281
+              ],
+              "tongue_front_y_mm": -90.0141372680664,
+              "cavity_boundary_edges": 32
+            }
+          },
+          {
+            "oral": {
+              "schema": "mk37.ues2.oral_goal/1",
+              "unit": "normalized",
+              "goal": {
+                "opening": 0.25,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.31,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.65,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "speed": 0.5
+            },
+            "face": null,
+            "eyes": null,
+            "head": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "31777afb59ec45a388dd3ab0dcee489e",
+              "status": "reached",
+              "pose_revision": 393,
+              "timestamp_ns": 44141833571800,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "oral.jaw",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.lips",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.corners",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue_shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "feedback": {
+              "schema": "mk37.ues2.oral_feedback/1",
+              "revision": 393,
+              "requested": {
+                "opening": 0.25,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.3100000000000001,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.65,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "effective": {
+                "opening": 0.25,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.3100000000000001,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.65,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              }
+            },
+            "landmarks": {
+              "centre_lip_gap_mm": 5.580475807189941,
+              "seam_max_mm": 5.580475807189941,
+              "seam_pair_count": 12,
+              "upper_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "lower_teeth_xyz_mm": [
+                0.0,
+                1.0430924892425537,
+                -2.640624523162842
+              ],
+              "upper_lip_xyz_mm": [
+                -3.4311884888893474e-08,
+                0.3791760504245758,
+                1.6840471029281616
+              ],
+              "lower_lip_xyz_mm": [
+                5.478367981481824e-09,
+                1.4438406229019165,
+                -2.3023183345794678
+              ],
+              "tongue_xyz_mm": [
+                0.0,
+                0.8989577293395996,
+                -2.296205759048462
+              ],
+              "tongue_front_y_mm": -91.61399841308594,
+              "cavity_boundary_edges": 32
+            }
+          },
+          {
+            "oral": {
+              "schema": "mk37.ues2.oral_goal/1",
+              "unit": "normalized",
+              "goal": {
+                "opening": 0.31,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.8,
+                "spread": 0.0,
+                "lip_reach": 0.35,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "speed": 0.5
+            },
+            "face": null,
+            "eyes": null,
+            "head": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "28c484ec4b4643c3a36f879ce100096e",
+              "status": "reached",
+              "pose_revision": 414,
+              "timestamp_ns": 44142967985800,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "oral.jaw",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.lips",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.corners",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue_shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "feedback": {
+              "schema": "mk37.ues2.oral_feedback/1",
+              "revision": 414,
+              "requested": {
+                "opening": 0.3100000000000001,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.8,
+                "spread": 0.0,
+                "lip_reach": 0.3499999999999999,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "effective": {
+                "opening": 0.3100000000000001,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.8,
+                "spread": 0.0,
+                "lip_reach": 0.3499999999999999,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              }
+            },
+            "landmarks": {
+              "centre_lip_gap_mm": 6.814495086669922,
+              "seam_max_mm": 6.814495086669922,
+              "seam_pair_count": 12,
+              "upper_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "lower_teeth_xyz_mm": [
+                0.0,
+                1.2643043994903564,
+                -3.2626559734344482
+              ],
+              "upper_lip_xyz_mm": [
+                -1.1273904476638563e-07,
+                -4.018038749694824,
+                1.1854058504104614
+              ],
+              "lower_lip_xyz_mm": [
+                -9.039307258262852e-08,
+                -2.5352842807769775,
+                -2.848043203353882
+              ],
+              "tongue_xyz_mm": [
+                0.0,
+                1.082909345626831,
+                -2.836728811264038
+              ],
+              "tongue_front_y_mm": -91.36848449707031,
+              "cavity_boundary_edges": 32
+            }
+          }
+        ],
+        "revision": 414
+      }
+    },
+    {
+      "case": "face",
+      "verdict": "PASS",
+      "note": "Automated native Blender smoke only",
+      "recorded_utc": "2026-12-10T16:49:38.341735+00:00",
+      "view": "front",
+      "hair_hidden": false,
+      "oral_comparison": false,
+      "trace": {
+        "id": "1b8a6c1e80c8484eb81126a3c6b0f8e9",
+        "case": "face",
+        "mode": "guide",
+        "segments": [
+          {
+            "oral": {
+              "schema": "mk37.ues2.oral_goal/1",
+              "unit": "normalized",
+              "goal": {
+                "opening": 0.4,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.3,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.6,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "speed": 0.5
+            },
+            "face": {
+              "schema": "mk37.ues2.facial_goal/1",
+              "intensity_unit": "normalized",
+              "left": {
+                "inner_raise": 0.6,
+                "outer_raise": 0.0,
+                "brow_lower": 0.0,
+                "brow_draw": 0.0,
+                "cheek_raise": 0.64,
+                "orbital_tighten": 0.0,
+                "cheek_compress": 0.0,
+                "cheek_lateral": 0.0,
+                "nose_wrinkle": 0.0
+              },
+              "right": {
+                "inner_raise": 0.0,
+                "outer_raise": 0.0,
+                "brow_lower": 0.0,
+                "brow_draw": 0.0,
+                "cheek_raise": 0.0,
+                "orbital_tighten": 0.0,
+                "cheek_compress": 0.43,
+                "cheek_lateral": 0.0,
+                "nose_wrinkle": 0.0
+              },
+              "speed": 0.45
+            },
+            "eyes": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": {
+                "turn_deg": 6.0,
+                "lift_deg": -1.0,
+                "closure": 0.19
+              },
+              "right": {
+                "turn_deg": 6.0,
+                "lift_deg": -1.0,
+                "closure": 0.27
+              },
+              "point_m": null,
+              "fixation": null,
+              "speed": 0.46
+            },
+            "head": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "346c48a50e444360b37910449f0b0606",
+              "status": "reached",
+              "pose_revision": 433,
+              "timestamp_ns": 44143986154500,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "oral.jaw",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.lips",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.corners",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue_shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.left.brow",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.left.orbital",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.left.midface",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.right.brow",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.right.orbital",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.right.midface",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.right_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "feedback": {
+              "schema": "mk37.ues2.oral_feedback/1",
+              "revision": 433,
+              "requested": {
+                "opening": 0.4,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.3000000000000001,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.6,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "effective": {
+                "opening": 0.4,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.3000000000000001,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.6,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              }
+            },
+            "landmarks": {
+              "centre_lip_gap_mm": 8.835162866457889,
+              "seam_max_mm": 8.835162866457889,
+              "seam_pair_count": 12,
+              "upper_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "lower_teeth_xyz_mm": [
+                0.0,
+                1.5870083686318992,
+                -4.186789164025865
+              ],
+              "upper_lip_xyz_mm": [
+                -5.959228005521453e-09,
+                -0.590748544224606,
+                1.9061066352061256
+              ],
+              "lower_lip_xyz_mm": [
+                -2.682738995208747e-08,
+                1.1477957932332115,
+                -3.2185855558757384
+              ],
+              "tongue_xyz_mm": [
+                0.0,
+                1.3478079458989036,
+                -3.639503029683533
+              ],
+              "tongue_front_y_mm": -91.0062750667457,
+              "cavity_boundary_edges": 32
+            }
+          }
+        ],
+        "revision": 433
+      }
+    },
+    {
+      "case": "head",
+      "verdict": "PASS",
+      "note": "Automated native Blender smoke only",
+      "recorded_utc": "2026-12-10T16:49:39.459296+00:00",
+      "view": "front",
+      "hair_hidden": false,
+      "oral_comparison": false,
+      "trace": {
+        "id": "abf0aecba8524c0abb66c3f68366a5e6",
+        "case": "head",
+        "mode": "guide",
+        "segments": [
+          {
+            "oral": {
+              "schema": "mk37.ues2.oral_goal/1",
+              "unit": "normalized",
+              "goal": {
+                "opening": 0.42,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.7,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "speed": 0.5
+            },
+            "face": null,
+            "eyes": null,
+            "head": {
+              "schema": "mk37.ues2.cervical_goal/1",
+              "angle_unit": "deg",
+              "neck_deg": [
+                2.0,
+                4.0,
+                -3.0
+              ],
+              "head_deg": [
+                5.0,
+                11.0,
+                2.0
+              ],
+              "chest_deg": null,
+              "speed": 0.45
+            },
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "b3d69096cfbc4dc896401d3031dca32d",
+              "status": "reached",
+              "pose_revision": 454,
+              "timestamp_ns": 44145073794400,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "oral.jaw",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.lips",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.corners",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue_shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "feedback": {
+              "schema": "mk37.ues2.oral_feedback/1",
+              "revision": 454,
+              "requested": {
+                "opening": 0.4200000000000001,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.7,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "effective": {
+                "opening": 0.4200000000000001,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.7,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              }
+            },
+            "landmarks": {
+              "centre_lip_gap_mm": 9.284659385681152,
+              "seam_max_mm": 9.284659385681152,
+              "seam_pair_count": 12,
+              "upper_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "lower_teeth_xyz_mm": [
+                0.0,
+                1.6575673818588257,
+                -4.390686511993408
+              ],
+              "upper_lip_xyz_mm": [
+                -2.941018628632719e-08,
+                0.6032872796058655,
+                2.0466692447662354
+              ],
+              "lower_lip_xyz_mm": [
+                -2.739183990740912e-09,
+                2.382559061050415,
+                -3.324655771255493
+              ],
+              "tongue_xyz_mm": [
+                0.0,
+                1.4052131175994873,
+                -3.816567897796631
+              ],
+              "tongue_front_y_mm": -90.92643737792969,
+              "cavity_boundary_edges": 32
+            }
+          }
+        ],
+        "revision": 454
+      }
+    },
+    {
+      "case": "lower_drop",
+      "verdict": "PASS",
+      "note": "Automated native Blender smoke only",
+      "recorded_utc": "2026-12-10T16:49:40.525798+00:00",
+      "view": "front",
+      "hair_hidden": false,
+      "oral_comparison": false,
+      "trace": {
+        "id": "de1faafe3d9f43478c5565c6df7b4ee2",
+        "case": "lower_drop",
+        "mode": "isolated",
+        "segments": [
+          {
+            "oral": {
+              "schema": "mk37.ues2.oral_goal/1",
+              "unit": "normalized",
+              "goal": {
+                "opening": 0.0,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.8299999833106995,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "speed": 0.5
+            },
+            "face": null,
+            "eyes": null,
+            "head": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "0923dfd796fc42579ee555df9f30800b",
+              "status": "reached",
+              "pose_revision": 473,
+              "timestamp_ns": 44146169745200,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "oral.jaw",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.lips",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.corners",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue_shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "feedback": {
+              "schema": "mk37.ues2.oral_feedback/1",
+              "revision": 473,
+              "requested": {
+                "opening": 0.0,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.8299999833106995,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "effective": {
+                "opening": 0.0,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.8299999833106995,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.0,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.0,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              }
+            },
+            "landmarks": {
+              "centre_lip_gap_mm": 1.8562233448028564,
+              "seam_max_mm": 2.1694037914276123,
+              "seam_pair_count": 12,
+              "upper_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "lower_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "upper_lip_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "lower_lip_xyz_mm": [
+                0.0,
+                0.0,
+                -1.3975872993469238
+              ],
+              "tongue_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "tongue_front_y_mm": -92.74078369140625,
+              "cavity_boundary_edges": 32
+            }
+          }
+        ],
+        "revision": 473
+      }
+    },
+    {
+      "case": "combined",
+      "verdict": "PASS",
+      "note": "Automated native Blender smoke only",
+      "recorded_utc": "2026-12-10T16:49:41.672674+00:00",
+      "view": "front",
+      "hair_hidden": false,
+      "oral_comparison": false,
+      "trace": {
+        "id": "c29e35c894684218b5c3b6bb308ce0f1",
+        "case": "combined",
+        "mode": "manual",
+        "segments": [
+          {
+            "oral": {
+              "schema": "mk37.ues2.oral_goal/1",
+              "unit": "normalized",
+              "goal": {
+                "opening": 0.6100000143051147,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.7300000190734863,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.550000011920929,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "speed": 0.5
+            },
+            "face": null,
+            "eyes": null,
+            "head": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "fae7f66d37204472896eece08abdb391",
+              "status": "reached",
+              "pose_revision": 492,
+              "timestamp_ns": 44147248609400,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "oral.jaw",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.lips",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.corners",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue_shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "feedback": {
+              "schema": "mk37.ues2.oral_feedback/1",
+              "revision": 492,
+              "requested": {
+                "opening": 0.6100000143051147,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.7300000190734859,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.550000011920929,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              },
+              "effective": {
+                "opening": 0.6100000143051147,
+                "glide": 0.0,
+                "lateral": 0.0,
+                "upper_lift": 0.0,
+                "lower_drop": 0.0,
+                "seal": 0.0,
+                "rounding": 0.0,
+                "spread": 0.0,
+                "lip_reach": 0.0,
+                "left_corner": 0.7300000190734859,
+                "right_corner": 0.0,
+                "press": 0.0,
+                "extension": 0.550000011920929,
+                "tip": 0.0,
+                "tongue_side": 0.0,
+                "body": 0.0,
+                "curl": 0.0
+              }
+            },
+            "landmarks": {
+              "centre_lip_gap_mm": 13.559017181396484,
+              "seam_max_mm": 13.559017181396484,
+              "seam_pair_count": 12,
+              "upper_teeth_xyz_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "lower_teeth_xyz_mm": [
+                0.0,
+                2.3142387866973877,
+                -6.300065517425537
+              ],
+              "upper_lip_xyz_mm": [
+                1.2254245396192687e-09,
+                0.8513320684432983,
+                2.835115671157837
+              ],
+              "lower_lip_xyz_mm": [
+                -6.300123800428992e-08,
+                3.425581693649292,
+                -4.994794845581055
+              ],
+              "tongue_xyz_mm": [
+                3.744588460922321e-13,
+                -8.77198314666748,
+                -4.95180082321167
+              ],
+              "tongue_front_y_mm": -99.14019775390625,
+              "cavity_boundary_edges": 32
+            }
+          }
+        ],
+        "revision": 492
+      }
+    }
+  ]
+}

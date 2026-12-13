@@ -1,0 +1,238 @@
+{
+  "native": true,
+  "checks": {
+    "Independent pinned preview reopen": true,
+    "Open native cervical Lab": true,
+    "Experimental corrective defaults off": true,
+    "Only cervical mode can act": true,
+    "Four close-up views": true,
+    "Visibility switches": true,
+    "Unseen review cannot be marked PASS": true,
+    "Start pitch": true,
+    "Native evaluated motion pitch": true,
+    "Reached pitch": true,
+    "Immediate write confirmation pitch": true,
+    "Trace saved pitch": true,
+    "Start turn": true,
+    "Native evaluated motion turn": true,
+    "Reached turn": true,
+    "Immediate write confirmation turn": true,
+    "Trace saved turn": true,
+    "Start tilt": true,
+    "Native evaluated motion tilt": true,
+    "Reached tilt": true,
+    "Immediate write confirmation tilt": true,
+    "Trace saved tilt": true,
+    "Start neck": true,
+    "Native evaluated motion neck": true,
+    "Reached neck": true,
+    "Immediate write confirmation neck": true,
+    "Trace saved neck": true,
+    "Start combined": true,
+    "Native evaluated motion combined": true,
+    "Reached combined": true,
+    "Same-pose corrective comparison": true,
+    "Immediate write confirmation combined": true,
+    "Trace saved combined": true,
+    "Start aim": true,
+    "Native evaluated motion aim": true,
+    "Reached aim": true,
+    "Immediate write confirmation aim": true,
+    "Trace saved aim": true,
+    "Start thorax": true,
+    "Native evaluated motion thorax": true,
+    "Reached thorax": true,
+    "Immediate write confirmation thorax": true,
+    "Trace saved thorax": true,
+    "Exact neutral reset": true,
+    "Apply independent head controls": true,
+    "Submit moving target during motion": true,
+    "Pause native playback": true,
+    "Pause holds Blender pose": true,
+    "Resume native playback": true,
+    "Retarget reached spatial point": true,
+    "Close restores legacy Lab": true
+  },
+  "cases": {
+    "pitch": {
+      "peak_mesh_displacement_m": 0.08380169421434402,
+      "viewport_updates": 109,
+      "sampled_revisions": 27,
+      "native_first_mid_final_quat_wxyz": [
+        [
+          0.7071541547775269,
+          0.707059383392334,
+          9.958709412671851e-09,
+          9.957377145042301e-09
+        ],
+        [
+          0.7964245080947876,
+          0.6047379970550537,
+          1.121588955044217e-08,
+          8.516402694169756e-09
+        ],
+        [
+          0.5652551054954529,
+          0.8249161839485168,
+          7.960371917192788e-09,
+          1.161713214514748e-08
+        ]
+      ]
+    },
+    "turn": {
+      "peak_mesh_displacement_m": 0.0628257617354393,
+      "viewport_updates": 110,
+      "sampled_revisions": 27,
+      "native_first_mid_final_quat_wxyz": [
+        [
+          0.7071067094802856,
+          0.7071064114570618,
+          0.0005570462672039866,
+          0.0005570465000346303
+        ],
+        [
+          0.6930416822433472,
+          0.6930413842201233,
+          0.14033325016498566,
+          0.14033329486846924
+        ],
+        [
+          0.679373562335968,
+          0.6793733239173889,
+          -0.19609110057353973,
+          -0.1960911601781845
+        ]
+      ]
+    },
+    "tilt": {
+      "peak_mesh_displacement_m": 0.0446355901658535,
+      "viewport_updates": 109,
+      "sampled_revisions": 27,
+      "native_first_mid_final_quat_wxyz": [
+        [
+          0.70710688829422,
+          0.7071065902709961,
+          -0.00018238124903291464,
+          0.00018240115605294704
+        ],
+        [
+          0.7053006887435913,
+          0.7053003907203674,
+          -0.05050898343324661,
+          0.050508998334407806
+        ],
+        [
+          0.7032590508460999,
+          0.7032588124275208,
+          0.07366732507944107,
+          -0.07366730272769928
+        ]
+      ]
+    },
+    "neck": {
+      "peak_mesh_displacement_m": 0.08094406872987747,
+      "viewport_updates": 91,
+      "sampled_revisions": 23,
+      "native_first_mid_final_quat_wxyz": [
+        [
+          0.707204282283783,
+          0.7070093154907227,
+          5.4529115004697815e-05,
+          8.716556294530164e-06
+        ],
+        [
+          0.7853854894638062,
+          0.617631196975708,
+          0.040457796305418015,
+          0.00803374033421278
+        ],
+        [
+          0.6083325147628784,
+          0.7899182438850403,
+          -0.07683605700731277,
+          -0.0075504169799387455
+        ]
+      ]
+    },
+    "combined": {
+      "peak_mesh_displacement_m": 0.12557964026927948,
+      "viewport_updates": 58,
+      "sampled_revisions": 18,
+      "native_first_mid_final_quat_wxyz": [
+        [
+          0.7075464129447937,
+          0.7066667675971985,
+          0.00038086966378614306,
+          0.00038097359356470406
+        ],
+        [
+          0.8073359727859497,
+          0.5522760152816772,
+          0.14048096537590027,
+          0.1531829684972763
+        ],
+        [
+          0.6196925044059753,
+          0.7307263016700745,
+          0.20299915969371796,
+          0.20201906561851501
+        ]
+      ]
+    },
+    "aim": {
+      "peak_mesh_displacement_m": 0.0921209529042244,
+      "viewport_updates": 63,
+      "sampled_revisions": 18,
+      "native_first_mid_final_quat_wxyz": [
+        [
+          0.7071583867073059,
+          0.7070551514625549,
+          9.894091635942459e-05,
+          9.894616960082203e-05
+        ],
+        [
+          0.7556487321853638,
+          0.6360894441604614,
+          0.1069386824965477,
+          0.11379524320363998
+        ],
+        [
+          0.611876904964447,
+          0.7580223679542542,
+          -0.1655866503715515,
+          -0.15358997881412506
+        ]
+      ]
+    },
+    "thorax": {
+      "peak_mesh_displacement_m": 0.4179806113243103,
+      "viewport_updates": 27,
+      "sampled_revisions": 12,
+      "native_first_mid_final_quat_wxyz": [
+        [
+          0.7071080207824707,
+          0.7071055173873901,
+          -1.5117559541977243e-06,
+          5.1042998165939935e-06
+        ],
+        [
+          0.7116339206695557,
+          0.7012686133384705,
+          -0.013019882142543793,
+          0.040373414754867554
+        ],
+        [
+          0.7106737494468689,
+          0.6995377540588379,
+          -0.023242952302098274,
+          0.07106038928031921
+        ]
+      ]
+    }
+  },
+  "error": null,
+  "scratch": "C:\\Users\\Siddharth Reddy\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ce0ac319-b926-4aed-abd2-72ec7093bc25}\\Temp\\blackprince-ues24-lsgamud8",
+  "run_id": "de8603d0899b47a596aeed8beda7491e",
+  "publication_sha256": "c52514d55848852e07ee3d5023b74ea38b65c7729e78515369718dbc2214ae06",
+  "automated_verdict_file": "ues24-a6f475c261304b4bb7c60d7ebdd9b3f8.json"
+}

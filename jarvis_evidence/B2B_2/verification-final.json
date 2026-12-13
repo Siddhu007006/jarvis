@@ -1,0 +1,63 @@
+{
+  "results": {
+    "checkpoint2": {
+      "exit": 0,
+      "tests": 16
+    },
+    "legacy-worker": {
+      "exit": 0,
+      "tests": 15
+    },
+    "whisper-1b": {
+      "exit": 0,
+      "tests": 9
+    },
+    "characterization-admission": {
+      "exit": 0,
+      "tests": 6
+    },
+    "resource-admission": {
+      "exit": 0,
+      "tests": 9
+    },
+    "telemetry": {
+      "exit": 0,
+      "tests": 16
+    },
+    "kokoro-dry": {
+      "exit": 0,
+      "tests": 7
+    },
+    "pip": {
+      "exit": 0
+    },
+    "working-whitespace": {
+      "exit": 0
+    },
+    "index-whitespace": {
+      "exit": 0
+    },
+    "runner-plan": {
+      "exit": 0,
+      "sha256": "0911bc5a6984b49db63661e3b054d0fa446fe12a12d35dcbc8471aed81721c62"
+    },
+    "recorder-plan": {
+      "exit": 0
+    }
+  },
+  "protected_evidence_files_verified": 353,
+  "syntax_checked": 8,
+  "sha256_after": {
+    "core/isolated_worker/protocol.py": "d4b8fa0d3b310e072be48aad084363781cdf1a823492c25c85ecfb8857074571",
+    "core/isolated_worker/lifecycle.py": "92aefeb69e5aaedb8bbc58e94140329b98888270ed4611adb053721b0205b40c",
+    "core/isolated_worker/worker.py": "5addd8ce215b7c84ece9a962e24f84525de59fa76e65520851bb304038f91648",
+    "core/isolated_worker/whisper_characterization.py": "cdb184ba20c72ce99a7ae930d13a723b6a9d0983b92bc87e2297babdeeee2f05",
+    "benchmarks/stt_characterization/checkpoint2_corpus.py": "4094da80e39ad09c8d0f4b90bfd68a232cde739e8d1893f4e2cd67fc9ff35182",
+    "benchmarks/stt_characterization/checkpoint2_metrics.py": "01a1428f907849a4be690c6b5ec61b78b5e45d7a6f8b22b71ad2d4c38b34a820",
+    "benchmarks/stt_characterization/run_checkpoint2.py": "cee15d14332f3cb6d18d4394f47c8b82e876d1834de2bac4d4328b267c5d595e",
+    "tests/test_checkpoint2_benchmark.py": "ab59394b3076b346cd2405726d03855b364c39b5594cf9b857874b11d4b783ef",
+    "docs/B2B_CHECKPOINT_2.md": "b70d60b4a4aaf481654131d854fc0ca4b8dc6b060dc4559b3911f0f1899527e7"
+  },
+  "head_and_index_unchanged": true,
+  "live_recording_or_model_execution": false
+}

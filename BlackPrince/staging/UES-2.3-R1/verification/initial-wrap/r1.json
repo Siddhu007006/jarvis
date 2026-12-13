@@ -1,0 +1,5101 @@
+{
+  "master_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+  "palm": [
+    {
+      "version": "legacy",
+      "pose": "owner_endpoint",
+      "side": "left",
+      "mcp_row": [
+        {
+          "digit": "index",
+          "radial_m": 0.015689367137019666,
+          "palmar_m": 0.00929955463701795,
+          "palmar_offset_m": 0.003860409591069784
+        },
+        {
+          "digit": "middle",
+          "radial_m": -4.32156209689144e-18,
+          "palmar_m": 0.003297437546048427,
+          "palmar_offset_m": 0.003297437546048353
+        },
+        {
+          "digit": "ring",
+          "radial_m": -0.01586388323371963,
+          "palmar_m": 0.0060486603175453355,
+          "palmar_offset_m": 0.004994011155396249
+        },
+        {
+          "digit": "little",
+          "radial_m": -0.0297142627318775,
+          "palmar_m": 0.014998717191144519,
+          "palmar_offset_m": 0.00955957214519639
+        }
+      ],
+      "mesh": {
+        "palm_faces": 153,
+        "triangle_area_p05": 0.9424147605895996,
+        "triangles_below_half": 0,
+        "sections": [
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 9,
+            "bind_thickness_m": 0.02209489746207326,
+            "thickness_m": 0.021839882099112706,
+            "palmar_center_delta_m": 0.0030675271997104483
+          },
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.028070603570328992,
+            "thickness_m": 0.0281652305054056,
+            "palmar_center_delta_m": 0.0004602978799282849
+          },
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 10,
+            "bind_thickness_m": 0.025127986023885118,
+            "thickness_m": 0.02412257257617897,
+            "palmar_center_delta_m": 0.0004074739378857519
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 9,
+            "bind_thickness_m": 0.020137076499918624,
+            "thickness_m": 0.019594839473403895,
+            "palmar_center_delta_m": 0.0035994442703982704
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 7,
+            "bind_thickness_m": 0.022692569030148126,
+            "thickness_m": 0.022871731218724704,
+            "palmar_center_delta_m": 0.0010692898593060163
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.013511409987355167,
+            "thickness_m": 0.013336437258894239,
+            "palmar_center_delta_m": 0.0015407460020845625
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 10,
+            "bind_thickness_m": 0.021464119659057198,
+            "thickness_m": 0.022424346261420078,
+            "palmar_center_delta_m": 0.004897266052449239
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 7,
+            "bind_thickness_m": 0.021897358205631164,
+            "thickness_m": 0.022054998024561068,
+            "palmar_center_delta_m": 0.0022548112271447047
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.018230933223801454,
+            "thickness_m": 0.01864175629103568,
+            "palmar_center_delta_m": 0.0034313305546332445
+          }
+        ]
+      },
+      "digit_overlap": {
+        "middle-ring": 5
+      },
+      "same_pose": null
+    },
+    {
+      "version": "legacy",
+      "pose": "owner_endpoint",
+      "side": "right",
+      "mcp_row": [
+        {
+          "digit": "index",
+          "radial_m": 0.015689376383164616,
+          "palmar_m": 0.00929943803251694,
+          "palmar_offset_m": 0.0038604158797339396
+        },
+        {
+          "digit": "middle",
+          "radial_m": 8.361909255294453e-18,
+          "palmar_m": 0.0032974374721711445,
+          "palmar_offset_m": 0.0032974374721710903
+        },
+        {
+          "digit": "ring",
+          "radial_m": -0.015863892371929502,
+          "palmar_m": 0.006048549343879145,
+          "palmar_offset_m": 0.004994018066670411
+        },
+        {
+          "digit": "little",
+          "radial_m": -0.029714281283256237,
+          "palmar_m": 0.014998603889929005,
+          "palmar_offset_m": 0.009559581737146126
+        }
+      ],
+      "mesh": {
+        "palm_faces": 153,
+        "triangle_area_p05": 0.9424118399620056,
+        "triangles_below_half": 0,
+        "sections": [
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 9,
+            "bind_thickness_m": 0.022094896818227034,
+            "thickness_m": 0.021839785261342944,
+            "palmar_center_delta_m": 0.003067405812221269
+          },
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.028070604764601652,
+            "thickness_m": 0.028165314256819757,
+            "palmar_center_delta_m": 0.0004602358454032802
+          },
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 10,
+            "bind_thickness_m": 0.02512798121429033,
+            "thickness_m": 0.024122555913503787,
+            "palmar_center_delta_m": 0.0004074142741695777
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 9,
+            "bind_thickness_m": 0.0201370754314732,
+            "thickness_m": 0.019594906801230876,
+            "palmar_center_delta_m": 0.0035994426026138703
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 7,
+            "bind_thickness_m": 0.022692573461000776,
+            "thickness_m": 0.022871855180310773,
+            "palmar_center_delta_m": 0.0010691685296791483
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.013511408978228112,
+            "thickness_m": 0.013336435849386681,
+            "palmar_center_delta_m": 0.0015406759661231364
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 10,
+            "bind_thickness_m": 0.021464118140566892,
+            "thickness_m": 0.022424462824676975,
+            "palmar_center_delta_m": 0.00489726427369087
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 7,
+            "bind_thickness_m": 0.021897357080757962,
+            "thickness_m": 0.02205506718054087,
+            "palmar_center_delta_m": 0.0022546899479117394
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.018230932576408166,
+            "thickness_m": 0.01864167138452642,
+            "palmar_center_delta_m": 0.0034312085235617806
+          }
+        ]
+      },
+      "digit_overlap": {
+        "middle-ring": 5
+      },
+      "same_pose": null
+    },
+    {
+      "version": "legacy",
+      "pose": "stress",
+      "side": "left",
+      "mcp_row": [
+        {
+          "digit": "index",
+          "radial_m": 0.01556373240434436,
+          "palmar_m": 0.02123418360801962,
+          "palmar_offset_m": 0.015795038562071456
+        },
+        {
+          "digit": "middle",
+          "radial_m": -4.336808689942018e-18,
+          "palmar_m": 0.016306946470830988,
+          "palmar_offset_m": 0.01630694647083091
+        },
+        {
+          "digit": "ring",
+          "radial_m": -0.01572094743362878,
+          "palmar_m": 0.018675348129826738,
+          "palmar_offset_m": 0.01762069896767765
+        },
+        {
+          "digit": "little",
+          "radial_m": -0.02864139940585866,
+          "palmar_m": 0.027370871299357252,
+          "palmar_offset_m": 0.021931726253409126
+        }
+      ],
+      "mesh": {
+        "palm_faces": 153,
+        "triangle_area_p05": 0.901787281036377,
+        "triangles_below_half": 0,
+        "sections": [
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 9,
+            "bind_thickness_m": 0.02209489746207326,
+            "thickness_m": 0.021489813473108108,
+            "palmar_center_delta_m": 0.005842369886525197
+          },
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.028070603570328992,
+            "thickness_m": 0.028269526154619407,
+            "palmar_center_delta_m": 0.00238434394930267
+          },
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 10,
+            "bind_thickness_m": 0.025127986023885118,
+            "thickness_m": 0.022110656967836262,
+            "palmar_center_delta_m": 0.001753997054669847
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 9,
+            "bind_thickness_m": 0.020137076499918624,
+            "thickness_m": 0.01971769053049197,
+            "palmar_center_delta_m": 0.005987941119237715
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 7,
+            "bind_thickness_m": 0.022692569030148126,
+            "thickness_m": 0.022442986198254238,
+            "palmar_center_delta_m": 0.0059392260260860055
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.013511409987355167,
+            "thickness_m": 0.013107780158049042,
+            "palmar_center_delta_m": 0.0037072388824126758
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 10,
+            "bind_thickness_m": 0.021464119659057198,
+            "thickness_m": 0.021091058359164454,
+            "palmar_center_delta_m": 0.0059639258976500915
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 7,
+            "bind_thickness_m": 0.021897358205631164,
+            "thickness_m": 0.021597464326014677,
+            "palmar_center_delta_m": 0.005995689904844245
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.018230933223801454,
+            "thickness_m": 0.017925434200034555,
+            "palmar_center_delta_m": 0.005920238236501963
+          }
+        ]
+      },
+      "digit_overlap": {
+        "index-middle": 6,
+        "middle-ring": 6
+      },
+      "same_pose": null
+    },
+    {
+      "version": "legacy",
+      "pose": "stress",
+      "side": "right",
+      "mcp_row": [
+        {
+          "digit": "index",
+          "radial_m": 0.015563743898295457,
+          "palmar_m": 0.021234090451349365,
+          "palmar_offset_m": 0.01579506829856636
+        },
+        {
+          "digit": "middle",
+          "radial_m": 8.456776945386935e-18,
+          "palmar_m": 0.01630694610548286,
+          "palmar_offset_m": 0.016306946105482806
+        },
+        {
+          "digit": "ring",
+          "radial_m": -0.015720961483925957,
+          "palmar_m": 0.018675263078350348,
+          "palmar_offset_m": 0.017620731801141615
+        },
+        {
+          "digit": "little",
+          "radial_m": -0.028641426643590914,
+          "palmar_m": 0.027370781611954813,
+          "palmar_offset_m": 0.02193175945917194
+        }
+      ],
+      "mesh": {
+        "palm_faces": 153,
+        "triangle_area_p05": 0.9017870426177979,
+        "triangles_below_half": 0,
+        "sections": [
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 9,
+            "bind_thickness_m": 0.022094896818227034,
+            "thickness_m": 0.02148980682241189,
+            "palmar_center_delta_m": 0.005842247734533221
+          },
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.028070604764601652,
+            "thickness_m": 0.02826952175866554,
+            "palmar_center_delta_m": 0.0023842205540614003
+          },
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 10,
+            "bind_thickness_m": 0.02512798121429033,
+            "thickness_m": 0.02211065430998186,
+            "palmar_center_delta_m": 0.0017540048017816619
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 9,
+            "bind_thickness_m": 0.0201370754314732,
+            "thickness_m": 0.01971758853854957,
+            "palmar_center_delta_m": 0.005987939093725306
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 7,
+            "bind_thickness_m": 0.022692573461000776,
+            "thickness_m": 0.02244286394724457,
+            "palmar_center_delta_m": 0.005939224716446825
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.013511408978228112,
+            "thickness_m": 0.013107776930804895,
+            "palmar_center_delta_m": 0.0037071726090813426
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 10,
+            "bind_thickness_m": 0.021464118140566892,
+            "thickness_m": 0.02109105191215431,
+            "palmar_center_delta_m": 0.0059639231256446105
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 7,
+            "bind_thickness_m": 0.021897357080757962,
+            "thickness_m": 0.021597459963634158,
+            "palmar_center_delta_m": 0.005995687658913382
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.018230932576408166,
+            "thickness_m": 0.017925430985029123,
+            "palmar_center_delta_m": 0.005920234423316008
+          }
+        ]
+      },
+      "digit_overlap": {
+        "index-middle": 6,
+        "middle-ring": 6
+      },
+      "same_pose": null
+    },
+    {
+      "version": "r1",
+      "pose": "owner_endpoint",
+      "side": "left",
+      "mcp_row": [
+        {
+          "digit": "index",
+          "radial_m": 0.015361201473027206,
+          "palmar_m": 0.007898858742565178,
+          "palmar_offset_m": 0.0024597136966170107
+        },
+        {
+          "digit": "middle",
+          "radial_m": -4.587530442329291e-18,
+          "palmar_m": 0.0017347628488407559,
+          "palmar_offset_m": 0.0017347628488406815
+        },
+        {
+          "digit": "ring",
+          "radial_m": -0.015916937115047578,
+          "palmar_m": 0.0037145303183951962,
+          "palmar_offset_m": 0.0026598811562461096
+        },
+        {
+          "digit": "little",
+          "radial_m": -0.02973226461788976,
+          "palmar_m": 0.010943657126878654,
+          "palmar_offset_m": 0.005504512080930525
+        }
+      ],
+      "mesh": {
+        "palm_faces": 153,
+        "triangle_area_p05": 0.9090529680252075,
+        "triangles_below_half": 0,
+        "sections": [
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 9,
+            "bind_thickness_m": 0.02209489746207326,
+            "thickness_m": 0.02190925858305584,
+            "palmar_center_delta_m": 0.0016840168296208807
+          },
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.028070603570328992,
+            "thickness_m": 0.028155395545067737,
+            "palmar_center_delta_m": 0.00026611200350822213
+          },
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 10,
+            "bind_thickness_m": 0.025127986023885118,
+            "thickness_m": 0.02405588835811668,
+            "palmar_center_delta_m": 0.0008596124118826019
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 9,
+            "bind_thickness_m": 0.020137076499918624,
+            "thickness_m": 0.019629615690340167,
+            "palmar_center_delta_m": 0.002712355051669776
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 7,
+            "bind_thickness_m": 0.022692569030148126,
+            "thickness_m": 0.022827111474549265,
+            "palmar_center_delta_m": 0.000773925276414694
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.013511409987355167,
+            "thickness_m": 0.013119805768892873,
+            "palmar_center_delta_m": 0.0018427650240210019
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 10,
+            "bind_thickness_m": 0.021464119659057198,
+            "thickness_m": 0.02225825215755658,
+            "palmar_center_delta_m": 0.005254413207880369
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 7,
+            "bind_thickness_m": 0.021897358205631164,
+            "thickness_m": 0.02204827069937953,
+            "palmar_center_delta_m": 0.001508678611652675
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.018230933223801454,
+            "thickness_m": 0.01863883056792216,
+            "palmar_center_delta_m": 0.0031916721014386184
+          }
+        ]
+      },
+      "digit_overlap": {
+        "index-middle": 6,
+        "middle-ring": 5
+      },
+      "same_pose": null
+    },
+    {
+      "version": "r1",
+      "pose": "owner_endpoint",
+      "side": "right",
+      "mcp_row": [
+        {
+          "digit": "index",
+          "radial_m": 0.015361218072172628,
+          "palmar_m": 0.007898739909495647,
+          "palmar_offset_m": 0.0024597177567126476
+        },
+        {
+          "digit": "middle",
+          "radial_m": 9.920449878242366e-18,
+          "palmar_m": 0.0017347628099743354,
+          "palmar_offset_m": 0.0017347628099742814
+        },
+        {
+          "digit": "ring",
+          "radial_m": -0.01591694837603548,
+          "palmar_m": 0.0037144161484919153,
+          "palmar_offset_m": 0.0026598848712831814
+        },
+        {
+          "digit": "little",
+          "radial_m": -0.029732293305801665,
+          "palmar_m": 0.010943540111777925,
+          "palmar_offset_m": 0.005504517958995049
+        }
+      ],
+      "mesh": {
+        "palm_faces": 153,
+        "triangle_area_p05": 0.909050703048706,
+        "triangles_below_half": 0,
+        "sections": [
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 9,
+            "bind_thickness_m": 0.022094896818227034,
+            "thickness_m": 0.021909257060596626,
+            "palmar_center_delta_m": 0.001683895600447894
+          },
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.028070604764601652,
+            "thickness_m": 0.028155396042285834,
+            "palmar_center_delta_m": 0.0002659903864083036
+          },
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 10,
+            "bind_thickness_m": 0.02512798121429033,
+            "thickness_m": 0.02405600334798766,
+            "palmar_center_delta_m": 0.000859501218460219
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 9,
+            "bind_thickness_m": 0.0201370754314732,
+            "thickness_m": 0.01962961513611851,
+            "palmar_center_delta_m": 0.002712234849141293
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 7,
+            "bind_thickness_m": 0.022692573461000776,
+            "thickness_m": 0.02282711384179536,
+            "palmar_center_delta_m": 0.0007738037347954302
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.013511408978228112,
+            "thickness_m": 0.013119804625384712,
+            "palmar_center_delta_m": 0.0018426934743442456
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 10,
+            "bind_thickness_m": 0.021464118140566892,
+            "thickness_m": 0.022258248696163222,
+            "palmar_center_delta_m": 0.00525429359905588
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 7,
+            "bind_thickness_m": 0.021897357080757962,
+            "thickness_m": 0.022048268203184774,
+            "palmar_center_delta_m": 0.001508557156742499
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.018230932576408166,
+            "thickness_m": 0.018638829862082117,
+            "palmar_center_delta_m": 0.0031915495113083326
+          }
+        ]
+      },
+      "digit_overlap": {
+        "index-middle": 6,
+        "middle-ring": 5
+      },
+      "same_pose": null
+    },
+    {
+      "version": "r1",
+      "pose": "stress",
+      "side": "left",
+      "mcp_row": [
+        {
+          "digit": "index",
+          "radial_m": 0.015115431307528345,
+          "palmar_m": 0.014222274455291525,
+          "palmar_offset_m": 0.008783129409343357
+        },
+        {
+          "digit": "middle",
+          "radial_m": -4.6485168145316e-18,
+          "palmar_m": 0.008626356758180916,
+          "palmar_offset_m": 0.008626356758180841
+        },
+        {
+          "digit": "ring",
+          "radial_m": -0.015826126499358866,
+          "palmar_m": 0.010359688837973894,
+          "palmar_offset_m": 0.009305039675824807
+        },
+        {
+          "digit": "little",
+          "radial_m": -0.028857917578610854,
+          "palmar_m": 0.01742270427300885,
+          "palmar_offset_m": 0.011983559227060724
+        }
+      ],
+      "mesh": {
+        "palm_faces": 153,
+        "triangle_area_p05": 0.9448601603507996,
+        "triangles_below_half": 0,
+        "sections": [
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 9,
+            "bind_thickness_m": 0.02209489746207326,
+            "thickness_m": 0.021985175538453777,
+            "palmar_center_delta_m": 0.000867615816944391
+          },
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.028070603570328992,
+            "thickness_m": 0.028112012880355003,
+            "palmar_center_delta_m": 0.0003225299610256256
+          },
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 10,
+            "bind_thickness_m": 0.025127986023885118,
+            "thickness_m": 0.02445440000925952,
+            "palmar_center_delta_m": 0.00037900523938024996
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 9,
+            "bind_thickness_m": 0.020137076499918624,
+            "thickness_m": 0.019844994148855183,
+            "palmar_center_delta_m": 0.0016950481086590707
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 7,
+            "bind_thickness_m": 0.022692569030148126,
+            "thickness_m": 0.022789537536555715,
+            "palmar_center_delta_m": 0.0009529484870091712
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.013511409987355167,
+            "thickness_m": 0.01324835930825876,
+            "palmar_center_delta_m": 0.001427004393535318
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 10,
+            "bind_thickness_m": 0.021464119659057198,
+            "thickness_m": 0.021433508251525013,
+            "palmar_center_delta_m": 0.0030855486639928004
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 7,
+            "bind_thickness_m": 0.021897358205631164,
+            "thickness_m": 0.02177857626464285,
+            "palmar_center_delta_m": 0.0021383661330302162
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.018230933223801454,
+            "thickness_m": 0.01825386242201553,
+            "palmar_center_delta_m": 0.0027119216499534573
+          }
+        ]
+      },
+      "digit_overlap": {
+        "index-middle": 11,
+        "middle-ring": 8
+      },
+      "same_pose": {
+        "uncorrected": {
+          "palm_faces": 153,
+          "triangle_area_p05": 1.0,
+          "triangles_below_half": 0,
+          "sections": [
+            {
+              "axial_fraction": [
+                0.39,
+                0.57
+              ],
+              "across_m": [
+                -0.033,
+                -0.014
+              ],
+              "samples": 9,
+              "bind_thickness_m": 0.02209489746207326,
+              "thickness_m": 0.02209489746207326,
+              "palmar_center_delta_m": 0.0
+            },
+            {
+              "axial_fraction": [
+                0.39,
+                0.57
+              ],
+              "across_m": [
+                -0.009,
+                0.009
+              ],
+              "samples": 8,
+              "bind_thickness_m": 0.028070603570328992,
+              "thickness_m": 0.028070603570328992,
+              "palmar_center_delta_m": 0.0
+            },
+            {
+              "axial_fraction": [
+                0.39,
+                0.57
+              ],
+              "across_m": [
+                0.014,
+                0.032
+              ],
+              "samples": 10,
+              "bind_thickness_m": 0.025127986023885118,
+              "thickness_m": 0.025127986023885118,
+              "palmar_center_delta_m": 0.0
+            },
+            {
+              "axial_fraction": [
+                0.6,
+                0.78
+              ],
+              "across_m": [
+                -0.033,
+                -0.014
+              ],
+              "samples": 9,
+              "bind_thickness_m": 0.020137076499918624,
+              "thickness_m": 0.020137076499918624,
+              "palmar_center_delta_m": 0.0
+            },
+            {
+              "axial_fraction": [
+                0.6,
+                0.78
+              ],
+              "across_m": [
+                -0.009,
+                0.009
+              ],
+              "samples": 7,
+              "bind_thickness_m": 0.022692569030148126,
+              "thickness_m": 0.022692569030148126,
+              "palmar_center_delta_m": 0.0
+            },
+            {
+              "axial_fraction": [
+                0.6,
+                0.78
+              ],
+              "across_m": [
+                0.014,
+                0.032
+              ],
+              "samples": 8,
+              "bind_thickness_m": 0.013511409987355167,
+              "thickness_m": 0.013511409987355167,
+              "palmar_center_delta_m": 0.0
+            },
+            {
+              "axial_fraction": [
+                0.79,
+                0.91
+              ],
+              "across_m": [
+                -0.033,
+                -0.014
+              ],
+              "samples": 10,
+              "bind_thickness_m": 0.021464119659057198,
+              "thickness_m": 0.021464119659057198,
+              "palmar_center_delta_m": 0.0
+            },
+            {
+              "axial_fraction": [
+                0.79,
+                0.91
+              ],
+              "across_m": [
+                -0.009,
+                0.009
+              ],
+              "samples": 7,
+              "bind_thickness_m": 0.021897358205631164,
+              "thickness_m": 0.021897358205631164,
+              "palmar_center_delta_m": 0.0
+            },
+            {
+              "axial_fraction": [
+                0.79,
+                0.91
+              ],
+              "across_m": [
+                0.014,
+                0.032
+              ],
+              "samples": 8,
+              "bind_thickness_m": 0.018230933223801454,
+              "thickness_m": 0.018230933223801454,
+              "palmar_center_delta_m": 0.0
+            }
+          ]
+        },
+        "all_mesh_delta_peak_m": 0.0031015544664114714
+      }
+    },
+    {
+      "version": "r1",
+      "pose": "stress",
+      "side": "right",
+      "mcp_row": [
+        {
+          "digit": "index",
+          "radial_m": 0.015115452734685291,
+          "palmar_m": 0.014222170763010054,
+          "palmar_offset_m": 0.008783148610227054
+        },
+        {
+          "digit": "middle",
+          "radial_m": 9.839134715305953e-18,
+          "palmar_m": 0.00862635656491215,
+          "palmar_offset_m": 0.008626356564912094
+        },
+        {
+          "digit": "ring",
+          "radial_m": -0.015826143462420332,
+          "palmar_m": 0.010359591114863646,
+          "palmar_offset_m": 0.009305059837654912
+        },
+        {
+          "digit": "little",
+          "radial_m": -0.028857958621346297,
+          "palmar_m": 0.017422603605213294,
+          "palmar_offset_m": 0.011983581452430416
+        }
+      ],
+      "mesh": {
+        "palm_faces": 153,
+        "triangle_area_p05": 0.9448586106300354,
+        "triangles_below_half": 0,
+        "sections": [
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 9,
+            "bind_thickness_m": 0.022094896818227034,
+            "thickness_m": 0.02198508087915535,
+            "palmar_center_delta_m": 0.0008674942704239809
+          },
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.028070604764601652,
+            "thickness_m": 0.028112013761837317,
+            "palmar_center_delta_m": 0.0003224702260939908
+          },
+          {
+            "axial_fraction": [
+              0.39,
+              0.57
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 10,
+            "bind_thickness_m": 0.02512798121429033,
+            "thickness_m": 0.02445439320254158,
+            "palmar_center_delta_m": 0.0003790050608580113
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 9,
+            "bind_thickness_m": 0.0201370754314732,
+            "thickness_m": 0.01984486987178329,
+            "palmar_center_delta_m": 0.0016949296520204363
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 7,
+            "bind_thickness_m": 0.022692573461000776,
+            "thickness_m": 0.022789542742475934,
+            "palmar_center_delta_m": 0.0009528272279365904
+          },
+          {
+            "axial_fraction": [
+              0.6,
+              0.78
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.013511408978228112,
+            "thickness_m": 0.013248357867407454,
+            "palmar_center_delta_m": 0.0014269352489964873
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              -0.033,
+              -0.014
+            ],
+            "samples": 10,
+            "bind_thickness_m": 0.021464118140566892,
+            "thickness_m": 0.02143340868550533,
+            "palmar_center_delta_m": 0.0030854883651275323
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              -0.009,
+              0.009
+            ],
+            "samples": 7,
+            "bind_thickness_m": 0.021897357080757962,
+            "thickness_m": 0.021778573920056152,
+            "palmar_center_delta_m": 0.0021383640272052383
+          },
+          {
+            "axial_fraction": [
+              0.79,
+              0.91
+            ],
+            "across_m": [
+              0.014,
+              0.032
+            ],
+            "samples": 8,
+            "bind_thickness_m": 0.018230932576408166,
+            "thickness_m": 0.018253777786153433,
+            "palmar_center_delta_m": 0.0027118600179550974
+          }
+        ]
+      },
+      "digit_overlap": {
+        "index-middle": 11,
+        "middle-ring": 8
+      },
+      "same_pose": {
+        "uncorrected": {
+          "palm_faces": 153,
+          "triangle_area_p05": 1.0,
+          "triangles_below_half": 0,
+          "sections": [
+            {
+              "axial_fraction": [
+                0.39,
+                0.57
+              ],
+              "across_m": [
+                -0.033,
+                -0.014
+              ],
+              "samples": 9,
+              "bind_thickness_m": 0.022094896818227034,
+              "thickness_m": 0.022094896818227034,
+              "palmar_center_delta_m": 0.0
+            },
+            {
+              "axial_fraction": [
+                0.39,
+                0.57
+              ],
+              "across_m": [
+                -0.009,
+                0.009
+              ],
+              "samples": 8,
+              "bind_thickness_m": 0.028070604764601652,
+              "thickness_m": 0.028070604764601652,
+              "palmar_center_delta_m": 0.0
+            },
+            {
+              "axial_fraction": [
+                0.39,
+                0.57
+              ],
+              "across_m": [
+                0.014,
+                0.032
+              ],
+              "samples": 10,
+              "bind_thickness_m": 0.02512798121429033,
+              "thickness_m": 0.02512798121429033,
+              "palmar_center_delta_m": 0.0
+            },
+            {
+              "axial_fraction": [
+                0.6,
+                0.78
+              ],
+              "across_m": [
+                -0.033,
+                -0.014
+              ],
+              "samples": 9,
+              "bind_thickness_m": 0.0201370754314732,
+              "thickness_m": 0.0201370754314732,
+              "palmar_center_delta_m": 0.0
+            },
+            {
+              "axial_fraction": [
+                0.6,
+                0.78
+              ],
+              "across_m": [
+                -0.009,
+                0.009
+              ],
+              "samples": 7,
+              "bind_thickness_m": 0.022692573461000776,
+              "thickness_m": 0.022692573461000776,
+              "palmar_center_delta_m": 0.0
+            },
+            {
+              "axial_fraction": [
+                0.6,
+                0.78
+              ],
+              "across_m": [
+                0.014,
+                0.032
+              ],
+              "samples": 8,
+              "bind_thickness_m": 0.013511408978228112,
+              "thickness_m": 0.013511408978228112,
+              "palmar_center_delta_m": 0.0
+            },
+            {
+              "axial_fraction": [
+                0.79,
+                0.91
+              ],
+              "across_m": [
+                -0.033,
+                -0.014
+              ],
+              "samples": 10,
+              "bind_thickness_m": 0.021464118140566892,
+              "thickness_m": 0.021464118140566892,
+              "palmar_center_delta_m": 0.0
+            },
+            {
+              "axial_fraction": [
+                0.79,
+                0.91
+              ],
+              "across_m": [
+                -0.009,
+                0.009
+              ],
+              "samples": 7,
+              "bind_thickness_m": 0.021897357080757962,
+              "thickness_m": 0.021897357080757962,
+              "palmar_center_delta_m": 0.0
+            },
+            {
+              "axial_fraction": [
+                0.79,
+                0.91
+              ],
+              "across_m": [
+                0.014,
+                0.032
+              ],
+              "samples": 8,
+              "bind_thickness_m": 0.018230932576408166,
+              "thickness_m": 0.018230932576408166,
+              "palmar_center_delta_m": 0.0
+            }
+          ]
+        },
+        "all_mesh_delta_peak_m": 0.0031015544664114714
+      }
+    }
+  ],
+  "grasp": [
+    {
+      "case": "owner-cylinder",
+      "side": "left",
+      "object": {
+        "schema": "mk37.ues2.grasp_fixture/1",
+        "shape": {
+          "kind": "cylinder",
+          "center_m": [
+            -0.0008714047913181576,
+            0.07756984330250621,
+            -0.02937588938951861
+          ],
+          "radius_m": 0.023,
+          "half_length_m": 0.048,
+          "orientation_xyzw": [
+            0.013873915072529186,
+            0.0,
+            -0.7049196075007259,
+            0.7091515081007604
+          ]
+        },
+        "world_center_m": [
+          0.1089005912923721,
+          -0.37222541223216693,
+          1.2806514764999766
+        ],
+        "world_orientation_xyzw": [
+          -0.6109105707067781,
+          -0.3757610014613069,
+          -0.39734146772800205,
+          -0.5724610924798922
+        ]
+      },
+      "placement": {
+        "position_error_m": 1.6802190549754035e-05,
+        "orientation_error_deg": 5.3314966452679236e-05,
+        "status": "REACHED",
+        "approach": {
+          "position_error_m": 5.478075243048494e-05,
+          "orientation_error_deg": 0.007472211835285118,
+          "status": "REACHED"
+        },
+        "attempts": [
+          {
+            "position_error_m": 0.0,
+            "orientation_error_deg": 0.0,
+            "status": "REACHED",
+            "reseat_m": 0.0
+          },
+          {
+            "position_error_m": 1.6802190549754035e-05,
+            "orientation_error_deg": 5.3314966452679236e-05,
+            "status": "REACHED",
+            "reseat_m": 0.002
+          },
+          {
+            "position_error_m": 5.389712301907354e-05,
+            "orientation_error_deg": 0.00014546693667578584,
+            "status": "REACHED",
+            "reseat_m": 0.004
+          }
+        ]
+      },
+      "proxy": {
+        "schema": "mk37.ues2.wrap_feedback/1",
+        "object": {
+          "kind": "cylinder",
+          "center_m": [
+            -0.0008389969473618572,
+            0.07768000373538815,
+            -0.031370596359139
+          ],
+          "radius_m": 0.023,
+          "half_length_m": 0.048,
+          "orientation_xyzw": [
+            0.013874020914877102,
+            -4.504173690689227e-07,
+            -0.7049196411163051,
+            0.7091514726149206
+          ]
+        },
+        "digits": {
+          "index": {
+            "segment_clearance_m": [
+              -0.0013439670944420052,
+              0.00197951539462441,
+              0.0008072258677732499
+            ],
+            "near_segments": [
+              1,
+              2
+            ],
+            "penetration_m": 0.0013439670944420052
+          },
+          "middle": {
+            "segment_clearance_m": [
+              0.0008002053621235699,
+              0.0009949531989034395,
+              0.0008743852117130664
+            ],
+            "near_segments": [
+              0,
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          },
+          "ring": {
+            "segment_clearance_m": [
+              0.0007040708509281589,
+              0.00079590577103901,
+              0.0008552555072347603
+            ],
+            "near_segments": [
+              0,
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          },
+          "little": {
+            "segment_clearance_m": [
+              -0.002708095743647599,
+              0.00025374887878422056,
+              -3.8262285091548304e-05
+            ],
+            "near_segments": [
+              1,
+              2
+            ],
+            "penetration_m": 0.002708095743647599
+          },
+          "thumb": {
+            "segment_clearance_m": [
+              0.010354608874258833,
+              0.000907564880914387,
+              0.000907511372720546
+            ],
+            "near_segments": [
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          }
+        },
+        "self_overlap": [],
+        "opposed_digits": [
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "wrapped_digits": [
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "palm_clearance_m": -0.00010422052264720885,
+        "palm_near_points": 10,
+        "static_status": "PROXY_OVERLAP"
+      },
+      "mesh": {
+        "sections": {
+          "palm": {
+            "minimum_sdf_m": -0.0019471496613505737,
+            "near_samples": 44,
+            "below_minus_1mm": 4,
+            "samples": 733
+          },
+          "index_0": {
+            "minimum_sdf_m": -0.004188276919647783,
+            "near_samples": 37,
+            "below_minus_1mm": 59,
+            "samples": 330
+          },
+          "index_1": {
+            "minimum_sdf_m": -0.0025366137483853086,
+            "near_samples": 73,
+            "below_minus_1mm": 11,
+            "samples": 348
+          },
+          "index_2": {
+            "minimum_sdf_m": -0.0025366137483853086,
+            "near_samples": 110,
+            "below_minus_1mm": 39,
+            "samples": 756
+          },
+          "middle_0": {
+            "minimum_sdf_m": -0.0062143143778492956,
+            "near_samples": 45,
+            "below_minus_1mm": 94,
+            "samples": 311
+          },
+          "middle_1": {
+            "minimum_sdf_m": -0.004411577139216624,
+            "near_samples": 61,
+            "below_minus_1mm": 66,
+            "samples": 348
+          },
+          "middle_2": {
+            "minimum_sdf_m": -0.002623904683533587,
+            "near_samples": 109,
+            "below_minus_1mm": 40,
+            "samples": 756
+          },
+          "ring_0": {
+            "minimum_sdf_m": -0.006424237545075387,
+            "near_samples": 41,
+            "below_minus_1mm": 98,
+            "samples": 311
+          },
+          "ring_1": {
+            "minimum_sdf_m": -0.004781928837080736,
+            "near_samples": 63,
+            "below_minus_1mm": 66,
+            "samples": 348
+          },
+          "ring_2": {
+            "minimum_sdf_m": -0.002827978705848888,
+            "near_samples": 117,
+            "below_minus_1mm": 49,
+            "samples": 756
+          },
+          "little_0": {
+            "minimum_sdf_m": -0.005563989440787259,
+            "near_samples": 63,
+            "below_minus_1mm": 69,
+            "samples": 300
+          },
+          "little_1": {
+            "minimum_sdf_m": -0.0029888388773989805,
+            "near_samples": 76,
+            "below_minus_1mm": 54,
+            "samples": 319
+          },
+          "little_2": {
+            "minimum_sdf_m": -0.002940515050809448,
+            "near_samples": 140,
+            "below_minus_1mm": 57,
+            "samples": 785
+          },
+          "thumb_0": {
+            "minimum_sdf_m": 0.0013524553396387466,
+            "near_samples": 2,
+            "below_minus_1mm": 0,
+            "samples": 197
+          },
+          "thumb_1": {
+            "minimum_sdf_m": -0.0008549661899566394,
+            "near_samples": 85,
+            "below_minus_1mm": 0,
+            "samples": 348
+          },
+          "thumb_2": {
+            "minimum_sdf_m": -0.0008549661899566394,
+            "near_samples": 49,
+            "below_minus_1mm": 0,
+            "samples": 756
+          }
+        },
+        "cross_digit_bvh_candidates": {
+          "index-middle": 6
+        },
+        "max_sampled_penetration_m": 0.006424237545075387,
+        "near_palm": true,
+        "near_thumb": true,
+        "near_multiple_sections": [
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "status": "MESH_INTERFERENCE"
+      },
+      "path_min_vertex_sdf_m": {
+        "approach": 0.0,
+        "closure": -0.006424237545075397
+      },
+      "disposition": "PATH_INTERFERENCE",
+      "legacy_comparison": {
+        "proxy": {
+          "object": {
+            "kind": "cylinder",
+            "center_m": [
+              0.006693452193021645,
+              0.14854281031818,
+              -0.028070897750462783
+            ],
+            "radius_m": 0.023,
+            "half_length_m": 0.048,
+            "orientation_xyzw": [
+              0.013873915072529186,
+              0.0,
+              -0.7049196075007259,
+              0.7091515081007604
+            ]
+          },
+          "digits": {
+            "index": {
+              "tip_surface_distance_m": 0.0008606415080355803,
+              "proxy_penetration_m": 0.0001444402528928664
+            },
+            "middle": {
+              "tip_surface_distance_m": 0.00035742510893822885,
+              "proxy_penetration_m": 0.0001234833574009003
+            },
+            "ring": {
+              "tip_surface_distance_m": 0.0005800446062077594,
+              "proxy_penetration_m": 0.00010778236474556432
+            },
+            "little": {
+              "tip_surface_distance_m": 0.0002633903052559304,
+              "proxy_penetration_m": 0.0
+            },
+            "thumb": {
+              "tip_surface_distance_m": 0.0324410298637481,
+              "proxy_penetration_m": 0.0
+            }
+          },
+          "static_contact_digits": [
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ],
+          "self_overlap": [],
+          "static_status": "STATIC_CONTACT"
+        },
+        "mesh": {
+          "sections": {
+            "palm": {
+              "minimum_sdf_m": 0.05346854664771083,
+              "near_samples": 0,
+              "below_minus_1mm": 0,
+              "samples": 733
+            },
+            "index_0": {
+              "minimum_sdf_m": 0.015094223422113758,
+              "near_samples": 0,
+              "below_minus_1mm": 0,
+              "samples": 330
+            },
+            "index_1": {
+              "minimum_sdf_m": 0.0005081552642296032,
+              "near_samples": 57,
+              "below_minus_1mm": 0,
+              "samples": 348
+            },
+            "index_2": {
+              "minimum_sdf_m": 0.0005081552642296032,
+              "near_samples": 145,
+              "below_minus_1mm": 0,
+              "samples": 756
+            },
+            "middle_0": {
+              "minimum_sdf_m": 0.015665158815962463,
+              "near_samples": 0,
+              "below_minus_1mm": 0,
+              "samples": 311
+            },
+            "middle_1": {
+              "minimum_sdf_m": 0.001996860266686013,
+              "near_samples": 13,
+              "below_minus_1mm": 0,
+              "samples": 348
+            },
+            "middle_2": {
+              "minimum_sdf_m": 0.0016904976957829027,
+              "near_samples": 118,
+              "below_minus_1mm": 0,
+              "samples": 756
+            },
+            "ring_0": {
+              "minimum_sdf_m": 0.0165756650660771,
+              "near_samples": 0,
+              "below_minus_1mm": 0,
+              "samples": 311
+            },
+            "ring_1": {
+              "minimum_sdf_m": 0.001136108709444878,
+              "near_samples": 32,
+              "below_minus_1mm": 0,
+              "samples": 348
+            },
+            "ring_2": {
+              "minimum_sdf_m": 0.0010549416280277411,
+              "near_samples": 146,
+              "below_minus_1mm": 0,
+              "samples": 756
+            },
+            "little_0": {
+              "minimum_sdf_m": 0.01982538693141403,
+              "near_samples": 0,
+              "below_minus_1mm": 0,
+              "samples": 300
+            },
+            "little_1": {
+              "minimum_sdf_m": 0.007183991454675753,
+              "near_samples": 0,
+              "below_minus_1mm": 0,
+              "samples": 319
+            },
+            "little_2": {
+              "minimum_sdf_m": -0.0006598632101610588,
+              "near_samples": 379,
+              "below_minus_1mm": 0,
+              "samples": 785
+            },
+            "thumb_0": {
+              "minimum_sdf_m": 0.06469313932289072,
+              "near_samples": 0,
+              "below_minus_1mm": 0,
+              "samples": 197
+            },
+            "thumb_1": {
+              "minimum_sdf_m": 0.04604605800317369,
+              "near_samples": 0,
+              "below_minus_1mm": 0,
+              "samples": 348
+            },
+            "thumb_2": {
+              "minimum_sdf_m": 0.026982007991826838,
+              "near_samples": 0,
+              "below_minus_1mm": 0,
+              "samples": 756
+            }
+          },
+          "cross_digit_bvh_candidates": {
+            "index-middle": 4,
+            "middle-ring": 4
+          },
+          "max_sampled_penetration_m": 0.0006598632101610588,
+          "near_palm": false,
+          "near_thumb": false,
+          "near_multiple_sections": [
+            "index",
+            "middle",
+            "ring"
+          ],
+          "status": "MESH_INTERFERENCE"
+        }
+      }
+    },
+    {
+      "case": "owner-cylinder",
+      "side": "right",
+      "object": {
+        "schema": "mk37.ues2.grasp_fixture/1",
+        "shape": {
+          "kind": "cylinder",
+          "center_m": [
+            0.0008714097774756291,
+            0.07756988418869502,
+            -0.02937577686095348
+          ],
+          "radius_m": 0.023,
+          "half_length_m": 0.048,
+          "orientation_xyzw": [
+            0.013873819492697687,
+            0.0,
+            0.7049196160164709,
+            0.7091515015057611
+          ]
+        },
+        "world_center_m": [
+          -0.1089006849334803,
+          -0.37222546425608427,
+          1.2806515920300618
+        ],
+        "world_orientation_xyzw": [
+          -0.6109105168720694,
+          0.3757607421165209,
+          0.3973413507206989,
+          -0.572461401377065
+        ]
+      },
+      "placement": {
+        "position_error_m": 1.6802164699140535e-05,
+        "orientation_error_deg": 5.331534514266324e-05,
+        "status": "REACHED",
+        "approach": {
+          "position_error_m": 5.478069290938059e-05,
+          "orientation_error_deg": 0.007472296264502693,
+          "status": "REACHED"
+        },
+        "attempts": [
+          {
+            "position_error_m": 0.0,
+            "orientation_error_deg": 0.0,
+            "status": "REACHED",
+            "reseat_m": 0.0
+          },
+          {
+            "position_error_m": 1.6802164699140535e-05,
+            "orientation_error_deg": 5.331534514266324e-05,
+            "status": "REACHED",
+            "reseat_m": 0.002
+          },
+          {
+            "position_error_m": 5.3897064861890994e-05,
+            "orientation_error_deg": 0.00014546910276534873,
+            "status": "REACHED",
+            "reseat_m": 0.004
+          }
+        ]
+      },
+      "proxy": {
+        "schema": "mk37.ues2.wrap_feedback/1",
+        "object": {
+          "kind": "cylinder",
+          "center_m": [
+            0.000839002210120475,
+            0.07768004749456156,
+            -0.031370483698543346
+          ],
+          "radius_m": 0.023,
+          "half_length_m": 0.048,
+          "orientation_xyzw": [
+            0.013873925330911027,
+            4.5042164603659163e-07,
+            0.7049196496328055,
+            0.7091514660192647
+          ]
+        },
+        "digits": {
+          "index": {
+            "segment_clearance_m": [
+              -0.0013438456458975514,
+              0.0019795029262179914,
+              0.0008072263512389826
+            ],
+            "near_segments": [
+              1,
+              2
+            ],
+            "penetration_m": 0.0013438456458975514
+          },
+          "middle": {
+            "segment_clearance_m": [
+              0.0008002001369609513,
+              0.000994994912484789,
+              0.0008743833313465928
+            ],
+            "near_segments": [
+              0,
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          },
+          "ring": {
+            "segment_clearance_m": [
+              0.0007041064049279101,
+              0.0007959024767747215,
+              0.0008552586043763695
+            ],
+            "near_segments": [
+              0,
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          },
+          "little": {
+            "segment_clearance_m": [
+              -0.002707985925317461,
+              0.00025384749355453554,
+              -3.826270129254905e-05
+            ],
+            "near_segments": [
+              1,
+              2
+            ],
+            "penetration_m": 0.002707985925317461
+          },
+          "thumb": {
+            "segment_clearance_m": [
+              0.010354792323807469,
+              0.000907499242137893,
+              0.0009075878229350557
+            ],
+            "near_segments": [
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          }
+        },
+        "self_overlap": [],
+        "opposed_digits": [
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "wrapped_digits": [
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "palm_clearance_m": -0.00010422044423612567,
+        "palm_near_points": 10,
+        "static_status": "PROXY_OVERLAP"
+      },
+      "mesh": {
+        "sections": {
+          "palm": {
+            "minimum_sdf_m": -0.0019476679602908296,
+            "near_samples": 44,
+            "below_minus_1mm": 4,
+            "samples": 733
+          },
+          "index_0": {
+            "minimum_sdf_m": -0.004188540724884872,
+            "near_samples": 37,
+            "below_minus_1mm": 59,
+            "samples": 330
+          },
+          "index_1": {
+            "minimum_sdf_m": -0.0025366480928150394,
+            "near_samples": 73,
+            "below_minus_1mm": 11,
+            "samples": 348
+          },
+          "index_2": {
+            "minimum_sdf_m": -0.0025366480928150394,
+            "near_samples": 110,
+            "below_minus_1mm": 39,
+            "samples": 756
+          },
+          "middle_0": {
+            "minimum_sdf_m": -0.0062144730679836585,
+            "near_samples": 45,
+            "below_minus_1mm": 94,
+            "samples": 311
+          },
+          "middle_1": {
+            "minimum_sdf_m": -0.0044115449412562915,
+            "near_samples": 61,
+            "below_minus_1mm": 66,
+            "samples": 348
+          },
+          "middle_2": {
+            "minimum_sdf_m": -0.0026239344075176356,
+            "near_samples": 109,
+            "below_minus_1mm": 40,
+            "samples": 756
+          },
+          "ring_0": {
+            "minimum_sdf_m": -0.006424436798607911,
+            "near_samples": 41,
+            "below_minus_1mm": 98,
+            "samples": 311
+          },
+          "ring_1": {
+            "minimum_sdf_m": -0.0047819161448965294,
+            "near_samples": 63,
+            "below_minus_1mm": 66,
+            "samples": 348
+          },
+          "ring_2": {
+            "minimum_sdf_m": -0.0028278103441442513,
+            "near_samples": 117,
+            "below_minus_1mm": 49,
+            "samples": 756
+          },
+          "little_0": {
+            "minimum_sdf_m": -0.005564443507312722,
+            "near_samples": 63,
+            "below_minus_1mm": 69,
+            "samples": 300
+          },
+          "little_1": {
+            "minimum_sdf_m": -0.0029888198145070974,
+            "near_samples": 76,
+            "below_minus_1mm": 54,
+            "samples": 319
+          },
+          "little_2": {
+            "minimum_sdf_m": -0.0029404186064160634,
+            "near_samples": 140,
+            "below_minus_1mm": 57,
+            "samples": 785
+          },
+          "thumb_0": {
+            "minimum_sdf_m": 0.0013525190953041326,
+            "near_samples": 2,
+            "below_minus_1mm": 0,
+            "samples": 197
+          },
+          "thumb_1": {
+            "minimum_sdf_m": -0.0008549276191734609,
+            "near_samples": 85,
+            "below_minus_1mm": 0,
+            "samples": 348
+          },
+          "thumb_2": {
+            "minimum_sdf_m": -0.0008549276191734609,
+            "near_samples": 49,
+            "below_minus_1mm": 0,
+            "samples": 756
+          }
+        },
+        "cross_digit_bvh_candidates": {
+          "index-middle": 6
+        },
+        "max_sampled_penetration_m": 0.006424436798607911,
+        "near_palm": true,
+        "near_thumb": true,
+        "near_multiple_sections": [
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "status": "MESH_INTERFERENCE"
+      },
+      "path_min_vertex_sdf_m": {
+        "approach": 0.0,
+        "closure": -0.0064244367986079146
+      },
+      "disposition": "PATH_INTERFERENCE"
+    },
+    {
+      "case": "tilted-small-cylinder",
+      "side": "left",
+      "object": {
+        "schema": "mk37.ues2.grasp_fixture/1",
+        "shape": {
+          "kind": "cylinder",
+          "center_m": [
+            -0.0009944077601753976,
+            0.07828408566396652,
+            -0.023336458280651826
+          ],
+          "radius_m": 0.017,
+          "half_length_m": 0.037,
+          "orientation_xyzw": [
+            0.010243231075612027,
+            0.005807750380925617,
+            -0.8173056640023612,
+            0.5760840197768934
+          ]
+        },
+        "world_center_m": [
+          0.11408335499977923,
+          -0.3754019997578494,
+          1.280431813019028
+        ],
+        "world_orientation_xyzw": [
+          -0.5336437074100225,
+          -0.47417874388523135,
+          -0.29374859563320005,
+          -0.6356812683669649
+        ]
+      },
+      "placement": {
+        "position_error_m": 0.0,
+        "orientation_error_deg": 0.0,
+        "status": "REACHED",
+        "approach": {
+          "position_error_m": 5.478075243048494e-05,
+          "orientation_error_deg": 0.007472211835285118,
+          "status": "REACHED"
+        },
+        "attempts": [
+          {
+            "position_error_m": 0.0,
+            "orientation_error_deg": 0.0,
+            "status": "REACHED",
+            "reseat_m": 0.0
+          },
+          {
+            "position_error_m": 1.6802190549754035e-05,
+            "orientation_error_deg": 5.3314966452679236e-05,
+            "status": "REACHED",
+            "reseat_m": 0.002
+          },
+          {
+            "position_error_m": 5.389712301907354e-05,
+            "orientation_error_deg": 0.00014546693667578584,
+            "status": "REACHED",
+            "reseat_m": 0.004
+          }
+        ]
+      },
+      "proxy": {
+        "schema": "mk37.ues2.wrap_feedback/1",
+        "object": {
+          "kind": "cylinder",
+          "center_m": [
+            -0.0009944077601753004,
+            0.07828408566396655,
+            -0.023336458280651822
+          ],
+          "radius_m": 0.017,
+          "half_length_m": 0.037,
+          "orientation_xyzw": [
+            0.010243231075611979,
+            0.005807750380925568,
+            -0.817305664002361,
+            0.5760840197768934
+          ]
+        },
+        "digits": {
+          "index": {
+            "segment_clearance_m": [
+              -0.0023698122940787993,
+              0.008774025121872472,
+              0.0018267291820263367
+            ],
+            "near_segments": [
+              2
+            ],
+            "penetration_m": 0.0023698122940787993
+          },
+          "middle": {
+            "segment_clearance_m": [
+              0.0015118953980556094,
+              0.0037602189405485245,
+              0.0008833821312719476
+            ],
+            "near_segments": [
+              0,
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          },
+          "ring": {
+            "segment_clearance_m": [
+              0.0002435207543034744,
+              0.0010237616695438143,
+              0.0007844196825403833
+            ],
+            "near_segments": [
+              0,
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          },
+          "little": {
+            "segment_clearance_m": [
+              -0.007825715442642234,
+              -0.005948459113013815,
+              0.01070622392501117
+            ],
+            "near_segments": [],
+            "penetration_m": 0.007825715442642234
+          },
+          "thumb": {
+            "segment_clearance_m": [
+              0.002582749436385455,
+              -0.0038841458275774695,
+              -0.003784782828907227
+            ],
+            "near_segments": [
+              0
+            ],
+            "penetration_m": 0.0038841458275774695
+          }
+        },
+        "self_overlap": [],
+        "opposed_digits": [
+          "index",
+          "middle"
+        ],
+        "wrapped_digits": [
+          "middle",
+          "ring"
+        ],
+        "palm_clearance_m": -0.001004633131902792,
+        "palm_near_points": 11,
+        "static_status": "PROXY_OVERLAP"
+      },
+      "mesh": {
+        "sections": {
+          "palm": {
+            "minimum_sdf_m": -0.0023690848784372956,
+            "near_samples": 40,
+            "below_minus_1mm": 14,
+            "samples": 733
+          },
+          "index_0": {
+            "minimum_sdf_m": -0.003583217788368948,
+            "near_samples": 44,
+            "below_minus_1mm": 17,
+            "samples": 330
+          },
+          "index_1": {
+            "minimum_sdf_m": 0.004261888038123739,
+            "near_samples": 0,
+            "below_minus_1mm": 0,
+            "samples": 348
+          },
+          "index_2": {
+            "minimum_sdf_m": -0.0005134027643362328,
+            "near_samples": 127,
+            "below_minus_1mm": 0,
+            "samples": 756
+          },
+          "middle_0": {
+            "minimum_sdf_m": -0.005714984357440368,
+            "near_samples": 25,
+            "below_minus_1mm": 57,
+            "samples": 311
+          },
+          "middle_1": {
+            "minimum_sdf_m": -0.0008011066326181863,
+            "near_samples": 74,
+            "below_minus_1mm": 0,
+            "samples": 348
+          },
+          "middle_2": {
+            "minimum_sdf_m": -0.002127343515796843,
+            "near_samples": 145,
+            "below_minus_1mm": 27,
+            "samples": 756
+          },
+          "ring_0": {
+            "minimum_sdf_m": -0.006253951276789264,
+            "near_samples": 50,
+            "below_minus_1mm": 70,
+            "samples": 311
+          },
+          "ring_1": {
+            "minimum_sdf_m": -0.003345933690279442,
+            "near_samples": 63,
+            "below_minus_1mm": 55,
+            "samples": 348
+          },
+          "ring_2": {
+            "minimum_sdf_m": -0.0025762369083964717,
+            "near_samples": 108,
+            "below_minus_1mm": 39,
+            "samples": 756
+          },
+          "little_0": {
+            "minimum_sdf_m": -0.008081349080273118,
+            "near_samples": 101,
+            "below_minus_1mm": 130,
+            "samples": 300
+          },
+          "little_1": {
+            "minimum_sdf_m": -0.003796202356927991,
+            "near_samples": 29,
+            "below_minus_1mm": 10,
+            "samples": 319
+          },
+          "little_2": {
+            "minimum_sdf_m": 0.009740715222997492,
+            "near_samples": 0,
+            "below_minus_1mm": 0,
+            "samples": 785
+          },
+          "thumb_0": {
+            "minimum_sdf_m": 0.0005463108471722537,
+            "near_samples": 2,
+            "below_minus_1mm": 0,
+            "samples": 197
+          },
+          "thumb_1": {
+            "minimum_sdf_m": -0.002896446853710974,
+            "near_samples": 72,
+            "below_minus_1mm": 57,
+            "samples": 348
+          },
+          "thumb_2": {
+            "minimum_sdf_m": -0.0029037712878300006,
+            "near_samples": 150,
+            "below_minus_1mm": 50,
+            "samples": 756
+          }
+        },
+        "cross_digit_bvh_candidates": {
+          "index-middle": 2,
+          "middle-ring": 1
+        },
+        "max_sampled_penetration_m": 0.008081349080273118,
+        "near_palm": true,
+        "near_thumb": true,
+        "near_multiple_sections": [
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "status": "MESH_INTERFERENCE"
+      },
+      "path_min_vertex_sdf_m": {
+        "approach": 0.0,
+        "closure": -0.013031191037109681
+      },
+      "disposition": "PATH_INTERFERENCE"
+    },
+    {
+      "case": "tilted-small-cylinder",
+      "side": "right",
+      "object": {
+        "schema": "mk37.ues2.grasp_fixture/1",
+        "shape": {
+          "kind": "cylinder",
+          "center_m": [
+            0.000994411882629764,
+            0.07828411779120245,
+            -0.023336344698640796
+          ],
+          "radius_m": 0.017,
+          "half_length_m": 0.037,
+          "orientation_xyzw": [
+            0.017083148226296602,
+            0.005807927765485263,
+            0.5711149403863185,
+            0.8206717729331754
+          ]
+        },
+        "world_center_m": [
+          -0.11408345170103615,
+          -0.37540204704705393,
+          1.2804319322812816
+        ],
+        "world_orientation_xyzw": [
+          -0.6696152836091767,
+          0.2659258185746184,
+          0.48886115221784526,
+          -0.49184713562718035
+        ]
+      },
+      "placement": {
+        "position_error_m": 5.3897064861890994e-05,
+        "orientation_error_deg": 0.00014546910276534873,
+        "status": "REACHED",
+        "approach": {
+          "position_error_m": 5.478069290938059e-05,
+          "orientation_error_deg": 0.007472296264502693,
+          "status": "REACHED"
+        },
+        "attempts": [
+          {
+            "position_error_m": 0.0,
+            "orientation_error_deg": 0.0,
+            "status": "REACHED",
+            "reseat_m": 0.0
+          },
+          {
+            "position_error_m": 1.6802164699140535e-05,
+            "orientation_error_deg": 5.331534514266324e-05,
+            "status": "REACHED",
+            "reseat_m": 0.002
+          },
+          {
+            "position_error_m": 5.3897064861890994e-05,
+            "orientation_error_deg": 0.00014546910276534873,
+            "status": "REACHED",
+            "reseat_m": 0.004
+          }
+        ]
+      },
+      "proxy": {
+        "schema": "mk37.ues2.wrap_feedback/1",
+        "object": {
+          "kind": "cylinder",
+          "center_m": [
+            0.0009458861435304826,
+            0.07851920945189156,
+            -0.02733162841917821
+          ],
+          "radius_m": 0.017,
+          "half_length_m": 0.037,
+          "orientation_xyzw": [
+            0.017082795004065645,
+            0.005809146492529892,
+            0.5711149711463572,
+            0.82067175025364
+          ]
+        },
+        "digits": {
+          "index": {
+            "segment_clearance_m": [
+              7.311942984243505e-05,
+              0.0016213872527790973,
+              0.0007798051666655847
+            ],
+            "near_segments": [
+              0,
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          },
+          "middle": {
+            "segment_clearance_m": [
+              0.0033357498722710746,
+              0.003242061119920832,
+              0.0008905859692822865
+            ],
+            "near_segments": [
+              0,
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          },
+          "ring": {
+            "segment_clearance_m": [
+              0.004510308077234269,
+              0.00640132122817913,
+              0.0008623015821578837
+            ],
+            "near_segments": [
+              2
+            ],
+            "penetration_m": 0.0
+          },
+          "little": {
+            "segment_clearance_m": [
+              1.1469851072237053e-05,
+              0.0059312641586246745,
+              0.0008049734571486805
+            ],
+            "near_segments": [
+              0,
+              2
+            ],
+            "penetration_m": 0.0
+          },
+          "thumb": {
+            "segment_clearance_m": [
+              0.023378169379978817,
+              0.0010202995100968282,
+              0.0007465722275733855
+            ],
+            "near_segments": [
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          }
+        },
+        "self_overlap": [],
+        "opposed_digits": [
+          "middle",
+          "ring",
+          "little"
+        ],
+        "wrapped_digits": [
+          "index",
+          "middle",
+          "little"
+        ],
+        "palm_clearance_m": 0.002673288656279655,
+        "palm_near_points": 7,
+        "static_status": "STATIC_CONTACT"
+      },
+      "mesh": {
+        "sections": {
+          "palm": {
+            "minimum_sdf_m": -0.0026258750569153767,
+            "near_samples": 27,
+            "below_minus_1mm": 3,
+            "samples": 733
+          },
+          "index_0": {
+            "minimum_sdf_m": -0.0037752034629749773,
+            "near_samples": 51,
+            "below_minus_1mm": 57,
+            "samples": 330
+          },
+          "index_1": {
+            "minimum_sdf_m": -0.002382946035110297,
+            "near_samples": 66,
+            "below_minus_1mm": 35,
+            "samples": 348
+          },
+          "index_2": {
+            "minimum_sdf_m": -0.0022293520321594266,
+            "near_samples": 102,
+            "below_minus_1mm": 29,
+            "samples": 756
+          },
+          "middle_0": {
+            "minimum_sdf_m": -0.00345588680890533,
+            "near_samples": 59,
+            "below_minus_1mm": 40,
+            "samples": 311
+          },
+          "middle_1": {
+            "minimum_sdf_m": -0.0012983289618506491,
+            "near_samples": 77,
+            "below_minus_1mm": 11,
+            "samples": 348
+          },
+          "middle_2": {
+            "minimum_sdf_m": -0.0021389123510415133,
+            "near_samples": 143,
+            "below_minus_1mm": 26,
+            "samples": 756
+          },
+          "ring_0": {
+            "minimum_sdf_m": -0.0015522241008010355,
+            "near_samples": 74,
+            "below_minus_1mm": 7,
+            "samples": 311
+          },
+          "ring_1": {
+            "minimum_sdf_m": 0.0009793958250165317,
+            "near_samples": 37,
+            "below_minus_1mm": 0,
+            "samples": 348
+          },
+          "ring_2": {
+            "minimum_sdf_m": -0.001940300941432058,
+            "near_samples": 148,
+            "below_minus_1mm": 33,
+            "samples": 756
+          },
+          "little_0": {
+            "minimum_sdf_m": -0.0029264520146163476,
+            "near_samples": 54,
+            "below_minus_1mm": 7,
+            "samples": 300
+          },
+          "little_1": {
+            "minimum_sdf_m": 0.002491578846011512,
+            "near_samples": 7,
+            "below_minus_1mm": 0,
+            "samples": 319
+          },
+          "little_2": {
+            "minimum_sdf_m": -0.0012176661761182338,
+            "near_samples": 190,
+            "below_minus_1mm": 8,
+            "samples": 785
+          },
+          "thumb_0": {
+            "minimum_sdf_m": 0.010745997883872798,
+            "near_samples": 0,
+            "below_minus_1mm": 0,
+            "samples": 197
+          },
+          "thumb_1": {
+            "minimum_sdf_m": -0.0010595337990761122,
+            "near_samples": 18,
+            "below_minus_1mm": 1,
+            "samples": 348
+          },
+          "thumb_2": {
+            "minimum_sdf_m": -0.0010595337990761122,
+            "near_samples": 95,
+            "below_minus_1mm": 2,
+            "samples": 756
+          }
+        },
+        "cross_digit_bvh_candidates": {
+          "index-middle": 7
+        },
+        "max_sampled_penetration_m": 0.0037752034629749773,
+        "near_palm": true,
+        "near_thumb": true,
+        "near_multiple_sections": [
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "status": "MESH_INTERFERENCE"
+      },
+      "path_min_vertex_sdf_m": {
+        "approach": 0.0,
+        "closure": -0.003775203462974953
+      },
+      "disposition": "PATH_INTERFERENCE"
+    },
+    {
+      "case": "wide-cylinder",
+      "side": "left",
+      "object": {
+        "schema": "mk37.ues2.grasp_fixture/1",
+        "shape": {
+          "kind": "cylinder",
+          "center_m": [
+            -0.000755891031964113,
+            0.08089846677711762,
+            -0.03622475223934016
+          ],
+          "radius_m": 0.03,
+          "half_length_m": 0.05,
+          "orientation_xyzw": [
+            0.016014208337530603,
+            -0.0037861382521595594,
+            -0.6201410171066833,
+            0.7843177475936306
+          ]
+        },
+        "world_center_m": [
+          0.10128627851397916,
+          -0.3723727982760099,
+          1.2806742419756414
+        ],
+        "world_orientation_xyzw": [
+          -0.6513042357038167,
+          -0.30546437838137186,
+          -0.45838539698998604,
+          -0.5218976278166841
+        ]
+      },
+      "placement": {
+        "position_error_m": 0.0,
+        "orientation_error_deg": 0.0,
+        "status": "REACHED",
+        "approach": {
+          "position_error_m": 5.478075243048494e-05,
+          "orientation_error_deg": 0.007472211835285118,
+          "status": "REACHED"
+        },
+        "attempts": [
+          {
+            "position_error_m": 0.0,
+            "orientation_error_deg": 0.0,
+            "status": "REACHED",
+            "reseat_m": 0.0
+          },
+          {
+            "position_error_m": 1.6802190549754035e-05,
+            "orientation_error_deg": 5.3314966452679236e-05,
+            "status": "REACHED",
+            "reseat_m": 0.002
+          },
+          {
+            "position_error_m": 5.389712301907354e-05,
+            "orientation_error_deg": 0.00014546693667578584,
+            "status": "REACHED",
+            "reseat_m": 0.004
+          }
+        ]
+      },
+      "proxy": {
+        "schema": "mk37.ues2.wrap_feedback/1",
+        "object": {
+          "kind": "cylinder",
+          "center_m": [
+            -0.0007558910319641846,
+            0.08089846677711764,
+            -0.03622475223934018
+          ],
+          "radius_m": 0.03,
+          "half_length_m": 0.05,
+          "orientation_xyzw": [
+            0.016014208337530617,
+            -0.0037861382521595655,
+            -0.6201410171066835,
+            0.7843177475936306
+          ]
+        },
+        "digits": {
+          "index": {
+            "segment_clearance_m": [
+              -0.0029591732116682036,
+              0.00016011022536392954,
+              -0.00022404406696483348
+            ],
+            "near_segments": [
+              1,
+              2
+            ],
+            "penetration_m": 0.0029591732116682036
+          },
+          "middle": {
+            "segment_clearance_m": [
+              0.00012853736635011926,
+              0.0009840467349972433,
+              0.0007523510753958866
+            ],
+            "near_segments": [
+              0,
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          },
+          "ring": {
+            "segment_clearance_m": [
+              9.973388259023469e-05,
+              0.000875593302228167,
+              0.0007590995818877316
+            ],
+            "near_segments": [
+              0,
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          },
+          "little": {
+            "segment_clearance_m": [
+              -0.004499665415234489,
+              0.00010588063608782047,
+              -0.00012523069564033748
+            ],
+            "near_segments": [
+              1,
+              2
+            ],
+            "penetration_m": 0.004499665415234489
+          },
+          "thumb": {
+            "segment_clearance_m": [
+              0.015703480562853346,
+              0.0009283418389600959,
+              0.0008893436266387703
+            ],
+            "near_segments": [
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          }
+        },
+        "self_overlap": [],
+        "opposed_digits": [
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "wrapped_digits": [
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "palm_clearance_m": -0.0018113139701367714,
+        "palm_near_points": 10,
+        "static_status": "PROXY_OVERLAP"
+      },
+      "mesh": {
+        "sections": {
+          "palm": {
+            "minimum_sdf_m": -0.005020167176691029,
+            "near_samples": 53,
+            "below_minus_1mm": 18,
+            "samples": 733
+          },
+          "index_0": {
+            "minimum_sdf_m": -0.006058142141518768,
+            "near_samples": 51,
+            "below_minus_1mm": 87,
+            "samples": 330
+          },
+          "index_1": {
+            "minimum_sdf_m": -0.003840111585349054,
+            "near_samples": 68,
+            "below_minus_1mm": 56,
+            "samples": 348
+          },
+          "index_2": {
+            "minimum_sdf_m": -0.003840111585349054,
+            "near_samples": 113,
+            "below_minus_1mm": 51,
+            "samples": 756
+          },
+          "middle_0": {
+            "minimum_sdf_m": -0.006724237880946907,
+            "near_samples": 45,
+            "below_minus_1mm": 97,
+            "samples": 311
+          },
+          "middle_1": {
+            "minimum_sdf_m": -0.0040842994032564625,
+            "near_samples": 59,
+            "below_minus_1mm": 68,
+            "samples": 348
+          },
+          "middle_2": {
+            "minimum_sdf_m": -0.003035180176164304,
+            "near_samples": 117,
+            "below_minus_1mm": 46,
+            "samples": 756
+          },
+          "ring_0": {
+            "minimum_sdf_m": -0.0065728749115291085,
+            "near_samples": 46,
+            "below_minus_1mm": 100,
+            "samples": 311
+          },
+          "ring_1": {
+            "minimum_sdf_m": -0.00454275777997697,
+            "near_samples": 57,
+            "below_minus_1mm": 71,
+            "samples": 348
+          },
+          "ring_2": {
+            "minimum_sdf_m": -0.003090257162399246,
+            "near_samples": 116,
+            "below_minus_1mm": 51,
+            "samples": 756
+          },
+          "little_0": {
+            "minimum_sdf_m": -0.006527094221761981,
+            "near_samples": 64,
+            "below_minus_1mm": 82,
+            "samples": 300
+          },
+          "little_1": {
+            "minimum_sdf_m": -0.0032066159689930207,
+            "near_samples": 73,
+            "below_minus_1mm": 65,
+            "samples": 319
+          },
+          "little_2": {
+            "minimum_sdf_m": -0.0032066159689930207,
+            "near_samples": 147,
+            "below_minus_1mm": 66,
+            "samples": 785
+          },
+          "thumb_0": {
+            "minimum_sdf_m": 0.003757640157192904,
+            "near_samples": 0,
+            "below_minus_1mm": 0,
+            "samples": 197
+          },
+          "thumb_1": {
+            "minimum_sdf_m": -0.0021164523008085356,
+            "near_samples": 50,
+            "below_minus_1mm": 7,
+            "samples": 348
+          },
+          "thumb_2": {
+            "minimum_sdf_m": -0.0021164523008085356,
+            "near_samples": 76,
+            "below_minus_1mm": 16,
+            "samples": 756
+          }
+        },
+        "cross_digit_bvh_candidates": {
+          "index-middle": 6
+        },
+        "max_sampled_penetration_m": 0.006724237880946907,
+        "near_palm": true,
+        "near_thumb": true,
+        "near_multiple_sections": [
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "status": "MESH_INTERFERENCE"
+      },
+      "path_min_vertex_sdf_m": {
+        "approach": 0.0,
+        "closure": -0.006675455181304128
+      },
+      "disposition": "PATH_INTERFERENCE"
+    },
+    {
+      "case": "wide-cylinder",
+      "side": "right",
+      "object": {
+        "schema": "mk37.ues2.grasp_fixture/1",
+        "shape": {
+          "kind": "cylinder",
+          "center_m": [
+            0.0007558970382584389,
+            0.08089851759593363,
+            -0.0362246349006046
+          ],
+          "radius_m": 0.03,
+          "half_length_m": 0.05,
+          "orientation_xyzw": [
+            0.011555032549416524,
+            -0.0037862538911630577,
+            0.7806355521270315,
+            0.6248682103128453
+          ]
+        },
+        "world_center_m": [
+          -0.10128637227969027,
+          -0.3723728573502397,
+          1.280674353535467
+        ],
+        "world_orientation_xyzw": [
+          -0.5626627371086559,
+          0.44122639489414317,
+          0.33118912012441976,
+          -0.6156652332471972
+        ]
+      },
+      "placement": {
+        "position_error_m": 0.0,
+        "orientation_error_deg": 0.0,
+        "status": "REACHED",
+        "approach": {
+          "position_error_m": 5.478069290938059e-05,
+          "orientation_error_deg": 0.007472296264502693,
+          "status": "REACHED"
+        },
+        "attempts": [
+          {
+            "position_error_m": 0.0,
+            "orientation_error_deg": 0.0,
+            "status": "REACHED",
+            "reseat_m": 0.0
+          },
+          {
+            "position_error_m": 1.6802164699140535e-05,
+            "orientation_error_deg": 5.331534514266324e-05,
+            "status": "REACHED",
+            "reseat_m": 0.002
+          },
+          {
+            "position_error_m": 5.3897064861890994e-05,
+            "orientation_error_deg": 0.00014546910276534873,
+            "status": "REACHED",
+            "reseat_m": 0.004
+          }
+        ]
+      },
+      "proxy": {
+        "schema": "mk37.ues2.wrap_feedback/1",
+        "object": {
+          "kind": "cylinder",
+          "center_m": [
+            0.0007558970382584122,
+            0.08089851759593358,
+            -0.03622463490060466
+          ],
+          "radius_m": 0.03,
+          "half_length_m": 0.05,
+          "orientation_xyzw": [
+            0.011555032549416535,
+            -0.0037862538911629944,
+            0.7806355521270315,
+            0.6248682103128455
+          ]
+        },
+        "digits": {
+          "index": {
+            "segment_clearance_m": [
+              -0.003231688015345233,
+              0.0019858641422111937,
+              0.0007765711871200063
+            ],
+            "near_segments": [
+              1,
+              2
+            ],
+            "penetration_m": 0.003231688015345233
+          },
+          "middle": {
+            "segment_clearance_m": [
+              0.00014912736728760635,
+              0.0009818476874517814,
+              0.0007580137153102825
+            ],
+            "near_segments": [
+              0,
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          },
+          "ring": {
+            "segment_clearance_m": [
+              -4.5206910662683175e-05,
+              0.0007508836866328139,
+              0.000709170707548834
+            ],
+            "near_segments": [
+              0,
+              1,
+              2
+            ],
+            "penetration_m": 4.5206910662683175e-05
+          },
+          "little": {
+            "segment_clearance_m": [
+              -0.023134998546313047,
+              -0.02494463498675011,
+              -0.0175168974427057
+            ],
+            "near_segments": [],
+            "penetration_m": 0.02494463498675011
+          },
+          "thumb": {
+            "segment_clearance_m": [
+              0.001994772917480945,
+              -0.013329089107018428,
+              -0.018547993875502593
+            ],
+            "near_segments": [
+              0
+            ],
+            "penetration_m": 0.018547993875502593
+          }
+        },
+        "self_overlap": [],
+        "opposed_digits": [],
+        "wrapped_digits": [
+          "index",
+          "middle",
+          "ring"
+        ],
+        "palm_clearance_m": -0.0014627457418680545,
+        "palm_near_points": 10,
+        "static_status": "PROXY_OVERLAP"
+      },
+      "mesh": {
+        "sections": {
+          "palm": {
+            "minimum_sdf_m": -0.0025161646518269618,
+            "near_samples": 50,
+            "below_minus_1mm": 13,
+            "samples": 733
+          },
+          "index_0": {
+            "minimum_sdf_m": -0.005528844342847984,
+            "near_samples": 35,
+            "below_minus_1mm": 65,
+            "samples": 330
+          },
+          "index_1": {
+            "minimum_sdf_m": -0.002555486017050381,
+            "near_samples": 72,
+            "below_minus_1mm": 13,
+            "samples": 348
+          },
+          "index_2": {
+            "minimum_sdf_m": -0.002555486017050381,
+            "near_samples": 122,
+            "below_minus_1mm": 41,
+            "samples": 756
+          },
+          "middle_0": {
+            "minimum_sdf_m": -0.006818757948291513,
+            "near_samples": 43,
+            "below_minus_1mm": 98,
+            "samples": 311
+          },
+          "middle_1": {
+            "minimum_sdf_m": -0.004138345159520863,
+            "near_samples": 61,
+            "below_minus_1mm": 68,
+            "samples": 348
+          },
+          "middle_2": {
+            "minimum_sdf_m": -0.0030847303564883882,
+            "near_samples": 114,
+            "below_minus_1mm": 44,
+            "samples": 756
+          },
+          "ring_0": {
+            "minimum_sdf_m": -0.007032985989334335,
+            "near_samples": 38,
+            "below_minus_1mm": 110,
+            "samples": 311
+          },
+          "ring_1": {
+            "minimum_sdf_m": -0.004608964346994832,
+            "near_samples": 54,
+            "below_minus_1mm": 76,
+            "samples": 348
+          },
+          "ring_2": {
+            "minimum_sdf_m": -0.002831293617161699,
+            "near_samples": 126,
+            "below_minus_1mm": 50,
+            "samples": 756
+          },
+          "little_0": {
+            "minimum_sdf_m": -0.021818413749419285,
+            "near_samples": 11,
+            "below_minus_1mm": 280,
+            "samples": 300
+          },
+          "little_1": {
+            "minimum_sdf_m": -0.02345403777374338,
+            "near_samples": 0,
+            "below_minus_1mm": 319,
+            "samples": 319
+          },
+          "little_2": {
+            "minimum_sdf_m": -0.014026055980721385,
+            "near_samples": 210,
+            "below_minus_1mm": 500,
+            "samples": 785
+          },
+          "thumb_0": {
+            "minimum_sdf_m": 9.146652436593794e-05,
+            "near_samples": 2,
+            "below_minus_1mm": 0,
+            "samples": 197
+          },
+          "thumb_1": {
+            "minimum_sdf_m": -0.011578067029489311,
+            "near_samples": 69,
+            "below_minus_1mm": 176,
+            "samples": 348
+          },
+          "thumb_2": {
+            "minimum_sdf_m": -0.016481218543208595,
+            "near_samples": 15,
+            "below_minus_1mm": 741,
+            "samples": 756
+          }
+        },
+        "cross_digit_bvh_candidates": {
+          "index-middle": 4,
+          "middle-ring": 5,
+          "ring-little": 8
+        },
+        "max_sampled_penetration_m": 0.02345403777374338,
+        "near_palm": true,
+        "near_thumb": true,
+        "near_multiple_sections": [
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "status": "MESH_INTERFERENCE"
+      },
+      "path_min_vertex_sdf_m": {
+        "approach": 0.0,
+        "closure": -0.029414787396149607
+      },
+      "disposition": "PATH_INTERFERENCE"
+    },
+    {
+      "case": "sphere",
+      "side": "left",
+      "object": {
+        "schema": "mk37.ues2.grasp_fixture/1",
+        "shape": {
+          "kind": "sphere",
+          "center_m": [
+            -0.0008393605070791528,
+            0.07866357250884028,
+            -0.03132594825710684
+          ],
+          "radius_m": 0.025,
+          "half_length_m": 0.039,
+          "orientation_xyzw": [
+            0.01099795524276119,
+            0.00465471415234638,
+            -0.7967161249126136,
+            0.604235711391562
+          ]
+        },
+        "world_center_m": [
+          0.10667132175158264,
+          -0.37239963926722397,
+          1.2806499749129514
+        ],
+        "world_orientation_xyzw": [
+          -0.5504769603705837,
+          -0.45555788197798514,
+          -0.3152864656298867,
+          -0.6245290840781632
+        ]
+      },
+      "placement": {
+        "position_error_m": 5.389712301907354e-05,
+        "orientation_error_deg": 0.00014546693667578584,
+        "status": "REACHED",
+        "approach": {
+          "position_error_m": 5.478075243048494e-05,
+          "orientation_error_deg": 0.007472211835285118,
+          "status": "REACHED"
+        },
+        "attempts": [
+          {
+            "position_error_m": 0.0,
+            "orientation_error_deg": 0.0,
+            "status": "REACHED",
+            "reseat_m": 0.0
+          },
+          {
+            "position_error_m": 1.6802190549754035e-05,
+            "orientation_error_deg": 5.3314966452679236e-05,
+            "status": "REACHED",
+            "reseat_m": 0.002
+          },
+          {
+            "position_error_m": 5.389712301907354e-05,
+            "orientation_error_deg": 0.00014546693667578584,
+            "status": "REACHED",
+            "reseat_m": 0.004
+          }
+        ]
+      },
+      "proxy": {
+        "schema": "mk37.ues2.wrap_feedback/1",
+        "object": {
+          "kind": "sphere",
+          "center_m": [
+            -0.0007908214375335777,
+            0.07889864265350102,
+            -0.035321232750727384
+          ],
+          "radius_m": 0.025,
+          "half_length_m": 0.039,
+          "orientation_xyzw": [
+            0.010997995979271034,
+            0.004653446247767644,
+            -0.7967161576193875,
+            0.6042356772904578
+          ]
+        },
+        "digits": {
+          "index": {
+            "segment_clearance_m": [
+              0.0018597787092872698,
+              0.00266373509113266,
+              0.0007929065463283388
+            ],
+            "near_segments": [
+              0,
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          },
+          "middle": {
+            "segment_clearance_m": [
+              0.0008271228057711447,
+              0.0007950795319634088,
+              0.0008771182476406758
+            ],
+            "near_segments": [
+              0,
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          },
+          "ring": {
+            "segment_clearance_m": [
+              0.0022188439565046583,
+              -0.00016805627848995655,
+              0.00011810267579340228
+            ],
+            "near_segments": [
+              0,
+              1,
+              2
+            ],
+            "penetration_m": 0.00016805627848995655
+          },
+          "little": {
+            "segment_clearance_m": [
+              -0.0012958506424745088,
+              -0.003387260675295895,
+              -0.0017443579304126065
+            ],
+            "near_segments": [],
+            "penetration_m": 0.003387260675295895
+          },
+          "thumb": {
+            "segment_clearance_m": [
+              0.019328491050202942,
+              0.0014823290913734072,
+              9.381914488411098e-05
+            ],
+            "near_segments": [
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          }
+        },
+        "self_overlap": [],
+        "opposed_digits": [
+          "middle",
+          "ring"
+        ],
+        "wrapped_digits": [
+          "index",
+          "middle",
+          "ring"
+        ],
+        "palm_clearance_m": 0.0034443800336117804,
+        "palm_near_points": 4,
+        "static_status": "PROXY_OVERLAP"
+      },
+      "mesh": {
+        "sections": {
+          "palm": {
+            "minimum_sdf_m": 0.0023441615503489582,
+            "near_samples": 4,
+            "below_minus_1mm": 0,
+            "samples": 733
+          },
+          "index_0": {
+            "minimum_sdf_m": -0.0031745769810326875,
+            "near_samples": 56,
+            "below_minus_1mm": 50,
+            "samples": 330
+          },
+          "index_1": {
+            "minimum_sdf_m": -0.002563682099839197,
+            "near_samples": 69,
+            "below_minus_1mm": 20,
+            "samples": 348
+          },
+          "index_2": {
+            "minimum_sdf_m": -0.0016425528334171671,
+            "near_samples": 133,
+            "below_minus_1mm": 14,
+            "samples": 756
+          },
+          "middle_0": {
+            "minimum_sdf_m": -0.006324628460533211,
+            "near_samples": 39,
+            "below_minus_1mm": 96,
+            "samples": 311
+          },
+          "middle_1": {
+            "minimum_sdf_m": -0.005198132294365835,
+            "near_samples": 58,
+            "below_minus_1mm": 56,
+            "samples": 348
+          },
+          "middle_2": {
+            "minimum_sdf_m": -0.0025179985382096683,
+            "near_samples": 129,
+            "below_minus_1mm": 34,
+            "samples": 756
+          },
+          "ring_0": {
+            "minimum_sdf_m": -0.005864667353674139,
+            "near_samples": 43,
+            "below_minus_1mm": 57,
+            "samples": 311
+          },
+          "ring_1": {
+            "minimum_sdf_m": -0.005864667353674139,
+            "near_samples": 64,
+            "below_minus_1mm": 71,
+            "samples": 348
+          },
+          "ring_2": {
+            "minimum_sdf_m": -0.003288147483252492,
+            "near_samples": 121,
+            "below_minus_1mm": 59,
+            "samples": 756
+          },
+          "little_0": {
+            "minimum_sdf_m": -0.0021497960404032145,
+            "near_samples": 56,
+            "below_minus_1mm": 16,
+            "samples": 300
+          },
+          "little_1": {
+            "minimum_sdf_m": -0.0036177305179817855,
+            "near_samples": 105,
+            "below_minus_1mm": 75,
+            "samples": 319
+          },
+          "little_2": {
+            "minimum_sdf_m": -0.0013290071149653013,
+            "near_samples": 59,
+            "below_minus_1mm": 2,
+            "samples": 785
+          },
+          "thumb_0": {
+            "minimum_sdf_m": 0.007003441046110552,
+            "near_samples": 0,
+            "below_minus_1mm": 0,
+            "samples": 197
+          },
+          "thumb_1": {
+            "minimum_sdf_m": -0.0028596152034675477,
+            "near_samples": 33,
+            "below_minus_1mm": 4,
+            "samples": 348
+          },
+          "thumb_2": {
+            "minimum_sdf_m": -0.0029843283396401056,
+            "near_samples": 98,
+            "below_minus_1mm": 36,
+            "samples": 756
+          }
+        },
+        "cross_digit_bvh_candidates": {},
+        "max_sampled_penetration_m": 0.006324628460533211,
+        "near_palm": true,
+        "near_thumb": true,
+        "near_multiple_sections": [
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "status": "MESH_INTERFERENCE"
+      },
+      "path_min_vertex_sdf_m": {
+        "approach": 0.0,
+        "closure": -0.006324628460533228
+      },
+      "disposition": "PATH_INTERFERENCE"
+    },
+    {
+      "case": "sphere",
+      "side": "right",
+      "object": {
+        "schema": "mk37.ues2.grasp_fixture/1",
+        "shape": {
+          "kind": "sphere",
+          "center_m": [
+            0.0008393657851322936,
+            0.07866361622311167,
+            -0.03132583414714934
+          ],
+          "radius_m": 0.025,
+          "half_length_m": 0.039,
+          "orientation_xyzw": [
+            0.016479896702052292,
+            0.004654856320030256,
+            0.5994026454600909,
+            0.8002644649944005
+          ]
+        },
+        "world_center_m": [
+          -0.10667141555496971,
+          -0.37239969335785283,
+          1.2806500893218402
+        ],
+        "world_orientation_xyzw": [
+          -0.6594535374790208,
+          0.2886502020939078,
+          0.47166251182554236,
+          -0.5092509869170327
+        ]
+      },
+      "placement": {
+        "position_error_m": 5.3897064861890994e-05,
+        "orientation_error_deg": 0.00014546910276534873,
+        "status": "REACHED",
+        "approach": {
+          "position_error_m": 5.478069290938059e-05,
+          "orientation_error_deg": 0.007472296264502693,
+          "status": "REACHED"
+        },
+        "attempts": [
+          {
+            "position_error_m": 0.0,
+            "orientation_error_deg": 0.0,
+            "status": "REACHED",
+            "reseat_m": 0.0
+          },
+          {
+            "position_error_m": 1.6802164699140535e-05,
+            "orientation_error_deg": 5.331534514266324e-05,
+            "status": "REACHED",
+            "reseat_m": 0.002
+          },
+          {
+            "position_error_m": 5.3897064861890994e-05,
+            "orientation_error_deg": 0.00014546910276534873,
+            "status": "REACHED",
+            "reseat_m": 0.004
+          }
+        ]
+      },
+      "proxy": {
+        "schema": "mk37.ues2.wrap_feedback/1",
+        "object": {
+          "kind": "sphere",
+          "center_m": [
+            0.0007908272476491399,
+            0.07889869212002965,
+            -0.03532111836806675
+          ],
+          "radius_m": 0.025,
+          "half_length_m": 0.039,
+          "orientation_xyzw": [
+            0.01647958623353074,
+            0.004656086597366771,
+            0.5994026765914799,
+            0.8002644409132142
+          ]
+        },
+        "digits": {
+          "index": {
+            "segment_clearance_m": [
+              0.001859805883077023,
+              0.002663668047671745,
+              0.0007929017793298831
+            ],
+            "near_segments": [
+              0,
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          },
+          "middle": {
+            "segment_clearance_m": [
+              0.0008271168537323246,
+              0.0007951020524618367,
+              0.0008771167894430993
+            ],
+            "near_segments": [
+              0,
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          },
+          "ring": {
+            "segment_clearance_m": [
+              0.0022188820887073663,
+              -0.00016806518914260632,
+              0.00011809262580430441
+            ],
+            "near_segments": [
+              0,
+              1,
+              2
+            ],
+            "penetration_m": 0.00016806518914260632
+          },
+          "little": {
+            "segment_clearance_m": [
+              -0.0012957315120995828,
+              -0.0033872312598880114,
+              -0.0017443613640996496
+            ],
+            "near_segments": [],
+            "penetration_m": 0.0033872312598880114
+          },
+          "thumb": {
+            "segment_clearance_m": [
+              0.019328516881874175,
+              0.0014822775208438175,
+              9.411488850093967e-05
+            ],
+            "near_segments": [
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          }
+        },
+        "self_overlap": [],
+        "opposed_digits": [
+          "middle",
+          "ring"
+        ],
+        "wrapped_digits": [
+          "index",
+          "middle",
+          "ring"
+        ],
+        "palm_clearance_m": 0.0034443801502094563,
+        "palm_near_points": 4,
+        "static_status": "PROXY_OVERLAP"
+      },
+      "mesh": {
+        "sections": {
+          "palm": {
+            "minimum_sdf_m": 0.0023438574928857127,
+            "near_samples": 4,
+            "below_minus_1mm": 0,
+            "samples": 733
+          },
+          "index_0": {
+            "minimum_sdf_m": -0.003175035879930798,
+            "near_samples": 56,
+            "below_minus_1mm": 50,
+            "samples": 330
+          },
+          "index_1": {
+            "minimum_sdf_m": -0.002564073998542929,
+            "near_samples": 69,
+            "below_minus_1mm": 20,
+            "samples": 348
+          },
+          "index_2": {
+            "minimum_sdf_m": -0.0016426735878108736,
+            "near_samples": 133,
+            "below_minus_1mm": 14,
+            "samples": 756
+          },
+          "middle_0": {
+            "minimum_sdf_m": -0.006324872581862012,
+            "near_samples": 39,
+            "below_minus_1mm": 96,
+            "samples": 311
+          },
+          "middle_1": {
+            "minimum_sdf_m": -0.005198229776827393,
+            "near_samples": 58,
+            "below_minus_1mm": 56,
+            "samples": 348
+          },
+          "middle_2": {
+            "minimum_sdf_m": -0.002518146303405879,
+            "near_samples": 129,
+            "below_minus_1mm": 34,
+            "samples": 756
+          },
+          "ring_0": {
+            "minimum_sdf_m": -0.0058647173218077005,
+            "near_samples": 43,
+            "below_minus_1mm": 57,
+            "samples": 311
+          },
+          "ring_1": {
+            "minimum_sdf_m": -0.0058647173218077005,
+            "near_samples": 64,
+            "below_minus_1mm": 71,
+            "samples": 348
+          },
+          "ring_2": {
+            "minimum_sdf_m": -0.003287981200059544,
+            "near_samples": 121,
+            "below_minus_1mm": 59,
+            "samples": 756
+          },
+          "little_0": {
+            "minimum_sdf_m": -0.002149241489918477,
+            "near_samples": 56,
+            "below_minus_1mm": 16,
+            "samples": 300
+          },
+          "little_1": {
+            "minimum_sdf_m": -0.003617442591100046,
+            "near_samples": 105,
+            "below_minus_1mm": 75,
+            "samples": 319
+          },
+          "little_2": {
+            "minimum_sdf_m": -0.001328804299094384,
+            "near_samples": 59,
+            "below_minus_1mm": 2,
+            "samples": 785
+          },
+          "thumb_0": {
+            "minimum_sdf_m": 0.007003505218156854,
+            "near_samples": 0,
+            "below_minus_1mm": 0,
+            "samples": 197
+          },
+          "thumb_1": {
+            "minimum_sdf_m": -0.002859795066847883,
+            "near_samples": 33,
+            "below_minus_1mm": 4,
+            "samples": 348
+          },
+          "thumb_2": {
+            "minimum_sdf_m": -0.0029844162879250555,
+            "near_samples": 98,
+            "below_minus_1mm": 36,
+            "samples": 756
+          }
+        },
+        "cross_digit_bvh_candidates": {},
+        "max_sampled_penetration_m": 0.006324872581862012,
+        "near_palm": true,
+        "near_thumb": true,
+        "near_multiple_sections": [
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "status": "MESH_INTERFERENCE"
+      },
+      "path_min_vertex_sdf_m": {
+        "approach": 0.0,
+        "closure": -0.006324872581861988
+      },
+      "disposition": "PATH_INTERFERENCE"
+    },
+    {
+      "case": "tilted-box",
+      "side": "left",
+      "object": {
+        "schema": "mk37.ues2.grasp_fixture/1",
+        "shape": {
+          "kind": "box",
+          "center_m": [
+            -0.0008967315465221058,
+            0.07547725660105653,
+            -0.027473144148455912
+          ],
+          "radius_m": 0.021,
+          "half_length_m": 0.041,
+          "orientation_xyzw": [
+            0.016479834926754894,
+            -0.004654714152346381,
+            -0.5994026317630056,
+            0.8002644773526623
+          ]
+        },
+        "world_center_m": [
+          0.11150612206190189,
+          -0.3711263680393965,
+          1.2807090201475078
+        ],
+        "world_orientation_xyzw": [
+          -0.6594535016846398,
+          -0.28865036047298837,
+          -0.4716626701260124,
+          -0.5092507968813413
+        ]
+      },
+      "placement": {
+        "position_error_m": 1.6802190549754035e-05,
+        "orientation_error_deg": 5.3314966452679236e-05,
+        "status": "REACHED",
+        "approach": {
+          "position_error_m": 5.478075243048494e-05,
+          "orientation_error_deg": 0.007472211835285118,
+          "status": "REACHED"
+        },
+        "attempts": [
+          {
+            "position_error_m": 0.0,
+            "orientation_error_deg": 0.0,
+            "status": "REACHED",
+            "reseat_m": 0.0
+          },
+          {
+            "position_error_m": 1.6802190549754035e-05,
+            "orientation_error_deg": 5.3314966452679236e-05,
+            "status": "REACHED",
+            "reseat_m": 0.002
+          },
+          {
+            "position_error_m": 5.389712301907354e-05,
+            "orientation_error_deg": 0.00014546693667578584,
+            "status": "REACHED",
+            "reseat_m": 0.004
+          }
+        ]
+      },
+      "proxy": {
+        "schema": "mk37.ues2.wrap_feedback/1",
+        "object": {
+          "kind": "box",
+          "center_m": [
+            -0.0008643254308604003,
+            0.0755874179574967,
+            -0.029467850125378413
+          ],
+          "radius_m": 0.021,
+          "half_length_m": 0.041,
+          "orientation_xyzw": [
+            0.01647987694009298,
+            -0.004655175040938153,
+            -0.5994026682473026,
+            0.8002644464796571
+          ]
+        },
+        "digits": {
+          "index": {
+            "segment_clearance_m": [
+              -0.0014583933789111625,
+              0.0008503143252105117,
+              0.0006215187491061111
+            ],
+            "near_segments": [
+              1,
+              2
+            ],
+            "penetration_m": 0.0014583933789111625
+          },
+          "middle": {
+            "segment_clearance_m": [
+              -0.00037166810953808815,
+              0.0011594140658910098,
+              -0.0023908895375304084
+            ],
+            "near_segments": [
+              0,
+              1
+            ],
+            "penetration_m": 0.0023908895375304084
+          },
+          "ring": {
+            "segment_clearance_m": [
+              -0.0001641260617984419,
+              0.0011990522453825814,
+              -0.0014781224630379154
+            ],
+            "near_segments": [
+              0,
+              1
+            ],
+            "penetration_m": 0.0014781224630379154
+          },
+          "little": {
+            "segment_clearance_m": [
+              -0.002712655996137077,
+              0.0017366865243030188,
+              0.0012170257291032154
+            ],
+            "near_segments": [
+              1,
+              2
+            ],
+            "penetration_m": 0.002712655996137077
+          },
+          "thumb": {
+            "segment_clearance_m": [
+              0.010869665829986944,
+              0.00107360945052288,
+              0.0010269209569255056
+            ],
+            "near_segments": [
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          }
+        },
+        "self_overlap": [],
+        "opposed_digits": [
+          "middle",
+          "ring",
+          "little"
+        ],
+        "wrapped_digits": [
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "palm_clearance_m": 4.520146209059314e-05,
+        "palm_near_points": 15,
+        "static_status": "PROXY_OVERLAP"
+      },
+      "mesh": {
+        "sections": {
+          "palm": {
+            "minimum_sdf_m": -0.0037409270294588674,
+            "near_samples": 70,
+            "below_minus_1mm": 59,
+            "samples": 733
+          },
+          "index_0": {
+            "minimum_sdf_m": -0.004994510452293464,
+            "near_samples": 52,
+            "below_minus_1mm": 85,
+            "samples": 330
+          },
+          "index_1": {
+            "minimum_sdf_m": -0.0030882410305755337,
+            "near_samples": 66,
+            "below_minus_1mm": 52,
+            "samples": 348
+          },
+          "index_2": {
+            "minimum_sdf_m": -0.003064299182195092,
+            "near_samples": 143,
+            "below_minus_1mm": 51,
+            "samples": 756
+          },
+          "middle_0": {
+            "minimum_sdf_m": -0.005681299026228636,
+            "near_samples": 32,
+            "below_minus_1mm": 61,
+            "samples": 311
+          },
+          "middle_1": {
+            "minimum_sdf_m": -0.0032944969642295964,
+            "near_samples": 67,
+            "below_minus_1mm": 13,
+            "samples": 348
+          },
+          "middle_2": {
+            "minimum_sdf_m": -0.0046244291014081555,
+            "near_samples": 246,
+            "below_minus_1mm": 170,
+            "samples": 756
+          },
+          "ring_0": {
+            "minimum_sdf_m": -0.005102041201164649,
+            "near_samples": 37,
+            "below_minus_1mm": 61,
+            "samples": 311
+          },
+          "ring_1": {
+            "minimum_sdf_m": -0.0037504149530884455,
+            "near_samples": 68,
+            "below_minus_1mm": 23,
+            "samples": 348
+          },
+          "ring_2": {
+            "minimum_sdf_m": -0.004516610134743082,
+            "near_samples": 155,
+            "below_minus_1mm": 151,
+            "samples": 756
+          },
+          "little_0": {
+            "minimum_sdf_m": -0.005639457878636681,
+            "near_samples": 57,
+            "below_minus_1mm": 64,
+            "samples": 300
+          },
+          "little_1": {
+            "minimum_sdf_m": -0.001514288037363025,
+            "near_samples": 93,
+            "below_minus_1mm": 4,
+            "samples": 319
+          },
+          "little_2": {
+            "minimum_sdf_m": -0.001514288037363025,
+            "near_samples": 203,
+            "below_minus_1mm": 17,
+            "samples": 785
+          },
+          "thumb_0": {
+            "minimum_sdf_m": 0.002563184403046459,
+            "near_samples": 1,
+            "below_minus_1mm": 0,
+            "samples": 197
+          },
+          "thumb_1": {
+            "minimum_sdf_m": 0.0006730202426504482,
+            "near_samples": 38,
+            "below_minus_1mm": 0,
+            "samples": 348
+          },
+          "thumb_2": {
+            "minimum_sdf_m": 0.0006730202426504482,
+            "near_samples": 69,
+            "below_minus_1mm": 0,
+            "samples": 756
+          }
+        },
+        "cross_digit_bvh_candidates": {
+          "index-middle": 17
+        },
+        "max_sampled_penetration_m": 0.005681299026228636,
+        "near_palm": true,
+        "near_thumb": true,
+        "near_multiple_sections": [
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "status": "MESH_INTERFERENCE"
+      },
+      "path_min_vertex_sdf_m": {
+        "approach": 0.0,
+        "closure": -0.005639457878636667
+      },
+      "disposition": "PATH_INTERFERENCE"
+    },
+    {
+      "case": "tilted-box",
+      "side": "right",
+      "object": {
+        "schema": "mk37.ues2.grasp_fixture/1",
+        "shape": {
+          "kind": "box",
+          "center_m": [
+            0.0008967362377879325,
+            0.07547729472783904,
+            -0.02747303465068892
+          ],
+          "radius_m": 0.021,
+          "half_length_m": 0.041,
+          "orientation_xyzw": [
+            0.010997704168153488,
+            -0.004654856320030256,
+            0.7967161280812689,
+            0.6042357106881889
+          ]
+        },
+        "world_center_m": [
+          -0.11150621465398484,
+          -0.37112641763024695,
+          1.2807091367066448
+        ],
+        "world_orientation_xyzw": [
+          -0.5504768179546163,
+          0.4555575267153449,
+          0.3152863921931645,
+          -0.6245295058244854
+        ]
+      },
+      "placement": {
+        "position_error_m": 0.0,
+        "orientation_error_deg": 0.0,
+        "status": "REACHED",
+        "approach": {
+          "position_error_m": 5.478069290938059e-05,
+          "orientation_error_deg": 0.007472296264502693,
+          "status": "REACHED"
+        },
+        "attempts": [
+          {
+            "position_error_m": 0.0,
+            "orientation_error_deg": 0.0,
+            "status": "REACHED",
+            "reseat_m": 0.0
+          },
+          {
+            "position_error_m": 1.6802164699140535e-05,
+            "orientation_error_deg": 5.331534514266324e-05,
+            "status": "REACHED",
+            "reseat_m": 0.002
+          },
+          {
+            "position_error_m": 5.3897064861890994e-05,
+            "orientation_error_deg": 0.00014546910276534873,
+            "status": "REACHED",
+            "reseat_m": 0.004
+          }
+        ]
+      },
+      "proxy": {
+        "schema": "mk37.ues2.wrap_feedback/1",
+        "object": {
+          "kind": "box",
+          "center_m": [
+            0.0008967362377878749,
+            0.07547729472783901,
+            -0.027473034650688986
+          ],
+          "radius_m": 0.021,
+          "half_length_m": 0.041,
+          "orientation_xyzw": [
+            0.010997704168153433,
+            -0.004654856320030154,
+            0.7967161280812689,
+            0.604235710688189
+          ]
+        },
+        "digits": {
+          "index": {
+            "segment_clearance_m": [
+              -0.003202029635542868,
+              0.00950222179777701,
+              0.005023020806462281
+            ],
+            "near_segments": [],
+            "penetration_m": 0.003202029635542868
+          },
+          "middle": {
+            "segment_clearance_m": [
+              8.601865385636162e-05,
+              0.004943514742150751,
+              0.000807459244843098
+            ],
+            "near_segments": [
+              0,
+              2
+            ],
+            "penetration_m": 0.0
+          },
+          "ring": {
+            "segment_clearance_m": [
+              0.0005225343985932329,
+              0.002030633121083469,
+              0.0006599748362975562
+            ],
+            "near_segments": [
+              0,
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          },
+          "little": {
+            "segment_clearance_m": [
+              -0.01618968396920284,
+              -0.016189701415158776,
+              -8.4905335917599e-05
+            ],
+            "near_segments": [
+              2
+            ],
+            "penetration_m": 0.016189701415158776
+          },
+          "thumb": {
+            "segment_clearance_m": [
+              0.005101801749732303,
+              -0.00041102447974932736,
+              -0.0008877370518812818
+            ],
+            "near_segments": [
+              1,
+              2
+            ],
+            "penetration_m": 0.0008877370518812818
+          }
+        },
+        "self_overlap": [],
+        "opposed_digits": [
+          "middle"
+        ],
+        "wrapped_digits": [
+          "middle",
+          "ring"
+        ],
+        "palm_clearance_m": -0.002268026580426255,
+        "palm_near_points": 15,
+        "static_status": "PROXY_OVERLAP"
+      },
+      "mesh": {
+        "sections": {
+          "palm": {
+            "minimum_sdf_m": -0.004774992864234707,
+            "near_samples": 43,
+            "below_minus_1mm": 96,
+            "samples": 733
+          },
+          "index_0": {
+            "minimum_sdf_m": -0.005343118449357118,
+            "near_samples": 45,
+            "below_minus_1mm": 56,
+            "samples": 330
+          },
+          "index_1": {
+            "minimum_sdf_m": 0.004782137398325337,
+            "near_samples": 0,
+            "below_minus_1mm": 0,
+            "samples": 348
+          },
+          "index_2": {
+            "minimum_sdf_m": 0.002719522099506679,
+            "near_samples": 9,
+            "below_minus_1mm": 0,
+            "samples": 756
+          },
+          "middle_0": {
+            "minimum_sdf_m": -0.006191446728209213,
+            "near_samples": 22,
+            "below_minus_1mm": 59,
+            "samples": 311
+          },
+          "middle_1": {
+            "minimum_sdf_m": 6.744596038199199e-05,
+            "near_samples": 21,
+            "below_minus_1mm": 0,
+            "samples": 348
+          },
+          "middle_2": {
+            "minimum_sdf_m": -0.0015859973214038883,
+            "near_samples": 193,
+            "below_minus_1mm": 21,
+            "samples": 756
+          },
+          "ring_0": {
+            "minimum_sdf_m": -0.007712483464403598,
+            "near_samples": 55,
+            "below_minus_1mm": 96,
+            "samples": 311
+          },
+          "ring_1": {
+            "minimum_sdf_m": -0.003313634572705358,
+            "near_samples": 69,
+            "below_minus_1mm": 46,
+            "samples": 348
+          },
+          "ring_2": {
+            "minimum_sdf_m": -0.002195064668156752,
+            "near_samples": 160,
+            "below_minus_1mm": 61,
+            "samples": 756
+          },
+          "little_0": {
+            "minimum_sdf_m": -0.01606591159395434,
+            "near_samples": 13,
+            "below_minus_1mm": 283,
+            "samples": 300
+          },
+          "little_1": {
+            "minimum_sdf_m": -0.013223016581890174,
+            "near_samples": 109,
+            "below_minus_1mm": 107,
+            "samples": 319
+          },
+          "little_2": {
+            "minimum_sdf_m": 0.0023233165795730655,
+            "near_samples": 2,
+            "below_minus_1mm": 0,
+            "samples": 785
+          },
+          "thumb_0": {
+            "minimum_sdf_m": -0.004774992864234707,
+            "near_samples": 17,
+            "below_minus_1mm": 7,
+            "samples": 197
+          },
+          "thumb_1": {
+            "minimum_sdf_m": -0.0036481452521788457,
+            "near_samples": 66,
+            "below_minus_1mm": 52,
+            "samples": 348
+          },
+          "thumb_2": {
+            "minimum_sdf_m": -0.0026130075095261544,
+            "near_samples": 60,
+            "below_minus_1mm": 23,
+            "samples": 756
+          }
+        },
+        "cross_digit_bvh_candidates": {
+          "index-middle": 9,
+          "middle-ring": 1
+        },
+        "max_sampled_penetration_m": 0.01606591159395434,
+        "near_palm": true,
+        "near_thumb": true,
+        "near_multiple_sections": [
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "status": "MESH_INTERFERENCE"
+      },
+      "path_min_vertex_sdf_m": {
+        "approach": 0.0,
+        "closure": -0.017985061786234643
+      },
+      "disposition": "PATH_INTERFERENCE"
+    },
+    {
+      "case": "short-box",
+      "side": "left",
+      "object": {
+        "schema": "mk37.ues2.grasp_fixture/1",
+        "shape": {
+          "kind": "box",
+          "center_m": [
+            -0.001014560347280567,
+            0.08128065814931341,
+            -0.023194517401075244
+          ],
+          "radius_m": 0.017,
+          "half_length_m": 0.028,
+          "orientation_xyzw": [
+            0.008500897776642105,
+            0.008374084792945501,
+            -0.8599551259773065,
+            0.5102301350824221
+          ]
+        },
+        "world_center_m": [
+          0.11295457131355828,
+          -0.37817645123098953,
+          1.2802636868375097
+        ],
+        "world_orientation_xyzw": [
+          -0.49342425488079555,
+          -0.513929997026776,
+          -0.2440205413142269,
+          -0.6579228209053867
+        ]
+      },
+      "placement": {
+        "position_error_m": 5.389712301907354e-05,
+        "orientation_error_deg": 0.00014546693667578584,
+        "status": "REACHED",
+        "approach": {
+          "position_error_m": 5.478075243048494e-05,
+          "orientation_error_deg": 0.007472211835285118,
+          "status": "REACHED"
+        },
+        "attempts": [
+          {
+            "position_error_m": 0.0,
+            "orientation_error_deg": 0.0,
+            "status": "REACHED",
+            "reseat_m": 0.0
+          },
+          {
+            "position_error_m": 1.6802190549754035e-05,
+            "orientation_error_deg": 5.3314966452679236e-05,
+            "status": "REACHED",
+            "reseat_m": 0.002
+          },
+          {
+            "position_error_m": 5.389712301907354e-05,
+            "orientation_error_deg": 0.00014546693667578584,
+            "status": "REACHED",
+            "reseat_m": 0.004
+          }
+        ]
+      },
+      "proxy": {
+        "schema": "mk37.ues2.wrap_feedback/1",
+        "object": {
+          "kind": "box",
+          "center_m": [
+            -0.0009660339366829064,
+            0.08151574433953483,
+            -0.02718980733170636
+          ],
+          "radius_m": 0.017,
+          "half_length_m": 0.028,
+          "orientation_xyzw": [
+            0.008501081834012325,
+            0.008372829751191191,
+            -0.8599551586010923,
+            0.5102300976275111
+          ]
+        },
+        "digits": {
+          "index": {
+            "segment_clearance_m": [
+              0.00043277396503890644,
+              0.0078505986216773,
+              0.0013951508868451498
+            ],
+            "near_segments": [
+              0,
+              2
+            ],
+            "penetration_m": 0.0
+          },
+          "middle": {
+            "segment_clearance_m": [
+              0.0006034641061331046,
+              0.0030868223696019883,
+              0.0007337057653553714
+            ],
+            "near_segments": [
+              0,
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          },
+          "ring": {
+            "segment_clearance_m": [
+              -0.01262335829002712,
+              -0.012623321900862787,
+              0.006812870307794702
+            ],
+            "near_segments": [],
+            "penetration_m": 0.01262335829002712
+          },
+          "little": {
+            "segment_clearance_m": [
+              -0.002288824756118947,
+              -0.0022889446985840042,
+              0.0035766583927425493
+            ],
+            "near_segments": [
+              2
+            ],
+            "penetration_m": 0.0022889446985840042
+          },
+          "thumb": {
+            "segment_clearance_m": [
+              0.013040562981883452,
+              -6.351843952058945e-05,
+              -0.0003037859891949577
+            ],
+            "near_segments": [
+              1,
+              2
+            ],
+            "penetration_m": 0.0003037859891949577
+          }
+        },
+        "self_overlap": [],
+        "opposed_digits": [],
+        "wrapped_digits": [
+          "index",
+          "middle"
+        ],
+        "palm_clearance_m": 0.001376502412669265,
+        "palm_near_points": 12,
+        "static_status": "PROXY_OVERLAP"
+      },
+      "mesh": {
+        "sections": {
+          "palm": {
+            "minimum_sdf_m": 0.0002197401679232755,
+            "near_samples": 55,
+            "below_minus_1mm": 0,
+            "samples": 733
+          },
+          "index_0": {
+            "minimum_sdf_m": -0.003250963149856862,
+            "near_samples": 49,
+            "below_minus_1mm": 38,
+            "samples": 330
+          },
+          "index_1": {
+            "minimum_sdf_m": 0.0031795948940963638,
+            "near_samples": 0,
+            "below_minus_1mm": 0,
+            "samples": 348
+          },
+          "index_2": {
+            "minimum_sdf_m": -0.001126883322478317,
+            "near_samples": 169,
+            "below_minus_1mm": 3,
+            "samples": 756
+          },
+          "middle_0": {
+            "minimum_sdf_m": -0.005236660358033012,
+            "near_samples": 53,
+            "below_minus_1mm": 48,
+            "samples": 311
+          },
+          "middle_1": {
+            "minimum_sdf_m": -0.0012500048047998612,
+            "near_samples": 73,
+            "below_minus_1mm": 2,
+            "samples": 348
+          },
+          "middle_2": {
+            "minimum_sdf_m": -0.0016683652852282366,
+            "near_samples": 92,
+            "below_minus_1mm": 26,
+            "samples": 756
+          },
+          "ring_0": {
+            "minimum_sdf_m": -0.012549588470706488,
+            "near_samples": 102,
+            "below_minus_1mm": 158,
+            "samples": 311
+          },
+          "ring_1": {
+            "minimum_sdf_m": -0.009727169675080024,
+            "near_samples": 40,
+            "below_minus_1mm": 43,
+            "samples": 348
+          },
+          "ring_2": {
+            "minimum_sdf_m": 0.00911595092036863,
+            "near_samples": 0,
+            "below_minus_1mm": 0,
+            "samples": 756
+          },
+          "little_0": {
+            "minimum_sdf_m": -0.0035588097584246126,
+            "near_samples": 98,
+            "below_minus_1mm": 33,
+            "samples": 300
+          },
+          "little_1": {
+            "minimum_sdf_m": -0.0007323028737705288,
+            "near_samples": 59,
+            "below_minus_1mm": 0,
+            "samples": 319
+          },
+          "little_2": {
+            "minimum_sdf_m": 0.005062932142161278,
+            "near_samples": 0,
+            "below_minus_1mm": 0,
+            "samples": 785
+          },
+          "thumb_0": {
+            "minimum_sdf_m": 0.0014714189457692179,
+            "near_samples": 1,
+            "below_minus_1mm": 0,
+            "samples": 197
+          },
+          "thumb_1": {
+            "minimum_sdf_m": -0.00022349532659852317,
+            "near_samples": 65,
+            "below_minus_1mm": 0,
+            "samples": 348
+          },
+          "thumb_2": {
+            "minimum_sdf_m": 0.0008654366909869454,
+            "near_samples": 36,
+            "below_minus_1mm": 0,
+            "samples": 756
+          }
+        },
+        "cross_digit_bvh_candidates": {
+          "index-middle": 7,
+          "middle-ring": 5
+        },
+        "max_sampled_penetration_m": 0.012549588470706488,
+        "near_palm": true,
+        "near_thumb": true,
+        "near_multiple_sections": [
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "status": "MESH_INTERFERENCE"
+      },
+      "path_min_vertex_sdf_m": {
+        "approach": 0.0,
+        "closure": -0.01650431865409619
+      },
+      "disposition": "PATH_INTERFERENCE"
+    },
+    {
+      "case": "short-box",
+      "side": "right",
+      "object": {
+        "schema": "mk37.ues2.grasp_fixture/1",
+        "shape": {
+          "kind": "box",
+          "center_m": [
+            0.0010145644787228603,
+            0.08128069007052048,
+            -0.02319439947084694
+          ],
+          "radius_m": 0.017,
+          "half_length_m": 0.028,
+          "orientation_xyzw": [
+            0.01836328738554695,
+            0.008374340560367654,
+            0.5049774010539813,
+            0.8628965665254101
+          ]
+        },
+        "world_center_m": [
+          -0.11295467067505423,
+          -0.37817649961926036,
+          1.280263806376198
+        ],
+        "world_orientation_xyzw": [
+          -0.6894791083279506,
+          0.21365418281307366,
+          0.5253496778786503,
+          -0.4505309815080097
+        ]
+      },
+      "placement": {
+        "position_error_m": 5.3897064861890994e-05,
+        "orientation_error_deg": 0.00014546910276534873,
+        "status": "REACHED",
+        "approach": {
+          "position_error_m": 5.478069290938059e-05,
+          "orientation_error_deg": 0.007472296264502693,
+          "status": "REACHED"
+        },
+        "attempts": [
+          {
+            "position_error_m": 0.0,
+            "orientation_error_deg": 0.0,
+            "status": "REACHED",
+            "reseat_m": 0.0
+          },
+          {
+            "position_error_m": 1.6802164699140535e-05,
+            "orientation_error_deg": 5.331534514266324e-05,
+            "status": "REACHED",
+            "reseat_m": 0.002
+          },
+          {
+            "position_error_m": 5.3897064861890994e-05,
+            "orientation_error_deg": 0.00014546910276534873,
+            "status": "REACHED",
+            "reseat_m": 0.004
+          }
+        ]
+      },
+      "proxy": {
+        "schema": "mk37.ues2.wrap_feedback/1",
+        "object": {
+          "kind": "box",
+          "center_m": [
+            0.0009660386001901552,
+            0.08151578201339557,
+            -0.027189689128875014
+          ],
+          "radius_m": 0.017,
+          "half_length_m": 0.028,
+          "orientation_xyzw": [
+            0.01836283961942611,
+            0.008375527894705968,
+            0.5049774308422222,
+            0.8628965470979617
+          ]
+        },
+        "digits": {
+          "index": {
+            "segment_clearance_m": [
+              -0.013017418999805217,
+              -0.009049783544193987,
+              0.007208843386280992
+            ],
+            "near_segments": [],
+            "penetration_m": 0.013017418999805217
+          },
+          "middle": {
+            "segment_clearance_m": [
+              0.00040138080191354057,
+              0.0012264430568909345,
+              -0.0008572172448932346
+            ],
+            "near_segments": [
+              0,
+              1,
+              2
+            ],
+            "penetration_m": 0.0008572172448932346
+          },
+          "ring": {
+            "segment_clearance_m": [
+              0.0007955826403363009,
+              0.004938425274740883,
+              0.0008471246855961635
+            ],
+            "near_segments": [
+              0,
+              2
+            ],
+            "penetration_m": 0.0
+          },
+          "little": {
+            "segment_clearance_m": [
+              -0.008621989608644957,
+              -0.00908630673731559,
+              -0.0038218023849946985
+            ],
+            "near_segments": [],
+            "penetration_m": 0.00908630673731559
+          },
+          "thumb": {
+            "segment_clearance_m": [
+              0.02290413815112645,
+              0.0009726706359320563,
+              0.0008775658401606436
+            ],
+            "near_segments": [
+              1,
+              2
+            ],
+            "penetration_m": 0.0
+          }
+        },
+        "self_overlap": [],
+        "opposed_digits": [
+          "middle",
+          "ring"
+        ],
+        "wrapped_digits": [
+          "middle",
+          "ring"
+        ],
+        "palm_clearance_m": 0.00172423568215406,
+        "palm_near_points": 12,
+        "static_status": "PROXY_OVERLAP"
+      },
+      "mesh": {
+        "sections": {
+          "palm": {
+            "minimum_sdf_m": 0.000534519875812914,
+            "near_samples": 48,
+            "below_minus_1mm": 0,
+            "samples": 733
+          },
+          "index_0": {
+            "minimum_sdf_m": -0.015731960021341862,
+            "near_samples": 31,
+            "below_minus_1mm": 274,
+            "samples": 330
+          },
+          "index_1": {
+            "minimum_sdf_m": -0.011961257396855825,
+            "near_samples": 46,
+            "below_minus_1mm": 56,
+            "samples": 348
+          },
+          "index_2": {
+            "minimum_sdf_m": 0.006633374062658726,
+            "near_samples": 0,
+            "below_minus_1mm": 0,
+            "samples": 756
+          },
+          "middle_0": {
+            "minimum_sdf_m": -0.005023967694595316,
+            "near_samples": 46,
+            "below_minus_1mm": 62,
+            "samples": 311
+          },
+          "middle_1": {
+            "minimum_sdf_m": -0.002970427038429457,
+            "near_samples": 77,
+            "below_minus_1mm": 20,
+            "samples": 348
+          },
+          "middle_2": {
+            "minimum_sdf_m": -0.003187693971086744,
+            "near_samples": 110,
+            "below_minus_1mm": 56,
+            "samples": 756
+          },
+          "ring_0": {
+            "minimum_sdf_m": -0.004970701149928501,
+            "near_samples": 36,
+            "below_minus_1mm": 55,
+            "samples": 311
+          },
+          "ring_1": {
+            "minimum_sdf_m": -6.858652375908714e-06,
+            "near_samples": 47,
+            "below_minus_1mm": 0,
+            "samples": 348
+          },
+          "ring_2": {
+            "minimum_sdf_m": -0.00148458408892458,
+            "near_samples": 123,
+            "below_minus_1mm": 9,
+            "samples": 756
+          },
+          "little_0": {
+            "minimum_sdf_m": -0.00881221139906773,
+            "near_samples": 80,
+            "below_minus_1mm": 177,
+            "samples": 300
+          },
+          "little_1": {
+            "minimum_sdf_m": -0.009065217374749798,
+            "near_samples": 96,
+            "below_minus_1mm": 173,
+            "samples": 319
+          },
+          "little_2": {
+            "minimum_sdf_m": -0.004169293360996938,
+            "near_samples": 228,
+            "below_minus_1mm": 59,
+            "samples": 785
+          },
+          "thumb_0": {
+            "minimum_sdf_m": 0.010747667200202673,
+            "near_samples": 0,
+            "below_minus_1mm": 0,
+            "samples": 197
+          },
+          "thumb_1": {
+            "minimum_sdf_m": 0.00032098115865474355,
+            "near_samples": 18,
+            "below_minus_1mm": 0,
+            "samples": 348
+          },
+          "thumb_2": {
+            "minimum_sdf_m": 0.00032098115865474355,
+            "near_samples": 89,
+            "below_minus_1mm": 0,
+            "samples": 756
+          }
+        },
+        "cross_digit_bvh_candidates": {},
+        "max_sampled_penetration_m": 0.015731960021341862,
+        "near_palm": true,
+        "near_thumb": true,
+        "near_multiple_sections": [
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "status": "MESH_INTERFERENCE"
+      },
+      "path_min_vertex_sdf_m": {
+        "approach": 0.0,
+        "closure": -0.01465855361369216
+      },
+      "disposition": "PATH_INTERFERENCE"
+    }
+  ],
+  "max_wrist_error_m": 5.075152625419617e-07,
+  "bind_max_error_m": 0.0,
+  "observed_grasp_samples": 1228,
+  "tick_samples": 1483,
+  "median_ms": 15.13370000066061,
+  "p95_ms": 20.2014299986331,
+  "max_ms": 52.319700000225566,
+  "five_additional_seeded_hand_combinations": true
+}

@@ -77,6 +77,18 @@ def _get_voice() -> str:
     return settings.get("tts_voice", "en-US-JennyNeural")
 
 
+def _create_kokoro_pipeline():
+    """Create an uncached local pipeline from the installed asset pair."""
+    from kokoro_onnx import Kokoro
+
+    resources_dir = BASE_DIR / "resources"
+    onnx_path = resources_dir / "kokoro-v1.0.onnx"
+    voices_path = resources_dir / "voices-v1.0.bin"
+    if not onnx_path.exists() or not voices_path.exists():
+        return None
+    return Kokoro(str(onnx_path), str(voices_path))
+
+
 def _get_kokoro_pipeline():
     """
     Lazy-load the Kokoro TTS pipeline (singleton).
@@ -95,17 +107,12 @@ def _get_kokoro_pipeline():
             return _kokoro_pipeline
 
         try:
-            from kokoro_onnx import Kokoro
-            resources_dir = BASE_DIR / "resources"
-            onnx_path = resources_dir / "kokoro-v1.0.onnx"
-            voices_path = resources_dir / "voices-v1.0.bin"
-
-            if not onnx_path.exists() or not voices_path.exists():
+            _kokoro_pipeline = _create_kokoro_pipeline()
+            if _kokoro_pipeline is None:
                 log.warning("⚠️ Kokoro ONNX model files missing in resources/")
                 _kokoro_available = False
                 return None
 
-            _kokoro_pipeline = Kokoro(str(onnx_path), str(voices_path))
             _kokoro_available = True
             log.info("🔊 Kokoro-ONNX pipeline loaded (local neural TTS)")
             return _kokoro_pipeline
@@ -120,6 +127,16 @@ def _get_kokoro_pipeline():
 
 
 # ── Kokoro-TTS (Primary — Local ONNX Neural) ───────────────────
+
+def _write_kokoro_wav(pipeline, text, output_path, *, voice, language):
+    import soundfile as sf
+
+    samples, sample_rate = pipeline.create(text, voice=voice, speed=1.0, lang=language)
+    if samples is None or len(samples) == 0:
+        return False
+    sf.write(output_path, samples, sample_rate)
+    return True
+
 
 def _kokoro_generate(text: str, output_path: str = None) -> str | None:
     """
@@ -147,22 +164,9 @@ def _kokoro_generate(text: str, output_path: str = None) -> str | None:
         tmp.close()
 
     try:
-        import soundfile as sf
-
-        # Generate audio (returns samples numpy array and sample rate)
-        samples, sample_rate = pipeline.create(
-            text,
-            voice=voice,
-            speed=1.0,
-            lang="en-us"
-        )
-
-        if samples is None or len(samples) == 0:
+        if not _write_kokoro_wav(pipeline, text, output_path, voice=voice, language="en-us"):
             log.warning("Kokoro-ONNX generated no audio for: '%s'", text[:50])
             return None
-
-        # Save as WAV
-        sf.write(output_path, samples, sample_rate)
 
         log.info("🔊 Kokoro-ONNX TTS: generated %s (%d bytes)",
                  output_path, Path(output_path).stat().st_size)

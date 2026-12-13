@@ -1,0 +1,25 @@
+test_backend_failure_and_unauthorized_write (test_motor.MotorTests.test_backend_failure_and_unauthorized_write) ... ok
+test_bad_hierarchy (test_motor.MotorTests.test_bad_hierarchy) ... ok
+test_clip_to_preview_bound (test_motor.MotorTests.test_clip_to_preview_bound) ... ok
+test_combined_position_and_orientation_across_regions (test_motor.MotorTests.test_combined_position_and_orientation_across_regions) ... ok
+test_complete_inventory (test_motor.MotorTests.test_complete_inventory) ... ok
+test_conflicting_subject_or_frame_dependency_rejected (test_motor.MotorTests.test_conflicting_subject_or_frame_dependency_rejected) ... ok
+test_control_action_wire_and_recovery (test_motor.MotorTests.test_control_action_wire_and_recovery) ... ok
+test_creation_rejects_bad_transforms (test_motor.MotorTests.test_creation_rejects_bad_transforms) ... ok
+test_determinism (test_motor.MotorTests.test_determinism) ... ok
+test_direct_relative_parent_delta_and_reset (test_motor.MotorTests.test_direct_relative_parent_delta_and_reset) ... ok
+test_full_pose_immutable (test_motor.MotorTests.test_full_pose_immutable) ... ok
+test_late_backend_cannot_publish_after_cancellation (test_motor.MotorTests.test_late_backend_cannot_publish_after_cancellation) ... ok
+test_motor_ownership_and_cancel_lifecycle (test_motor.MotorTests.test_motor_ownership_and_cancel_lifecycle) ... ok
+test_position_only_with_point (test_motor.MotorTests.test_position_only_with_point) ... ok
+test_reserved_objectives_are_typed_and_unavailable (test_motor.MotorTests.test_reserved_objectives_are_typed_and_unavailable) ... ok
+test_unknown_joint_and_inspection_only (test_motor.MotorTests.test_unknown_joint_and_inspection_only) ... ok
+test_unreachable_atomic_for_conflicting_position (test_motor.MotorTests.test_unreachable_atomic_for_conflicting_position) ... ok
+test_wire_round_trip_and_version_rejection (test_motor.MotorTests.test_wire_round_trip_and_version_rejection) ... ok
+test_refuses_stale_recipe_or_nonempty_output (test_motor.PublicationTests.test_refuses_stale_recipe_or_nonempty_output) ... ok
+test_saved_preview_cannot_contaminate_inputs (test_motor.PublicationTests.test_saved_preview_cannot_contaminate_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.973s
+
+OK

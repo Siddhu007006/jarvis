@@ -1,0 +1,446 @@
+{
+  "master_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+  "blender": "5.3.0",
+  "articulation": "PASS",
+  "owner_verdict": "NOT TESTED",
+  "anatomical_qualification": "PENDING",
+  "collision_qualification": "NOT QUALIFIED",
+  "affected_vertices": 133,
+  "native_position_max_error_m": 3.6319192324895717e-07,
+  "neutral_reset_max_error_m": 0.0,
+  "neutral": {
+    "mesh_displacement_mm": 0.0,
+    "patch_area_ratio_p05": 1.0,
+    "patch_area_ratio_median": 1.0,
+    "patch_area_ratio_p95": 1.0,
+    "overlap_candidates": {
+      "cloth1": 160,
+      "hair": 0
+    }
+  },
+  "cases": {
+    "neck-0--1": {
+      "visited_samples": 46,
+      "peak_displacement_mm": 107.84146118164062,
+      "peak_corrective_mm": 0.5371289596217563,
+      "corrected": {
+        "mesh_displacement_mm": 107.84146118164062,
+        "patch_area_ratio_p05": 0.681592583656311,
+        "patch_area_ratio_median": 0.9819737672805786,
+        "patch_area_ratio_p95": 1.3615492582321167,
+        "overlap_candidates": {
+          "cloth1": 507,
+          "hair": 0
+        }
+      },
+      "raw": {
+        "mesh_displacement_mm": 107.84146118164062,
+        "patch_area_ratio_p05": 0.6811110973358154,
+        "patch_area_ratio_median": 0.9825313091278076,
+        "patch_area_ratio_p95": 1.348650336265564,
+        "overlap_candidates": {
+          "cloth1": 455,
+          "hair": 0
+        }
+      },
+      "control": "PASS"
+    },
+    "neck-0-+1": {
+      "visited_samples": 46,
+      "peak_displacement_mm": 108.08690643310547,
+      "peak_corrective_mm": 0.5371289596220672,
+      "corrected": {
+        "mesh_displacement_mm": 108.08690643310547,
+        "patch_area_ratio_p05": 0.6656203866004944,
+        "patch_area_ratio_median": 1.0194586515426636,
+        "patch_area_ratio_p95": 1.294929027557373,
+        "overlap_candidates": {
+          "cloth1": 552,
+          "hair": 0
+        }
+      },
+      "raw": {
+        "mesh_displacement_mm": 108.08690643310547,
+        "patch_area_ratio_p05": 0.6722448468208313,
+        "patch_area_ratio_median": 1.0171873569488525,
+        "patch_area_ratio_p95": 1.3000807762145996,
+        "overlap_candidates": {
+          "cloth1": 532,
+          "hair": 0
+        }
+      },
+      "control": "PASS"
+    },
+    "neck-1--1": {
+      "visited_samples": 46,
+      "peak_displacement_mm": 33.74199676513672,
+      "peak_corrective_mm": 0.3206733646185268,
+      "corrected": {
+        "mesh_displacement_mm": 33.74199676513672,
+        "patch_area_ratio_p05": 0.8919401168823242,
+        "patch_area_ratio_median": 1.0005888938903809,
+        "patch_area_ratio_p95": 1.1069849729537964,
+        "overlap_candidates": {
+          "cloth1": 335,
+          "hair": 0
+        }
+      },
+      "raw": {
+        "mesh_displacement_mm": 33.74199676513672,
+        "patch_area_ratio_p05": 0.8965197801589966,
+        "patch_area_ratio_median": 1.0002444982528687,
+        "patch_area_ratio_p95": 1.1077789068222046,
+        "overlap_candidates": {
+          "cloth1": 286,
+          "hair": 0
+        }
+      },
+      "control": "PASS"
+    },
+    "neck-1-+1": {
+      "visited_samples": 46,
+      "peak_displacement_mm": 33.74199295043945,
+      "peak_corrective_mm": 0.3206733642332747,
+      "corrected": {
+        "mesh_displacement_mm": 33.74199295043945,
+        "patch_area_ratio_p05": 0.891940176486969,
+        "patch_area_ratio_median": 1.000589370727539,
+        "patch_area_ratio_p95": 1.1069899797439575,
+        "overlap_candidates": {
+          "cloth1": 335,
+          "hair": 0
+        }
+      },
+      "raw": {
+        "mesh_displacement_mm": 33.74199295043945,
+        "patch_area_ratio_p05": 0.8965210914611816,
+        "patch_area_ratio_median": 1.0002446174621582,
+        "patch_area_ratio_p95": 1.1077786684036255,
+        "overlap_candidates": {
+          "cloth1": 280,
+          "hair": 0
+        }
+      },
+      "control": "PASS"
+    },
+    "neck-2--1": {
+      "visited_samples": 46,
+      "peak_displacement_mm": 71.95964050292969,
+      "peak_corrective_mm": 0.281578015498326,
+      "corrected": {
+        "mesh_displacement_mm": 71.95964050292969,
+        "patch_area_ratio_p05": 0.8267147541046143,
+        "patch_area_ratio_median": 0.9999973773956299,
+        "patch_area_ratio_p95": 1.1692986488342285,
+        "overlap_candidates": {
+          "cloth1": 530,
+          "hair": 0
+        }
+      },
+      "raw": {
+        "mesh_displacement_mm": 71.95964050292969,
+        "patch_area_ratio_p05": 0.8292237520217896,
+        "patch_area_ratio_median": 0.9999973773956299,
+        "patch_area_ratio_p95": 1.164999008178711,
+        "overlap_candidates": {
+          "cloth1": 514,
+          "hair": 0
+        }
+      },
+      "control": "PASS"
+    },
+    "neck-2-+1": {
+      "visited_samples": 46,
+      "peak_displacement_mm": 71.95964050292969,
+      "peak_corrective_mm": 0.28157801565287827,
+      "corrected": {
+        "mesh_displacement_mm": 71.95964050292969,
+        "patch_area_ratio_p05": 0.826714813709259,
+        "patch_area_ratio_median": 0.9999982714653015,
+        "patch_area_ratio_p95": 1.1692986488342285,
+        "overlap_candidates": {
+          "cloth1": 532,
+          "hair": 0
+        }
+      },
+      "raw": {
+        "mesh_displacement_mm": 71.95964050292969,
+        "patch_area_ratio_p05": 0.8292235136032104,
+        "patch_area_ratio_median": 0.9999982714653015,
+        "patch_area_ratio_p95": 1.164999008178711,
+        "overlap_candidates": {
+          "cloth1": 518,
+          "hair": 0
+        }
+      },
+      "control": "PASS"
+    },
+    "head-0--1": {
+      "visited_samples": 46,
+      "peak_displacement_mm": 90.99467468261719,
+      "peak_corrective_mm": 0.5707890452732062,
+      "corrected": {
+        "mesh_displacement_mm": 90.99467468261719,
+        "patch_area_ratio_p05": 0.43087929487228394,
+        "patch_area_ratio_median": 1.0,
+        "patch_area_ratio_p95": 1.7307077646255493,
+        "overlap_candidates": {
+          "cloth1": 160,
+          "hair": 0
+        }
+      },
+      "raw": {
+        "mesh_displacement_mm": 90.99467468261719,
+        "patch_area_ratio_p05": 0.4459942877292633,
+        "patch_area_ratio_median": 1.0,
+        "patch_area_ratio_p95": 1.7123552560806274,
+        "overlap_candidates": {
+          "cloth1": 160,
+          "hair": 0
+        }
+      },
+      "control": "PASS"
+    },
+    "head-0-+1": {
+      "visited_samples": 46,
+      "peak_displacement_mm": 90.99478149414062,
+      "peak_corrective_mm": 0.5707890452738268,
+      "corrected": {
+        "mesh_displacement_mm": 90.99478149414062,
+        "patch_area_ratio_p05": 0.3426058888435364,
+        "patch_area_ratio_median": 1.0,
+        "patch_area_ratio_p95": 1.5985881090164185,
+        "overlap_candidates": {
+          "cloth1": 160,
+          "hair": 0
+        }
+      },
+      "raw": {
+        "mesh_displacement_mm": 90.99478149414062,
+        "patch_area_ratio_p05": 0.3436242640018463,
+        "patch_area_ratio_median": 1.0,
+        "patch_area_ratio_p95": 1.6018491983413696,
+        "overlap_candidates": {
+          "cloth1": 160,
+          "hair": 0
+        }
+      },
+      "control": "PASS"
+    },
+    "head-1--1": {
+      "visited_samples": 46,
+      "peak_displacement_mm": 68.12500762939453,
+      "peak_corrective_mm": 1.479853581984029,
+      "corrected": {
+        "mesh_displacement_mm": 68.12500762939453,
+        "patch_area_ratio_p05": 0.8169286251068115,
+        "patch_area_ratio_median": 1.0,
+        "patch_area_ratio_p95": 1.251644253730774,
+        "overlap_candidates": {
+          "cloth1": 160,
+          "hair": 0
+        }
+      },
+      "raw": {
+        "mesh_displacement_mm": 68.12500762939453,
+        "patch_area_ratio_p05": 0.8205717206001282,
+        "patch_area_ratio_median": 1.0,
+        "patch_area_ratio_p95": 1.2696568965911865,
+        "overlap_candidates": {
+          "cloth1": 160,
+          "hair": 0
+        }
+      },
+      "control": "PASS"
+    },
+    "head-1-+1": {
+      "visited_samples": 46,
+      "peak_displacement_mm": 68.12500762939453,
+      "peak_corrective_mm": 1.4798535819840661,
+      "corrected": {
+        "mesh_displacement_mm": 68.12500762939453,
+        "patch_area_ratio_p05": 0.8169156908988953,
+        "patch_area_ratio_median": 1.0,
+        "patch_area_ratio_p95": 1.2516441345214844,
+        "overlap_candidates": {
+          "cloth1": 160,
+          "hair": 0
+        }
+      },
+      "raw": {
+        "mesh_displacement_mm": 68.12500762939453,
+        "patch_area_ratio_p05": 0.8205560445785522,
+        "patch_area_ratio_median": 1.0,
+        "patch_area_ratio_p95": 1.269651174545288,
+        "overlap_candidates": {
+          "cloth1": 160,
+          "hair": 0
+        }
+      },
+      "control": "PASS"
+    },
+    "head-2--1": {
+      "visited_samples": 46,
+      "peak_displacement_mm": 48.5009880065918,
+      "peak_corrective_mm": 0.17015233459474985,
+      "corrected": {
+        "mesh_displacement_mm": 48.5009880065918,
+        "patch_area_ratio_p05": 0.6105503439903259,
+        "patch_area_ratio_median": 1.0,
+        "patch_area_ratio_p95": 1.389275312423706,
+        "overlap_candidates": {
+          "cloth1": 160,
+          "hair": 0
+        }
+      },
+      "raw": {
+        "mesh_displacement_mm": 48.5009880065918,
+        "patch_area_ratio_p05": 0.6141136884689331,
+        "patch_area_ratio_median": 1.0,
+        "patch_area_ratio_p95": 1.3876712322235107,
+        "overlap_candidates": {
+          "cloth1": 160,
+          "hair": 0
+        }
+      },
+      "control": "PASS"
+    },
+    "head-2-+1": {
+      "visited_samples": 46,
+      "peak_displacement_mm": 48.5009880065918,
+      "peak_corrective_mm": 0.17015233459477053,
+      "corrected": {
+        "mesh_displacement_mm": 48.5009880065918,
+        "patch_area_ratio_p05": 0.6105497479438782,
+        "patch_area_ratio_median": 1.0,
+        "patch_area_ratio_p95": 1.3892747163772583,
+        "overlap_candidates": {
+          "cloth1": 160,
+          "hair": 0
+        }
+      },
+      "raw": {
+        "mesh_displacement_mm": 48.5009880065918,
+        "patch_area_ratio_p05": 0.6141128540039062,
+        "patch_area_ratio_median": 1.0,
+        "patch_area_ratio_p95": 1.387670636177063,
+        "overlap_candidates": {
+          "cloth1": 160,
+          "hair": 0
+        }
+      },
+      "control": "PASS"
+    },
+    "combined-extension": {
+      "visited_samples": 35,
+      "peak_displacement_mm": 125.57964324951172,
+      "peak_corrective_mm": 0.6017415643596363,
+      "corrected": {
+        "mesh_displacement_mm": 125.57964324951172,
+        "patch_area_ratio_p05": 0.5819293260574341,
+        "patch_area_ratio_median": 1.0329880714416504,
+        "patch_area_ratio_p95": 1.3812475204467773,
+        "overlap_candidates": {
+          "cloth1": 509,
+          "hair": 0
+        }
+      },
+      "raw": {
+        "mesh_displacement_mm": 125.57964324951172,
+        "patch_area_ratio_p05": 0.5759191513061523,
+        "patch_area_ratio_median": 1.035865068435669,
+        "patch_area_ratio_p95": 1.3585988283157349,
+        "overlap_candidates": {
+          "cloth1": 496,
+          "hair": 0
+        }
+      },
+      "control": "PASS"
+    },
+    "combined-rotation": {
+      "visited_samples": 36,
+      "peak_displacement_mm": 80.42080688476562,
+      "peak_corrective_mm": 0.7754942661892271,
+      "corrected": {
+        "mesh_displacement_mm": 80.42080688476562,
+        "patch_area_ratio_p05": 0.6709309220314026,
+        "patch_area_ratio_median": 1.0123834609985352,
+        "patch_area_ratio_p95": 1.350616693496704,
+        "overlap_candidates": {
+          "cloth1": 272,
+          "hair": 0
+        }
+      },
+      "raw": {
+        "mesh_displacement_mm": 80.42080688476562,
+        "patch_area_ratio_p05": 0.6574435234069824,
+        "patch_area_ratio_median": 1.0228846073150635,
+        "patch_area_ratio_p95": 1.32101309299469,
+        "overlap_candidates": {
+          "cloth1": 260,
+          "hair": 0
+        }
+      },
+      "control": "PASS"
+    },
+    "thorax-and-arms": {
+      "visited_samples": 45,
+      "peak_displacement_mm": 469.64056396484375,
+      "peak_corrective_mm": 0.24627715950517728,
+      "corrected": {
+        "mesh_displacement_mm": 469.64056396484375,
+        "patch_area_ratio_p05": 0.754355251789093,
+        "patch_area_ratio_median": 0.9907206296920776,
+        "patch_area_ratio_p95": 1.2648625373840332,
+        "overlap_candidates": {
+          "cloth1": 450,
+          "hair": 0
+        }
+      },
+      "raw": {
+        "mesh_displacement_mm": 469.64056396484375,
+        "patch_area_ratio_p05": 0.7584989070892334,
+        "patch_area_ratio_median": 0.9878913164138794,
+        "patch_area_ratio_p95": 1.257676362991333,
+        "overlap_candidates": {
+          "cloth1": 448,
+          "hair": 0
+        }
+      },
+      "control": "PASS"
+    },
+    "orientation": {
+      "visited_samples": 31,
+      "peak_displacement_mm": 97.92439270019531,
+      "peak_corrective_mm": 0.43969812430311833,
+      "corrected": {
+        "mesh_displacement_mm": 97.92439270019531,
+        "patch_area_ratio_p05": 0.7179049849510193,
+        "patch_area_ratio_median": 1.0008457899093628,
+        "patch_area_ratio_p95": 1.2914625406265259,
+        "overlap_candidates": {
+          "cloth1": 466,
+          "hair": 0
+        }
+      },
+      "raw": {
+        "mesh_displacement_mm": 97.92439270019531,
+        "patch_area_ratio_p05": 0.7166554927825928,
+        "patch_area_ratio_median": 0.9957556128501892,
+        "patch_area_ratio_p95": 1.2795716524124146,
+        "overlap_candidates": {
+          "cloth1": 462,
+          "hair": 0
+        }
+      },
+      "control": "PASS",
+      "target_error_deg": 0.0017690544312996053
+    }
+  },
+  "samples": 699,
+  "motor_mirror_corrective_depsgraph_ms": {
+    "median": 12.406100000589504,
+    "p95": 17.884339998818177,
+    "max": 36.22440000071947
+  }
+}

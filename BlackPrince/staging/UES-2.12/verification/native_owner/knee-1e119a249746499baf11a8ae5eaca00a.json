@@ -1,0 +1,198 @@
+{
+  "schema": "mk37.ues2.knee_owner/1",
+  "publication_sha256": "551f339938fc5bfc6555a5f27bd3f1e9af2904e90b0c96e125738eefd7451c06",
+  "observations": [
+    {
+      "verdict": "NOT TESTED",
+      "note": "",
+      "view": "side",
+      "trace": {
+        "trace_id": "3ca469a5c078419b994766d145c511b4",
+        "case": "knee-left",
+        "command": {
+          "schema": "mk37.ues.motion_feedback/1",
+          "command_id": "8ab3885af9e84ca289132b8808c608be",
+          "status": "reached",
+          "pose_revision": 39,
+          "timestamp_ns": 140906594772700,
+          "progress": 1.0,
+          "residuals": [
+            {
+              "segment": "joint.left_lower_leg",
+              "position_m": null,
+              "orientation_rad": 0.0
+            }
+          ],
+          "clearance": [],
+          "reason": ""
+        },
+        "pose_revision": 39,
+        "breath": 0.0,
+        "knee_goal": {
+          "schema": "mk37.ues2.knee_goal/1",
+          "left_deg": 46.0,
+          "right_deg": null
+        },
+        "knee_angles_deg": {
+          "joint.left_lower_leg": 46.0,
+          "joint.right_lower_leg": 0.0
+        }
+      },
+      "recorded_utc": "2026-12-11T19:42:14.921116+00:00"
+    },
+    {
+      "verdict": "NOT TESTED",
+      "note": "",
+      "view": "side",
+      "trace": {
+        "trace_id": "e6b74e810cd14f8e9150f7bd62ac1c2d",
+        "case": "knee-right",
+        "command": {
+          "schema": "mk37.ues.motion_feedback/1",
+          "command_id": "5f69cecc093b4cd2b71088a5f622cc0a",
+          "status": "reached",
+          "pose_revision": 78,
+          "timestamp_ns": 140908200097900,
+          "progress": 1.0,
+          "residuals": [
+            {
+              "segment": "joint.right_lower_leg",
+              "position_m": null,
+              "orientation_rad": 0.0
+            }
+          ],
+          "clearance": [],
+          "reason": ""
+        },
+        "pose_revision": 78,
+        "breath": 0.0,
+        "knee_goal": {
+          "schema": "mk37.ues2.knee_goal/1",
+          "left_deg": null,
+          "right_deg": 46.0
+        },
+        "knee_angles_deg": {
+          "joint.left_lower_leg": 0.0,
+          "joint.right_lower_leg": 46.0
+        }
+      },
+      "recorded_utc": "2026-12-11T19:42:16.526446+00:00"
+    },
+    {
+      "verdict": "NOT TESTED",
+      "note": "",
+      "view": "side",
+      "trace": {
+        "trace_id": "5d8f8f534cc94a288bc6c14bb895800f",
+        "case": "knee-both",
+        "command": {
+          "schema": "mk37.ues.motion_feedback/1",
+          "command_id": "7356c8168fff4326ac8be7d640688ad0",
+          "status": "reached",
+          "pose_revision": 130,
+          "timestamp_ns": 140910227997700,
+          "progress": 1.0,
+          "residuals": [
+            {
+              "segment": "joint.left_lower_leg",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.right_lower_leg",
+              "position_m": null,
+              "orientation_rad": 0.0
+            }
+          ],
+          "clearance": [],
+          "reason": ""
+        },
+        "pose_revision": 130,
+        "breath": 0.0,
+        "knee_goal": {
+          "schema": "mk37.ues2.knee_goal/1",
+          "left_deg": 60.0,
+          "right_deg": 60.0
+        },
+        "knee_angles_deg": {
+          "joint.left_lower_leg": 60.0,
+          "joint.right_lower_leg": 60.0
+        }
+      },
+      "recorded_utc": "2026-12-11T19:42:18.633832+00:00"
+    },
+    {
+      "verdict": "NOT TESTED",
+      "note": "",
+      "view": "side",
+      "trace": {
+        "trace_id": "8dda2c3d783c4d13b25f8e73bcf9d8ef",
+        "case": "knee-combined",
+        "command": {
+          "schema": "mk37.ues.motion_feedback/1",
+          "command_id": "ccfbee1b6cef4986a920b76c5939f5c2",
+          "status": "reached",
+          "pose_revision": 172,
+          "timestamp_ns": 140911953075700,
+          "progress": 1.0,
+          "residuals": [
+            {
+              "segment": "joint.chest",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.left_lower_leg",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.right_lower_leg",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.spine",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.hips",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.left_upper_leg",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.right_upper_leg",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "body.core.breath",
+              "position_m": null,
+              "orientation_rad": 0.0
+            }
+          ],
+          "clearance": [],
+          "reason": ""
+        },
+        "pose_revision": 172,
+        "breath": 0.0,
+        "knee_goal": {
+          "schema": "mk37.ues2.knee_goal/1",
+          "left_deg": 47.0,
+          "right_deg": 32.0
+        },
+        "knee_angles_deg": {
+          "joint.left_lower_leg": 47.0,
+          "joint.right_lower_leg": 31.99999999999999
+        }
+      },
+      "recorded_utc": "2026-12-11T19:42:20.272338+00:00"
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "mk37.ues.command/1"
+    },
+    "frame": {
+      "const": "rig_m"
+    },
+    "command_id": {
+      "type": "string",
+      "pattern": "\\S",
+      "maxLength": 128
+    },
+    "priority": {
+      "enum": [
+        "safety",
+        "interaction",
+        "ambient"
+      ]
+    },
+    "objectives": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 24,
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "kind": {
+                "const": "joint"
+              },
+              "joint": {
+                "type": "string",
+                "pattern": "^(joint|helper)\\.[a-z0-9_]+$"
+              },
+              "orientation_xyzw": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 4,
+                "maxItems": 4
+              }
+            },
+            "required": [
+              "kind",
+              "joint",
+              "orientation_xyzw"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "kind": {
+                "const": "frame"
+              },
+              "joint": {
+                "type": "string",
+                "pattern": "^(joint|helper)\\.[a-z0-9_]+$"
+              },
+              "position_m": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "orientation_xyzw": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 4,
+                "maxItems": 4
+              },
+              "local_point_m": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              }
+            },
+            "required": [
+              "kind",
+              "joint"
+            ],
+            "anyOf": [
+              {
+                "required": [
+                  "position_m"
+                ]
+              },
+              {
+                "required": [
+                  "orientation_xyzw"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "kind": {
+                "const": "contact"
+              },
+              "subject": {
+                "type": "string",
+                "pattern": "\\S",
+                "maxLength": 128
+              },
+              "parameters": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "landmark": {
+                    "type": "string",
+                    "pattern": "\\S",
+                    "maxLength": 128
+                  },
+                  "surface": {
+                    "type": "string",
+                    "pattern": "\\S",
+                    "maxLength": 128
+                  },
+                  "point_m": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 3,
+                    "maxItems": 3
+                  },
+                  "normal": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 3,
+                    "maxItems": 3
+                  },
+                  "tolerance_m": {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  }
+                },
+                "required": [
+                  "landmark",
+                  "surface",
+                  "point_m",
+                  "normal",
+                  "tolerance_m"
+                ]
+              }
+            },
+            "required": [
+              "kind",
+              "subject",
+              "parameters"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "kind": {
+                "const": "relative"
+              },
+              "subject": {
+                "type": "string",
+                "pattern": "\\S",
+                "maxLength": 128
+              },
+              "parameters": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "reference_segment": {
+                    "type": "string",
+                    "pattern": "^(joint|helper)\\.[a-z0-9_]+$"
+                  },
+                  "offset_m": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 3,
+                    "maxItems": 3
+                  },
+                  "orientation_xyzw": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 4,
+                    "maxItems": 4
+                  }
+                },
+                "required": [
+                  "reference_segment",
+                  "offset_m",
+                  "orientation_xyzw"
+                ]
+              }
+            },
+            "required": [
+              "kind",
+              "subject",
+              "parameters"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "kind": {
+                "const": "posture"
+              },
+              "subject": {
+                "type": "string",
+                "pattern": "\\S",
+                "maxLength": 128
+              },
+              "parameters": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "reference_pose": {
+                    "type": "string",
+                    "pattern": "\\S",
+                    "maxLength": 128
+                  },
+                  "weight": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  }
+                },
+                "required": [
+                  "reference_pose",
+                  "weight"
+                ]
+              }
+            },
+            "required": [
+              "kind",
+              "subject",
+              "parameters"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "kind": {
+                "const": "expression"
+              },
+              "subject": {
+                "type": "string",
+                "pattern": "\\S",
+                "maxLength": 128
+              },
+              "parameters": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "weight": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  }
+                },
+                "required": [
+                  "weight"
+                ]
+              }
+            },
+            "required": [
+              "kind",
+              "subject",
+              "parameters"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "kind": {
+                "const": "physical_constraint"
+              },
+              "subject": {
+                "type": "string",
+                "pattern": "\\S",
+                "maxLength": 128
+              },
+              "parameters": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "constraint_type": {
+                    "enum": [
+                      "joint_limit",
+                      "no_penetration",
+                      "support"
+                    ]
+                  },
+                  "target_id": {
+                    "type": "string",
+                    "pattern": "\\S",
+                    "maxLength": 128
+                  }
+                },
+                "required": [
+                  "constraint_type",
+                  "target_id"
+                ]
+              }
+            },
+            "required": [
+              "kind",
+              "subject",
+              "parameters"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "schema",
+    "frame",
+    "command_id",
+    "priority",
+    "objectives"
+  ]
+}

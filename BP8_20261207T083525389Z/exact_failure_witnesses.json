@@ -1,0 +1,3720 @@
+{
+  "shoulders.L.depression": {
+    "frame": 47,
+    "probe": "left arm/clothing",
+    "geometry": {
+      "sampled_depth_mm": 17.303884029388428,
+      "source_vertex": 11713,
+      "source_mesh": "cloth1",
+      "source_dominant_bone": "skirt4_L.002",
+      "target_face_vertices": [
+        4577,
+        4596,
+        8127
+      ],
+      "target_vertex_bones": [
+        "arm_Lower_L",
+        "arm_Lower_L",
+        "arm_LowerS_L"
+      ]
+    }
+  },
+  "shoulders.L.flexion": {
+    "frame": 143,
+    "probe": "left arm/body",
+    "geometry": {
+      "sampled_depth_mm": 5.351699888706207,
+      "source_vertex": 9669,
+      "source_mesh": "body",
+      "source_dominant_bone": "arm_UpperS_L",
+      "target_face_vertices": [
+        2636,
+        2625,
+        3690
+      ],
+      "target_vertex_bones": [
+        "head",
+        "head",
+        "head"
+      ]
+    }
+  },
+  "shoulders.L.adduction": {
+    "frame": 239,
+    "probe": "left arm/clothing",
+    "geometry": {
+      "sampled_depth_mm": 20.737621933221817,
+      "source_vertex": 526,
+      "source_mesh": "cloth1",
+      "source_dominant_bone": "hips",
+      "target_face_vertices": [
+        4666,
+        4589,
+        4664
+      ],
+      "target_vertex_bones": [
+        "arm_Lower_L",
+        "arm_Lower_L",
+        "arm_Lower_L"
+      ]
+    }
+  },
+  "shoulders.L.internal_rotation": {
+    "frame": 271,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 271,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.826,
+      "min_edge_ratio": 0.152
+    }
+  },
+  "shoulders.L.external_rotation": {
+    "frame": 303,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 303,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.826,
+      "min_edge_ratio": 0.152
+    }
+  },
+  "shoulders.L.overhead_reach": {
+    "frame": 399,
+    "probe": "left arm/body",
+    "geometry": {
+      "sampled_depth_mm": 15.571091324090958,
+      "source_vertex": 4604,
+      "source_mesh": "body",
+      "source_dominant_bone": "arm_UpperS_L",
+      "target_face_vertices": [
+        3633,
+        1918,
+        2862
+      ],
+      "target_vertex_bones": [
+        "head",
+        "head",
+        "head"
+      ]
+    }
+  },
+  "shoulders.L.across-body_reach": {
+    "frame": 527,
+    "probe": "left arm/clothing",
+    "geometry": {
+      "sampled_depth_mm": 3.3915629610419273,
+      "source_vertex": 153,
+      "source_mesh": "cloth1",
+      "source_dominant_bone": "chest",
+      "target_face_vertices": [
+        9429,
+        9428,
+        9671
+      ],
+      "target_vertex_bones": [
+        "arm_Upper_L",
+        "arm_Upper_L",
+        "arm_Upper_L"
+      ]
+    }
+  },
+  "shoulders.L.behind-torso_reach": {
+    "frame": 559,
+    "probe": "left arm/clothing",
+    "geometry": {
+      "sampled_depth_mm": 18.19717511534691,
+      "source_vertex": 652,
+      "source_mesh": "cloth1",
+      "source_dominant_bone": "hips",
+      "target_face_vertices": [
+        4667,
+        4577,
+        4663
+      ],
+      "target_vertex_bones": [
+        "arm_Lower_L",
+        "arm_Lower_L",
+        "arm_Lower_L"
+      ]
+    }
+  },
+  "shoulders.R.depression": {
+    "frame": 695,
+    "probe": "right arm/clothing",
+    "geometry": {
+      "sampled_depth_mm": 7.9597244039177895,
+      "source_vertex": 3140,
+      "source_mesh": "cloth1",
+      "source_dominant_bone": "hips",
+      "target_face_vertices": [
+        4776,
+        4779,
+        4836
+      ],
+      "target_vertex_bones": [
+        "arm_Lower_R",
+        "arm_Lower_R",
+        "arm_Lower_R"
+      ]
+    }
+  },
+  "shoulders.R.flexion": {
+    "frame": 791,
+    "probe": "right arm/body",
+    "geometry": {
+      "sampled_depth_mm": 5.3516291081905365,
+      "source_vertex": 9440,
+      "source_mesh": "body",
+      "source_dominant_bone": "arm_UpperS_R",
+      "target_face_vertices": [
+        3256,
+        3977,
+        3246
+      ],
+      "target_vertex_bones": [
+        "head",
+        "head",
+        "head"
+      ]
+    }
+  },
+  "shoulders.R.adduction": {
+    "frame": 887,
+    "probe": "right arm/body",
+    "geometry": {
+      "sampled_depth_mm": 17.12285354733467,
+      "source_vertex": 9822,
+      "source_mesh": "body",
+      "source_dominant_bone": "chest",
+      "target_face_vertices": [
+        9444,
+        4851,
+        9427
+      ],
+      "target_vertex_bones": [
+        "arm_Upper_R",
+        "arm_Upper_R",
+        "arm_Upper_R"
+      ]
+    }
+  },
+  "shoulders.R.internal_rotation": {
+    "frame": 919,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 919,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.826,
+      "min_edge_ratio": 0.152
+    }
+  },
+  "shoulders.R.external_rotation": {
+    "frame": 951,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 951,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.826,
+      "min_edge_ratio": 0.152
+    }
+  },
+  "shoulders.R.overhead_reach": {
+    "frame": 1047,
+    "probe": "right arm/body",
+    "geometry": {
+      "sampled_depth_mm": 15.570972114801407,
+      "source_vertex": 4784,
+      "source_mesh": "body",
+      "source_dominant_bone": "arm_UpperS_R",
+      "target_face_vertices": [
+        3920,
+        3474,
+        2241
+      ],
+      "target_vertex_bones": [
+        "head",
+        "head",
+        "head"
+      ]
+    }
+  },
+  "shoulders.R.across-body_reach": {
+    "frame": 1175,
+    "probe": "right arm/clothing",
+    "geometry": {
+      "sampled_depth_mm": 3.310281550511718,
+      "source_vertex": 353,
+      "source_mesh": "cloth1",
+      "source_dominant_bone": "chest",
+      "target_face_vertices": [
+        4850,
+        9504,
+        9442
+      ],
+      "target_vertex_bones": [
+        "arm_Upper_R",
+        "arm_UpperS_R",
+        "arm_Upper_R"
+      ]
+    }
+  },
+  "shoulders.R.behind-torso_reach": {
+    "frame": 1207,
+    "probe": "right arm/body",
+    "geometry": {
+      "sampled_depth_mm": 10.18298789858818,
+      "source_vertex": 9925,
+      "source_mesh": "body",
+      "source_dominant_bone": "BP4_ShoulderVolume_R",
+      "target_face_vertices": [
+        9829,
+        9830,
+        9846
+      ],
+      "target_vertex_bones": [
+        "chest",
+        "BP4_ShoulderVolume_R",
+        "BP4_ShoulderVolume_R"
+      ]
+    }
+  },
+  "shoulders.B.bilateral_overhead": {
+    "frame": 1311,
+    "probe": "right arm/clothing",
+    "geometry": {
+      "sampled_depth_mm": 12.876361608505249,
+      "source_vertex": 1074,
+      "source_mesh": "cloth1",
+      "source_dominant_bone": "head",
+      "target_face_vertices": [
+        4766,
+        4808,
+        4828
+      ],
+      "target_vertex_bones": [
+        "arm_Lower_R",
+        "arm_Lower_R",
+        "arm_Lower_R"
+      ]
+    }
+  },
+  "forearms.L.elbow_flexion": {
+    "frame": 1391,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 1391,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 9.535,
+      "min_edge_ratio": 0.244
+    }
+  },
+  "forearms.L.pronation_at_elbow_95_degrees": {
+    "frame": 1743,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 1743,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 8.766,
+      "min_edge_ratio": 0.222
+    }
+  },
+  "forearms.L.supination_at_elbow_95_degrees": {
+    "frame": 1791,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 1791,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 8.773,
+      "min_edge_ratio": 0.197
+    }
+  },
+  "forearms.L.pronation_at_elbow_120_degrees": {
+    "frame": 1839,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 1839,
+      "worst_edge": [
+        4593,
+        4635
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 9.663,
+      "min_edge_ratio": 0.26
+    }
+  },
+  "forearms.L.supination_at_elbow_120_degrees": {
+    "frame": 1887,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 1887,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 9.742,
+      "min_edge_ratio": 0.169
+    }
+  },
+  "forearms.L.distributed_twist_helper": {
+    "frame": 1935,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 1935,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 8.317,
+      "min_edge_ratio": 0.27
+    }
+  },
+  "forearms.L.shoulder_elbow_and_forearm_combination": {
+    "frame": 1983,
+    "probe": "arm_Lower_L",
+    "geometry": {
+      "frame": 1983,
+      "worst_edge": [
+        4582,
+        4640
+      ],
+      "worst_group": "arm_Lower_L",
+      "max_edge_ratio": 9.006,
+      "min_edge_ratio": 0.072
+    }
+  },
+  "forearms.R.elbow_flexion": {
+    "frame": 2031,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 2031,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 9.535,
+      "min_edge_ratio": 0.244
+    }
+  },
+  "forearms.R.pronation_at_elbow_95_degrees": {
+    "frame": 2383,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 2383,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 8.766,
+      "min_edge_ratio": 0.308
+    }
+  },
+  "forearms.R.supination_at_elbow_95_degrees": {
+    "frame": 2431,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 2431,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 8.774,
+      "min_edge_ratio": 0.197
+    }
+  },
+  "forearms.R.pronation_at_elbow_120_degrees": {
+    "frame": 2479,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 2479,
+      "worst_edge": [
+        4773,
+        4817
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 9.663,
+      "min_edge_ratio": 0.321
+    }
+  },
+  "forearms.R.supination_at_elbow_120_degrees": {
+    "frame": 2527,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 2527,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 9.742,
+      "min_edge_ratio": 0.169
+    }
+  },
+  "forearms.R.distributed_twist_helper": {
+    "frame": 2575,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 2575,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 8.317,
+      "min_edge_ratio": 0.273
+    }
+  },
+  "forearms.R.shoulder_elbow_and_forearm_combination": {
+    "frame": 2623,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 2623,
+      "worst_edge": [
+        4773,
+        4817
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 9.006,
+      "min_edge_ratio": 0.229
+    }
+  },
+  "wrists.L.wrist_flexion": {
+    "frame": 2655,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 2655,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "wrists.L.wrist_extension": {
+    "frame": 2687,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 2687,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "wrists.L.radial_deviation": {
+    "frame": 2719,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 2719,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "wrists.L.ulnar_deviation": {
+    "frame": 2751,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 2751,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "wrists.L.wrist_with_curled_fingers": {
+    "frame": 2783,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 2783,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.15
+    }
+  },
+  "wrists.L.wrist_with_partly_curled_fingers": {
+    "frame": 2815,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 2815,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "wrists.L.wrist_with_extended_fingers": {
+    "frame": 2847,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 2847,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "wrists.L.wrist_with_forearm_rotation": {
+    "frame": 2879,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 2879,
+      "worst_edge": [
+        4593,
+        4635
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 7.469,
+      "min_edge_ratio": 0.186
+    }
+  },
+  "wrists.L.wrist_circumduction": {
+    "frame": 2975,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 2975,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "wrists.R.wrist_flexion": {
+    "frame": 3007,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 3007,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "wrists.R.wrist_extension": {
+    "frame": 3039,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 3039,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "wrists.R.radial_deviation": {
+    "frame": 3071,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 3071,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "wrists.R.ulnar_deviation": {
+    "frame": 3103,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 3103,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "wrists.R.wrist_with_curled_fingers": {
+    "frame": 3135,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 3135,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.15
+    }
+  },
+  "wrists.R.wrist_with_partly_curled_fingers": {
+    "frame": 3167,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 3167,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "wrists.R.wrist_with_extended_fingers": {
+    "frame": 3199,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 3199,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "wrists.R.wrist_with_forearm_rotation": {
+    "frame": 3231,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 3231,
+      "worst_edge": [
+        4773,
+        4817
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 7.469,
+      "min_edge_ratio": 0.186
+    }
+  },
+  "wrists.R.wrist_circumduction": {
+    "frame": 3327,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 3327,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.thumb_cmc_flexion": {
+    "frame": 3367,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 3367,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.thumb_cmc_extension": {
+    "frame": 3407,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 3407,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.thumb_mcp_flexion": {
+    "frame": 3447,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 3447,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.thumb_mcp_extension": {
+    "frame": 3487,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 3487,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.thumb_ip_flexion": {
+    "frame": 3527,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 3527,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.thumb_ip_extension": {
+    "frame": 3567,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 3567,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.thumb_curl_and_straighten": {
+    "frame": 3607,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 3607,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.thumb_spread_and_close": {
+    "frame": 3663,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 3663,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.index_mcp_flexion": {
+    "frame": 3703,
+    "probe": "index1_L",
+    "geometry": {
+      "frame": 3703,
+      "worst_edge": [
+        7002,
+        7007
+      ],
+      "worst_group": "index1_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.116
+    }
+  },
+  "left_fingers.L.index_mcp_extension": {
+    "frame": 3743,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 3743,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.index_pip_flexion": {
+    "frame": 3783,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 3783,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.index_pip_extension": {
+    "frame": 3823,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 3823,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.index_dip_flexion": {
+    "frame": 3863,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 3863,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.index_dip_extension": {
+    "frame": 3903,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 3903,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.index_curl_and_straighten": {
+    "frame": 3943,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 3943,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.index_spread_and_close": {
+    "frame": 3999,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 3999,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.middle_mcp_flexion": {
+    "frame": 4039,
+    "probe": "ring1_L",
+    "geometry": {
+      "frame": 4039,
+      "worst_edge": [
+        7011,
+        7013
+      ],
+      "worst_group": "ring1_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.114
+    }
+  },
+  "left_fingers.L.middle_mcp_extension": {
+    "frame": 4079,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 4079,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.middle_pip_flexion": {
+    "frame": 4119,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 4119,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.middle_pip_extension": {
+    "frame": 4159,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 4159,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.middle_dip_flexion": {
+    "frame": 4199,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 4199,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.middle_dip_extension": {
+    "frame": 4239,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 4239,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.middle_curl_and_straighten": {
+    "frame": 4279,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 4279,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.middle_spread_and_close": {
+    "frame": 4335,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 4335,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.ring_mcp_flexion": {
+    "frame": 4375,
+    "probe": "ring1_L",
+    "geometry": {
+      "frame": 4375,
+      "worst_edge": [
+        7004,
+        7069
+      ],
+      "worst_group": "ring1_L",
+      "max_edge_ratio": 7.794,
+      "min_edge_ratio": 0.153
+    }
+  },
+  "left_fingers.L.ring_mcp_extension": {
+    "frame": 4415,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 4415,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.ring_pip_flexion": {
+    "frame": 4455,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 4455,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.ring_pip_extension": {
+    "frame": 4495,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 4495,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.ring_dip_flexion": {
+    "frame": 4535,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 4535,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.ring_dip_extension": {
+    "frame": 4575,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 4575,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.ring_curl_and_straighten": {
+    "frame": 4615,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 4615,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.ring_spread_and_close": {
+    "frame": 4671,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 4671,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.little_mcp_flexion": {
+    "frame": 4711,
+    "probe": "little1_L",
+    "geometry": {
+      "frame": 4711,
+      "worst_edge": [
+        8053,
+        8063
+      ],
+      "worst_group": "little1_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.069
+    }
+  },
+  "left_fingers.L.little_mcp_extension": {
+    "frame": 4751,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 4751,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.little_pip_flexion": {
+    "frame": 4791,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 4791,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.little_pip_extension": {
+    "frame": 4831,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 4831,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.little_dip_flexion": {
+    "frame": 4871,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 4871,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.little_dip_extension": {
+    "frame": 4911,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 4911,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.little_curl_and_straighten": {
+    "frame": 4951,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 4951,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.little_spread_and_close": {
+    "frame": 5007,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 5007,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.sequential_curling": {
+    "frame": 5063,
+    "probe": "middle1_L",
+    "geometry": {
+      "frame": 5063,
+      "worst_edge": [
+        6989,
+        8060
+      ],
+      "worst_group": "middle1_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.071
+    }
+  },
+  "left_fingers.L.simultaneous_curling": {
+    "frame": 5111,
+    "probe": "L index / middle",
+    "geometry": {
+      "sampled_depth_mm": 3.482862375676632,
+      "source_vertex": 6990,
+      "source_mesh": "body",
+      "source_dominant_bone": "middle1_L",
+      "target_face_vertices": [
+        7007,
+        7002,
+        6939
+      ],
+      "target_vertex_bones": [
+        "index1_L",
+        "index1_L",
+        "index1_L"
+      ]
+    }
+  },
+  "left_fingers.L.tendon-coupled_ring_and_little_curl": {
+    "frame": 5159,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 5159,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.thumb_opposition_and_reposition": {
+    "frame": 5207,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 5207,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.thumb_circumduction": {
+    "frame": 5271,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 5271,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.palm_cup_via_mcps": {
+    "frame": 5351,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 5351,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "left_fingers.L.thumb_contact_with_index": {
+    "frame": 5383,
+    "probe": "L:thumb:index",
+    "geometry": {
+      "target_surface_pair": "L:thumb:index"
+    }
+  },
+  "left_fingers.L.thumb_contact_with_middle": {
+    "frame": 5415,
+    "probe": "L:thumb:middle",
+    "geometry": {
+      "target_surface_pair": "L:thumb:middle"
+    }
+  },
+  "left_fingers.L.thumb_contact_with_ring": {
+    "frame": 5447,
+    "probe": "L:thumb:ring",
+    "geometry": {
+      "target_surface_pair": "L:thumb:ring"
+    }
+  },
+  "left_fingers.L.thumb_contact_with_little": {
+    "frame": 5479,
+    "probe": "L:thumb:little",
+    "geometry": {
+      "target_surface_pair": "L:thumb:little"
+    }
+  },
+  "left_fingers.L.independent_wrist_and_partial_finger_curl": {
+    "frame": 5519,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 5519,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.thumb_cmc_flexion": {
+    "frame": 5559,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 5559,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.thumb_cmc_extension": {
+    "frame": 5599,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 5599,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.thumb_mcp_flexion": {
+    "frame": 5639,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 5639,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.thumb_mcp_extension": {
+    "frame": 5679,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 5679,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.thumb_ip_flexion": {
+    "frame": 5719,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 5719,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.thumb_ip_extension": {
+    "frame": 5759,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 5759,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.thumb_curl_and_straighten": {
+    "frame": 5799,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 5799,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.thumb_spread_and_close": {
+    "frame": 5855,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 5855,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.index_mcp_flexion": {
+    "frame": 5895,
+    "probe": "index1_R",
+    "geometry": {
+      "frame": 5895,
+      "worst_edge": [
+        8253,
+        8258
+      ],
+      "worst_group": "index1_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.116
+    }
+  },
+  "right_fingers.R.index_mcp_extension": {
+    "frame": 5935,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 5935,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.index_pip_flexion": {
+    "frame": 5975,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 5975,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.index_pip_extension": {
+    "frame": 6015,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 6015,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.index_dip_flexion": {
+    "frame": 6055,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 6055,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.index_dip_extension": {
+    "frame": 6095,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 6095,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.index_curl_and_straighten": {
+    "frame": 6135,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 6135,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.index_spread_and_close": {
+    "frame": 6191,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 6191,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.middle_mcp_flexion": {
+    "frame": 6231,
+    "probe": "ring1_R",
+    "geometry": {
+      "frame": 6231,
+      "worst_edge": [
+        8262,
+        8264
+      ],
+      "worst_group": "ring1_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.114
+    }
+  },
+  "right_fingers.R.middle_mcp_extension": {
+    "frame": 6271,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 6271,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.middle_pip_flexion": {
+    "frame": 6311,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 6311,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.middle_pip_extension": {
+    "frame": 6351,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 6351,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.middle_dip_flexion": {
+    "frame": 6391,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 6391,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.middle_dip_extension": {
+    "frame": 6431,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 6431,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.middle_curl_and_straighten": {
+    "frame": 6471,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 6471,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.middle_spread_and_close": {
+    "frame": 6527,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 6527,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.ring_mcp_flexion": {
+    "frame": 6567,
+    "probe": "ring1_R",
+    "geometry": {
+      "frame": 6567,
+      "worst_edge": [
+        8255,
+        8309
+      ],
+      "worst_group": "ring1_R",
+      "max_edge_ratio": 7.794,
+      "min_edge_ratio": 0.153
+    }
+  },
+  "right_fingers.R.ring_mcp_extension": {
+    "frame": 6607,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 6607,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.ring_pip_flexion": {
+    "frame": 6647,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 6647,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.ring_pip_extension": {
+    "frame": 6687,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 6687,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.ring_dip_flexion": {
+    "frame": 6727,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 6727,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.ring_dip_extension": {
+    "frame": 6767,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 6767,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.ring_curl_and_straighten": {
+    "frame": 6807,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 6807,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.ring_spread_and_close": {
+    "frame": 6863,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 6863,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.little_mcp_flexion": {
+    "frame": 6903,
+    "probe": "little1_R",
+    "geometry": {
+      "frame": 6903,
+      "worst_edge": [
+        9281,
+        9291
+      ],
+      "worst_group": "little1_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.069
+    }
+  },
+  "right_fingers.R.little_mcp_extension": {
+    "frame": 6943,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 6943,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.little_pip_flexion": {
+    "frame": 6983,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 6983,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.little_pip_extension": {
+    "frame": 7023,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 7023,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.little_dip_flexion": {
+    "frame": 7063,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 7063,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.little_dip_extension": {
+    "frame": 7103,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 7103,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.little_curl_and_straighten": {
+    "frame": 7143,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 7143,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.little_spread_and_close": {
+    "frame": 7199,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 7199,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.sequential_curling": {
+    "frame": 7255,
+    "probe": "middle1_R",
+    "geometry": {
+      "frame": 7255,
+      "worst_edge": [
+        8241,
+        9288
+      ],
+      "worst_group": "middle1_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.071
+    }
+  },
+  "right_fingers.R.simultaneous_curling": {
+    "frame": 7303,
+    "probe": "R index / middle",
+    "geometry": {
+      "sampled_depth_mm": 3.482650965452194,
+      "source_vertex": 8242,
+      "source_mesh": "body",
+      "source_dominant_bone": "middle1_R",
+      "target_face_vertices": [
+        8258,
+        8203,
+        8253
+      ],
+      "target_vertex_bones": [
+        "index1_R",
+        "index1_R",
+        "index1_R"
+      ]
+    }
+  },
+  "right_fingers.R.tendon-coupled_ring_and_little_curl": {
+    "frame": 7351,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 7351,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.thumb_opposition_and_reposition": {
+    "frame": 7399,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 7399,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.thumb_circumduction": {
+    "frame": 7463,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 7463,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.palm_cup_via_mcps": {
+    "frame": 7543,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 7543,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "right_fingers.R.thumb_contact_with_index": {
+    "frame": 7575,
+    "probe": "R:thumb:index",
+    "geometry": {
+      "target_surface_pair": "R:thumb:index"
+    }
+  },
+  "right_fingers.R.thumb_contact_with_middle": {
+    "frame": 7607,
+    "probe": "R:thumb:middle",
+    "geometry": {
+      "target_surface_pair": "R:thumb:middle"
+    }
+  },
+  "right_fingers.R.thumb_contact_with_ring": {
+    "frame": 7639,
+    "probe": "R:thumb:ring",
+    "geometry": {
+      "target_surface_pair": "R:thumb:ring"
+    }
+  },
+  "right_fingers.R.thumb_contact_with_little": {
+    "frame": 7671,
+    "probe": "R:thumb:little",
+    "geometry": {
+      "target_surface_pair": "R:thumb:little"
+    }
+  },
+  "right_fingers.R.independent_wrist_and_partial_finger_curl": {
+    "frame": 7711,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 7711,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "gestures.L.relaxed_hand": {
+    "frame": 7743,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 7743,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "gestures.L.open_palm": {
+    "frame": 7775,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 7775,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "gestures.L.full_fist": {
+    "frame": 7807,
+    "probe": "L index / middle",
+    "geometry": {
+      "sampled_depth_mm": 3.5983510315418243,
+      "source_vertex": 6990,
+      "source_mesh": "body",
+      "source_dominant_bone": "middle1_L",
+      "target_face_vertices": [
+        7007,
+        7002,
+        6939
+      ],
+      "target_vertex_bones": [
+        "index1_L",
+        "index1_L",
+        "index1_L"
+      ]
+    }
+  },
+  "gestures.L.hook_fist": {
+    "frame": 7839,
+    "probe": "middle2_L",
+    "geometry": {
+      "frame": 7839,
+      "worst_edge": [
+        7169,
+        7197
+      ],
+      "worst_group": "middle2_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.131
+    }
+  },
+  "gestures.L.straight_fist": {
+    "frame": 7871,
+    "probe": "L index / middle",
+    "geometry": {
+      "sampled_depth_mm": 3.756543155759573,
+      "source_vertex": 6990,
+      "source_mesh": "body",
+      "source_dominant_bone": "middle1_L",
+      "target_face_vertices": [
+        7007,
+        7002,
+        6939
+      ],
+      "target_vertex_bones": [
+        "index1_L",
+        "index1_L",
+        "index1_L"
+      ]
+    }
+  },
+  "gestures.L.tabletop": {
+    "frame": 7903,
+    "probe": "L index / middle",
+    "geometry": {
+      "sampled_depth_mm": 3.805080195888877,
+      "source_vertex": 6990,
+      "source_mesh": "body",
+      "source_dominant_bone": "middle1_L",
+      "target_face_vertices": [
+        7007,
+        7002,
+        6939
+      ],
+      "target_vertex_bones": [
+        "index1_L",
+        "index1_L",
+        "index1_L"
+      ]
+    }
+  },
+  "gestures.L.thumbs_up": {
+    "frame": 7935,
+    "probe": "L index / middle",
+    "geometry": {
+      "sampled_depth_mm": 3.598458133637905,
+      "source_vertex": 6990,
+      "source_mesh": "body",
+      "source_dominant_bone": "middle1_L",
+      "target_face_vertices": [
+        7007,
+        7002,
+        6939
+      ],
+      "target_vertex_bones": [
+        "index1_L",
+        "index1_L",
+        "index1_L"
+      ]
+    }
+  },
+  "gestures.L.thumbs_down": {
+    "frame": 7967,
+    "probe": "L index / middle",
+    "geometry": {
+      "sampled_depth_mm": 3.598386188969016,
+      "source_vertex": 6990,
+      "source_mesh": "body",
+      "source_dominant_bone": "middle1_L",
+      "target_face_vertices": [
+        7007,
+        7002,
+        6939
+      ],
+      "target_vertex_bones": [
+        "index1_L",
+        "index1_L",
+        "index1_L"
+      ]
+    }
+  },
+  "gestures.L.victory": {
+    "frame": 7999,
+    "probe": "L middle / ring",
+    "geometry": {
+      "sampled_depth_mm": 5.063748452812433,
+      "source_vertex": 7014,
+      "source_mesh": "body",
+      "source_dominant_bone": "ring1_L",
+      "target_face_vertices": [
+        7184,
+        7013,
+        6901
+      ],
+      "target_vertex_bones": [
+        "middle1_L",
+        "middle1_L",
+        "middle1_L"
+      ]
+    }
+  },
+  "gestures.L.ok_sign": {
+    "frame": 8031,
+    "probe": "L:thumb:index",
+    "geometry": {
+      "target_surface_pair": "L:thumb:index"
+    }
+  },
+  "gestures.L.finger_heart": {
+    "frame": 8063,
+    "probe": "L:thumb:index",
+    "geometry": {
+      "target_surface_pair": "L:thumb:index"
+    }
+  },
+  "gestures.L.crossed_fingers": {
+    "frame": 8095,
+    "probe": "L index / middle",
+    "geometry": {
+      "sampled_depth_mm": 5.984704941511154,
+      "source_vertex": 7182,
+      "source_mesh": "body",
+      "source_dominant_bone": "middle1_L",
+      "target_face_vertices": [
+        7315,
+        7369,
+        7368
+      ],
+      "target_vertex_bones": [
+        "index1_L",
+        "index1_L",
+        "index2_L"
+      ]
+    }
+  },
+  "gestures.L.precision_pinch": {
+    "frame": 8159,
+    "probe": "L:thumb:index",
+    "geometry": {
+      "target_surface_pair": "L:thumb:index"
+    }
+  },
+  "gestures.L.tripod_grip": {
+    "frame": 8191,
+    "probe": "L:thumb:middle",
+    "geometry": {
+      "target_surface_pair": "L:thumb:middle"
+    }
+  },
+  "gestures.L.power_grip": {
+    "frame": 8223,
+    "probe": "L index / middle",
+    "geometry": {
+      "sampled_depth_mm": 3.2265083864331245,
+      "source_vertex": 6990,
+      "source_mesh": "body",
+      "source_dominant_bone": "middle1_L",
+      "target_face_vertices": [
+        7007,
+        7002,
+        6939
+      ],
+      "target_vertex_bones": [
+        "index1_L",
+        "index1_L",
+        "index1_L"
+      ]
+    }
+  },
+  "gestures.L.spherical_grip": {
+    "frame": 8255,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 8255,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "gestures.L.cylindrical_grip": {
+    "frame": 8287,
+    "probe": "middle1_L",
+    "geometry": {
+      "frame": 8287,
+      "worst_edge": [
+        6989,
+        8060
+      ],
+      "worst_group": "middle1_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.105
+    }
+  },
+  "gestures.L.point_with_thumb": {
+    "frame": 8319,
+    "probe": "L index / middle",
+    "geometry": {
+      "sampled_depth_mm": 3.482943633571267,
+      "source_vertex": 6990,
+      "source_mesh": "body",
+      "source_dominant_bone": "middle1_L",
+      "target_face_vertices": [
+        7007,
+        7002,
+        6939
+      ],
+      "target_vertex_bones": [
+        "index1_L",
+        "index1_L",
+        "index1_L"
+      ]
+    }
+  },
+  "gestures.L.point_with_index": {
+    "frame": 8351,
+    "probe": "middle1_L",
+    "geometry": {
+      "frame": 8351,
+      "worst_edge": [
+        6910,
+        8056
+      ],
+      "worst_group": "middle1_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.044
+    }
+  },
+  "gestures.L.point_with_middle": {
+    "frame": 8383,
+    "probe": "index1_L",
+    "geometry": {
+      "frame": 8383,
+      "worst_edge": [
+        7002,
+        7007
+      ],
+      "worst_group": "index1_L",
+      "max_edge_ratio": 6.801,
+      "min_edge_ratio": 0.098
+    }
+  },
+  "gestures.L.point_with_ring": {
+    "frame": 8415,
+    "probe": "L index / middle",
+    "geometry": {
+      "sampled_depth_mm": 3.482943633571267,
+      "source_vertex": 6990,
+      "source_mesh": "body",
+      "source_dominant_bone": "middle1_L",
+      "target_face_vertices": [
+        7007,
+        7002,
+        6939
+      ],
+      "target_vertex_bones": [
+        "index1_L",
+        "index1_L",
+        "index1_L"
+      ]
+    }
+  },
+  "gestures.L.point_with_little": {
+    "frame": 8447,
+    "probe": "L index / middle",
+    "geometry": {
+      "sampled_depth_mm": 3.482943633571267,
+      "source_vertex": 6990,
+      "source_mesh": "body",
+      "source_dominant_bone": "middle1_L",
+      "target_face_vertices": [
+        7007,
+        7002,
+        6939
+      ],
+      "target_vertex_bones": [
+        "index1_L",
+        "index1_L",
+        "index1_L"
+      ]
+    }
+  },
+  "gestures.L.count_0": {
+    "frame": 8479,
+    "probe": "L index / middle",
+    "geometry": {
+      "sampled_depth_mm": 3.482943633571267,
+      "source_vertex": 6990,
+      "source_mesh": "body",
+      "source_dominant_bone": "middle1_L",
+      "target_face_vertices": [
+        7007,
+        7002,
+        6939
+      ],
+      "target_vertex_bones": [
+        "index1_L",
+        "index1_L",
+        "index1_L"
+      ]
+    }
+  },
+  "gestures.L.count_1": {
+    "frame": 8511,
+    "probe": "middle1_L",
+    "geometry": {
+      "frame": 8511,
+      "worst_edge": [
+        6910,
+        8056
+      ],
+      "worst_group": "middle1_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.044
+    }
+  },
+  "gestures.L.count_2": {
+    "frame": 8543,
+    "probe": "ring1_L",
+    "geometry": {
+      "frame": 8543,
+      "worst_edge": [
+        7004,
+        7069
+      ],
+      "worst_group": "ring1_L",
+      "max_edge_ratio": 6.801,
+      "min_edge_ratio": 0.162
+    }
+  },
+  "gestures.L.count_3": {
+    "frame": 8575,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 8575,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "gestures.L.count_4": {
+    "frame": 8607,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 8607,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "gestures.L.count_5": {
+    "frame": 8639,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 8639,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "gestures.L.beckoning": {
+    "frame": 8695,
+    "probe": "index1_L",
+    "geometry": {
+      "frame": 8695,
+      "worst_edge": [
+        7002,
+        7007
+      ],
+      "worst_group": "index1_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.123
+    }
+  },
+  "gestures.L.snapping": {
+    "frame": 8743,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 8743,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "gestures.L.tapping": {
+    "frame": 8799,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 8799,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "gestures.L.keyboard_typing": {
+    "frame": 8863,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 8863,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "gestures.R.relaxed_hand": {
+    "frame": 8895,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 8895,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "gestures.R.open_palm": {
+    "frame": 8927,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 8927,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "gestures.R.full_fist": {
+    "frame": 8959,
+    "probe": "R index / middle",
+    "geometry": {
+      "sampled_depth_mm": 3.5986355505883694,
+      "source_vertex": 8242,
+      "source_mesh": "body",
+      "source_dominant_bone": "middle1_R",
+      "target_face_vertices": [
+        8258,
+        8203,
+        8253
+      ],
+      "target_vertex_bones": [
+        "index1_R",
+        "index1_R",
+        "index1_R"
+      ]
+    }
+  },
+  "gestures.R.hook_fist": {
+    "frame": 8991,
+    "probe": "middle2_R",
+    "geometry": {
+      "frame": 8991,
+      "worst_edge": [
+        8397,
+        8425
+      ],
+      "worst_group": "middle2_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.131
+    }
+  },
+  "gestures.R.straight_fist": {
+    "frame": 9023,
+    "probe": "R index / middle",
+    "geometry": {
+      "sampled_depth_mm": 3.7565906532108784,
+      "source_vertex": 8242,
+      "source_mesh": "body",
+      "source_dominant_bone": "middle1_R",
+      "target_face_vertices": [
+        8258,
+        8203,
+        8253
+      ],
+      "target_vertex_bones": [
+        "index1_R",
+        "index1_R",
+        "index1_R"
+      ]
+    }
+  },
+  "gestures.R.tabletop": {
+    "frame": 9055,
+    "probe": "R index / middle",
+    "geometry": {
+      "sampled_depth_mm": 3.8052257150411606,
+      "source_vertex": 8242,
+      "source_mesh": "body",
+      "source_dominant_bone": "middle1_R",
+      "target_face_vertices": [
+        8258,
+        8203,
+        8253
+      ],
+      "target_vertex_bones": [
+        "index1_R",
+        "index1_R",
+        "index1_R"
+      ]
+    }
+  },
+  "gestures.R.thumbs_up": {
+    "frame": 9087,
+    "probe": "R index / middle",
+    "geometry": {
+      "sampled_depth_mm": 3.5986003931611776,
+      "source_vertex": 8242,
+      "source_mesh": "body",
+      "source_dominant_bone": "middle1_R",
+      "target_face_vertices": [
+        8258,
+        8203,
+        8253
+      ],
+      "target_vertex_bones": [
+        "index1_R",
+        "index1_R",
+        "index1_R"
+      ]
+    }
+  },
+  "gestures.R.thumbs_down": {
+    "frame": 9119,
+    "probe": "R index / middle",
+    "geometry": {
+      "sampled_depth_mm": 3.598572686314583,
+      "source_vertex": 8242,
+      "source_mesh": "body",
+      "source_dominant_bone": "middle1_R",
+      "target_face_vertices": [
+        8258,
+        8203,
+        8253
+      ],
+      "target_vertex_bones": [
+        "index1_R",
+        "index1_R",
+        "index1_R"
+      ]
+    }
+  },
+  "gestures.R.victory": {
+    "frame": 9151,
+    "probe": "R middle / ring",
+    "geometry": {
+      "sampled_depth_mm": 5.063708871603012,
+      "source_vertex": 8265,
+      "source_mesh": "body",
+      "source_dominant_bone": "ring1_R",
+      "target_face_vertices": [
+        8411,
+        8165,
+        8264
+      ],
+      "target_vertex_bones": [
+        "middle1_R",
+        "middle1_R",
+        "middle1_R"
+      ]
+    }
+  },
+  "gestures.R.ok_sign": {
+    "frame": 9183,
+    "probe": "R:thumb:index",
+    "geometry": {
+      "target_surface_pair": "R:thumb:index"
+    }
+  },
+  "gestures.R.finger_heart": {
+    "frame": 9215,
+    "probe": "R:thumb:index",
+    "geometry": {
+      "target_surface_pair": "R:thumb:index"
+    }
+  },
+  "gestures.R.crossed_fingers": {
+    "frame": 9247,
+    "probe": "R index / middle",
+    "geometry": {
+      "sampled_depth_mm": 5.984725430607796,
+      "source_vertex": 8410,
+      "source_mesh": "body",
+      "source_dominant_bone": "middle1_R",
+      "target_face_vertices": [
+        8542,
+        8595,
+        8597
+      ],
+      "target_vertex_bones": [
+        "index1_R",
+        "index2_R",
+        "index1_R"
+      ]
+    }
+  },
+  "gestures.R.precision_pinch": {
+    "frame": 9311,
+    "probe": "R:thumb:index",
+    "geometry": {
+      "target_surface_pair": "R:thumb:index"
+    }
+  },
+  "gestures.R.tripod_grip": {
+    "frame": 9343,
+    "probe": "R:thumb:middle",
+    "geometry": {
+      "target_surface_pair": "R:thumb:middle"
+    }
+  },
+  "gestures.R.power_grip": {
+    "frame": 9375,
+    "probe": "middle1_R",
+    "geometry": {
+      "frame": 9375,
+      "worst_edge": [
+        8241,
+        9288
+      ],
+      "worst_group": "middle1_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.03
+    }
+  },
+  "gestures.R.spherical_grip": {
+    "frame": 9407,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 9407,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "gestures.R.cylindrical_grip": {
+    "frame": 9439,
+    "probe": "middle1_R",
+    "geometry": {
+      "frame": 9439,
+      "worst_edge": [
+        8241,
+        9288
+      ],
+      "worst_group": "middle1_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.105
+    }
+  },
+  "gestures.R.point_with_thumb": {
+    "frame": 9471,
+    "probe": "R index / middle",
+    "geometry": {
+      "sampled_depth_mm": 3.4827638883143663,
+      "source_vertex": 8242,
+      "source_mesh": "body",
+      "source_dominant_bone": "middle1_R",
+      "target_face_vertices": [
+        8258,
+        8203,
+        8253
+      ],
+      "target_vertex_bones": [
+        "index1_R",
+        "index1_R",
+        "index1_R"
+      ]
+    }
+  },
+  "gestures.R.point_with_index": {
+    "frame": 9503,
+    "probe": "middle1_R",
+    "geometry": {
+      "frame": 9503,
+      "worst_edge": [
+        8176,
+        9284
+      ],
+      "worst_group": "middle1_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.044
+    }
+  },
+  "gestures.R.point_with_middle": {
+    "frame": 9535,
+    "probe": "index1_R",
+    "geometry": {
+      "frame": 9535,
+      "worst_edge": [
+        8253,
+        8258
+      ],
+      "worst_group": "index1_R",
+      "max_edge_ratio": 6.801,
+      "min_edge_ratio": 0.098
+    }
+  },
+  "gestures.R.point_with_ring": {
+    "frame": 9567,
+    "probe": "R index / middle",
+    "geometry": {
+      "sampled_depth_mm": 3.4827638883143663,
+      "source_vertex": 8242,
+      "source_mesh": "body",
+      "source_dominant_bone": "middle1_R",
+      "target_face_vertices": [
+        8258,
+        8203,
+        8253
+      ],
+      "target_vertex_bones": [
+        "index1_R",
+        "index1_R",
+        "index1_R"
+      ]
+    }
+  },
+  "gestures.R.point_with_little": {
+    "frame": 9599,
+    "probe": "R index / middle",
+    "geometry": {
+      "sampled_depth_mm": 3.4827638883143663,
+      "source_vertex": 8242,
+      "source_mesh": "body",
+      "source_dominant_bone": "middle1_R",
+      "target_face_vertices": [
+        8258,
+        8203,
+        8253
+      ],
+      "target_vertex_bones": [
+        "index1_R",
+        "index1_R",
+        "index1_R"
+      ]
+    }
+  },
+  "gestures.R.count_0": {
+    "frame": 9631,
+    "probe": "R index / middle",
+    "geometry": {
+      "sampled_depth_mm": 3.4827638883143663,
+      "source_vertex": 8242,
+      "source_mesh": "body",
+      "source_dominant_bone": "middle1_R",
+      "target_face_vertices": [
+        8258,
+        8203,
+        8253
+      ],
+      "target_vertex_bones": [
+        "index1_R",
+        "index1_R",
+        "index1_R"
+      ]
+    }
+  },
+  "gestures.R.count_1": {
+    "frame": 9663,
+    "probe": "middle1_R",
+    "geometry": {
+      "frame": 9663,
+      "worst_edge": [
+        8176,
+        9284
+      ],
+      "worst_group": "middle1_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.044
+    }
+  },
+  "gestures.R.count_2": {
+    "frame": 9695,
+    "probe": "ring1_R",
+    "geometry": {
+      "frame": 9695,
+      "worst_edge": [
+        8255,
+        8309
+      ],
+      "worst_group": "ring1_R",
+      "max_edge_ratio": 6.801,
+      "min_edge_ratio": 0.162
+    }
+  },
+  "gestures.R.count_3": {
+    "frame": 9727,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 9727,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "gestures.R.count_4": {
+    "frame": 9759,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 9759,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "gestures.R.count_5": {
+    "frame": 9791,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 9791,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "gestures.R.beckoning": {
+    "frame": 9847,
+    "probe": "index1_R",
+    "geometry": {
+      "frame": 9847,
+      "worst_edge": [
+        8253,
+        8258
+      ],
+      "worst_group": "index1_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.123
+    }
+  },
+  "gestures.R.snapping": {
+    "frame": 9895,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 9895,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "gestures.R.tapping": {
+    "frame": 9951,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 9951,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "gestures.R.keyboard_typing": {
+    "frame": 10015,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 10015,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "bilateral.B.chest-level_clap": {
+    "frame": 10094,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 10094,
+      "worst_edge": [
+        4784,
+        4793
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 8.693,
+      "min_edge_ratio": 0.085
+    }
+  },
+  "bilateral.B.prayer": {
+    "frame": 10126,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 10126,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 9.172,
+      "min_edge_ratio": 0.138
+    }
+  },
+  "bilateral.B.absolute_cinema": {
+    "frame": 10180,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 10180,
+      "worst_edge": [
+        4604,
+        4666
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 8.026,
+      "min_edge_ratio": 0.082
+    }
+  },
+  "bilateral.B.simultaneous_waves": {
+    "frame": 10392,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 10392,
+      "worst_edge": [
+        4603,
+        4610
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 7.997,
+      "min_edge_ratio": 0.074
+    }
+  },
+  "bilateral.B.hands_on_hips": {
+    "frame": 10424,
+    "probe": "right arm/clothing",
+    "geometry": {
+      "sampled_depth_mm": 13.57429288327694,
+      "source_vertex": 819,
+      "source_mesh": "cloth1",
+      "source_dominant_bone": "spine",
+      "target_face_vertices": [
+        4756,
+        4753,
+        4776
+      ],
+      "target_vertex_bones": [
+        "arm_Lower_R",
+        "arm_LowerS_R",
+        "arm_Lower_R"
+      ]
+    }
+  },
+  "bilateral.B.crossed_arms": {
+    "frame": 10456,
+    "probe": "left arm/body",
+    "geometry": {
+      "sampled_depth_mm": 21.707739681005478,
+      "source_vertex": 4222,
+      "source_mesh": "body",
+      "source_dominant_bone": "chest",
+      "target_face_vertices": [
+        4668,
+        9863,
+        9431
+      ],
+      "target_vertex_bones": [
+        "arm_Upper_L",
+        "BP4_ShoulderVolume_L",
+        "arm_Upper_L"
+      ]
+    }
+  },
+  "bilateral.B.hands_behind_back": {
+    "frame": 10488,
+    "probe": "left arm/body",
+    "geometry": {
+      "sampled_depth_mm": 7.531789597123861,
+      "source_vertex": 9838,
+      "source_mesh": "body",
+      "source_dominant_bone": "BP4_ShoulderVolume_L",
+      "target_face_vertices": [
+        9428,
+        9859,
+        9862
+      ],
+      "target_vertex_bones": [
+        "arm_Upper_L",
+        "BP4_ShoulderVolume_L",
+        "BP4_ShoulderVolume_L"
+      ]
+    }
+  },
+  "bilateral.B.hands_on_head": {
+    "frame": 10520,
+    "probe": "right arm/clothing",
+    "geometry": {
+      "sampled_depth_mm": 8.149949833750725,
+      "source_vertex": 1381,
+      "source_mesh": "cloth1",
+      "source_dominant_bone": "head",
+      "target_face_vertices": [
+        8312,
+        8213,
+        8227
+      ],
+      "target_vertex_bones": [
+        "hand_R",
+        "ring1_R",
+        "ring1_R"
+      ]
+    }
+  },
+  "bilateral.B.facepalm": {
+    "frame": 10552,
+    "probe": "left arm/body",
+    "geometry": {
+      "sampled_depth_mm": 21.267954260110855,
+      "source_vertex": 4668,
+      "source_mesh": "body",
+      "source_dominant_bone": "arm_Upper_L",
+      "target_face_vertices": [
+        4223,
+        4355,
+        4148
+      ],
+      "target_vertex_bones": [
+        "shoulder_L",
+        "chest",
+        "chest"
+      ]
+    }
+  },
+  "bilateral.B.two-hand_heart": {
+    "frame": 10584,
+    "probe": "left arm/clothing",
+    "geometry": {
+      "sampled_depth_mm": 18.0588997900486,
+      "source_vertex": 9704,
+      "source_mesh": "body",
+      "source_dominant_bone": "arm_UpperS_L",
+      "target_face_vertices": [
+        85,
+        116,
+        74
+      ],
+      "target_vertex_bones": [
+        "breasts_L",
+        "breasts_L",
+        "breasts_L"
+      ]
+    }
+  },
+  "bilateral.B.interlocked_fingers": {
+    "frame": 10616,
+    "probe": "left arm/clothing",
+    "geometry": {
+      "sampled_depth_mm": 21.59862034022808,
+      "source_vertex": 9704,
+      "source_mesh": "body",
+      "source_dominant_bone": "arm_UpperS_L",
+      "target_face_vertices": [
+        116,
+        26,
+        74
+      ],
+      "target_vertex_bones": [
+        "breasts_L",
+        "breasts_L",
+        "breasts_L"
+      ]
+    }
+  },
+  "bilateral.B.clasped_hands": {
+    "frame": 10648,
+    "probe": "left arm/body",
+    "geometry": {
+      "sampled_depth_mm": 20.417185500264168,
+      "source_vertex": 4668,
+      "source_mesh": "body",
+      "source_dominant_bone": "arm_Upper_L",
+      "target_face_vertices": [
+        9784,
+        4221,
+        9781
+      ],
+      "target_vertex_bones": [
+        "chest",
+        "chest",
+        "chest"
+      ]
+    }
+  },
+  "bilateral.B.holding": {
+    "frame": 10680,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 10680,
+      "worst_edge": [
+        4773,
+        4817
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 7.921,
+      "min_edge_ratio": 0.148
+    }
+  },
+  "bilateral.B.independent_asymmetric_joints": {
+    "frame": 10712,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 10712,
+      "worst_edge": [
+        4603,
+        4610
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 8.271,
+      "min_edge_ratio": 0.077
+    }
+  },
+  "bilateral.B.pulling": {
+    "frame": 10792,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 10792,
+      "worst_edge": [
+        4603,
+        4610
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 8.376,
+      "min_edge_ratio": 0.089
+    }
+  },
+  "bilateral.B.lifting": {
+    "frame": 10840,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 10840,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.416,
+      "min_edge_ratio": 0.224
+    }
+  },
+  "bilateral.B.conversational_gestures": {
+    "frame": 10888,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 10888,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 5.622,
+      "min_edge_ratio": 0.359
+    }
+  },
+  "bilateral.B.explanatory_gestures": {
+    "frame": 10936,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 10936,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.759,
+      "min_edge_ratio": 0.164
+    }
+  },
+  "stress.B.deterministic_mixed_sample_01": {
+    "frame": 10968,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 10968,
+      "worst_edge": [
+        4593,
+        4635
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 5.151,
+      "min_edge_ratio": 0.455
+    }
+  },
+  "stress.B.deterministic_mixed_sample_02": {
+    "frame": 11000,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 11000,
+      "worst_edge": [
+        4784,
+        4798
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 8.47,
+      "min_edge_ratio": 0.107
+    }
+  },
+  "stress.B.deterministic_mixed_sample_03": {
+    "frame": 11032,
+    "probe": "arm_Lower_R",
+    "geometry": {
+      "frame": 11032,
+      "worst_edge": [
+        4792,
+        4847
+      ],
+      "worst_group": "arm_Lower_R",
+      "max_edge_ratio": 7.356,
+      "min_edge_ratio": 0.127
+    }
+  },
+  "stress.B.deterministic_mixed_sample_04": {
+    "frame": 11064,
+    "probe": "middle1_L",
+    "geometry": {
+      "frame": 11064,
+      "worst_edge": [
+        6989,
+        8060
+      ],
+      "worst_group": "middle1_L",
+      "max_edge_ratio": 4.63,
+      "min_edge_ratio": 0.095
+    }
+  },
+  "stress.B.deterministic_mixed_sample_05": {
+    "frame": 11096,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 11096,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 8.722,
+      "min_edge_ratio": 0.129
+    }
+  },
+  "stress.B.deterministic_mixed_sample_06": {
+    "frame": 11128,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 11128,
+      "worst_edge": [
+        4665,
+        4666
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 7.409,
+      "min_edge_ratio": 0.065
+    }
+  },
+  "stress.B.deterministic_mixed_sample_07": {
+    "frame": 11160,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 11160,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 8.692,
+      "min_edge_ratio": 0.132
+    }
+  },
+  "stress.B.deterministic_mixed_sample_08": {
+    "frame": 11192,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 11192,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.083,
+      "min_edge_ratio": 0.281
+    }
+  },
+  "stress.B.deterministic_mixed_sample_09": {
+    "frame": 11224,
+    "probe": "arm_Lower_L",
+    "geometry": {
+      "frame": 11224,
+      "worst_edge": [
+        4610,
+        4665
+      ],
+      "worst_group": "arm_Lower_L",
+      "max_edge_ratio": 7.439,
+      "min_edge_ratio": 0.096
+    }
+  },
+  "stress.B.deterministic_mixed_sample_10": {
+    "frame": 11256,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 11256,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 8.67,
+      "min_edge_ratio": 0.125
+    }
+  },
+  "stress.B.deterministic_mixed_sample_11": {
+    "frame": 11288,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 11288,
+      "worst_edge": [
+        4603,
+        4610
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 8.434,
+      "min_edge_ratio": 0.073
+    }
+  },
+  "stress.B.deterministic_mixed_sample_12": {
+    "frame": 11320,
+    "probe": "right arm/clothing",
+    "geometry": {
+      "sampled_depth_mm": 7.550565060228109,
+      "source_vertex": 353,
+      "source_mesh": "cloth1",
+      "source_dominant_bone": "chest",
+      "target_face_vertices": [
+        9448,
+        9452,
+        9449
+      ],
+      "target_vertex_bones": [
+        "arm_UpperS_R",
+        "arm_Upper_R",
+        "arm_Upper_R"
+      ]
+    }
+  },
+  "stress.B.deterministic_mixed_sample_13": {
+    "frame": 11352,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 11352,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.933,
+      "min_edge_ratio": 0.161
+    }
+  },
+  "stress.B.deterministic_mixed_sample_14": {
+    "frame": 11384,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 11384,
+      "worst_edge": [
+        4784,
+        4798
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 8.596,
+      "min_edge_ratio": 0.108
+    }
+  },
+  "stress.B.deterministic_mixed_sample_15": {
+    "frame": 11416,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 11416,
+      "worst_edge": [
+        4604,
+        4611
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 8.728,
+      "min_edge_ratio": 0.101
+    }
+  },
+  "stress.B.deterministic_mixed_sample_16": {
+    "frame": 11448,
+    "probe": "left arm/body",
+    "geometry": {
+      "sampled_depth_mm": 6.216551177203655,
+      "source_vertex": 4571,
+      "source_mesh": "body",
+      "source_dominant_bone": "arm_Upper_L",
+      "target_face_vertices": [
+        4148,
+        4355,
+        4357
+      ],
+      "target_vertex_bones": [
+        "chest",
+        "chest",
+        "chest"
+      ]
+    }
+  },
+  "stress.B.deterministic_mixed_sample_17": {
+    "frame": 11480,
+    "probe": "middle1_R",
+    "geometry": {
+      "frame": 11480,
+      "worst_edge": [
+        8241,
+        9288
+      ],
+      "worst_group": "middle1_R",
+      "max_edge_ratio": 4.788,
+      "min_edge_ratio": 0.205
+    }
+  },
+  "stress.B.deterministic_mixed_sample_18": {
+    "frame": 11512,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 11512,
+      "worst_edge": [
+        4774,
+        4818
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 6.577,
+      "min_edge_ratio": 0.3
+    }
+  },
+  "stress.B.deterministic_mixed_sample_19": {
+    "frame": 11544,
+    "probe": "arm_UpperS_R",
+    "geometry": {
+      "frame": 11544,
+      "worst_edge": [
+        4847,
+        4848
+      ],
+      "worst_group": "arm_UpperS_R",
+      "max_edge_ratio": 8.521,
+      "min_edge_ratio": 0.084
+    }
+  },
+  "stress.B.deterministic_mixed_sample_20": {
+    "frame": 11576,
+    "probe": "arm_UpperS_L",
+    "geometry": {
+      "frame": 11576,
+      "worst_edge": [
+        4594,
+        4636
+      ],
+      "worst_group": "arm_UpperS_L",
+      "max_edge_ratio": 6.352,
+      "min_edge_ratio": 0.386
+    }
+  }
+}

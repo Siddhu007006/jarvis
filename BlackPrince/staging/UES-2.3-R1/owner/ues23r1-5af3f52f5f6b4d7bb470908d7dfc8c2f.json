@@ -1,0 +1,1471 @@
+{
+  "schema": "mk37.ues2.hand_r1_owner/1",
+  "publication_sha256": "66c48ae63322a9f42020d43b7c007887ae8a1ed2e6be628b738682ae15e72c07",
+  "observations": [
+    {
+      "case": "arch",
+      "owner_verdict": "PASS",
+      "note": "",
+      "view": "quarter",
+      "side": "left",
+      "skin_only": false,
+      "corrective": true,
+      "trace": {
+        "case": "arch",
+        "segments": [
+          {
+            "phase": "arch",
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "b2e53fa7dd6a49ee9af83ac99852812d",
+              "status": "reached",
+              "pose_revision": 180,
+              "timestamp_ns": 12421964278600,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.left_index_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_middle_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_ring_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_little_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_index_intermediate",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_ring_intermediate",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_hand",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_thumb_metacarpal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_thumb_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_lower_arm",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_upper_arm",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_shoulder",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "hand": {
+              "schema": "mk37.ues2.hand_feedback/1",
+              "pose_revision": 180,
+              "sides": {
+                "left": {
+                  "goal_deg": {
+                    "wrist": [
+                      0.0,
+                      0.0
+                    ],
+                    "palm": [
+                      0.0,
+                      0.0
+                    ],
+                    "thumb": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "fingers": {
+                      "index": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "middle": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "ring": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "little": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ]
+                    }
+                  },
+                  "effective_finger_deg": {
+                    "index": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "middle": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "ring": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "little": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "wrist_pose_xyzw": [
+                    -0.7173329903394969,
+                    0.06648495356890977,
+                    -0.6795356676441597,
+                    0.13872421677177102
+                  ],
+                  "fingertips_rig_m": {
+                    "index": [
+                      0.28621186857604763,
+                      -0.4826681139831663,
+                      1.190766892797761
+                    ],
+                    "middle": [
+                      0.2908530703958296,
+                      -0.48221488106093463,
+                      1.173575822947894
+                    ],
+                    "ring": [
+                      0.2876882828979876,
+                      -0.47064577824897297,
+                      1.160452451650976
+                    ],
+                    "little": [
+                      0.28021640306523593,
+                      -0.45077754454277785,
+                      1.1508521814029695
+                    ],
+                    "thumb": [
+                      0.28159809446204637,
+                      -0.4285946262783758,
+                      1.2714818675107393
+                    ]
+                  }
+                },
+                "right": {
+                  "goal_deg": {
+                    "wrist": [
+                      0.0,
+                      0.0
+                    ],
+                    "palm": [
+                      0.0,
+                      0.0
+                    ],
+                    "thumb": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "fingers": {
+                      "index": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "middle": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "ring": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "little": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ]
+                    }
+                  },
+                  "effective_finger_deg": {
+                    "index": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "middle": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "ring": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "little": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "wrist_pose_xyzw": [
+                    -0.0025973799930033097,
+                    -0.002597536038504244,
+                    0.7071021544644156,
+                    0.7071018664771594
+                  ],
+                  "fingertips_rig_m": {
+                    "index": [
+                      -0.7027995168609759,
+                      -0.012801399892234357,
+                      1.3998575387269188
+                    ],
+                    "middle": [
+                      -0.7078136823886322,
+                      0.003456016635983513,
+                      1.4051332565287387
+                    ],
+                    "ring": [
+                      -0.7002849905983829,
+                      0.01950670393519462,
+                      1.4038002848394397
+                    ],
+                    "little": [
+                      -0.6834035689531751,
+                      0.034835250070941945,
+                      1.3990252715539202
+                    ],
+                    "thumb": [
+                      -0.6274870094904461,
+                      -0.07433756550698063,
+                      1.398638318483048
+                    ]
+                  }
+                }
+              }
+            },
+            "contact": {}
+          },
+          {
+            "phase": "arch",
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "8779dbe98b68442cb4d0861afc0bc8c0",
+              "status": "reached",
+              "pose_revision": 211,
+              "timestamp_ns": 12423116215300,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.left_index_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_middle_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_ring_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_little_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_index_intermediate",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_ring_intermediate",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_hand",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_thumb_metacarpal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_thumb_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_lower_arm",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_upper_arm",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_shoulder",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "hand": {
+              "schema": "mk37.ues2.hand_feedback/1",
+              "pose_revision": 211,
+              "sides": {
+                "left": {
+                  "goal_deg": {
+                    "wrist": [
+                      0.0,
+                      0.0
+                    ],
+                    "palm": [
+                      11.999999999999998,
+                      5.999999999999999
+                    ],
+                    "thumb": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "fingers": {
+                      "index": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "middle": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "ring": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "little": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ]
+                    }
+                  },
+                  "effective_finger_deg": {
+                    "index": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "middle": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "ring": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "little": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "wrist_pose_xyzw": [
+                    -0.7173329903394969,
+                    0.06648495356890977,
+                    -0.6795356676441597,
+                    0.13872421677177102
+                  ],
+                  "fingertips_rig_m": {
+                    "index": [
+                      0.27551479301520154,
+                      -0.4828484683928436,
+                      1.190944751235376
+                    ],
+                    "middle": [
+                      0.28003328883541273,
+                      -0.48313286668661953,
+                      1.1742941306362207
+                    ],
+                    "ring": [
+                      0.2772481370212202,
+                      -0.4715697452779088,
+                      1.161568722683569
+                    ],
+                    "little": [
+                      0.2698212881869958,
+                      -0.4517359244396881,
+                      1.1534169227839752
+                    ],
+                    "thumb": [
+                      0.28159809446204637,
+                      -0.4285946262783758,
+                      1.2714818675107393
+                    ]
+                  }
+                },
+                "right": {
+                  "goal_deg": {
+                    "wrist": [
+                      0.0,
+                      0.0
+                    ],
+                    "palm": [
+                      0.0,
+                      0.0
+                    ],
+                    "thumb": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "fingers": {
+                      "index": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "middle": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "ring": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "little": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ]
+                    }
+                  },
+                  "effective_finger_deg": {
+                    "index": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "middle": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "ring": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "little": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "wrist_pose_xyzw": [
+                    -0.0025973799930033097,
+                    -0.002597536038504244,
+                    0.7071021544644156,
+                    0.7071018664771594
+                  ],
+                  "fingertips_rig_m": {
+                    "index": [
+                      -0.7027995168609759,
+                      -0.012801399892234357,
+                      1.3998575387269188
+                    ],
+                    "middle": [
+                      -0.7078136823886322,
+                      0.003456016635983513,
+                      1.4051332565287387
+                    ],
+                    "ring": [
+                      -0.7002849905983829,
+                      0.01950670393519462,
+                      1.4038002848394397
+                    ],
+                    "little": [
+                      -0.6834035689531751,
+                      0.034835250070941945,
+                      1.3990252715539202
+                    ],
+                    "thumb": [
+                      -0.6274870094904461,
+                      -0.07433756550698063,
+                      1.398638318483048
+                    ]
+                  }
+                }
+              }
+            },
+            "contact": {}
+          },
+          {
+            "phase": "arch",
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "f02442f302954d1fabb265c893f801bf",
+              "status": "reached",
+              "pose_revision": 239,
+              "timestamp_ns": 12424439586100,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.left_index_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_middle_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_ring_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_little_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_index_intermediate",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_ring_intermediate",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_hand",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_thumb_metacarpal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_thumb_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_lower_arm",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_upper_arm",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_shoulder",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "hand": {
+              "schema": "mk37.ues2.hand_feedback/1",
+              "pose_revision": 239,
+              "sides": {
+                "left": {
+                  "goal_deg": {
+                    "wrist": [
+                      0.0,
+                      0.0
+                    ],
+                    "palm": [
+                      23.0,
+                      15.0
+                    ],
+                    "thumb": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "fingers": {
+                      "index": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "middle": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "ring": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "little": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ]
+                    }
+                  },
+                  "effective_finger_deg": {
+                    "index": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "middle": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "ring": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "little": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "wrist_pose_xyzw": [
+                    -0.7173329903394969,
+                    0.06648495356890977,
+                    -0.6795356676441597,
+                    0.13872421677177102
+                  ],
+                  "fingertips_rig_m": {
+                    "index": [
+                      0.2600614097853412,
+                      -0.48142611936422575,
+                      1.1920729987171859
+                    ],
+                    "middle": [
+                      0.26382288166925505,
+                      -0.4826826945686287,
+                      1.1759200514366825
+                    ],
+                    "ring": [
+                      0.26204581335969157,
+                      -0.47109881759738403,
+                      1.1635443845372446
+                    ],
+                    "little": [
+                      0.25623790316332207,
+                      -0.45098870305008265,
+                      1.1569299830320046
+                    ],
+                    "thumb": [
+                      0.28159809446204637,
+                      -0.4285946262783758,
+                      1.2714818675107393
+                    ]
+                  }
+                },
+                "right": {
+                  "goal_deg": {
+                    "wrist": [
+                      0.0,
+                      0.0
+                    ],
+                    "palm": [
+                      0.0,
+                      0.0
+                    ],
+                    "thumb": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "fingers": {
+                      "index": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "middle": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "ring": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "little": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ]
+                    }
+                  },
+                  "effective_finger_deg": {
+                    "index": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "middle": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "ring": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "little": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "wrist_pose_xyzw": [
+                    -0.0025973799930033097,
+                    -0.002597536038504244,
+                    0.7071021544644156,
+                    0.7071018664771594
+                  ],
+                  "fingertips_rig_m": {
+                    "index": [
+                      -0.7027995168609759,
+                      -0.012801399892234357,
+                      1.3998575387269188
+                    ],
+                    "middle": [
+                      -0.7078136823886322,
+                      0.003456016635983513,
+                      1.4051332565287387
+                    ],
+                    "ring": [
+                      -0.7002849905983829,
+                      0.01950670393519462,
+                      1.4038002848394397
+                    ],
+                    "little": [
+                      -0.6834035689531751,
+                      0.034835250070941945,
+                      1.3990252715539202
+                    ],
+                    "thumb": [
+                      -0.6274870094904461,
+                      -0.07433756550698063,
+                      1.398638318483048
+                    ]
+                  }
+                }
+              }
+            },
+            "contact": {}
+          },
+          {
+            "phase": "arch",
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "a9ac9e0eb326488fb785174d1e9d2b82",
+              "status": "reached",
+              "pose_revision": 270,
+              "timestamp_ns": 12425653216600,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.left_index_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_middle_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_ring_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_little_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_index_intermediate",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_ring_intermediate",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_hand",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_thumb_metacarpal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_thumb_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_lower_arm",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_upper_arm",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_shoulder",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "hand": {
+              "schema": "mk37.ues2.hand_feedback/1",
+              "pose_revision": 270,
+              "sides": {
+                "left": {
+                  "goal_deg": {
+                    "wrist": [
+                      0.0,
+                      0.0
+                    ],
+                    "palm": [
+                      17.999999999999993,
+                      9.999999999999996
+                    ],
+                    "thumb": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "fingers": {
+                      "index": [
+                        27.710400000000003,
+                        36.54560000000001,
+                        23.389184,
+                        0.0
+                      ],
+                      "middle": [
+                        29.7184,
+                        38.5536,
+                        24.674304000000003,
+                        0.0
+                      ],
+                      "ring": [
+                        31.324800000000003,
+                        39.7584,
+                        25.445376000000003,
+                        0.0
+                      ],
+                      "little": [
+                        32.9312,
+                        40.56159999999999,
+                        25.95942399999999,
+                        0.0
+                      ]
+                    }
+                  },
+                  "effective_finger_deg": {
+                    "index": [
+                      27.710400000000003,
+                      36.54560000000001,
+                      23.389184,
+                      0.0
+                    ],
+                    "middle": [
+                      29.7184,
+                      38.5536,
+                      24.674304000000003,
+                      0.0
+                    ],
+                    "ring": [
+                      31.324800000000003,
+                      39.7584,
+                      25.445376000000003,
+                      0.0
+                    ],
+                    "little": [
+                      32.9312,
+                      40.56159999999999,
+                      25.95942399999999,
+                      0.0
+                    ]
+                  },
+                  "wrist_pose_xyzw": [
+                    -0.7173329903394969,
+                    0.06648495356890977,
+                    -0.6795356676441597,
+                    0.13872421677177102
+                  ],
+                  "fingertips_rig_m": {
+                    "index": [
+                      0.22193488792688812,
+                      -0.45052147716074037,
+                      1.1990467781662597
+                    ],
+                    "middle": [
+                      0.22404397065835938,
+                      -0.44873175822460687,
+                      1.1895811077318925
+                    ],
+                    "ring": [
+                      0.2236898085258536,
+                      -0.4379405498118266,
+                      1.1840784941046278
+                    ],
+                    "little": [
+                      0.22660036328754174,
+                      -0.42537645538642055,
+                      1.1791491847415854
+                    ],
+                    "thumb": [
+                      0.28159809446204637,
+                      -0.4285946262783758,
+                      1.2714818675107393
+                    ]
+                  }
+                },
+                "right": {
+                  "goal_deg": {
+                    "wrist": [
+                      0.0,
+                      0.0
+                    ],
+                    "palm": [
+                      0.0,
+                      0.0
+                    ],
+                    "thumb": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "fingers": {
+                      "index": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "middle": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "ring": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "little": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ]
+                    }
+                  },
+                  "effective_finger_deg": {
+                    "index": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "middle": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "ring": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "little": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "wrist_pose_xyzw": [
+                    -0.0025973799930033097,
+                    -0.002597536038504244,
+                    0.7071021544644156,
+                    0.7071018664771594
+                  ],
+                  "fingertips_rig_m": {
+                    "index": [
+                      -0.7027995168609759,
+                      -0.012801399892234357,
+                      1.3998575387269188
+                    ],
+                    "middle": [
+                      -0.7078136823886322,
+                      0.003456016635983513,
+                      1.4051332565287387
+                    ],
+                    "ring": [
+                      -0.7002849905983829,
+                      0.01950670393519462,
+                      1.4038002848394397
+                    ],
+                    "little": [
+                      -0.6834035689531751,
+                      0.034835250070941945,
+                      1.3990252715539202
+                    ],
+                    "thumb": [
+                      -0.6274870094904461,
+                      -0.07433756550698063,
+                      1.398638318483048
+                    ]
+                  }
+                }
+              }
+            },
+            "contact": {}
+          },
+          {
+            "phase": "arch",
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "8eac807c2e124471a02dd4c2966c3eab",
+              "status": "reached",
+              "pose_revision": 319,
+              "timestamp_ns": 12427425329300,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.left_index_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_middle_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_ring_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_little_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_index_intermediate",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_ring_intermediate",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_hand",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_thumb_metacarpal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_thumb_proximal",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_lower_arm",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_upper_arm",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_shoulder",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "hand": {
+              "schema": "mk37.ues2.hand_feedback/1",
+              "pose_revision": 319,
+              "sides": {
+                "left": {
+                  "goal_deg": {
+                    "wrist": [
+                      0.0,
+                      0.0
+                    ],
+                    "palm": [
+                      0.0,
+                      0.0
+                    ],
+                    "thumb": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "fingers": {
+                      "index": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "middle": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "ring": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "little": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ]
+                    }
+                  },
+                  "effective_finger_deg": {
+                    "index": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "middle": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "ring": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "little": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "wrist_pose_xyzw": [
+                    -0.7173329903394969,
+                    0.06648495356890977,
+                    -0.6795356676441597,
+                    0.13872421677177102
+                  ],
+                  "fingertips_rig_m": {
+                    "index": [
+                      0.28621186857604763,
+                      -0.4826681139831663,
+                      1.190766892797761
+                    ],
+                    "middle": [
+                      0.2908530703958296,
+                      -0.48221488106093463,
+                      1.173575822947894
+                    ],
+                    "ring": [
+                      0.2876882828979876,
+                      -0.47064577824897297,
+                      1.160452451650976
+                    ],
+                    "little": [
+                      0.28021640306523593,
+                      -0.45077754454277785,
+                      1.1508521814029695
+                    ],
+                    "thumb": [
+                      0.28159809446204637,
+                      -0.4285946262783758,
+                      1.2714818675107393
+                    ]
+                  }
+                },
+                "right": {
+                  "goal_deg": {
+                    "wrist": [
+                      0.0,
+                      0.0
+                    ],
+                    "palm": [
+                      0.0,
+                      0.0
+                    ],
+                    "thumb": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "fingers": {
+                      "index": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "middle": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "ring": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "little": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                      ]
+                    }
+                  },
+                  "effective_finger_deg": {
+                    "index": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "middle": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "ring": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "little": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "wrist_pose_xyzw": [
+                    -0.0025973799930033097,
+                    -0.002597536038504244,
+                    0.7071021544644156,
+                    0.7071018664771594
+                  ],
+                  "fingertips_rig_m": {
+                    "index": [
+                      -0.7027995168609759,
+                      -0.012801399892234357,
+                      1.3998575387269188
+                    ],
+                    "middle": [
+                      -0.7078136823886322,
+                      0.003456016635983513,
+                      1.4051332565287387
+                    ],
+                    "ring": [
+                      -0.7002849905983829,
+                      0.01950670393519462,
+                      1.4038002848394397
+                    ],
+                    "little": [
+                      -0.6834035689531751,
+                      0.034835250070941945,
+                      1.3990252715539202
+                    ],
+                    "thumb": [
+                      -0.6274870094904461,
+                      -0.07433756550698063,
+                      1.398638318483048
+                    ]
+                  }
+                }
+              }
+            },
+            "contact": {}
+          }
+        ],
+        "revision": 319
+      }
+    }
+  ]
+}

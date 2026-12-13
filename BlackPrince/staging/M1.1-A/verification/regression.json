@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "blender": "5.3.0",
+  "r6_frames_exact": 337,
+  "bp8": {
+    "clips": 294,
+    "frames": 11593,
+    "max_baked_channel_error": 9.518017805021373e-07
+  },
+  "protected_files": {
+    "BlackPrince_Master.blend": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+    "BlackPrince_MovementLab.blend": "8bf13f5c09f320c64bc5cc4b569e4ba9c8bf7d0ee13d2e637323a98e9dff846f",
+    "staging/M1.1/BlackPrince_Master.blend": "5af980a651b2c53c643c7d6fed9d93cd6107804153152f95eaab2320558679f5",
+    "staging/M1.1/BlackPrince_MovementLab.blend": "70fb0e52479972f0eae717a36757499023a42ce0f826dda3363df1a73ffa4a3f",
+    "staging/M1.1/movement_lab/binding.json": "b5fd88dd7afcd297d35ece36a5467fb2f097fc8514f70a1382d415a9d73a589c",
+    "staging/M1.1/verification/owner/manual_m1_1.json": "01fd3a5c010ec4784f096732f668e2cee89808a6bce71ae6dc83386306e1ca24"
+  },
+  "preserved_master_actions": [
+    "bodyAction",
+    "BP7 Upper Limb Motion",
+    "T-Pose"
+  ],
+  "preserved_lab_actions": [
+    "ArmatureAction",
+    "BlackPrince_UL234_V2_DeformationAwareMotion",
+    "bodyAction",
+    "BP7 Upper Limb Motion",
+    "BP8 Cylindrical or power gripAction",
+    "BP8 Master Pose Correctives",
+    "BP8 Master Upper-Limb Motion",
+    "BP8 Spherical gripAction",
+    "BP8 Typing key planeAction",
+    "T-Pose"
+  ],
+  "predecessor_asset_sha256": "d5dac72ed4e6bd9be50afd39a82a87c69b81fffe19c2c9848a542ddf59d465ff",
+  "verified": [
+    "bind geometry and topology",
+    "unmodified original skin weights",
+    "shape keys",
+    "UV maps",
+    "materials and packed textures",
+    "rest bones and hierarchy",
+    "authored actions and slots"
+  ],
+  "master_sha256": "59e5227699b74249f3e63768c70e740fcc906dad25c98483d68542da606adc23",
+  "lab_sha256": "032b2746cf72027976ff3e9c3174ecd3c5e8cf7704498302d831d95e64563e41"
+}

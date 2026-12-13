@@ -52,7 +52,7 @@ from PyQt6.QtGui import (
 from PyQt6.QtWidgets import (
     QApplication, QWidget, QGraphicsDropShadowEffect,
     QDialog, QVBoxLayout, QLabel, QLineEdit, QPushButton, QHBoxLayout,
-    QGraphicsBlurEffect,
+    QGraphicsBlurEffect, QTextBrowser,
 )
 
 from ui.animations import (
@@ -109,6 +109,8 @@ class DynamicIslandQt(QWidget):
     _state_signal = pyqtSignal(str, str)
     _speak_signal = pyqtSignal(str)
     _sleep_signal = pyqtSignal(bool)
+    _approval_inspection_signal = pyqtSignal(object, object)
+    _shutdown_signal = pyqtSignal()
 
     def __init__(self):
         # QApplication must exist before any widget
@@ -127,6 +129,12 @@ class DynamicIslandQt(QWidget):
         self._audio_levels: Optional[collections.deque] = None
         self._tick = 0
         self._sleeping = False
+        self._approval_inspection_dialog = None
+        self._approval_inspection_data = None
+        self._approval_inspection_page = 0
+        self._conversation_opener = None
+        self._shutting_down = False
+        self._shutdown_signal.connect(self._shutdown, Qt.ConnectionType.QueuedConnection)
 
         # ── Dragging ──────────────────────────────────────
         self._dragging = False
@@ -177,6 +185,7 @@ class DynamicIslandQt(QWidget):
         self._state_signal.connect(self._on_state)
         self._speak_signal.connect(self._on_speak)
         self._sleep_signal.connect(self._on_sleep)
+        self._approval_inspection_signal.connect(self._on_approval_inspection)
 
         # ── Animation timer (60 FPS) ─────────────────────
         self._timer = QTimer(self)
@@ -216,6 +225,126 @@ class DynamicIslandQt(QWidget):
         """Thread-safe sleep toggle."""
         self._sleep_signal.emit(sleeping)
 
+    def show_approval_inspection(self, request, presentation) -> bool:
+        """Queue a read-only approval review on the Qt thread; never decides."""
+        try:
+            self._approval_inspection_signal.emit(request, presentation)
+            return True
+        except RuntimeError:
+            log.exception("Could not queue approval inspection; Qt UI is closing")
+            return False
+
+    @pyqtSlot(object, object)
+    def _on_approval_inspection(self, request, presentation):
+        """Create/update a modeless, voice-only approval inspection surface."""
+        from core.voice_approval import ApprovalPresentation
+        if not isinstance(presentation, ApprovalPresentation):
+            log.warning("Rejected untrusted approval inspection presentation")
+            return
+        if not presentation.is_bound_to(request):
+            log.warning("Rejected approval inspection with mismatched request digest")
+            return
+        self._approval_inspection_data = (request, presentation)
+        self._approval_inspection_page = 0
+        dialog = self._approval_inspection_dialog
+        if dialog is None:
+            dialog = QDialog(self)
+            from core.assistant_identity import assistant_name
+            dialog.setWindowTitle(f"{assistant_name()} — Read-only action review")
+            dialog.resize(760, 620)
+            layout = QVBoxLayout(dialog)
+            layout.addWidget(QLabel("Read-only review. Approval decisions are made by voice."))
+            self._approval_inspection_text = QTextBrowser(dialog)
+            self._approval_inspection_text.setOpenExternalLinks(False)
+            layout.addWidget(self._approval_inspection_text, 1)
+            footer = QHBoxLayout()
+            self._approval_inspection_page_label = QLabel(dialog)
+            footer.addWidget(self._approval_inspection_page_label)
+            footer.addStretch(1)
+            self._approval_inspection_previous = QPushButton("Previous page", dialog)
+            self._approval_inspection_next = QPushButton("Next page", dialog)
+            self._approval_inspection_previous.clicked.connect(self._previous_approval_page)
+            self._approval_inspection_next.clicked.connect(self._next_approval_page)
+            footer.addWidget(self._approval_inspection_previous)
+            footer.addWidget(self._approval_inspection_next)
+            layout.addLayout(footer)
+            # No approval controls are present. Closing or hiding this dialog
+            # has no signal path into the coordinator or approval provider.
+            self._approval_inspection_dialog = dialog
+        self._render_approval_inspection_page()
+        dialog.show()
+        dialog.raise_()
+        dialog.activateWindow()
+
+    def _approval_inspection_page_count(self):
+        if not self._approval_inspection_data:
+            return 1
+        items = self._approval_inspection_data[1].inspection_items
+        return max(1, (len(items) + 49) // 50)
+
+    def _render_approval_inspection_page(self):
+        if not self._approval_inspection_data:
+            return
+        request, presentation = self._approval_inspection_data
+        page_size = 50
+        start = self._approval_inspection_page * page_size
+        rows = presentation.inspection_items[start:start + page_size]
+        parts = [
+            f"Operation: {presentation.operation_description}",
+            f"Target or destination: {presentation.target_description}",
+            f"Impact: {presentation.impact_summary}",
+            f"Reversible: {'yes' if presentation.reversible else 'no / not readily reversible'}",
+            f"Information leaves device: {'yes' if presentation.information_leaves_device else 'no'}",
+            f"Request ID: {request.request_id}",
+            f"Task / step / execution: {request.task_id} / {request.step_id} / {request.execution_id}",
+            f"Action / operation: {request.action_id} / {request.operation}",
+            f"Classification / policy: {request.classification.value} / {request.policy_version}",
+            f"Request digest: {request.request_digest}",
+            f"Target digest: {request.target_digest}",
+        ]
+        if presentation.information_leaves_device:
+            parts.extend(("Outgoing data preview:", presentation.disclosure_preview))
+        if presentation.detail_text:
+            parts.extend(("Additional details:", presentation.detail_text))
+        if not presentation.inspection_complete:
+            parts.append("WARNING: this inspection preview is incomplete and must not be treated as complete.")
+            if presentation.requires_complete_inspection:
+                parts.append("This operation cannot be approved until the exact inspection manifest is complete.")
+        if not presentation.coverage_complete:
+            parts.append("WARNING: scan coverage was partial. The proposal covers only the exact verified files listed here.")
+        if presentation.inspection_items:
+            parts.append(f"File operations {start + 1}–{start + len(rows)} of {len(presentation.inspection_items)}:")
+            for item in rows:
+                parts.extend((
+                    "", f"File: {item.filename}", f"Full path: {item.full_path}",
+                    f"Size: {item.size_bytes} bytes", f"Type: {item.file_type}",
+                    f"Proposed operation: {item.proposed_operation}", f"Why selected: {item.reason}",
+                    f"Duplicate group: {item.duplicate_group or 'not supplied'}",
+                    f"Content hash: {item.content_hash or 'not supplied'}",
+                    f"Hash comparison: {item.hash_comparison or 'not supplied'}",
+                    f"Verified metadata: {'yes' if item.verified else 'no'}",
+                    f"File identity: {item.file_identity or 'not supplied'}",
+                    f"Reversible: {'yes' if item.reversible else 'no / not readily reversible'}",
+                    f"Destination or final effect: {item.destination}",
+                ))
+        if not presentation.inspection_items and not presentation.detail_text:
+            parts.append("No additional inspection records were supplied.")
+        self._approval_inspection_text.setPlainText("\n".join(parts))
+        count = self._approval_inspection_page_count()
+        self._approval_inspection_page_label.setText(f"Page {self._approval_inspection_page + 1} of {count}")
+        self._approval_inspection_previous.setEnabled(self._approval_inspection_page > 0)
+        self._approval_inspection_next.setEnabled(self._approval_inspection_page + 1 < count)
+
+    def _previous_approval_page(self):
+        self._approval_inspection_page = max(0, self._approval_inspection_page - 1)
+        self._render_approval_inspection_page()
+
+    def _next_approval_page(self):
+        self._approval_inspection_page = min(
+            self._approval_inspection_page_count() - 1, self._approval_inspection_page + 1
+        )
+        self._render_approval_inspection_page()
+
     def show_setup(self, callback: Callable):
         """Show API key setup dialog."""
         self._setup_callback = callback
@@ -229,26 +358,34 @@ class DynamicIslandQt(QWidget):
         """Start the Qt event loop (blocks like tkinter mainloop)."""
         self.show()
         log.info("Dynamic Island visible — position: (%d, %d)", self._pill_screen_x, self._pill_screen_y)
-        self._app.exec()
+        return self._app.exec()
+
+    def set_conversation_opener(self, callback):
+        """Enable the desktop conversation entry point on this Island."""
+        self._conversation_opener = callback
+        from core.assistant_identity import assistant_name
+        self.setToolTip(f"Right-click to open {assistant_name()} chat")
 
     def destroy(self):
-        """Close the widget and quit the app."""
-        import os as _os
-        try:
-            QTimer.singleShot(0, self._shutdown)
-            import threading
-            threading.Timer(2.0, lambda: _os._exit(0)).start()
-        except Exception:
-            _os._exit(0)
+        """Close the widget and let main() perform managed cleanup."""
+        self._shutdown_signal.emit()
 
+    @pyqtSlot()
     def _shutdown(self):
         """Runs on the UI thread to cleanly stop everything."""
-        self._save_position()
-        self._timer.stop()
-        self._notif_timer.stop()
-        self._hover_collapse_timer.stop()
-        self.close()
-        self._app.quit()
+        if self._shutting_down:
+            return
+        self._shutting_down = True
+        try:
+            self._save_position()
+            self._timer.stop()
+            self._notif_timer.stop()
+            self._hover_collapse_timer.stop()
+            self.close()
+        finally:
+            # Desktop chat uses close events to hide itself. Explicit Exit Jarvis
+            # ends the loop and lets main() stop the managed services.
+            self._app.exit(0)
 
     # ══════════════════════════════════════════════════════════
     #  SLOTS — run on UI thread (thread-safe via signals)
@@ -265,7 +402,8 @@ class DynamicIslandQt(QWidget):
         self._state = state
         self._state_text = text
 
-        target = SIZE_MAP.get(state, SIZE_MAP["IDLE"])
+        visual = "PROCESSING" if state in {"OBSERVING", "EXECUTING", "AWAITING_APPROVAL"} else state
+        target = SIZE_MAP.get(visual, SIZE_MAP["IDLE"])
         self._target_w, self._target_h = target
 
         # Start size animation
@@ -296,7 +434,8 @@ class DynamicIslandQt(QWidget):
             self._on_state("SLEEP", "")
         else:
             self._on_state("LISTENING", "Listening...")
-        log.info("Jarvis: %s", "sleeping" if sleeping else "awake")
+        from core.assistant_identity import assistant_name
+        log.info("%s: %s", assistant_name(), "sleeping" if sleeping else "awake")
 
     # ══════════════════════════════════════════════════════════
     #  POSITION MANAGEMENT — save/restore/edge-snap
@@ -370,7 +509,8 @@ class DynamicIslandQt(QWidget):
 
     def _resize_canvas_for_state(self, state: str):
         """Ensure the canvas is large enough for expanded states."""
-        tw, th = SIZE_MAP.get(state, SIZE_MAP["IDLE"])
+        visual = "PROCESSING" if state in {"OBSERVING", "EXECUTING", "AWAITING_APPROVAL"} else state
+        tw, th = SIZE_MAP.get(visual, SIZE_MAP["IDLE"])
         needed_w = max(CANVAS_W, int(tw) + 140)
         needed_h = max(CANVAS_H, int(th) + 100)
         if needed_w != self.width() or needed_h != self.height():
@@ -407,6 +547,11 @@ class DynamicIslandQt(QWidget):
 
     def mousePressEvent(self, event):
         """Start drag if click is on the pill."""
+        if (self._conversation_opener is not None and event.button() == Qt.MouseButton.RightButton
+                and self._is_in_pill(event.pos())):
+            self._conversation_opener()
+            event.accept()
+            return
         if event.button() == Qt.MouseButton.LeftButton and self._is_in_pill(event.pos()):
             # Check if clicking a quick-action button in HOVER state
             if self._state == "HOVER" and self._hover_hit_areas:
@@ -421,7 +566,8 @@ class DynamicIslandQt(QWidget):
             # Start dragging
             self._dragging = True
             self._drag_offset = event.globalPosition().toPoint() - self.pos()
-            self._on_state("DRAGGING", "")
+            if self._conversation_opener is None:
+                self._on_state("DRAGGING", "")
             self.setCursor(QCursor(Qt.CursorShape.ClosedHandCursor))
 
     def mouseMoveEvent(self, event):
@@ -435,6 +581,8 @@ class DynamicIslandQt(QWidget):
             return
 
         # Hover detection
+        if self._conversation_opener is not None:
+            return
         in_pill = self._is_in_pill(event.pos())
 
         if in_pill and not self._hovered:
@@ -475,7 +623,8 @@ class DynamicIslandQt(QWidget):
 
             # Return to previous state
             self._hovered = False
-            self._on_state("IDLE", "")
+            if self._conversation_opener is None:
+                self._on_state("IDLE", "")
 
     def _collapse_hover(self):
         """Collapse the hover panel back to the previous working state."""
@@ -492,8 +641,9 @@ class DynamicIslandQt(QWidget):
         log.info("Quick action: %s", action_id)
 
         if action_id == "stop_jarvis":
-            # Full shutdown — kill the application
-            log.info("⏹ STOP button pressed — shutting down Jarvis")
+            # Close the UI; main() performs bounded RuntimeManager cleanup.
+            from core.assistant_identity import assistant_name
+            log.info("⏹ STOP button pressed — shutting down %s", assistant_name())
             self._hovered = False
             self._on_state("IDLE", "Shutting down...")
             self.destroy()
@@ -649,7 +799,7 @@ class DynamicIslandQt(QWidget):
             self._draw_hover(p, px, py, pw, ph, color)
         elif state == "LISTENING":
             self._draw_listening(p, px, py, pw, ph, color)
-        elif state == "PROCESSING":
+        elif state in {"PROCESSING", "OBSERVING", "EXECUTING", "AWAITING_APPROVAL"}:
             self._draw_processing(p, px, py, pw, ph, color)
         elif state == "SPEAKING":
             self._draw_speaking(p, px, py, pw, ph, color)

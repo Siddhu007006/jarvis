@@ -1,0 +1,90 @@
+{
+  "results": {
+    "flex:R": {
+      "feedback": {
+        "status": "REACHED",
+        "sides": {
+          "L": {
+            "joint_values_deg": {
+              "elbow": 15.0,
+              "twist": 0.0,
+              "wrist": 0.0,
+              "dev": 0.0
+            },
+            "elbow_measured_deg": 14.999997454110469,
+            "pronation_measured_deg": 9.093123749007172e-06,
+            "wrist_flex_measured_deg": 2.797037421184043e-06,
+            "wrist_dev_measured_deg": -1.002015175271621e-05,
+            "wrist_m": [
+              0.4324527382850647,
+              -0.16102290153503418,
+              1.1451570987701416
+            ],
+            "wrist_axis_world": [
+              0.7162772417068481,
+              -0.479451984167099,
+              -0.5070233941078186
+            ]
+          },
+          "R": {
+            "joint_values_deg": {
+              "elbow": 65.0,
+              "twist": 0.0,
+              "wrist": 68.0,
+              "dev": 0.0
+            },
+            "elbow_measured_deg": 65.00000625746806,
+            "pronation_measured_deg": 1.8427461497001846e-05,
+            "wrist_flex_measured_deg": 68.00001093729907,
+            "wrist_dev_measured_deg": 5.512070711977255e-05,
+            "wrist_m": [
+              -0.33749309182167053,
+              -0.27255022525787354,
+              1.2795536518096924
+            ],
+            "wrist_axis_world": [
+              0.5109149217605591,
+              -0.5133039951324463,
+              0.6895540952682495
+            ]
+          }
+        },
+        "target_errors_mm": {},
+        "limited_axes": {
+          "L": [],
+          "R": []
+        },
+        "corrective_bind_delta_mm": {
+          "L": 15.488920209247226,
+          "R": 15.488991147539611
+        },
+        "shoulder_context": "Fixed upstream pose"
+      },
+      "request": {
+        "L": {
+          "elbow": 15.0,
+          "twist": 0.0,
+          "wrist": 0.0,
+          "dev": 0.0
+        },
+        "R": {
+          "elbow": 65.0,
+          "twist": 0.0,
+          "wrist": 68.0,
+          "dev": 0.0
+        }
+      },
+      "target": {},
+      "key": "flex:R",
+      "verdict": "FAIL",
+      "observation": "Isolated native smoke only",
+      "view": {
+        "side": "R",
+        "focus": "wrist",
+        "skin": false
+      }
+    }
+  },
+  "master": "8cebf50cae7dca72e28ac8a59410499c3a5ab0c02449bb9c6c2c5d3cd91f7463",
+  "lab": "a21d3412d0b9731f3f326401a4b2ea06181c31c1793cd98f4c646ebbc15fc025"
+}

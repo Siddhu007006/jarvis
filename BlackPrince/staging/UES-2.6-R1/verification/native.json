@@ -1,0 +1,121 @@
+{
+  "native": true,
+  "checks": {
+    "Hash-pinned native Lab reopen": true,
+    "Open native R1 mode": true,
+    "Exclusive authority": true,
+    "Close-up and upper body views": true,
+    "Skin-only and dressed": true,
+    "Native material and solid toggles": true,
+    "Hair hide and restore": true,
+    "Unseen verdict refused": true,
+    "Start brow_raise": true,
+    "Evaluated mesh motion brow_raise": true,
+    "Three-level progression and final peak brow_raise": true,
+    "Peak held brow_raise": true,
+    "Same-view neutral comparison": true,
+    "Immediate verdict brow_raise": true,
+    "Trace evidence brow_raise": true,
+    "Start brow_lower": true,
+    "Evaluated mesh motion brow_lower": true,
+    "Three-level progression and final peak brow_lower": true,
+    "Peak held brow_lower": true,
+    "Immediate verdict brow_lower": true,
+    "Trace evidence brow_lower": true,
+    "Start orbital": true,
+    "Evaluated mesh motion orbital": true,
+    "Three-level progression and final peak orbital": true,
+    "Peak held orbital": true,
+    "Immediate verdict orbital": true,
+    "Trace evidence orbital": true,
+    "Start midface": true,
+    "Evaluated mesh motion midface": true,
+    "Three-level progression and final peak midface": true,
+    "Peak held midface": true,
+    "Immediate verdict midface": true,
+    "Trace evidence midface": true,
+    "Start ocular": true,
+    "Evaluated mesh motion ocular": true,
+    "Three-level progression and final peak ocular": true,
+    "Peak held ocular": true,
+    "Same-pose corrected comparison": true,
+    "Immediate verdict ocular": true,
+    "Trace evidence ocular": true,
+    "Start head": true,
+    "Evaluated mesh motion head": true,
+    "Three-level progression and final peak head": true,
+    "Peak held head": true,
+    "Immediate verdict head": true,
+    "Trace evidence head": true,
+    "Individual right-side sweep": true,
+    "Chosen intensity achieved": true,
+    "Opposite side stayed neutral": true,
+    "Manual add to held activation": true,
+    "Manual channels compose": true,
+    "Release a single channel": true,
+    "Other activation survives release": true,
+    "Exact reset": true,
+    "Exit restores previous controls": true
+  },
+  "cases": {
+    "brow_raise": {
+      "mesh_delta_m": 0.0046000308357179165,
+      "held_local_mm": {
+        "left": 4.449999809265137,
+        "right": 4.449999809265137
+      },
+      "trace_segments": 6,
+      "distinct_revisions": 27
+    },
+    "brow_lower": {
+      "mesh_delta_m": 0.004299956373870373,
+      "held_local_mm": {
+        "left": 4.049999713897705,
+        "right": 4.050000190734863
+      },
+      "trace_segments": 6,
+      "distinct_revisions": 26
+    },
+    "orbital": {
+      "mesh_delta_m": 0.004250005818903446,
+      "held_local_mm": {
+        "left": 2.549999952316284,
+        "right": 2.549999952316284
+      },
+      "trace_segments": 6,
+      "distinct_revisions": 25
+    },
+    "midface": {
+      "mesh_delta_m": 0.0035499995574355125,
+      "held_local_mm": {
+        "left": 2.4200000762939453,
+        "right": 2.4200000762939453
+      },
+      "trace_segments": 9,
+      "distinct_revisions": 40
+    },
+    "ocular": {
+      "mesh_delta_m": 0.024280106648802757,
+      "held_local_mm": {
+        "left": 3.9100000858306885,
+        "right": 3.9160001277923584
+      },
+      "trace_segments": 3,
+      "distinct_revisions": 12
+    },
+    "head": {
+      "mesh_delta_m": 0.04652901366353035,
+      "held_local_mm": {
+        "left": 4.599999904632568,
+        "right": 3.5405704975128174
+      },
+      "trace_segments": 3,
+      "distinct_revisions": 11
+    }
+  },
+  "error": null,
+  "run_id": "4a87ce81fbc643779847045a927e7c78",
+  "scratch": "C:\\Users\\Siddharth Reddy\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ccf17be8-d39c-4cf9-8aa0-4c9a5d217abd}\\Temp\\blackprince-ues26r1-sz28x_yo",
+  "publication_sha256": "1a0f9e78e45242da51ebc517726621ab35db0de11d292e27377c9989aa069300",
+  "automated_verdict_file": "ues26r1-5caa5f1005034031ab33f141bd7296e1.json"
+}

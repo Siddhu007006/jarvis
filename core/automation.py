@@ -46,8 +46,11 @@ class AutomationEngine:
         ])
     """
 
-    def __init__(self, bus=None):
+    def __init__(self, bus=None, *, action_gateway_executor=None):
         self._bus = bus or get_bus()
+        # This legacy engine has no task/approval context of its own. It may
+        # invoke handlers only through an application-supplied gateway adapter.
+        self._action_gateway_executor = action_gateway_executor
 
         # Action dispatch table
         self._actions = {
@@ -98,16 +101,21 @@ class AutomationEngine:
             self._bus.emit(Event.ACTION_FAILED, {"action": action_type, "error": msg})
             return {"action": action_type, "success": False, "result": msg}
 
-        self._bus.emit(Event.ACTION_STARTED, {"action": action_type, "details": action})
+        if self._action_gateway_executor is None:
+            msg = "Action not started: a task-scoped Action Execution Gateway is required."
+            self._bus.emit(Event.ACTION_FAILED, {"action": action_type, "error": "gateway_required"})
+            return {"action": action_type, "success": False, "result": msg}
+
+        self._bus.emit(Event.ACTION_STARTED, {"action": action_type})
 
         try:
-            result = handler(action)
-            self._bus.emit(Event.ACTION_COMPLETE, {"action": action_type, "result": result})
+            result = self._action_gateway_executor(action_type, action, lambda: handler(action))
+            self._bus.emit(Event.ACTION_COMPLETE, {"action": action_type, "status": "confirmed"})
             return {"action": action_type, "success": True, "result": result}
         except Exception as e:
-            msg = f"{action_type} failed: {e}"
+            msg = f"{action_type} failed ({type(e).__name__})"
             log.error(msg, exc_info=True)
-            self._bus.emit(Event.ACTION_FAILED, {"action": action_type, "error": msg})
+            self._bus.emit(Event.ACTION_FAILED, {"action": action_type, "error": type(e).__name__})
             return {"action": action_type, "success": False, "result": msg}
 
     # ── Action Handlers ───────────────────────────────────────

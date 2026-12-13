@@ -266,10 +266,9 @@ def _recovery_refocus(tool_runner, node: ExecutionNode) -> str:
     """
     # Try to infer the expected window from the node context
     try:
-        from actions.window_manager import focus_window
         app_hint = node.params.get("app_name", "") or node.params.get("title", "")
         if app_hint:
-            focus_window(app_hint)
+            tool_runner("focus_window", {"title": app_hint})
             time.sleep(0.5)
             return f"Refocused: {app_hint}"
     except Exception as e:
@@ -621,6 +620,7 @@ def run_graph(
     screenshot_fn=None,
     max_replans: int = 2,
     cancel_event: threading.Event = None,
+    tool_runner_with_context=None,
 ) -> str:
     """
     Execute the graph respecting dependencies.
@@ -678,10 +678,12 @@ def run_graph(
 
     if bus:
         try:
-            bus.emit_async(Event.TASK_STARTED, {
+            accepted = bus.emit_async(Event.TASK_STARTED, {
                 "goal": graph.goal,
                 "step_count": len(graph.nodes),
             })
+            if not accepted:
+                log.error("Task start notification rejected; task=%s", graph.goal[:60])
         except Exception:
             pass
 
@@ -703,6 +705,12 @@ def run_graph(
         node.status = NodeStatus.RUNNING
         node.started_at = time.time()
 
+        node_tool_runner = tool_runner
+        if tool_runner_with_context is not None:
+            node_tool_runner = lambda tool, params: tool_runner_with_context(
+                tool, params, node.id, tool != node.tool,
+            )
+
         log.info(">>> Node %s: [%s] %s", node.id, node.tool, node.description)
 
         # Track opened apps for focus management
@@ -710,7 +718,7 @@ def run_graph(
             _current_app = node.params.get("app_name", "").strip()
 
         success = _execute_node(
-            node, tool_runner, validator, _current_app, screenshot_fn,
+            node, node_tool_runner, validator, _current_app, screenshot_fn,
             cancel_event=cancel_event,
         )
 
@@ -747,7 +755,7 @@ def run_graph(
     # Emit lifecycle event
     if bus:
         try:
-            bus.emit_async(Event.TASK_COMPLETED, {
+            accepted = bus.emit_async(Event.TASK_COMPLETED, {
                 "goal": graph.goal,
                 "success": summary["failed"] == 0 and summary["skipped"] == 0,
                 "completed": summary["completed"],
@@ -755,6 +763,8 @@ def run_graph(
                 "skipped": summary["skipped"],
                 "elapsed_ms": round(elapsed),
             })
+            if not accepted:
+                log.error("Task completion notification rejected; task=%s", graph.goal[:60])
         except Exception:
             pass
 
@@ -811,8 +821,7 @@ def _execute_node(
         if current_app and node.tool in ("computer_control", "ui_control",
                                           "type_text", "click_element", "type_into"):
             try:
-                from actions.window_manager import focus_window
-                focus_window(current_app)
+                tool_runner("focus_window", {"title": current_app})
                 if cancel_event:
                     cancel_event.wait(timeout=0.3)  # interruptible
                 else:
@@ -850,6 +859,9 @@ def _execute_node(
                 else:
                     result_str = str(result) if result else ""
         except Exception as e:
+            from core.action_gateway import ActionGatewayError
+            if isinstance(e, ActionGatewayError):
+                raise
             result_str = f"Tool exception: {e}"
             log.warning("Node %s attempt %d exception: %s",
                         node.id, attempt, e)
@@ -912,6 +924,9 @@ def _execute_node(
             result = tool_runner(fb_tool, fb_params)
             result_str = str(result) if result else ""
         except Exception as e:
+            from core.action_gateway import ActionGatewayError
+            if isinstance(e, ActionGatewayError):
+                raise
             result_str = f"Fallback exception: {e}"
             log.warning("Node %s fallback %d exception: %s",
                         node.id, fb_idx, e)

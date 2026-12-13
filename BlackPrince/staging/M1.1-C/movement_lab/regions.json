@@ -1,0 +1,107 @@
+[
+  {
+    "key": "upper_limbs",
+    "label": "Arms and hands",
+    "bone": "chest",
+    "close": 0.85,
+    "controller": "upper_limbs",
+    "status": "Live bilateral arm and hand controls and 294 recovered diagnostic tests."
+  },
+  {
+    "key": "whole_body",
+    "label": "Whole-body inspection",
+    "bone": "hips",
+    "close": 2.75,
+    "status": "Inspect the complete character. Whole-body motor coordination is not yet implemented."
+  },
+  {
+    "key": "hair_scalp",
+    "label": "Hair and scalp",
+    "bone": "head",
+    "close": 0.55,
+    "status": "Weighted hair chains. Physics and motor controls are pending."
+  },
+  {
+    "key": "head_neck",
+    "label": "Head and neck",
+    "bone": "neck",
+    "close": 0.58,
+    "status": "Weighted head and neck. This phase is pending owner approval of the consolidation."
+  },
+  {
+    "key": "eyes_lids",
+    "label": "Eyes and eyelids",
+    "bone": "head",
+    "close": 0.43,
+    "status": "Eye bones, blink and wink morphs are present. Gaze and lid controls are pending."
+  },
+  {
+    "key": "brows_forehead",
+    "label": "Eyebrows and forehead",
+    "bone": "head",
+    "close": 0.43,
+    "status": "Bilateral brow morphs exist. Region controls are pending."
+  },
+  {
+    "key": "mouth_jaw",
+    "label": "Mouth, tongue and jaw",
+    "bone": "head",
+    "close": 0.43,
+    "status": "Mouth and tongue shapes exist. Dedicated jaw articulation and controls are pending."
+  },
+  {
+    "key": "face",
+    "label": "Facial expressions",
+    "bone": "head",
+    "close": 0.49,
+    "status": "Bound facial expressions and visemes exist. Region controls are pending."
+  },
+  {
+    "key": "chest",
+    "label": "Chest and breathing",
+    "bone": "chest",
+    "close": 0.86,
+    "status": "Weighted chest and chest auxiliaries. Respiratory motor control is pending."
+  },
+  {
+    "key": "spine",
+    "label": "Spine and waist",
+    "bone": "spine",
+    "close": 0.92,
+    "status": "Weighted spine, chest and waist. Region controls are pending."
+  },
+  {
+    "key": "pelvis",
+    "label": "Pelvis and hips",
+    "bone": "hips",
+    "close": 0.9,
+    "status": "Weighted pelvis and hip articulations. Region controls are pending."
+  },
+  {
+    "key": "legs",
+    "label": "Legs and knees",
+    "bone": [
+      "leg_Lower_L",
+      "leg_Lower_R"
+    ],
+    "close": 0.95,
+    "status": "Weighted legs, knee bends and lower-leg helpers. Bilateral controls and locomotion are pending."
+  },
+  {
+    "key": "feet",
+    "label": "Ankles, feet and toes",
+    "bone": [
+      "leg_foot_L",
+      "leg_foot_R"
+    ],
+    "close": 0.69,
+    "status": "Weighted ankle and toe bones. Balance and foot placement controls are pending."
+  },
+  {
+    "key": "clothing",
+    "label": "Clothing and secondary motion",
+    "bone": "hips",
+    "close": 1.3,
+    "status": "Weighted garment, ribbon, and skirt chains. Physics and motor controls are pending."
+  }
+]

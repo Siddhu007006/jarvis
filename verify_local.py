@@ -57,17 +57,13 @@ except Exception as e:
 
 print()
 
-# Test 4: STT module
-print("[4/4] Testing stt.py (faster-whisper)...")
+# Test 4: STT lifecycle (do not load a local model from this diagnostic)
+print("[4/4] Checking stt.py lifecycle (model load is request-scoped)...")
 try:
-    t0 = time.time()
-    from core.stt import _get_model
-    model = _get_model()
-    elapsed = time.time() - t0
-    if model:
-        print(f"  PASS — faster-whisper model loaded  ({elapsed:.1f}s)")
-    else:
-        print(f"  WARN — faster-whisper unavailable, Vosk fallback  ({elapsed:.1f}s)")
+    from core.stt import _configured_whisper_model, get_stt_status
+    status = get_stt_status()
+    print(f"  SKIP — faster-whisper:{_configured_whisper_model()} remains lazy; "
+          f"status={status['state']}; no model was loaded by this diagnostic")
 except Exception as e:
     print(f"  FAIL — {e}")
 

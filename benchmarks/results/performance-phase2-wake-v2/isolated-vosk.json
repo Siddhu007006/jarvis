@@ -1,0 +1,15 @@
+{
+  "status": "WORKER_FAILED",
+  "engine": "vosk",
+  "exit": 1,
+  "containment": {
+    "mode": "job_list",
+    "commit_cap_bytes": 1610612736,
+    "verified_worker": true,
+    "all_owned_processes_exited": true
+  },
+  "starting_headroom": {
+    "available_mib": 1883.2109375,
+    "commit_headroom_bytes": 5326426112
+  }
+}

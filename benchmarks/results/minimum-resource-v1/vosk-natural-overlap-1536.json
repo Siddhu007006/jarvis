@@ -1,0 +1,1728 @@
+{
+  "status": "MEASURED",
+  "engine": "vosk",
+  "model_identity": null,
+  "pid": 9172,
+  "init_ms": 1941.5,
+  "cpu_seconds": 9.078125,
+  "memory": {
+    "before": {
+      "rss_bytes": 27148288,
+      "private_bytes": 16252928,
+      "threads": 4
+    },
+    "loaded": {
+      "rss_bytes": 158429184,
+      "private_bytes": 1232568320,
+      "threads": 4
+    },
+    "after_release": {
+      "rss_bytes": 43261952,
+      "private_bytes": 1106210816,
+      "threads": 4
+    }
+  },
+  "rows": [
+    {
+      "file": "human-00-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "db845de5096d0b98b1812a9b69173958a2da9718d4146ac88e66fb7491040f9e",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        1.9
+      ],
+      "audio_time_s": 1.9,
+      "decode_ms": 86.765,
+      "rss_bytes": 160047104,
+      "private_bytes": 1232867328,
+      "threads": 4
+    },
+    {
+      "file": "human-00-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "9311805110aa6098b1df381cda0f2dc942e7adc2e34d4e49571e3e966bc6335f",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        1.9
+      ],
+      "audio_time_s": 1.9,
+      "decode_ms": 70.664,
+      "rss_bytes": 160071680,
+      "private_bytes": 1232867328,
+      "threads": 4
+    },
+    {
+      "file": "human-00-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "f284b466d5d59349a7ada0da6592593304bf4d385ebeea4e3d3e24c2d4f0f1d1",
+      "seconds": 4.6,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 228.744,
+      "rss_bytes": 160628736,
+      "private_bytes": 1233059840,
+      "threads": 4
+    },
+    {
+      "file": "human-01-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "b69fed5f2355fce791b123ba620e70f20f2e9ca4feed50d1b51e135591256797",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 92.133,
+      "rss_bytes": 160628736,
+      "private_bytes": 1233059840,
+      "threads": 4
+    },
+    {
+      "file": "human-01-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "6269895b4a063ab8d81edb071357d393cbc6809b20adeee203e45574fb21bb0d",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 81.586,
+      "rss_bytes": 160628736,
+      "private_bytes": 1233059840,
+      "threads": 4
+    },
+    {
+      "file": "human-01-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "b8aef244b8412cd88a9d9041695930dcd881297874eb3fb80b5f4aba76018c71",
+      "seconds": 4.6,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 174.074,
+      "rss_bytes": 160624640,
+      "private_bytes": 1233059840,
+      "threads": 4
+    },
+    {
+      "file": "human-02-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "158e33392109866cb07d1e4cb1b83a4e778abe54d2c030b296b17ca26256403e",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        1.9
+      ],
+      "audio_time_s": 1.9,
+      "decode_ms": 79.957,
+      "rss_bytes": 160628736,
+      "private_bytes": 1233059840,
+      "threads": 4
+    },
+    {
+      "file": "human-02-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "83667dc6a6eed964ae4dc9569ad37e38bfa3a243144dacfc52cc78583ee2baf8",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        1.9
+      ],
+      "audio_time_s": 1.9,
+      "decode_ms": 60.092,
+      "rss_bytes": 160628736,
+      "private_bytes": 1233059840,
+      "threads": 4
+    },
+    {
+      "file": "human-02-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "78e2512368a117e0f09d0706143c7902ac9364f3f228d3a8859521f16fda01ad",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        3.8
+      ],
+      "audio_time_s": 3.8,
+      "decode_ms": 143.263,
+      "rss_bytes": 160628736,
+      "private_bytes": 1233059840,
+      "threads": 4
+    },
+    {
+      "file": "human-03-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "0aa3860e89b2757b1a13f82ead0dd1c8c1adacf9ae36b920eb045f81b9316b17",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 78.146,
+      "rss_bytes": 160628736,
+      "private_bytes": 1233059840,
+      "threads": 4
+    },
+    {
+      "file": "human-03-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "189c17e1c2a354da7c9ed1d523f1a9831ba27a5e551f3a09e1034e37791fcd49",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 95.417,
+      "rss_bytes": 160628736,
+      "private_bytes": 1233059840,
+      "threads": 4
+    },
+    {
+      "file": "human-03-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "cd58d674a40a692b5e32693a64c3a90b317182774c4fabd93044bb70a779da9e",
+      "seconds": 4.6,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 168.287,
+      "rss_bytes": 160690176,
+      "private_bytes": 1233207296,
+      "threads": 4
+    },
+    {
+      "file": "human-04-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "a142df3a103f2efba54564b144a2eb4e55371e20978869aa4eb00301a0837b8b",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 102.411,
+      "rss_bytes": 160690176,
+      "private_bytes": 1233207296,
+      "threads": 4
+    },
+    {
+      "file": "human-04-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "28b8bebbb130ea173c29ce4b7562b107b4ff404af7f949776489131a627c64a9",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 113.822,
+      "rss_bytes": 160694272,
+      "private_bytes": 1233211392,
+      "threads": 4
+    },
+    {
+      "file": "human-04-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "bdd2bde35c53178165ade1bd3733830c7c01bf30d52ac78f8148c34115963952",
+      "seconds": 4.6,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 183.984,
+      "rss_bytes": 160694272,
+      "private_bytes": 1233211392,
+      "threads": 4
+    },
+    {
+      "file": "human-05-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "c58b3d03f3d3166261aace86c77964087d36782ec552b3b6f0844e40c1072147",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        1.9
+      ],
+      "audio_time_s": 1.9,
+      "decode_ms": 58.493,
+      "rss_bytes": 160694272,
+      "private_bytes": 1233211392,
+      "threads": 4
+    },
+    {
+      "file": "human-05-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "4b89e8a82299cbcb8cbc475704288a83e449b0a09069af2d412b681cc6d0f61c",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 70.058,
+      "rss_bytes": 160694272,
+      "private_bytes": 1233211392,
+      "threads": 4
+    },
+    {
+      "file": "human-05-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "2a54f486b7618211b936230ddd403464e2673677a02590723171c4c61f38e938",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        0.7
+      ],
+      "audio_time_s": 0.7,
+      "decode_ms": 18.465,
+      "rss_bytes": 160698368,
+      "private_bytes": 1233211392,
+      "threads": 4
+    },
+    {
+      "file": "human-06-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "c00a175c93bd0d6e5a60b13ab4c7a6b09c3540cd73c29cf0ec0f08ae6d8edfb5",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 70.08,
+      "rss_bytes": 160698368,
+      "private_bytes": 1233211392,
+      "threads": 4
+    },
+    {
+      "file": "human-06-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "b71f4615dc7c77b1a657b7bbfd38ad6ac15d93942198579d7d0be16368eb905e",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 73.541,
+      "rss_bytes": 160698368,
+      "private_bytes": 1233211392,
+      "threads": 4
+    },
+    {
+      "file": "human-06-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "afa3864c512f0faadf513fa553ab887ad457e29786aa7672156dc819d2047698",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        0.4
+      ],
+      "audio_time_s": 0.4,
+      "decode_ms": 10.301,
+      "rss_bytes": 160698368,
+      "private_bytes": 1233211392,
+      "threads": 4
+    },
+    {
+      "file": "human-07-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "475bd6726fe537ecbc7124172fa12c53a7675d0a2718aa1bdf25869c48335b1c",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 73.387,
+      "rss_bytes": 160698368,
+      "private_bytes": 1233211392,
+      "threads": 4
+    },
+    {
+      "file": "human-07-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "022d626ed7453833c2f7bdae49c79a97588a7930a936470325fcb70cafeb37d6",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 74.078,
+      "rss_bytes": 160698368,
+      "private_bytes": 1233211392,
+      "threads": 4
+    },
+    {
+      "file": "human-07-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "22090186ce21f4714d30d7af3ef14cc8321ed4f75dd2d3441355a00d76903c4e",
+      "seconds": 4.6,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 161.978,
+      "rss_bytes": 160698368,
+      "private_bytes": 1233211392,
+      "threads": 4
+    },
+    {
+      "file": "human-08-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "cc132b556d2edfce5a3ff88e046bca5c70ad84986d25bdb86947479aac64cd1a",
+      "seconds": 4.0,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 70.598,
+      "rss_bytes": 160698368,
+      "private_bytes": 1233211392,
+      "threads": 4
+    },
+    {
+      "file": "human-08-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "f9709824328d8afe8ca4e7ae8e7ea31fc97ce05e6208d358573623887ae87c73",
+      "seconds": 4.0,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 72.566,
+      "rss_bytes": 160698368,
+      "private_bytes": 1233211392,
+      "threads": 4
+    },
+    {
+      "file": "human-08-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "c8b688284ade2669a0265b260a85766a530b4a22623e6fcf66826dc8a7f48e1f",
+      "seconds": 4.0,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 135.894,
+      "rss_bytes": 160698368,
+      "private_bytes": 1233211392,
+      "threads": 4
+    },
+    {
+      "file": "human-09-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "c71a4e9a5e4ceb2c06a928fb682c8f351fc8c683e5b4943fb38ddfcc2d6f824e",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 67.855,
+      "rss_bytes": 160698368,
+      "private_bytes": 1233211392,
+      "threads": 4
+    },
+    {
+      "file": "human-09-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "b78a4070fc20a6ce106ee88f0540ba7dd749ca84e4c5f2d182d96fb5581ba2a3",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 68.377,
+      "rss_bytes": 160698368,
+      "private_bytes": 1233211392,
+      "threads": 4
+    },
+    {
+      "file": "human-09-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "53651833b5ff3557e568286dd272745f128eeaa5a486a4f31dd762eea86cf5b5",
+      "seconds": 4.6,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 156.559,
+      "rss_bytes": 160780288,
+      "private_bytes": 1233211392,
+      "threads": 4
+    },
+    {
+      "file": "human-10-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "17e1f684240b581bd73e2550f3f3868f71eac76fe3313550917d0c1701349b97",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        1.9
+      ],
+      "audio_time_s": 1.9,
+      "decode_ms": 57.535,
+      "rss_bytes": 160845824,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-10-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "b1ad9b2d8d57e6aa23a66eee6249a92ba4d0e17e5611cba7f9742b2ea52242fb",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        1.9
+      ],
+      "audio_time_s": 1.9,
+      "decode_ms": 58.362,
+      "rss_bytes": 160845824,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-10-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "2de864eb06ad60a4355e0eedef88e0a1bde369c28bdeef6850be91c9408a5f09",
+      "seconds": 4.6,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 151.929,
+      "rss_bytes": 160841728,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-11-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "7808f08e292c610a53c7f5d0d00da14f773ba712dd473dc363e0ddd352d745dd",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 66.157,
+      "rss_bytes": 160845824,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-11-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "e197ede223268b007d284e364bf7b2dea2bb72e23dd23e187549fef318b14f38",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 69.706,
+      "rss_bytes": 160845824,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-11-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "4c596c25616b317007c4ee618196f12923be5e34eb08d4c81486ec176b567e87",
+      "seconds": 4.6,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 138.8,
+      "rss_bytes": 160845824,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-12-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "d4faa528aee02c790331bd1dccfa6646a4c94450c7a09ccb05d1be2a23412f91",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 77.113,
+      "rss_bytes": 160845824,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-12-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "8d651d984ef7d4dfe76c01b313efabbbbcc5a2485061d01a269621ac0480e6f6",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 80.008,
+      "rss_bytes": 160845824,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-12-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "65a757bdbcdb0d7a8d4fe38ea180a36817a8dde408810546dc35cd578ac97f0b",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        4.5
+      ],
+      "audio_time_s": 4.5,
+      "decode_ms": 171.213,
+      "rss_bytes": 160845824,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-13-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "2420cb0b4c53a9a3c268777829e9859e72dfed80d3b7435033d9d0b2895c8b57",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 86.962,
+      "rss_bytes": 160845824,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-13-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "4eeb61b29adb970293228bbe7c79edcbaf3004f0832be1fe8ab8e9ae3d690bb4",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 80.109,
+      "rss_bytes": 160845824,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-13-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "2ecc5c261693d7e198fcaddfc5cd3bc6f27964136b5c24c840c62850ec81e490",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        3.6
+      ],
+      "audio_time_s": 3.6,
+      "decode_ms": 150.39,
+      "rss_bytes": 160845824,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-14-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "cc2e12bfc336886714d1eb04cdd166385288dba3cbdbb23b30667ee99930e8b4",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 78.402,
+      "rss_bytes": 160845824,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-14-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "a97b441132d263ae58b0f38b0549306f487e99c72fdd4b28c090d5c484f01ccf",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 63.471,
+      "rss_bytes": 160845824,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-14-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "c27f33d6632a8d19582132583693e03b0682121c48d761335fe4b856e8817445",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 69.487,
+      "rss_bytes": 160845824,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-15-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "8745e821099a827e0ae4dda4e45dfed14d1562e981aac531d4965c817c44fa99",
+      "seconds": 4.1,
+      "activation": true,
+      "activation_times_s": [
+        1.4
+      ],
+      "audio_time_s": 1.4,
+      "decode_ms": 41.743,
+      "rss_bytes": 160845824,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-15-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "c510881fd083619525cbf9b6c108670b4faa676adb8499c6bc8ce633c027fc2f",
+      "seconds": 4.1,
+      "activation": true,
+      "activation_times_s": [
+        1.4
+      ],
+      "audio_time_s": 1.4,
+      "decode_ms": 39.488,
+      "rss_bytes": 160845824,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-15-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "4f0982e7588008077abb93941f5698539ac3ae5e891b6197e2270e15e7d88812",
+      "seconds": 4.1,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 131.027,
+      "rss_bytes": 160841728,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-16-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "6f2b5adb4557b5f85a05204d343acc5593bc2735f9cbc620012f55161d8f8dc1",
+      "seconds": 3.8,
+      "activation": true,
+      "activation_times_s": [
+        1.9
+      ],
+      "audio_time_s": 1.9,
+      "decode_ms": 57.357,
+      "rss_bytes": 160862208,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-16-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "0f04aaad392ef5e2e5a78cf15cb356e83863922dc084d947ff52544edcac9284",
+      "seconds": 3.8,
+      "activation": true,
+      "activation_times_s": [
+        1.9
+      ],
+      "audio_time_s": 1.9,
+      "decode_ms": 57.795,
+      "rss_bytes": 160862208,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-16-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "0ed88ed2203427a65974b56966138929622d2b3bbc3e6ab66304d02fecef034a",
+      "seconds": 3.8,
+      "activation": true,
+      "activation_times_s": [
+        0.7
+      ],
+      "audio_time_s": 0.7,
+      "decode_ms": 18.483,
+      "rss_bytes": 160862208,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-17-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "4a98ece43c714059eaa3e2aca48a8803f3f43845d8007a104546e88b64b79f90",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 65.078,
+      "rss_bytes": 160862208,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-17-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "7f674cd81c603a108a99f6e629c6cfd2bb7757076187d93a932aa9a0c5055128",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 69.073,
+      "rss_bytes": 160862208,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-17-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "e8446f8a2b6c448ab2b5e597c4665170b6e28d7e33609e85804fe60a93c77058",
+      "seconds": 4.6,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 156.524,
+      "rss_bytes": 160862208,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-18-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "e61063779e13de652c56849d05de0f7c594663b199cc4f10eb2f060439b4f6af",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 81.87,
+      "rss_bytes": 160919552,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-18-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "9bee3224febe681ed70f07bbc1272a0c06931f05a844981cca9bcc4717a33973",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 72.456,
+      "rss_bytes": 160919552,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-18-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "6169702d435582b75927460e6e15b88466094bd119ed4cc4496ccec9e8dfdc37",
+      "seconds": 4.6,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 161.914,
+      "rss_bytes": 160919552,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-19-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "62f3b147ae84ba12883bb7f94d2da9997a044bcd1528fe76fb1acc71de74ca5e",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 71.15,
+      "rss_bytes": 160923648,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-19-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "bafb1702b36ff85ee25167c140e43cd822da99409e842698a723cea636adbfd1",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.4
+      ],
+      "audio_time_s": 2.4,
+      "decode_ms": 104.745,
+      "rss_bytes": 160919552,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-19-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "9c275f6c4df8e979e61c615a3d5c90ad3aa85771783b8ab3a4f61e4b303a5616",
+      "seconds": 4.6,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 216.283,
+      "rss_bytes": 160927744,
+      "private_bytes": 1233358848,
+      "threads": 4
+    },
+    {
+      "file": "human-20-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "cf1f8bbe97b5e21f3b20132e0c29436fff0f15b397c9c16fa0f57702ab785853",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 106.044,
+      "rss_bytes": 161079296,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-20-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "0cb3c2857274d0972119304f8175419b566fa45160f9ae7096eb9b77ffae3bd2",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 99.989,
+      "rss_bytes": 161079296,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-20-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "6698b708fd96b4af7de394713b0c19c5c0c3eaca40688a95b066bcad44484d79",
+      "seconds": 4.6,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 149.855,
+      "rss_bytes": 161079296,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-21-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "62efa8ca957d0d290ed60844d7181bded4f4aa417a157abf8fda0052e2d2904c",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 70.195,
+      "rss_bytes": 161083392,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-21-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "ee1a9ff58bc11e4b93a2955ca65baecef0df4033c40e1887b0f39bf55a7eebf2",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 74.876,
+      "rss_bytes": 161083392,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-21-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "f6fb83901b17199439861612f0056e3c9afdfa116909af1c2ebdf2cc03959385",
+      "seconds": 4.6,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 200.261,
+      "rss_bytes": 161083392,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-22-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "ad4b648d70ea45000759c9ff306328d036bd07a78d2566cffea2eef8b959b83d",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 78.227,
+      "rss_bytes": 161083392,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-22-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "4d350c67856dc6c5a534a46812a7c04bafde728b7eb19dde35352c1aff18b0fa",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 58.751,
+      "rss_bytes": 161083392,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-22-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "fcb8f7a90bd9295385aed55a17074ebaf25d0ecde195e58ef52afc50ff8c26c8",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        0.7
+      ],
+      "audio_time_s": 0.7,
+      "decode_ms": 19.572,
+      "rss_bytes": 161083392,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-23-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "df3921238762f3ab94286aabfea31e133ab9097734af0626688055a313ed7d70",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 64.275,
+      "rss_bytes": 161087488,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-23-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "141af044f05b69928c50fb4b8ce5e4454e7281b696a7b1a9a2233928ca1af0d9",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 63.104,
+      "rss_bytes": 161087488,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-23-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "3424672da574d9fcbd868a73bf276d446b9b64d21dfd016b6c7fc46e6d1fecc2",
+      "seconds": 4.6,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 144.251,
+      "rss_bytes": 161091584,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-24-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "1ce6b377a59a9f0f978c307dcb5eac59600343fffacf81fc2a9f03c00aaca538",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 88.429,
+      "rss_bytes": 161091584,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-24-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "6a79ba75cae98495c4c83d5be8aa05ba47a740a499f4a79c7d8aeb18c4efae11",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 65.231,
+      "rss_bytes": 161095680,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-24-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "b25a0fb80e3e1e0b518f2a29c0416a25a9a1468f5ec6b8b79208fb138b0d4e0c",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 70.324,
+      "rss_bytes": 161095680,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-25-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "96084588c8a3c57b3d80cd2dc14f0be7d826ff366177de2ea3e223701006d0e4",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        1.9
+      ],
+      "audio_time_s": 1.9,
+      "decode_ms": 56.309,
+      "rss_bytes": 161095680,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-25-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "c3efd27e6d07e7083a929e1add2a9bf678f664bfbcff03be144c376dc7433f89",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        1.9
+      ],
+      "audio_time_s": 1.9,
+      "decode_ms": 57.589,
+      "rss_bytes": 161099776,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-25-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "5842a51c7febf1bc47204749294de4b4ab085813da899d199f8b1dcc10022605",
+      "seconds": 4.6,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 223.292,
+      "rss_bytes": 161095680,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-26-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "44751eccdcafdcaa45db75c3314e87fa4e081c37664eecb3e8dfb5d4fe381b4d",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 72.957,
+      "rss_bytes": 161099776,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-26-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "0b984f9fa844237e110591a39694348119f76049ee816646db96ba015d26cb4d",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 68.428,
+      "rss_bytes": 161103872,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-26-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "38be95c84cdbd66f1a99ce0a95851af5b8ff8a60c979772d090e7ce247163add",
+      "seconds": 4.6,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 210.829,
+      "rss_bytes": 161103872,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-27-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "6aed14927839a0e41302c4a2fa6f4e1ba6bc251b8f55ab2a4da19d3f4a54a417",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        1.9
+      ],
+      "audio_time_s": 1.9,
+      "decode_ms": 87.896,
+      "rss_bytes": 161103872,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-27-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "4d1db45acf440309d513674db27ff2d531f025a65cb8060684fec4c50a883fe0",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        1.9
+      ],
+      "audio_time_s": 1.9,
+      "decode_ms": 91.432,
+      "rss_bytes": 161103872,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-27-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "16e562a8200d7e734eff7b475f162e6ef1b28e1cfbf6ca03c541957af7060211",
+      "seconds": 4.6,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 153.189,
+      "rss_bytes": 161103872,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-28-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "31cf0fca0bb11349aaa7c8a91d5a7621aeeb0639d3db974039b9e03eeb2b1bb2",
+      "seconds": 3.8,
+      "activation": true,
+      "activation_times_s": [
+        1.9
+      ],
+      "audio_time_s": 1.9,
+      "decode_ms": 80.399,
+      "rss_bytes": 161103872,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-28-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "f3ae0e33ffaa500b1d5dd7048183cb2df0f0fc65438268986e1076fb2da78841",
+      "seconds": 3.8,
+      "activation": true,
+      "activation_times_s": [
+        1.9
+      ],
+      "audio_time_s": 1.9,
+      "decode_ms": 83.989,
+      "rss_bytes": 161107968,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-28-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "bc654f9fa56e2822e608ded059582c4e40a2c81a0b74b272b8fec9756754260d",
+      "seconds": 3.8,
+      "activation": true,
+      "activation_times_s": [
+        0.4
+      ],
+      "audio_time_s": 0.4,
+      "decode_ms": 13.728,
+      "rss_bytes": 161107968,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-29-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "8e089e97ff58f7ed2d47fdfc6914cce075a04a002513ec35d9134ae729074a54",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 102.408,
+      "rss_bytes": 161107968,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-29-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "5e6a6a4b0efaad872817f9eeb3a73a389225e680147af7a3b36b49bd025172ae",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 83.468,
+      "rss_bytes": 161107968,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-29-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "e018e14445f70be3762c2230f94275b5384aad2ff18730e90eead5d186f82187",
+      "seconds": 4.6,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 149.671,
+      "rss_bytes": 161112064,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-30-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "701e2af4a8f3d6f0b04af7a7c183b10225157a5f063348375d09a784d41d63c0",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 64.523,
+      "rss_bytes": 161112064,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-30-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "a53fd8b7c71faccb5ce020b4335b466d98257a4cb27fceba5f32725551cbc61a",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 72.467,
+      "rss_bytes": 161112064,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-30-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "c3a050103e658e86dee3ee9b27f7c11086906a790740c2c540badd5a9bc59f56",
+      "seconds": 4.6,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 162.519,
+      "rss_bytes": 161112064,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-31-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "fe2237f76768065d982463a5747c23f3fb2f41cb60130546bb0029035d20751c",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        1.9
+      ],
+      "audio_time_s": 1.9,
+      "decode_ms": 71.833,
+      "rss_bytes": 161112064,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-31-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "a28e2c453c03c29c8a1337270137026dd68ee6bcc710bfd73ba98ae4b398cae0",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        1.9
+      ],
+      "audio_time_s": 1.9,
+      "decode_ms": 58.374,
+      "rss_bytes": 161112064,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-31-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "c762c3663cd3904abba562ac27839e81187f0801b4a0b0b2a836ca63b7aa51df",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        1.9
+      ],
+      "audio_time_s": 1.9,
+      "decode_ms": 53.164,
+      "rss_bytes": 161112064,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-32-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "2154e45faac48fe54b39bc583159f1af5a9d6795effe401b966d0b0e1d5cdfe8",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 58.66,
+      "rss_bytes": 161112064,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-32-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "eee2624c1a46842c1e33de9b216e8c106c0880c1a26c555c5fafb2905c13918f",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 65.59,
+      "rss_bytes": 161112064,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-32-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "0b07fbc3cb484f16e3b5bd8398705aee9292f0c92e42002ac89ce55dc1a9841f",
+      "seconds": 4.6,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 172.077,
+      "rss_bytes": 161107968,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-33-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "d314c9d71f6df112c5e3e31a263a4c914271814f5c408d35943ea503c088c6f4",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        1.9
+      ],
+      "audio_time_s": 1.9,
+      "decode_ms": 68.644,
+      "rss_bytes": 161116160,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-33-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "1c208738e856dd22822efcd8f2fef15768789517b03c1b5dfd6d816e9a25e574",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        1.9
+      ],
+      "audio_time_s": 1.9,
+      "decode_ms": 69.104,
+      "rss_bytes": 161120256,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-33-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "4ec536ec70672c6c0834063ff3c040ae8018d84ce3d7a680fe429fa697c1ec78",
+      "seconds": 4.6,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 164.412,
+      "rss_bytes": 161120256,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-34-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "36a880ad984b3373733efcc69961f27ffd3f377c0e95680d7a18d1ef47c9cddf",
+      "seconds": 3.1,
+      "activation": true,
+      "activation_times_s": [
+        1.4
+      ],
+      "audio_time_s": 1.4,
+      "decode_ms": 50.943,
+      "rss_bytes": 161120256,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-34-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "ca59e4cfa8bb87030be1d893074d7d5a1c0cf32a837f356eb28164f766ff9f4f",
+      "seconds": 3.1,
+      "activation": true,
+      "activation_times_s": [
+        1.4
+      ],
+      "audio_time_s": 1.4,
+      "decode_ms": 55.282,
+      "rss_bytes": 161120256,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-34-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "0af638550258157a461d17b4ecb8b9c4c4327624513d8761c13681c95355d5c9",
+      "seconds": 3.1,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 145.41,
+      "rss_bytes": 161120256,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-35-natural.pcm",
+      "wake": true,
+      "variant": "natural",
+      "sha256": "d1272b30f25bc3b9def05a5590f5c726fb391acf85bff7463691255040801064",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 90.945,
+      "rss_bytes": 161120256,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-35-media-bed.pcm",
+      "wake": true,
+      "variant": "media-bed",
+      "sha256": "df1f322a3caa841f0cc7fc60fe92c53803b7e9bfac3c53846b1a78887ba3f0dd",
+      "seconds": 4.6,
+      "activation": true,
+      "activation_times_s": [
+        2.1
+      ],
+      "audio_time_s": 2.1,
+      "decode_ms": 78.626,
+      "rss_bytes": 161120256,
+      "private_bytes": 1233506304,
+      "threads": 4
+    },
+    {
+      "file": "human-35-playback-bed.pcm",
+      "wake": true,
+      "variant": "playback-bed",
+      "sha256": "2db380c2f6dbe98c1be8b0f8361ebe5a895c1e783b3d5bf63644d4bb571fb570",
+      "seconds": 4.6,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 202.45,
+      "rss_bytes": 161120256,
+      "private_bytes": 1233506304,
+      "threads": 4
+    }
+  ],
+  "containment": {
+    "mode": "job_list",
+    "commit_cap_bytes": 1610612736,
+    "verified_worker": true,
+    "native_peak_job_commit_bytes": 1235484672,
+    "all_owned_processes_exited": true
+  },
+  "starting_headroom": {
+    "available_mib": 1330.88671875,
+    "commit_headroom_bytes": 3203555328
+  },
+  "summary": {
+    "detected": 83,
+    "positive_clips": 108,
+    "false_activations": 0,
+    "negative_clips_triggered": 0,
+    "negative_clips": 0,
+    "negative_audio_seconds": 0,
+    "median_detection_from_clip_start_s": 2.1,
+    "median_decode_ms": 77.62950000000001,
+    "peak_private_bytes": 1233506304,
+    "peak_rss_bytes": 161120256
+  }
+}

@@ -1,0 +1,51 @@
+Evidence: C:\Users\Siddharth Reddy\projects\jarvis\jarvis_evidence\B2B_1A\codex\20261201T161005Z-f186ca8a
+Harness SHA-256: 0b11a8ccf47de176a75c26c32ddccad7743057b8d8315382335cc39b753f0150
+{"argv": ["C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe", "-I", "-B", "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\benchmarks\\isolated_worker_acceptance\\run_acceptance.py", "--mode", "codex"], "cwd": "C:\\Users\\Siddharth Reddy\\projects\\jarvis", "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]", "windows": "Windows-11-10.0.26300-SP0", "mode": "codex"}
+A1: record Windows, Python, token and ambient job evidence
+A1: PASS (0.000s)
+A2: primary suspended JOB_LIST launch completes echo and graceful cleanup
+A2: PASS (0.343s)
+A3: forced test-only fallback succeeds; injected failures never execute worker
+A3: PASS (0.438s)
+A4: complete live tree is contained and no unrelated process inherits a private endpoint
+A4: PASS (1.406s)
+A5: bounded framing, version handling and correlation reject invalid input
+test_fragmentation_and_combined_frames (test_isolated_worker_protocol.ProtocolTests.test_fragmentation_and_combined_frames) ... ok
+test_malformed_or_truncated_input (test_isolated_worker_protocol.ProtocolTests.test_malformed_or_truncated_input) ... ok
+test_oversize_is_rejected_from_prefix_alone (test_isolated_worker_protocol.ProtocolTests.test_oversize_is_rejected_from_prefix_alone) ... ok
+test_payload_limit_and_serialized_limit_are_independent (test_isolated_worker_protocol.ProtocolTests.test_payload_limit_and_serialized_limit_are_independent) ... ok
+test_schema_errors_and_unsupported_version_are_distinct (test_isolated_worker_protocol.ProtocolTests.test_schema_errors_and_unsupported_version_are_distinct) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.005s
+
+OK
+A5: PASS (1.281s)
+A6: blocked I/O, stalled handshake and ACK, and a real late response respect deadlines
+A6: PASS (30.516s)
+A7: synchronized startup/request/shutdown races and repeated cleanup are safe
+test_ack_without_process_exit_forces_cleanup (test_isolated_worker_lifecycle.LifecycleTests.test_ack_without_process_exit_forces_cleanup) ... ok
+test_active_request_cancellation_is_delivered_once (test_isolated_worker_lifecycle.LifecycleTests.test_active_request_cancellation_is_delivered_once) ... ok
+test_delayed_native_return_after_start_timeout_cannot_resume (test_isolated_worker_lifecycle.LifecycleTests.test_delayed_native_return_after_start_timeout_cannot_resume) ... ok
+test_late_create_return_reaps_new_handles_without_resume (test_isolated_worker_lifecycle.LifecycleTests.test_late_create_return_reaps_new_handles_without_resume) ... ok
+test_outstanding_resume_is_contained_when_cancelled (test_isolated_worker_lifecycle.LifecycleTests.test_outstanding_resume_is_contained_when_cancelled) ... ok
+test_real_handshake_request_ping_and_repeated_stop (test_isolated_worker_lifecycle.LifecycleTests.test_real_handshake_request_ping_and_repeated_stop) ... ok
+test_request_timeout_cannot_be_completed_by_a_later_response (test_isolated_worker_lifecycle.LifecycleTests.test_request_timeout_cannot_be_completed_by_a_later_response) ... ok
+test_stop_racing_startup_prevents_resume (test_isolated_worker_lifecycle.LifecycleTests.test_stop_racing_startup_prevents_resume) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 5.825s
+
+OK
+A7: PASS (5.828s)
+A8: native and channel failures surface and release owned resources
+A8: PASS (0.906s)
+A9: explicit breakaway denies creation or produces an exactly contained suspended process
+A9: PASS (0.813s)
+A10: both causal tests observe target exits and survival of a separate live control
+A10: PASS (2.484s)
+A11: 25 successful and 25 failed cycles return to post-warm-up counts
+A11: PASS (9.593s)
+A12: Git and source checks pass; owner independently verifies protected content and registry
+A12: BLOCKED (0.000s)
+Saved results: C:\Users\Siddharth Reddy\projects\jarvis\jarvis_evidence\B2B_1A\codex\20261201T161005Z-f186ca8a\results.json

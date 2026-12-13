@@ -1,0 +1,678 @@
+{
+  "schema": "mk37.ues1.owner/1",
+  "source_master": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+  "observations": [
+    {
+      "verdict": "PASS",
+      "note": "Automated native smoke. No owner approval.",
+      "mode": "TARGETS",
+      "target_a": "joint.left_hand",
+      "target_b": null,
+      "joint": "joint.neck",
+      "speed": 1.0,
+      "feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "f6f969e6cbf1435d9c75b142affef5cb",
+        "status": "reached",
+        "pose_revision": 106,
+        "timestamp_ns": 42036295766300,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.left_hand",
+            "position_m": 0.0,
+            "orientation_rad": null
+          }
+        ],
+        "clearance": [],
+        "reason": ""
+      },
+      "case": "single",
+      "automated_demo": "complete",
+      "automated_events": [
+        {
+          "event": "Following verified targets",
+          "feedback": {
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "f6f969e6cbf1435d9c75b142affef5cb",
+            "status": "accepted",
+            "pose_revision": 23,
+            "timestamp_ns": 42033307725600,
+            "progress": 0.0,
+            "residuals": [
+              {
+                "segment": "joint.left_hand",
+                "position_m": 0.050822887534182265,
+                "orientation_rad": null
+              }
+            ],
+            "clearance": [],
+            "reason": ""
+          }
+        },
+        {
+          "event": "Demonstration complete",
+          "feedback": {
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "f6f969e6cbf1435d9c75b142affef5cb",
+            "status": "reached",
+            "pose_revision": 106,
+            "timestamp_ns": 42036295766300,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_hand",
+                "position_m": 0.0,
+                "orientation_rad": null
+              }
+            ],
+            "clearance": [],
+            "reason": ""
+          }
+        }
+      ],
+      "slow_demo": true
+    },
+    {
+      "verdict": "PASS",
+      "note": "Automated native smoke. No owner approval.",
+      "mode": "TARGETS",
+      "target_a": "joint.left_hand",
+      "target_b": "joint.right_foot",
+      "joint": "joint.neck",
+      "speed": 1.0,
+      "feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "a4570a8cfab045c69f159b9ee1310379",
+        "status": "reached",
+        "pose_revision": 135,
+        "timestamp_ns": 42037540106800,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.left_hand",
+            "position_m": 0.0,
+            "orientation_rad": null
+          },
+          {
+            "segment": "joint.right_foot",
+            "position_m": 0.0,
+            "orientation_rad": null
+          }
+        ],
+        "clearance": [],
+        "reason": ""
+      },
+      "case": "simultaneous",
+      "automated_demo": "complete",
+      "automated_events": [
+        {
+          "event": "Following verified targets",
+          "feedback": {
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "a4570a8cfab045c69f159b9ee1310379",
+            "status": "accepted",
+            "pose_revision": 107,
+            "timestamp_ns": 42036527492400,
+            "progress": 0.0,
+            "residuals": [
+              {
+                "segment": "joint.left_hand",
+                "position_m": 0.050822887534182265,
+                "orientation_rad": null
+              },
+              {
+                "segment": "joint.right_foot",
+                "position_m": 0.09104883163674082,
+                "orientation_rad": null
+              }
+            ],
+            "clearance": [],
+            "reason": ""
+          }
+        },
+        {
+          "event": "Demonstration complete",
+          "feedback": {
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "a4570a8cfab045c69f159b9ee1310379",
+            "status": "reached",
+            "pose_revision": 135,
+            "timestamp_ns": 42037540106800,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_hand",
+                "position_m": 0.0,
+                "orientation_rad": null
+              },
+              {
+                "segment": "joint.right_foot",
+                "position_m": 0.0,
+                "orientation_rad": null
+              }
+            ],
+            "clearance": [],
+            "reason": ""
+          }
+        }
+      ],
+      "slow_demo": false
+    },
+    {
+      "verdict": "FAIL",
+      "note": "Automated native smoke. No owner approval.",
+      "mode": "TARGETS",
+      "target_a": "joint.left_hand",
+      "target_b": null,
+      "joint": "joint.neck",
+      "speed": 1.0,
+      "feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "c50680392eba4d72a90368ec4705dd65",
+        "status": "reached",
+        "pose_revision": 197,
+        "timestamp_ns": 42039974384400,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.left_hand",
+            "position_m": 0.0,
+            "orientation_rad": null
+          }
+        ],
+        "clearance": [],
+        "reason": ""
+      },
+      "case": "retarget",
+      "automated_demo": "complete",
+      "automated_events": [
+        {
+          "event": "Following verified targets",
+          "feedback": {
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "e0934e9053b4458b8193c8518ecf90e2",
+            "status": "accepted",
+            "pose_revision": 136,
+            "timestamp_ns": 42037696465300,
+            "progress": 0.0,
+            "residuals": [
+              {
+                "segment": "joint.left_hand",
+                "position_m": 0.050822887534182265,
+                "orientation_rad": null
+              }
+            ],
+            "clearance": [],
+            "reason": ""
+          }
+        },
+        {
+          "event": "Mid-motion pose before reversal",
+          "feedback": {
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "e0934e9053b4458b8193c8518ecf90e2",
+            "status": "executing",
+            "pose_revision": 167,
+            "timestamp_ns": 42038876479900,
+            "progress": 0.5457391954002828,
+            "residuals": [
+              {
+                "segment": "joint.left_hand",
+                "position_m": 0.02108377994694625,
+                "orientation_rad": null
+              }
+            ],
+            "clearance": [],
+            "reason": ""
+          }
+        },
+        {
+          "event": "Reversing toward a new target",
+          "feedback": {
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "c50680392eba4d72a90368ec4705dd65",
+            "status": "accepted",
+            "pose_revision": 167,
+            "timestamp_ns": 42038881638100,
+            "progress": 0.0,
+            "residuals": [
+              {
+                "segment": "joint.left_hand",
+                "position_m": 0.08052189147872674,
+                "orientation_rad": null
+              }
+            ],
+            "clearance": [],
+            "reason": ""
+          }
+        },
+        {
+          "event": "Demonstration complete",
+          "feedback": {
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "c50680392eba4d72a90368ec4705dd65",
+            "status": "reached",
+            "pose_revision": 197,
+            "timestamp_ns": 42039974384400,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_hand",
+                "position_m": 0.0,
+                "orientation_rad": null
+              }
+            ],
+            "clearance": [],
+            "reason": ""
+          }
+        }
+      ],
+      "slow_demo": false
+    },
+    {
+      "verdict": "PASS",
+      "note": "Automated native smoke. No owner approval.",
+      "mode": "TARGETS",
+      "target_a": "joint.left_hand",
+      "target_b": null,
+      "joint": "joint.neck",
+      "speed": 1.0,
+      "feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "69587e0727f041b68c0925eff2480d15",
+        "status": "reached",
+        "pose_revision": 226,
+        "timestamp_ns": 42041203360100,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.left_upper_arm",
+            "position_m": null,
+            "orientation_rad": 0.0
+          }
+        ],
+        "clearance": [],
+        "reason": ""
+      },
+      "case": "joint",
+      "automated_demo": "complete",
+      "automated_events": [
+        {
+          "event": "Moving the selected joint",
+          "feedback": {
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "69587e0727f041b68c0925eff2480d15",
+            "status": "accepted",
+            "pose_revision": 198,
+            "timestamp_ns": 42040199199400,
+            "progress": 0.0,
+            "residuals": [
+              {
+                "segment": "joint.left_upper_arm",
+                "position_m": null,
+                "orientation_rad": 0.09599310885968812
+              }
+            ],
+            "clearance": [],
+            "reason": ""
+          }
+        },
+        {
+          "event": "Demonstration complete",
+          "feedback": {
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "69587e0727f041b68c0925eff2480d15",
+            "status": "reached",
+            "pose_revision": 226,
+            "timestamp_ns": 42041203360100,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_upper_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": ""
+          }
+        }
+      ],
+      "slow_demo": false
+    },
+    {
+      "verdict": "PASS",
+      "note": "Automated native smoke. No owner approval.",
+      "mode": "TARGETS",
+      "target_a": "joint.left_hand",
+      "target_b": null,
+      "joint": "joint.neck",
+      "speed": 1.0,
+      "feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "15d98ad1e62645f6bcf5984f403b07ff",
+        "status": "cancelled",
+        "pose_revision": 275,
+        "timestamp_ns": 42043550133000,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.left_upper_arm",
+            "position_m": null,
+            "orientation_rad": 0.027901340635673406
+          }
+        ],
+        "clearance": [],
+        "reason": ""
+      },
+      "case": "controls",
+      "automated_demo": "complete",
+      "automated_events": [
+        {
+          "event": "Moving the selected joint",
+          "feedback": {
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "15d98ad1e62645f6bcf5984f403b07ff",
+            "status": "accepted",
+            "pose_revision": 227,
+            "timestamp_ns": 42041359165600,
+            "progress": 0.0,
+            "residuals": [
+              {
+                "segment": "joint.left_upper_arm",
+                "position_m": null,
+                "orientation_rad": 0.09599310885968812
+              }
+            ],
+            "clearance": [],
+            "reason": ""
+          }
+        },
+        {
+          "event": "Pause requested",
+          "feedback": {
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "15d98ad1e62645f6bcf5984f403b07ff",
+            "status": "pausing",
+            "pose_revision": 250,
+            "timestamp_ns": 42042190735800,
+            "progress": 0.0,
+            "residuals": [],
+            "clearance": [],
+            "reason": ""
+          }
+        },
+        {
+          "event": "Pose held",
+          "feedback": {
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "15d98ad1e62645f6bcf5984f403b07ff",
+            "status": "paused",
+            "pose_revision": 256,
+            "timestamp_ns": 42042402225400,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_upper_arm",
+                "position_m": null,
+                "orientation_rad": 0.05434571654018615
+              }
+            ],
+            "clearance": [],
+            "reason": ""
+          }
+        },
+        {
+          "event": "Resumed",
+          "feedback": {
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "15d98ad1e62645f6bcf5984f403b07ff",
+            "status": "accepted",
+            "pose_revision": 256,
+            "timestamp_ns": 42042868732000,
+            "progress": 0.0,
+            "residuals": [
+              {
+                "segment": "joint.left_upper_arm",
+                "position_m": null,
+                "orientation_rad": 0.05434571654018615
+              }
+            ],
+            "clearance": [],
+            "reason": ""
+          }
+        },
+        {
+          "event": "Cancel requested",
+          "feedback": {
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "15d98ad1e62645f6bcf5984f403b07ff",
+            "status": "cancelling",
+            "pose_revision": 269,
+            "timestamp_ns": 42043332302600,
+            "progress": 0.0,
+            "residuals": [],
+            "clearance": [],
+            "reason": ""
+          }
+        },
+        {
+          "event": "Demonstration complete",
+          "feedback": {
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "15d98ad1e62645f6bcf5984f403b07ff",
+            "status": "cancelled",
+            "pose_revision": 275,
+            "timestamp_ns": 42043550133000,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_upper_arm",
+                "position_m": null,
+                "orientation_rad": 0.027901340635673406
+              }
+            ],
+            "clearance": [],
+            "reason": ""
+          }
+        }
+      ],
+      "slow_demo": false
+    },
+    {
+      "verdict": "PASS",
+      "note": "Automated native smoke. No owner approval.",
+      "mode": "TARGETS",
+      "target_a": "joint.left_hand",
+      "target_b": null,
+      "joint": "joint.neck",
+      "speed": 1.0,
+      "feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "acafe997de0a49378b5b91c7c0ec0325",
+        "status": "reached",
+        "pose_revision": 306,
+        "timestamp_ns": 42045478758600,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.left_hand",
+            "position_m": 0.0,
+            "orientation_rad": null
+          }
+        ],
+        "clearance": [
+          {
+            "label": "demo contact plane",
+            "distance_m": 0.0
+          }
+        ],
+        "reason": ""
+      },
+      "case": "constraint",
+      "automated_demo": "complete",
+      "automated_events": [
+        {
+          "event": "Blocked crossing",
+          "feedback": {
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "f807ebae88644e8aaf3bb81ca820cab1",
+            "status": "unreachable",
+            "pose_revision": 276,
+            "timestamp_ns": 42043770955800,
+            "progress": 0.0,
+            "residuals": [
+              {
+                "segment": "joint.left_hand",
+                "position_m": 0.0,
+                "orientation_rad": null
+              }
+            ],
+            "clearance": [],
+            "reason": "blocked by test barrier at path endpoint (-0.025411 m)"
+          }
+        },
+        {
+          "event": "Approaching contact plane",
+          "feedback": {
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "acafe997de0a49378b5b91c7c0ec0325",
+            "status": "accepted",
+            "pose_revision": 276,
+            "timestamp_ns": 42044356415500,
+            "progress": 0.0,
+            "residuals": [
+              {
+                "segment": "joint.left_hand",
+                "position_m": 0.050822887534182265,
+                "orientation_rad": null
+              }
+            ],
+            "clearance": [],
+            "reason": ""
+          }
+        },
+        {
+          "event": "Demonstration complete",
+          "feedback": {
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "acafe997de0a49378b5b91c7c0ec0325",
+            "status": "reached",
+            "pose_revision": 306,
+            "timestamp_ns": 42045478758600,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_hand",
+                "position_m": 0.0,
+                "orientation_rad": null
+              }
+            ],
+            "clearance": [
+              {
+                "label": "demo contact plane",
+                "distance_m": 0.0
+              }
+            ],
+            "reason": ""
+          }
+        }
+      ],
+      "slow_demo": false
+    },
+    {
+      "verdict": "PASS",
+      "note": "Automated native smoke. No owner approval.",
+      "mode": "TARGETS",
+      "target_a": "joint.left_hand",
+      "target_b": null,
+      "joint": "joint.neck",
+      "speed": 1.0,
+      "feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": null,
+        "status": "idle",
+        "pose_revision": 335,
+        "timestamp_ns": 42047227786800,
+        "progress": 0.0,
+        "residuals": [],
+        "clearance": [],
+        "reason": ""
+      },
+      "case": "reset",
+      "automated_demo": "complete",
+      "automated_events": [
+        {
+          "event": "Moving the selected joint",
+          "feedback": {
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "fb8d7514763440229a1397607c920a83",
+            "status": "accepted",
+            "pose_revision": 307,
+            "timestamp_ns": 42045661225700,
+            "progress": 0.0,
+            "residuals": [
+              {
+                "segment": "joint.left_upper_arm",
+                "position_m": null,
+                "orientation_rad": 0.09599310885968812
+              }
+            ],
+            "clearance": [],
+            "reason": ""
+          }
+        },
+        {
+          "event": "Moved away from bind",
+          "feedback": {
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": "fb8d7514763440229a1397607c920a83",
+            "status": "reached",
+            "pose_revision": 334,
+            "timestamp_ns": 42046675658700,
+            "progress": 1.0,
+            "residuals": [
+              {
+                "segment": "joint.left_upper_arm",
+                "position_m": null,
+                "orientation_rad": 0.0
+              }
+            ],
+            "clearance": [],
+            "reason": ""
+          }
+        },
+        {
+          "event": "Reset to bind",
+          "feedback": {
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": null,
+            "status": "idle",
+            "pose_revision": 335,
+            "timestamp_ns": 42047227786800,
+            "progress": 0.0,
+            "residuals": [],
+            "clearance": [],
+            "reason": ""
+          }
+        },
+        {
+          "event": "Demonstration complete",
+          "feedback": {
+            "schema": "mk37.ues.motion_feedback/1",
+            "command_id": null,
+            "status": "idle",
+            "pose_revision": 335,
+            "timestamp_ns": 42047227786800,
+            "progress": 0.0,
+            "residuals": [],
+            "clearance": [],
+            "reason": ""
+          }
+        }
+      ],
+      "slow_demo": false
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "version": "M1.1",
+  "side_ids": [
+    "L",
+    "R"
+  ],
+  "handedness": "Blender right-handed, Z up, Y forward negative",
+  "positions": "world-space metres",
+  "anatomical_axes": {
+    "clavicle_protraction": "character vertical",
+    "clavicle_elevation": "character forward",
+    "shoulder": "character forward, lateral, vertical and humerus long axis",
+    "elbow": "bone-space hinge normal to bind forearm and character forward",
+    "forearm": "forearm longitudinal axis",
+    "wrist": "separate flexion and deviation from bind palm plane",
+    "digits": "MCP/CMC spread; MCP/PIP/DIP flexion in bind palm plane; thumb CMC adds longitudinal roll"
+  },
+  "controls": {
+    "elev": {
+      "label": "Clavicle elevation",
+      "bounds": [
+        -8,
+        23,
+        0
+      ],
+      "units": "degrees"
+    },
+    "pro": {
+      "label": "Clavicle protraction",
+      "bounds": [
+        -15,
+        18,
+        0
+      ],
+      "units": "degrees"
+    },
+    "abd": {
+      "label": "Shoulder abduction",
+      "bounds": [
+        8,
+        160,
+        25
+      ],
+      "units": "degrees"
+    },
+    "flex": {
+      "label": "Shoulder flexion",
+      "bounds": [
+        -35,
+        165,
+        0
+      ],
+      "units": "degrees"
+    },
+    "horiz": {
+      "label": "Horizontal adduction",
+      "bounds": [
+        -28,
+        65,
+        0
+      ],
+      "units": "degrees"
+    },
+    "roll": {
+      "label": "Humeral rotation",
+      "bounds": [
+        -55,
+        65,
+        0
+      ],
+      "units": "degrees"
+    },
+    "elbow": {
+      "label": "Elbow flexion",
+      "bounds": [
+        0,
+        130,
+        12
+      ],
+      "units": "degrees"
+    },
+    "twist": {
+      "label": "Forearm pronation",
+      "bounds": [
+        -65,
+        65,
+        0
+      ],
+      "units": "degrees"
+    },
+    "wrist": {
+      "label": "Wrist flexion",
+      "bounds": [
+        -50,
+        55,
+        0
+      ],
+      "units": "degrees"
+    },
+    "dev": {
+      "label": "Ulnar deviation",
+      "bounds": [
+        -18,
+        27,
+        0
+      ],
+      "units": "degrees"
+    },
+    "cup": {
+      "label": "Palm cup (via MCPs)",
+      "bounds": [
+        0,
+        30,
+        0
+      ],
+      "units": "degrees"
+    },
+    "curl": {
+      "label": "Coupled finger curl",
+      "bounds": [
+        0,
+        1,
+        0
+      ],
+      "units": "fraction"
+    },
+    "opp": {
+      "label": "Thumb opposition (approx.)",
+      "bounds": [
+        0,
+        1,
+        0
+      ],
+      "units": "fraction"
+    },
+    "thumb1": {
+      "label": "Thumb CMC flexion",
+      "bounds": [
+        -10,
+        42,
+        0
+      ],
+      "units": "degrees"
+    },
+    "thumb2": {
+      "label": "Thumb MCP flexion",
+      "bounds": [
+        0,
+        48,
+        0
+      ],
+      "units": "degrees"
+    },
+    "thumb3": {
+      "label": "Thumb IP flexion",
+      "bounds": [
+        0,
+        58,
+        0
+      ],
+      "units": "degrees"
+    },
+    "thumb_spread": {
+      "label": "Thumb CMC adduction",
+      "bounds": [
+        -20,
+        25,
+        0
+      ],
+      "units": "degrees"
+    },
+    "thumb_roll": {
+      "label": "Thumb CMC roll",
+      "bounds": [
+        -12,
+        30,
+        0
+      ],
+      "units": "degrees"
+    },
+    "index1": {
+      "label": "Index MCP flexion",
+      "bounds": [
+        -12,
+        78,
+        0
+      ],
+      "units": "degrees"
+    },
+    "index2": {
+      "label": "Index PIP flexion",
+      "bounds": [
+        0,
+        88,
+        0
+      ],
+      "units": "degrees"
+    },
+    "index3": {
+      "label": "Index DIP flexion",
+      "bounds": [
+        0,
+        60,
+        0
+      ],
+      "units": "degrees"
+    },
+    "index_spread": {
+      "label": "Index MCP spread",
+      "bounds": [
+        -18,
+        18,
+        0
+      ],
+      "units": "degrees"
+    },
+    "middle1": {
+      "label": "Middle MCP flexion",
+      "bounds": [
+        -12,
+        78,
+        0
+      ],
+      "units": "degrees"
+    },
+    "middle2": {
+      "label": "Middle PIP flexion",
+      "bounds": [
+        0,
+        88,
+        0
+      ],
+      "units": "degrees"
+    },
+    "middle3": {
+      "label": "Middle DIP flexion",
+      "bounds": [
+        0,
+        60,
+        0
+      ],
+      "units": "degrees"
+    },
+    "middle_spread": {
+      "label": "Middle MCP spread",
+      "bounds": [
+        -18,
+        18,
+        0
+      ],
+      "units": "degrees"
+    },
+    "ring1": {
+      "label": "Ring MCP flexion",
+      "bounds": [
+        -12,
+        78,
+        0
+      ],
+      "units": "degrees"
+    },
+    "ring2": {
+      "label": "Ring PIP flexion",
+      "bounds": [
+        0,
+        88,
+        0
+      ],
+      "units": "degrees"
+    },
+    "ring3": {
+      "label": "Ring DIP flexion",
+      "bounds": [
+        0,
+        60,
+        0
+      ],
+      "units": "degrees"
+    },
+    "ring_spread": {
+      "label": "Ring MCP spread",
+      "bounds": [
+        -18,
+        18,
+        0
+      ],
+      "units": "degrees"
+    },
+    "little1": {
+      "label": "Little MCP flexion",
+      "bounds": [
+        -12,
+        78,
+        0
+      ],
+      "units": "degrees"
+    },
+    "little2": {
+      "label": "Little PIP flexion",
+      "bounds": [
+        0,
+        88,
+        0
+      ],
+      "units": "degrees"
+    },
+    "little3": {
+      "label": "Little DIP flexion",
+      "bounds": [
+        0,
+        60,
+        0
+      ],
+      "units": "degrees"
+    },
+    "little_spread": {
+      "label": "Little MCP spread",
+      "bounds": [
+        -18,
+        18,
+        0
+      ],
+      "units": "degrees"
+    }
+  },
+  "target": "bounded wrist position (orientation is separately controlled by joint parameters)",
+  "actuator": "portable motor_contract.Command; Blender generalized.Controller.execute",
+  "feedback": [
+    "status",
+    "joint_values",
+    "wrist_m",
+    "target_errors_mm",
+    "collisions_mm",
+    "contacts",
+    "accepted_fraction",
+    "corrective_mm",
+    "notes"
+  ],
+  "qualification": "Tested combinations are tracked separately from command limits."
+}

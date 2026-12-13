@@ -1,0 +1,116 @@
+{
+  "native": true,
+  "checks": {
+    "Original scratch file independently reopened": true,
+    "Enter updated Hand Lab": true,
+    "Exclusive pose owner": true,
+    "Skin and dressed visibility": true,
+    "Four close-up views": true,
+    "Unobserved verdict refused": true,
+    "Start arch": true,
+    "Pause review": true,
+    "Paused pose holds": true,
+    "Resume review": true,
+    "Visible geometry changes arch": true,
+    "Trace matches arch": true,
+    "Owner trace saved arch": true,
+    "Duplicate identical evidence prevented": true,
+    "Start cylinder": true,
+    "Visible geometry changes cylinder": true,
+    "Trace matches cylinder": true,
+    "Stationary visible object cylinder": true,
+    "Mesh and proxy classified cylinder": true,
+    "Owner trace saved cylinder": true,
+    "Start sphere": true,
+    "Visible geometry changes sphere": true,
+    "Trace matches sphere": true,
+    "Stationary visible object sphere": true,
+    "Mesh and proxy classified sphere": true,
+    "Owner trace saved sphere": true,
+    "Start box": true,
+    "Visible geometry changes box": true,
+    "Trace matches box": true,
+    "Stationary visible object box": true,
+    "Mesh and proxy classified box": true,
+    "Owner trace saved box": true,
+    "Start size": true,
+    "Visible geometry changes size": true,
+    "Trace matches size": true,
+    "Stationary visible object size": true,
+    "Mesh and proxy classified size": true,
+    "Two radii in one guided review": true,
+    "Owner trace saved size": true,
+    "Start both": true,
+    "Visible geometry changes both": true,
+    "Trace matches both": true,
+    "Stationary visible object both": true,
+    "Mesh and proxy classified both": true,
+    "Both hands tested independently": true,
+    "Owner trace saved both": true,
+    "Set independent palm manually": true,
+    "Corrective comparison at identical bone pose": true,
+    "Restore bind and remove object fixtures": true,
+    "Restore old hand tools": true,
+    "Scratch blend bytes unchanged": true
+  },
+  "cases": {
+    "arch": {
+      "revisions": 45,
+      "peak_displacement_m": 0.7246203422546387,
+      "segments": 5,
+      "fixture_count": 0,
+      "endpoint_outcomes": []
+    },
+    "cylinder": {
+      "revisions": 23,
+      "peak_displacement_m": 0.26651889085769653,
+      "segments": 3,
+      "fixture_count": 1,
+      "endpoint_outcomes": [
+        "MESH_INTERFERENCE"
+      ]
+    },
+    "sphere": {
+      "revisions": 44,
+      "peak_displacement_m": 0.7897889614105225,
+      "segments": 3,
+      "fixture_count": 1,
+      "endpoint_outcomes": [
+        "MESH_INTERFERENCE"
+      ]
+    },
+    "box": {
+      "revisions": 31,
+      "peak_displacement_m": 0.08043030649423599,
+      "segments": 3,
+      "fixture_count": 1,
+      "endpoint_outcomes": [
+        "PATH_INTERFERENCE"
+      ]
+    },
+    "size": {
+      "revisions": 57,
+      "peak_displacement_m": 0.08015085011720657,
+      "segments": 6,
+      "fixture_count": 2,
+      "endpoint_outcomes": [
+        "MESH_INTERFERENCE",
+        "PATH_INTERFERENCE"
+      ]
+    },
+    "both": {
+      "revisions": 60,
+      "peak_displacement_m": 0.10333283245563507,
+      "segments": 6,
+      "fixture_count": 2,
+      "endpoint_outcomes": [
+        "MESH_INTERFERENCE",
+        "PATH_INTERFERENCE"
+      ]
+    }
+  },
+  "error": null,
+  "scratch": "C:\\Users\\Siddharth Reddy\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{065f0002-289f-4ea4-84dc-4d854b500188}\\Temp\\blackprince-ues23r1-yl8qtm2m",
+  "run_id": "955d8d6d069f4dee8e3a328e92b10fa2",
+  "publication_sha256": "66c48ae63322a9f42020d43b7c007887ae8a1ed2e6be628b738682ae15e72c07"
+}

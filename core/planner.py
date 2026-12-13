@@ -263,13 +263,14 @@ def create_plan(goal: str) -> dict | None:
 
     try:
         from core.providers import llm_generate_json
+        from core.assistant_identity import personalize_prompt
 
         # Include screen context with the goal
         prompt_content = f"Goal: {goal}{screen_context}"
 
         plan = llm_generate_json(
             prompt=prompt_content,
-            system=PLANNER_PROMPT,
+            system=personalize_prompt(PLANNER_PROMPT),
             temperature=0.2,
         )
 
@@ -387,6 +388,7 @@ def replan(goal: str, completed_steps: list, failed_step: dict, error: str) -> d
     """
     try:
         from core.providers import llm_generate_json
+        from core.assistant_identity import personalize_prompt
 
         completed_summary = "\n".join(
             f"  - Step {s.get('step')} ({s.get('tool')}): DONE — {s.get('description', '')}"
@@ -406,7 +408,7 @@ Try a DIFFERENT approach for the failed step — prefer keyboard shortcuts over 
 
         plan = llm_generate_json(
             prompt=prompt,
-            system=PLANNER_PROMPT,
+            system=personalize_prompt(PLANNER_PROMPT),
             temperature=0.3,
         )
 

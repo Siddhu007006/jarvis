@@ -1,0 +1,47 @@
+[
+  {
+    "frames": 48,
+    "canonical_max_component_error": 4.440892098500626E-16,
+    "canonical_python_median_ms": 1.3834999990649521,
+    "canonical_persistent_median_ms": 1.1717499946826138,
+    "actual_motor_median_ms": 15.674049995141104,
+    "shadow_fk_median_ms": 1.3129500002833083,
+    "shadow_max_position_difference_m": 0.7689150379475463,
+    "memory_before_private": 395268096,
+    "memory_after_native_state_private": 396316672,
+    "sampled_peak_private_including_full_python_motor": 399110144,
+    "sampled_peak_working_set_including_full_python_motor": 42991616,
+    "process_cpu_seconds": 1.734375,
+    "scope": "The shadow uses canonical FK, not UES's anatomical charts; it is not an equivalent motor or renderer."
+  },
+  {
+    "frames": 48,
+    "canonical_max_component_error": 4.440892098500626E-16,
+    "canonical_python_median_ms": 1.6821999961393885,
+    "canonical_persistent_median_ms": 1.2255999899934977,
+    "actual_motor_median_ms": 14.580200004274957,
+    "shadow_fk_median_ms": 1.2630999990506098,
+    "shadow_max_position_difference_m": 0.7689150379475463,
+    "memory_before_private": 396140544,
+    "memory_after_native_state_private": 397103104,
+    "sampled_peak_private_including_full_python_motor": 398630912,
+    "sampled_peak_working_set_including_full_python_motor": 42754048,
+    "process_cpu_seconds": 1.71875,
+    "scope": "The shadow uses canonical FK, not UES's anatomical charts; it is not an equivalent motor or renderer."
+  },
+  {
+    "frames": 48,
+    "canonical_max_component_error": 4.440892098500626E-16,
+    "canonical_python_median_ms": 1.3648000021930784,
+    "canonical_persistent_median_ms": 1.1855499978992157,
+    "actual_motor_median_ms": 16.322449999279343,
+    "shadow_fk_median_ms": 1.366849995974917,
+    "shadow_max_position_difference_m": 0.7689150379475463,
+    "memory_before_private": 396660736,
+    "memory_after_native_state_private": 397217792,
+    "sampled_peak_private_including_full_python_motor": 398524416,
+    "sampled_peak_working_set_including_full_python_motor": 42471424,
+    "process_cpu_seconds": 1.859375,
+    "scope": "The shadow uses canonical FK, not UES's anatomical charts; it is not an equivalent motor or renderer."
+  }
+]

@@ -22,6 +22,8 @@ import logging
 import os
 import time
 from collections import deque
+from tempfile import NamedTemporaryFile
+from threading import RLock
 from typing import Any, Optional
 
 from core.events import Event, get_bus
@@ -49,6 +51,7 @@ class ContextMemory:
         self._memory_dir = memory_dir
         self._bus = bus or get_bus()
         self._save_path = os.path.join(memory_dir, "memory.json")
+        self._lock = RLock()
 
         # Ring buffers
         self._conversations: deque = deque(maxlen=MAX_CONVERSATIONS)
@@ -80,29 +83,42 @@ class ContextMemory:
 
     def add_conversation(self, role: str, content: str) -> None:
         """Add a conversation turn."""
-        self._conversations.append({
-            "role": role,
-            "content": content,
-            "timestamp": time.time(),
-        })
-        self._context["interaction_count"] += 1
-        self._auto_save()
+        with self._lock:
+            self._conversations.append({"role": role, "content": content, "timestamp": time.time()})
+            self._context["interaction_count"] += 1
+            self._auto_save()
 
         self._bus.emit(Event.CONTEXT_UPDATED, {"type": "conversation"})
 
+    def add_exchange(self, user_text: str, reply_text: str) -> bool:
+        """Record a completed exchange and report whether its snapshot was saved."""
+        with self._lock:
+            now = time.time()
+            self._conversations.extend((
+                {"role": "user", "content": user_text, "timestamp": now},
+                {"role": "assistant", "content": reply_text, "timestamp": now},
+            ))
+            self._context["interaction_count"] += 2
+            self._update_count += 2
+            saved = self.flush()
+        self._bus.emit(Event.CONTEXT_UPDATED, {"type": "conversation"})
+        return saved
+
     def add_action(self, action: str, details: dict, result: str) -> None:
         """Record an executed action."""
-        self._actions.append({
-            "action": action,
-            "details": details,
-            "result": result,
-            "timestamp": time.time(),
-        })
-        self._auto_save()
+        with self._lock:
+            self._actions.append({
+                "action": action,
+                "details": details,
+                "result": result,
+                "timestamp": time.time(),
+            })
+            self._auto_save()
 
     def set_active_app(self, app_name: str) -> None:
         """Update the currently active application."""
-        self._context["active_app"] = app_name
+        with self._lock:
+            self._context["active_app"] = app_name
 
     def get_context(self) -> dict:
         """
@@ -114,30 +130,59 @@ class ContextMemory:
         Blueprint Section 17: Keep memory lightweight.
         If total tokens exceed the budget, we trim oldest entries.
         """
-        # Token budget guard: if we're over budget, trim
-        token_est = self.get_token_estimate()
-        if token_est > 4000:
-            log.warning("Memory token estimate (%d) exceeds 4000, trimming", token_est)
-            # Remove oldest conversations until under budget
-            while self.get_token_estimate() > 3000 and len(self._conversations) > 5:
-                self._conversations.popleft()
+        with self._lock:
+            token_est = self.get_token_estimate()
+            if token_est > 4000:
+                log.warning("Memory token estimate (%d) exceeds 4000, trimming", token_est)
+                while self.get_token_estimate() > 3000 and len(self._conversations) > 5:
+                    self._conversations.popleft()
 
-        return {
-            "recent_conversations": list(self._conversations),
-            "recent_actions": list(self._actions)[-10:],  # last 10 actions
-            "system_context": {
-                "active_app": self._context.get("active_app"),
-                "session_duration_min": round((time.time() - self._context["session_start"]) / 60, 1),
-                "interaction_count": self._context["interaction_count"],
-            },
-        }
+            return {
+                "recent_conversations": list(self._conversations),
+                "recent_actions": list(self._actions)[-10:],
+                "system_context": {
+                    "active_app": self._context.get("active_app"),
+                    "session_duration_min": round((time.time() - self._context["session_start"]) / 60, 1),
+                    "interaction_count": self._context["interaction_count"],
+                },
+            }
 
     def get_conversation_history(self) -> list[dict]:
         """Get recent conversations as a list for Gemini."""
-        return [
-            {"role": c["role"], "parts": [{"text": c["content"]}]}
-            for c in self._conversations
-        ]
+        with self._lock:
+            return [
+                {"role": c["role"], "parts": [{"text": c["content"]}]}
+                for c in self._conversations
+            ]
+
+    def get_shareable_exchanges(self, *, authorized: bool) -> list[dict]:
+        """Select up to three complete conversational pairs for a consented reply."""
+        if not authorized:
+            return []
+        history = self.get_conversation_history()
+        pairs = []
+        for older, newer in zip(history, history[1:]):
+            if older["role"] == "user" and newer["role"] == "assistant":
+                pairs.extend((older, newer))
+        return pairs[-6:]
+
+    def flush_pending(self) -> bool:
+        """Retry a dirty snapshot without writing an already persisted one."""
+        with self._lock:
+            return not self._update_count or self.flush()
+
+    @property
+    def has_pending_save(self) -> bool:
+        with self._lock:
+            return self._update_count > 0
+
+    def flush(self) -> bool:
+        """Persist the current memory snapshot and keep failed saves pending."""
+        with self._lock:
+            if self._save():
+                self._update_count = 0
+                return True
+            return False
 
     def get_token_estimate(self) -> int:
         """
@@ -154,14 +199,15 @@ class ContextMemory:
         """
         total_chars = 0
 
-        for c in self._conversations:
-            total_chars += len(c.get("content", ""))
-            total_chars += len(c.get("role", ""))
+        with self._lock:
+            for c in self._conversations:
+                total_chars += len(c.get("content", ""))
+                total_chars += len(c.get("role", ""))
 
-        for a in self._actions:
-            total_chars += len(str(a.get("action", "")))
-            total_chars += len(str(a.get("details", "")))
-            total_chars += len(str(a.get("result", "")))
+            for a in self._actions:
+                total_chars += len(str(a.get("action", "")))
+                total_chars += len(str(a.get("details", "")))
+                total_chars += len(str(a.get("result", "")))
 
         return total_chars // 4  # rough: 1 token ≈ 4 chars
 
@@ -177,21 +223,18 @@ class ContextMemory:
             and estimated bytes.
         """
         import sys
-        conversations_bytes = sys.getsizeof(self._conversations)
-        actions_bytes = sys.getsizeof(self._actions)
-
-        for c in self._conversations:
-            conversations_bytes += sys.getsizeof(c) + sum(sys.getsizeof(v) for v in c.values())
-        for a in self._actions:
-            actions_bytes += sys.getsizeof(a) + sum(sys.getsizeof(v) for v in a.values())
-
-        total_bytes = conversations_bytes + actions_bytes
-        token_est = self.get_token_estimate()
+        with self._lock:
+            conversations = list(self._conversations)
+            actions = list(self._actions)
+            total_bytes = sys.getsizeof(self._conversations) + sys.getsizeof(self._actions)
+            token_est = self.get_token_estimate()
+        for row in conversations + actions:
+            total_bytes += sys.getsizeof(row) + sum(sys.getsizeof(v) for v in row.values())
 
         stats = {
-            "conversations": len(self._conversations),
+            "conversations": len(conversations),
             "conversations_max": MAX_CONVERSATIONS,
-            "actions": len(self._actions),
+            "actions": len(actions),
             "actions_max": MAX_ACTIONS,
             "token_estimate": token_est,
             "memory_bytes": total_bytes,
@@ -206,11 +249,13 @@ class ContextMemory:
 
     def clear(self) -> None:
         """Clear all memory."""
-        self._conversations.clear()
-        self._actions.clear()
-        self._context["interaction_count"] = 0
-        self._save()
-        log.info("Memory cleared")
+        with self._lock:
+            self._conversations.clear()
+            self._actions.clear()
+            self._context["interaction_count"] = 0
+            self._update_count += 1
+            if self.flush():
+                log.info("Memory cleared")
 
     # ── Event handlers ────────────────────────────────────────
 
@@ -242,18 +287,19 @@ class ContextMemory:
 
     def _on_screenshot(self, data) -> None:
         if isinstance(data, dict):
-            self._context["last_screenshot"] = data.get("path")
+            with self._lock:
+                self._context["last_screenshot"] = data.get("path")
 
     # ── Persistence ───────────────────────────────────────────
 
     def _auto_save(self) -> None:
         self._update_count += 1
         if self._update_count >= self._save_interval:
-            self._save()
-            self._update_count = 0
+            self.flush()
 
-    def _save(self) -> None:
-        """Save memory to disk."""
+    def _save(self) -> bool:
+        """Replace the last good snapshot only after the new file is complete."""
+        temporary = None
         try:
             os.makedirs(self._memory_dir, exist_ok=True)
             data = {
@@ -263,10 +309,24 @@ class ContextMemory:
                     "interaction_count": self._context["interaction_count"],
                 },
             }
-            with open(self._save_path, "w", encoding="utf-8") as f:
+            with NamedTemporaryFile(mode="w", encoding="utf-8", dir=self._memory_dir,
+                                    prefix="memory-", suffix=".tmp", delete=False) as f:
+                temporary = f.name
                 json.dump(data, f, indent=2)
-        except Exception as e:
-            log.error("Memory save failed: %s", e)
+                f.flush()
+                os.fsync(f.fileno())
+            os.replace(temporary, self._save_path)
+            temporary = None
+            return True
+        except (OSError, TypeError, ValueError) as exc:
+            log.error("Memory save failed (%s)", type(exc).__name__)
+            return False
+        finally:
+            if temporary is not None:
+                try:
+                    os.unlink(temporary)
+                except OSError:
+                    log.warning("Temporary memory snapshot could not be removed")
 
     def _load(self) -> None:
         """Load memory from disk."""

@@ -1,0 +1,237 @@
+{
+  "schema": "mk37.ues.core_body_owner/1",
+  "publication_sha256": "d288d21b061ccba4ae31dc76b39597901d359729f1f2fc8c8d0d3be80666858a",
+  "observations": [
+    {
+      "verdict": "NOT TESTED",
+      "note": "",
+      "trace": {
+        "trace_id": "bd784bf845f046b0870f515a92e8d01c",
+        "case": "breath",
+        "command": {
+          "schema": "mk37.ues.motion_feedback/1",
+          "command_id": "1a446980f0724d288874b101aaf48539",
+          "status": "reached",
+          "pose_revision": 34,
+          "timestamp_ns": 122755621055300,
+          "progress": 1.0,
+          "residuals": [
+            {
+              "segment": "joint.chest",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.spine",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.hips",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.left_upper_leg",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.right_upper_leg",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "body.core.breath",
+              "position_m": null,
+              "orientation_rad": 0.0
+            }
+          ],
+          "clearance": [],
+          "reason": ""
+        },
+        "pose_revision": 34,
+        "breath": 0.85
+      },
+      "view": "quarter",
+      "recorded_utc": "2026-12-11T14:39:44.155061+00:00"
+    },
+    {
+      "verdict": "NOT TESTED",
+      "note": "",
+      "trace": {
+        "trace_id": "729cf77c70dc4d08b769d246887020dd",
+        "case": "trunk",
+        "command": {
+          "schema": "mk37.ues.motion_feedback/1",
+          "command_id": "5ac4d8fd6425454ca0d1cd5b1c8cdc75",
+          "status": "reached",
+          "pose_revision": 63,
+          "timestamp_ns": 122756997390800,
+          "progress": 1.0,
+          "residuals": [
+            {
+              "segment": "joint.head",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.chest",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.spine",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.hips",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.left_upper_leg",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.right_upper_leg",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "body.core.breath",
+              "position_m": null,
+              "orientation_rad": 0.0
+            }
+          ],
+          "clearance": [],
+          "reason": ""
+        },
+        "pose_revision": 63,
+        "breath": 0.0
+      },
+      "view": "quarter",
+      "recorded_utc": "2026-12-11T14:39:45.524918+00:00"
+    },
+    {
+      "verdict": "NOT TESTED",
+      "note": "",
+      "trace": {
+        "trace_id": "5d9212df65ce41b0bf67a63612625988",
+        "case": "hips",
+        "command": {
+          "schema": "mk37.ues.motion_feedback/1",
+          "command_id": "4c7d6ea78ef94f4cb2db07df9920e265",
+          "status": "reached",
+          "pose_revision": 90,
+          "timestamp_ns": 122758405257100,
+          "progress": 1.0,
+          "residuals": [
+            {
+              "segment": "joint.chest",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.spine",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.hips",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.left_upper_leg",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.right_upper_leg",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "body.core.breath",
+              "position_m": null,
+              "orientation_rad": 0.0
+            }
+          ],
+          "clearance": [],
+          "reason": ""
+        },
+        "pose_revision": 90,
+        "breath": 0.0
+      },
+      "view": "quarter",
+      "recorded_utc": "2026-12-11T14:39:46.931201+00:00"
+    },
+    {
+      "verdict": "NOT TESTED",
+      "note": "",
+      "trace": {
+        "trace_id": "4b3443ccbecf42c197c6d2ddfcbd629b",
+        "case": "combined",
+        "command": {
+          "schema": "mk37.ues.motion_feedback/1",
+          "command_id": "5b7f3ce71aa443a68ac30459dc90bd8b",
+          "status": "reached",
+          "pose_revision": 112,
+          "timestamp_ns": 122759584556100,
+          "progress": 1.0,
+          "residuals": [
+            {
+              "segment": "joint.neck",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.head",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.chest",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.spine",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.hips",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.left_upper_leg",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.right_upper_leg",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "body.core.breath",
+              "position_m": null,
+              "orientation_rad": 0.0
+            }
+          ],
+          "clearance": [],
+          "reason": ""
+        },
+        "pose_revision": 112,
+        "breath": 0.52
+      },
+      "view": "quarter",
+      "recorded_utc": "2026-12-11T14:39:48.181716+00:00"
+    }
+  ]
+}

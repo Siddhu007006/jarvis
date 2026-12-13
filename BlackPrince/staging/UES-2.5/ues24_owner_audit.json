@@ -1,0 +1,83 @@
+{
+  "schema": "mk37.ues2.cervical_closure/1",
+  "owner_file": "BlackPrince/staging/UES-2.4/owner/ues24-a752286664614ee59abb7314a2324106.json",
+  "owner_sha256": "03d8aeef8c6a70a15ec528d048acc6b57765bbdf1d25801f02ec36cd203bd724",
+  "publication_sha256": "c52514d55848852e07ee3d5023b74ea38b65c7729e78515369718dbc2214ae06",
+  "owner_reported_rotations_deg_approx": [
+    12,
+    21
+  ],
+  "cases": {
+    "pitch": {
+      "verdict": "PASS",
+      "revision": 117,
+      "completed_command_ids": [
+        "62ff4950ec8f492ba88ecf0f6d66441e",
+        "7ade2b7e015d43a695913062db30dae8"
+      ],
+      "cervical_corrective_enabled": false,
+      "view": "quarter"
+    },
+    "turn": {
+      "verdict": "PASS",
+      "revision": 222,
+      "completed_command_ids": [
+        "8bebf0a3d5724b708c2616cd8584dd3e",
+        "e43fba3a8d30419a942dfe7803313582"
+      ],
+      "cervical_corrective_enabled": false,
+      "view": "quarter"
+    },
+    "tilt": {
+      "verdict": "PASS",
+      "revision": 300,
+      "completed_command_ids": [
+        "f105628a645e41499dd4b4ebfddc796e",
+        "242e634c4fad4ba8842b566ab81d00b5"
+      ],
+      "cervical_corrective_enabled": false,
+      "view": "quarter"
+    },
+    "neck": {
+      "verdict": "PASS",
+      "revision": 397,
+      "completed_command_ids": [
+        "75672319e05245d7a26b57ea2f31ea13",
+        "8e424d1d7257419090644d6564fb5822"
+      ],
+      "cervical_corrective_enabled": false,
+      "view": "quarter"
+    },
+    "combined": {
+      "verdict": "PASS",
+      "revision": 463,
+      "completed_command_ids": [
+        "683841693d1c435990f3a9dff5219c5a",
+        "6d964d62d263445aa276685c8ab4c998"
+      ],
+      "cervical_corrective_enabled": false,
+      "view": "quarter"
+    },
+    "aim": {
+      "verdict": "PASS",
+      "revision": 535,
+      "completed_command_ids": [
+        "0edf5c93b72d4fab9fc2c165312e3cc6",
+        "fb2fa01a63da4596bdce8d5ff5947c08"
+      ],
+      "cervical_corrective_enabled": false,
+      "view": "quarter"
+    },
+    "thorax": {
+      "verdict": "PASS",
+      "revision": 563,
+      "completed_command_ids": [
+        "3be08904d332476681efa827edffa64a"
+      ],
+      "cervical_corrective_enabled": false,
+      "view": "quarter"
+    }
+  },
+  "distinct_commands": 13,
+  "disposition": "PROVISIONALLY CLOSED; FUNCTIONAL ARTICULATION ONLY"
+}

@@ -1,0 +1,297 @@
+{
+  "master_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+  "armature_bones": 166,
+  "sides": {
+    "left": {
+      "bind_thumb_up_pronation_deg": 88.6777781878151,
+      "hinge_rig": [
+        -3.5741236618955817e-07,
+        -0.0,
+        -0.9999999999999362
+      ],
+      "shaft_rig": [
+        0.9999999999999133,
+        -2.1411791706697633e-07,
+        -3.5741236618955e-07
+      ],
+      "forearm_length_m": 0.23519058533056067,
+      "helper_shaft_fraction": 0.46982203965144687,
+      "zones": {
+        "elbow": {
+          "vertices": 118,
+          "coincident_copy_candidates": 25,
+          "open_edge_count": 40,
+          "weight_group_use": {
+            "arm_Lower_L": 49,
+            "arm_UpperS_L": 103
+          }
+        },
+        "forearm": {
+          "vertices": 74,
+          "coincident_copy_candidates": 8,
+          "open_edge_count": 14,
+          "weight_group_use": {
+            "arm_Lower_L": 74,
+            "arm_LowerS_L": 26,
+            "arm_UpperS_L": 20
+          }
+        }
+      },
+      "bones": {
+        "joint.left_upper_arm": {
+          "bone": "arm_Upper_L",
+          "parent": "shoulder_L",
+          "head": [
+            0.1005389541387558,
+            0.002906561130657792,
+            1.4023493528366089
+          ],
+          "constraints": [],
+          "weighted_deform": true
+        },
+        "joint.left_lower_arm": {
+          "bone": "arm_Lower_L",
+          "parent": "arm_Upper_L",
+          "head": [
+            0.31999650597572327,
+            0.0029065292328596115,
+            1.4023492336273193
+          ],
+          "constraints": [],
+          "weighted_deform": true
+        },
+        "helper.arm_lower_s_l": {
+          "bone": "arm_LowerS_L",
+          "parent": "arm_Lower_L",
+          "head": [
+            0.43049418926239014,
+            0.0029065562412142754,
+            1.4023518562316895
+          ],
+          "constraints": [],
+          "weighted_deform": true
+        },
+        "joint.left_hand": {
+          "bone": "hand_L",
+          "parent": "arm_Lower_L",
+          "head": [
+            0.5551870465278625,
+            0.0029064950067549944,
+            1.4023491144180298
+          ],
+          "constraints": [],
+          "weighted_deform": true
+        },
+        "helper.arm_upper_s_l": {
+          "bone": "arm_UpperS_L",
+          "parent": "arm_Upper_L",
+          "head": [
+            0.19811953604221344,
+            0.0029065124690532684,
+            1.4023512601852417
+          ],
+          "constraints": [],
+          "weighted_deform": true
+        }
+      }
+    },
+    "right": {
+      "bind_thumb_up_pronation_deg": 88.67778738942684,
+      "hinge_rig": [
+        1.2354223036765052e-07,
+        0.0,
+        0.9999999999999925
+      ],
+      "shaft_rig": [
+        -0.9999999999999638,
+        -2.3903163711963075e-07,
+        1.2354223036764697e-07
+      ],
+      "forearm_length_m": 0.23519057042642008,
+      "helper_shaft_fraction": 0.46982203773859094,
+      "zones": {
+        "elbow": {
+          "vertices": 262,
+          "coincident_copy_candidates": 110,
+          "open_edge_count": 218,
+          "weight_group_use": {
+            "arm_UpperS_R": 247,
+            "arm_Lower_R": 47
+          }
+        },
+        "forearm": {
+          "vertices": 74,
+          "coincident_copy_candidates": 8,
+          "open_edge_count": 14,
+          "weight_group_use": {
+            "arm_Lower_R": 74,
+            "arm_LowerS_R": 26,
+            "arm_UpperS_R": 20
+          }
+        }
+      },
+      "bones": {
+        "joint.right_upper_arm": {
+          "bone": "arm_Upper_R",
+          "parent": "shoulder_R",
+          "head": [
+            -0.1005389541387558,
+            0.002906561130657792,
+            1.4023493528366089
+          ],
+          "constraints": [],
+          "weighted_deform": true
+        },
+        "joint.right_lower_arm": {
+          "bone": "arm_Lower_R",
+          "parent": "arm_Upper_R",
+          "head": [
+            -0.31999650597572327,
+            0.0029065292328596115,
+            1.4023492336273193
+          ],
+          "constraints": [],
+          "weighted_deform": true
+        },
+        "helper.arm_lower_s_r": {
+          "bone": "arm_LowerS_R",
+          "parent": "arm_Lower_R",
+          "head": [
+            -0.43049418926239014,
+            0.002906556474044919,
+            1.4023518562316895
+          ],
+          "constraints": [],
+          "weighted_deform": true
+        },
+        "joint.right_hand": {
+          "bone": "hand_R",
+          "parent": "arm_Lower_R",
+          "head": [
+            -0.5551870465278625,
+            0.0029064950067549944,
+            1.4023491144180298
+          ],
+          "constraints": [],
+          "weighted_deform": true
+        },
+        "helper.arm_upper_s_r": {
+          "bone": "arm_UpperS_R",
+          "parent": "arm_Upper_R",
+          "head": [
+            -0.19811953604221344,
+            0.0029065124690532684,
+            1.4023512601852417
+          ],
+          "constraints": [],
+          "weighted_deform": true
+        }
+      }
+    }
+  },
+  "active_body_modifiers": [
+    {
+      "name": "Armature",
+      "type": "ARMATURE",
+      "preserve_volume": false
+    }
+  ],
+  "shape_keys": [
+    "Basis",
+    "怒り眉",
+    "困り眉",
+    "びっくり眉",
+    "ほんわか眉",
+    "怒り眉L",
+    "怒り眉R",
+    "困り眉L",
+    "困り眉R",
+    "びっくり眉L",
+    "びっくり眉R",
+    "ほんわか眉L",
+    "ほんわか眉R",
+    "blink",
+    "smile",
+    "あ",
+    "い",
+    "う",
+    "え",
+    "お",
+    "△",
+    "おー",
+    "わーん",
+    "舌出し大",
+    "舌出し小",
+    "白目",
+    "ハイライトなし",
+    "ん",
+    "口角上げ",
+    "口角下げ",
+    "大開口",
+    "vrc.v_sil",
+    "vrc.v_sil2",
+    "vrc.v_pp",
+    "vrc.v_ff",
+    "vrc.v_th",
+    "vrc.v_dd",
+    "vrc.v_kk",
+    "vrc.v_ch",
+    "vrc.v_ss",
+    "vrc.v_nn",
+    "vrc.v_rr ",
+    "vrc.v_aa",
+    "vrc.v_e",
+    "vrc.v_ih",
+    "vrc.v_oh",
+    "vrc.v_ou",
+    "vrc.v_blink",
+    "ウインク1L",
+    "ウインク1R",
+    "ウインク2L",
+    "ウインク2R",
+    "BP7_joint_corrective_019",
+    "BP7_joint_corrective_028",
+    "BP7_joint_corrective_037",
+    "BP7_joint_corrective_046",
+    "BP7_joint_corrective_055",
+    "BP7_joint_corrective_064",
+    "BP7_joint_corrective_073",
+    "BP7_joint_corrective_085",
+    "BP7_joint_corrective_097",
+    "BP7_joint_corrective_109",
+    "BP7_joint_corrective_118",
+    "BP7_joint_corrective_127",
+    "BP7_joint_corrective_136",
+    "BP7_joint_corrective_145",
+    "BP7_joint_corrective_157",
+    "BP7_joint_corrective_169",
+    "BP7_joint_corrective_181",
+    "BP7_joint_corrective_190",
+    "BP7_joint_corrective_199",
+    "BP7_joint_corrective_208",
+    "BP7_joint_corrective_217",
+    "BP7_joint_corrective_223",
+    "BP7_joint_corrective_229",
+    "BP7_joint_corrective_235",
+    "BP7_joint_corrective_241",
+    "BP7_joint_corrective_247",
+    "BP7_joint_corrective_253",
+    "BP7_joint_corrective_259",
+    "BP7_joint_corrective_265",
+    "BP7_joint_corrective_274",
+    "BP7_joint_corrective_283",
+    "BP7_joint_corrective_301",
+    "BP7_joint_corrective_310",
+    "BP7_joint_corrective_319",
+    "BP7_joint_corrective_328",
+    "BP7_R6_Armhole_L_1",
+    "BP7_R6_Armhole_L_2",
+    "BP7_R6_Armhole_L_3",
+    "BP7_R6_Armhole_L_4",
+    "BP7_R6_Armhole_R_1",
+    "BP7_R6_Armhole_R_2",
+    "BP7_R6_Armhole_R_3",
+    "BP7_R6_Armhole_R_4"
+  ],
+  "rig_driver_paths": []
+}

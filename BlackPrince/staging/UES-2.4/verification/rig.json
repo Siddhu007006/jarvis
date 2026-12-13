@@ -1,0 +1,810 @@
+{
+  "master_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+  "blender": "5.3.0",
+  "bones": {
+    "spine": {
+      "parent": "hips",
+      "head_m": [
+        0.0,
+        -0.023519080132246017,
+        1.1261500120162964
+      ],
+      "tail_m": [
+        0.0,
+        -0.02351907640695572,
+        1.2288899421691895
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "chest": {
+      "parent": "spine",
+      "head_m": [
+        0.0,
+        -0.02351907640695572,
+        1.2288899421691895
+      ],
+      "tail_m": [
+        0.0,
+        -0.006702113896608353,
+        1.4420322179794312
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "neck": {
+      "parent": "chest",
+      "head_m": [
+        0.0,
+        -0.006702113896608353,
+        1.4420322179794312
+      ],
+      "tail_m": [
+        0.0,
+        -0.006702105980366468,
+        1.4805948734283447
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "head": {
+      "parent": "neck",
+      "head_m": [
+        0.0,
+        -0.006702105980366468,
+        1.4805948734283447
+      ],
+      "tail_m": [
+        -2.1929811382844904e-16,
+        -0.006702069658786058,
+        1.5786614418029785
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hairribbon1": {
+      "parent": "head",
+      "head_m": [
+        -0.058053117245435715,
+        -0.06131352111697197,
+        1.7285070419311523
+      ],
+      "tail_m": [
+        -0.07121601700782776,
+        -0.07416971772909164,
+        1.7739572525024414
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hairribbon2": {
+      "parent": "head",
+      "head_m": [
+        -0.09809955954551697,
+        -0.0427069328725338,
+        1.6987744569778442
+      ],
+      "tail_m": [
+        -0.09169713407754898,
+        -0.05252164229750633,
+        1.7463868856430054
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hairroot": {
+      "parent": "head",
+      "head_m": [
+        0.0,
+        -0.011841146275401115,
+        1.6493728160858154
+      ],
+      "tail_m": [
+        5.517731437092123e-16,
+        -0.011841176077723503,
+        1.5514453649520874
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hair1": {
+      "parent": "hairroot",
+      "head_m": [
+        -0.005163184832781553,
+        -0.1288626492023468,
+        1.6249340772628784
+      ],
+      "tail_m": [
+        -0.009187502786517143,
+        -0.17653241753578186,
+        1.6145012378692627
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hair2": {
+      "parent": "hairroot",
+      "head_m": [
+        -0.07930654287338257,
+        -0.08985191583633423,
+        1.6002886295318604
+      ],
+      "tail_m": [
+        -0.08124995976686478,
+        -0.13801756501197815,
+        1.5917013883590698
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hair3": {
+      "parent": "hairroot",
+      "head_m": [
+        -0.10202457010746002,
+        -0.049923304468393326,
+        1.5727516412734985
+      ],
+      "tail_m": [
+        -0.14011739194393158,
+        -0.027334725484251976,
+        1.5518677234649658
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hair4": {
+      "parent": "hairroot",
+      "head_m": [
+        -0.04068591073155403,
+        -0.116114042699337,
+        1.624108076095581
+      ],
+      "tail_m": [
+        -0.04272422567009926,
+        -0.16454483568668365,
+        1.6171979904174805
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hair5": {
+      "parent": "hairroot",
+      "head_m": [
+        -0.1018180400133133,
+        -0.09866438806056976,
+        1.6303038597106934
+      ],
+      "tail_m": [
+        -0.13045233488082886,
+        -0.12974907457828522,
+        1.6550276279449463
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hair6": {
+      "parent": "hairroot",
+      "head_m": [
+        0.06365842372179031,
+        -0.11444080621004105,
+        1.6274354457855225
+      ],
+      "tail_m": [
+        0.057937122881412506,
+        -0.15208829939365387,
+        1.5966559648513794
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hair7": {
+      "parent": "hairroot",
+      "head_m": [
+        0.07311926782131195,
+        -0.09722312539815903,
+        1.6379685401916504
+      ],
+      "tail_m": [
+        0.1191282570362091,
+        -0.11253878474235535,
+        1.6447545289993286
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hair8": {
+      "parent": "hairroot",
+      "head_m": [
+        0.10010668635368347,
+        -0.01449108961969614,
+        1.608456015586853
+      ],
+      "tail_m": [
+        0.14286723732948303,
+        0.00047590024769306183,
+        1.5898826122283936
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hair9": {
+      "parent": "hairroot",
+      "head_m": [
+        0.057182300835847855,
+        -0.10814528167247772,
+        1.604851484298706
+      ],
+      "tail_m": [
+        0.0659349262714386,
+        -0.15267696976661682,
+        1.5864731073379517
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hairback1_L": {
+      "parent": "hairroot",
+      "head_m": [
+        0.10399668663740158,
+        0.040059130638837814,
+        1.5053715705871582
+      ],
+      "tail_m": [
+        0.13994735479354858,
+        0.062326427549123764,
+        1.480690360069275
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hairback1_R": {
+      "parent": "hairroot",
+      "head_m": [
+        -0.10399667918682098,
+        0.040059126913547516,
+        1.5053715705871582
+      ],
+      "tail_m": [
+        -0.1399473398923874,
+        0.062326423823833466,
+        1.480690360069275
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hairback2_L": {
+      "parent": "hairroot",
+      "head_m": [
+        0.09995933622121811,
+        0.062432944774627686,
+        1.5191400051116943
+      ],
+      "tail_m": [
+        0.14350052177906036,
+        0.07722950726747513,
+        1.5023270845413208
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hairback2_R": {
+      "parent": "hairroot",
+      "head_m": [
+        -0.09995932877063751,
+        0.062432948499917984,
+        1.5191400051116943
+      ],
+      "tail_m": [
+        -0.14350052177906036,
+        0.07722949981689453,
+        1.5023270845413208
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hairback3_L": {
+      "parent": "hairroot",
+      "head_m": [
+        0.07364094257354736,
+        0.07338875532150269,
+        1.4832844734191895
+      ],
+      "tail_m": [
+        0.11067894846200943,
+        0.09262602776288986,
+        1.457680583000183
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hairback3_R": {
+      "parent": "hairroot",
+      "head_m": [
+        -0.07364094257354736,
+        0.07338877022266388,
+        1.4832844734191895
+      ],
+      "tail_m": [
+        -0.11067895591259003,
+        0.09262602776288986,
+        1.457680583000183
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hairback4_L": {
+      "parent": "hairroot",
+      "head_m": [
+        0.04861430078744888,
+        0.08972292393445969,
+        1.4822884798049927
+      ],
+      "tail_m": [
+        0.08527138829231262,
+        0.10952559113502502,
+        1.4565677642822266
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hairback4_R": {
+      "parent": "hairroot",
+      "head_m": [
+        -0.04861430078744888,
+        0.08972294628620148,
+        1.4822884798049927
+      ],
+      "tail_m": [
+        -0.08527139574289322,
+        0.10952561348676682,
+        1.4565677642822266
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hairback5": {
+      "parent": "hairroot",
+      "head_m": [
+        -0.009982162155210972,
+        0.10236025601625443,
+        1.4812043905258179
+      ],
+      "tail_m": [
+        0.01214905921369791,
+        0.14446201920509338,
+        1.4695812463760376
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hairback6": {
+      "parent": "hairroot",
+      "head_m": [
+        0.009293737821280956,
+        0.09087877720594406,
+        1.4849907159805298
+      ],
+      "tail_m": [
+        0.041060302406549454,
+        0.11208104342222214,
+        1.4543509483337402
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hairside1": {
+      "parent": "head",
+      "head_m": [
+        -0.08266913145780563,
+        0.0006093644187785685,
+        1.4742350578308105
+      ],
+      "tail_m": [
+        -0.12737210094928741,
+        0.01004262175410986,
+        1.456432819366455
+      ],
+      "deform": true,
+      "constraints": []
+    },
+    "hairside2": {
+      "parent": "head",
+      "head_m": [
+        0.07792508602142334,
+        0.0006093644187785685,
+        1.4742350578308105
+      ],
+      "tail_m": [
+        0.12112131714820862,
+        0.011336973868310452,
+        1.453661561012268
+      ],
+      "deform": true,
+      "constraints": []
+    }
+  },
+  "objects": {
+    "body": {
+      "vertices": 10038,
+      "weights": {
+        "head": 3189,
+        "neck": 163,
+        "chest": 620,
+        "spine": 50
+      },
+      "armature_modifiers": [
+        [
+          "Armature",
+          false
+        ]
+      ],
+      "shape_keys": [
+        "Basis",
+        "怒り眉",
+        "困り眉",
+        "びっくり眉",
+        "ほんわか眉",
+        "怒り眉L",
+        "怒り眉R",
+        "困り眉L",
+        "困り眉R",
+        "びっくり眉L",
+        "びっくり眉R",
+        "ほんわか眉L",
+        "ほんわか眉R",
+        "blink",
+        "smile",
+        "あ",
+        "い",
+        "う",
+        "え",
+        "お",
+        "△",
+        "おー",
+        "わーん",
+        "舌出し大",
+        "舌出し小",
+        "白目",
+        "ハイライトなし",
+        "ん",
+        "口角上げ",
+        "口角下げ",
+        "大開口",
+        "vrc.v_sil",
+        "vrc.v_sil2",
+        "vrc.v_pp",
+        "vrc.v_ff",
+        "vrc.v_th",
+        "vrc.v_dd",
+        "vrc.v_kk",
+        "vrc.v_ch",
+        "vrc.v_ss",
+        "vrc.v_nn",
+        "vrc.v_rr ",
+        "vrc.v_aa",
+        "vrc.v_e",
+        "vrc.v_ih",
+        "vrc.v_oh",
+        "vrc.v_ou",
+        "vrc.v_blink",
+        "ウインク1L",
+        "ウインク1R",
+        "ウインク2L",
+        "ウインク2R",
+        "BP7_joint_corrective_019",
+        "BP7_joint_corrective_028",
+        "BP7_joint_corrective_037",
+        "BP7_joint_corrective_046",
+        "BP7_joint_corrective_055",
+        "BP7_joint_corrective_064",
+        "BP7_joint_corrective_073",
+        "BP7_joint_corrective_085",
+        "BP7_joint_corrective_097",
+        "BP7_joint_corrective_109",
+        "BP7_joint_corrective_118",
+        "BP7_joint_corrective_127",
+        "BP7_joint_corrective_136",
+        "BP7_joint_corrective_145",
+        "BP7_joint_corrective_157",
+        "BP7_joint_corrective_169",
+        "BP7_joint_corrective_181",
+        "BP7_joint_corrective_190",
+        "BP7_joint_corrective_199",
+        "BP7_joint_corrective_208",
+        "BP7_joint_corrective_217",
+        "BP7_joint_corrective_223",
+        "BP7_joint_corrective_229",
+        "BP7_joint_corrective_235",
+        "BP7_joint_corrective_241",
+        "BP7_joint_corrective_247",
+        "BP7_joint_corrective_253",
+        "BP7_joint_corrective_259",
+        "BP7_joint_corrective_265",
+        "BP7_joint_corrective_274",
+        "BP7_joint_corrective_283",
+        "BP7_joint_corrective_301",
+        "BP7_joint_corrective_310",
+        "BP7_joint_corrective_319",
+        "BP7_joint_corrective_328",
+        "BP7_R6_Armhole_L_1",
+        "BP7_R6_Armhole_L_2",
+        "BP7_R6_Armhole_L_3",
+        "BP7_R6_Armhole_L_4",
+        "BP7_R6_Armhole_R_1",
+        "BP7_R6_Armhole_R_2",
+        "BP7_R6_Armhole_R_3",
+        "BP7_R6_Armhole_R_4"
+      ],
+      "world_is_identity": true
+    },
+    "cloth1": {
+      "vertices": 14370,
+      "weights": {
+        "chest": 5909,
+        "spine": 349,
+        "head": 739,
+        "hairribbon1": 178,
+        "hairribbon2": 112,
+        "neck": 996
+      },
+      "armature_modifiers": [
+        [
+          "Armature",
+          false
+        ]
+      ],
+      "shape_keys": [],
+      "world_is_identity": true
+    },
+    "emote": {
+      "vertices": 260,
+      "weights": {
+        "head": 122
+      },
+      "armature_modifiers": [
+        [
+          "Armature",
+          false
+        ]
+      ],
+      "shape_keys": [
+        "Basis",
+        "汗1",
+        "汗2",
+        "どよーん",
+        "怒り",
+        "青ざめ1",
+        "青ざめ2",
+        "ぐるぐる",
+        "丸目",
+        "キラキラ",
+        "ハート",
+        "涙"
+      ],
+      "world_is_identity": true
+    },
+    "hair": {
+      "vertices": 3423,
+      "weights": {
+        "head": 2759,
+        "hair5": 92,
+        "hair2": 199,
+        "hair3": 126,
+        "hair7": 94,
+        "hair6": 93,
+        "hair9": 59,
+        "hair8": 70,
+        "hairback3_L": 69,
+        "hairside1": 129,
+        "hairside2": 94,
+        "hairback5": 71,
+        "hairback6": 63,
+        "hairback1_L": 65,
+        "hairback1_R": 60,
+        "hairback2_L": 57,
+        "hairback2_R": 56,
+        "hairback3_R": 64,
+        "hairback4_L": 60,
+        "hairback4_R": 61,
+        "hair1": 113,
+        "hair4": 153
+      },
+      "armature_modifiers": [
+        [
+          "Armature",
+          false
+        ]
+      ],
+      "shape_keys": [],
+      "world_is_identity": true
+    },
+    "metal": {
+      "vertices": 7466,
+      "weights": {
+        "spine": 4134
+      },
+      "armature_modifiers": [
+        [
+          "Armature",
+          false
+        ]
+      ],
+      "shape_keys": [],
+      "world_is_identity": true
+    }
+  },
+  "skin_local_band_vertices": 1016,
+  "skin_local_boundary_edges": 298,
+  "skin_local_boundary_edge_ids": [
+    [
+      2,
+      53
+    ],
+    [
+      8,
+      53
+    ],
+    [
+      8,
+      48
+    ],
+    [
+      5,
+      48
+    ],
+    [
+      7,
+      46
+    ],
+    [
+      7,
+      47
+    ],
+    [
+      4,
+      47
+    ],
+    [
+      22,
+      71
+    ],
+    [
+      12,
+      71
+    ],
+    [
+      5,
+      60
+    ],
+    [
+      23,
+      60
+    ],
+    [
+      23,
+      72
+    ],
+    [
+      13,
+      72
+    ],
+    [
+      4,
+      59
+    ],
+    [
+      22,
+      59
+    ],
+    [
+      2,
+      88
+    ],
+    [
+      27,
+      83
+    ],
+    [
+      30,
+      83
+    ],
+    [
+      30,
+      88
+    ],
+    [
+      29,
+      82
+    ],
+    [
+      29,
+      81
+    ],
+    [
+      26,
+      82
+    ],
+    [
+      37,
+      100
+    ],
+    [
+      12,
+      100
+    ],
+    [
+      13,
+      101
+    ],
+    [
+      38,
+      101
+    ],
+    [
+      38,
+      91
+    ],
+    [
+      27,
+      91
+    ],
+    [
+      26,
+      90
+    ],
+    [
+      37,
+      90
+    ],
+    [
+      1565,
+      2548
+    ],
+    [
+      1562,
+      2548
+    ],
+    [
+      1565,
+      2772
+    ],
+    [
+      1830,
+      2265
+    ],
+    [
+      1903,
+      2265
+    ],
+    [
+      1903,
+      2838
+    ],
+    [
+      1561,
+      2838
+    ],
+    [
+      1561,
+      2547
+    ],
+    [
+      1564,
+      2547
+    ],
+    [
+      1838,
+      2316
+    ]
+  ],
+  "neck_to_head_length_m": 0.038562655448913574,
+  "material_slots": {
+    "body": [
+      "skin",
+      "skinskell"
+    ],
+    "cloth1": [
+      "cloth1"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": "mk37.ues2.ocular_closure/1",
+  "owner_file": "BlackPrince/staging/UES-2.5/owner/ues25-f32d9e94d6fa4985a92cef39469642a8.json",
+  "owner_file_sha256": "9e6e08b7607d218b98a62ae4c72ebe248f14576a29b59e62330c83e03a6bf4bb",
+  "publication_sha256": "e7d096b1a7c18ffc35036255ec5eb9d0775052ee2dd81537cf28985d977d95ce",
+  "saved_rows": 7,
+  "distinct_commands": 8,
+  "distinct_traces": [
+    {
+      "case": "left",
+      "verdict": "PASS",
+      "revision": 63,
+      "commands": [
+        "1ce948d19330449cbd4ba3db0da64312",
+        "c278b80b7f324dc7babf8dcce6d2fd29"
+      ],
+      "saved_rows": 1
+    },
+    {
+      "case": "right",
+      "verdict": "PASS",
+      "revision": 238,
+      "commands": [
+        "793d03e5e1844fc0bbf673cd443bd7e5",
+        "ffb1f04569634a33a7f5c8dac3001690"
+      ],
+      "saved_rows": 5
+    },
+    {
+      "case": "gaze",
+      "verdict": "PASS",
+      "revision": 365,
+      "commands": [
+        "617eb37ea7ac447780b3656c89934ead",
+        "b5da04f1e93f4ffc9282eb08218774dc",
+        "0d3d69a1db32459c81f25586b5bbda5b",
+        "b35e21125b4341ebbe4a4fb3f6560fa9"
+      ],
+      "saved_rows": 1
+    }
+  ],
+  "cases_without_saved_distinct_trace": [
+    "distance",
+    "lids",
+    "one_lid",
+    "lids_gaze",
+    "pursuit",
+    "head"
+  ],
+  "reported_general_acceptance": "Owner confirmed the eye and eyelid system is working",
+  "disposition": "PROVISIONALLY CLOSED; FUNCTIONAL ARTICULATION ONLY"
+}

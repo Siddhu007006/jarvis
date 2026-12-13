@@ -1,0 +1,207 @@
+"""Synthetic worker executable. Standard output carries protocol bytes only."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import msvcrt
+import os
+from pathlib import Path
+import subprocess
+import sys
+import time
+
+# -I keeps normal import paths isolated. This script only needs its own
+# sibling modules, resolved from the same explicit path the launcher used.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import containment as native
+import protocol as wire
+
+_HOLD_S = 60
+
+
+def stdio(handles):
+    api = native.Native()
+    standard = [msvcrt.get_osfhandle(fd) for fd in range(3)]
+    for fd, handle in enumerate(standard):
+        msvcrt.setmode(fd, os.O_BINARY)
+        os.set_handle_inheritable(handle, False)
+    for given in handles:
+        if given in standard:
+            continue
+        # The redirector can forward both a duplicate standard handle and
+        # the original inheritable handle. Verify object identity before
+        # closing an inherited alias. Raw handle numbers can be recycled.
+        if any(api.probe_handle("CompareObjectHandles", given, handle)["result"] for handle in standard):
+            api.checked("CloseHandle", given)
+
+
+def write(fd, data):
+    while data:
+        count = os.write(fd, data)
+        if not count:
+            raise BrokenPipeError("worker pipe made no progress")
+        data = data[count:]
+
+
+def send(kind, request, payload, *, version=wire.VERSION):
+    write(1, wire.encode(wire.Frame(kind, request.request_id, request.instance, payload, version)))
+
+
+def hold():
+    time.sleep(_HOLD_S)
+
+
+def spawn_descendant(directory, role):
+    with (directory / f"{role}-stderr.txt").open("wb") as errors:
+        return subprocess.Popen(
+            [sys._base_executable, "-I", "-B", str(Path(__file__).resolve()),
+             "--descendant", role, "--scratch", str(directory)],
+            close_fds=True, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=errors,
+        )
+
+
+def descendant(args):
+    directory = Path(args.scratch)
+    if args.descendant == "child":
+        spawn_descendant(directory, "grandchild")
+    # Check that no inherited protocol pipe is addressable at the candidate
+    # handle numbers. The descendant's standard streams are DEVNULL.
+    candidates = json.loads((directory / "endpoints.json").read_text(encoding="utf-8"))
+    api = native.Native()
+    probes = [{"handle": value, **api.probe_handle("GetFileType", value)} for value in candidates]
+    inherited = [item["handle"] for item in probes if item["result"] == 3]
+    record = {"pid": os.getpid(), "inherited_pipe_candidates": inherited, "probes": probes}
+    partial = directory / f"{args.descendant}.partial"
+    partial.write_text(json.dumps(record), encoding="utf-8")
+    partial.replace(directory / f"{args.descendant}.json")
+    hold()
+
+
+def _on_hello(args, request):
+    if request.version != wire.VERSION:
+        send(wire.Kind.ERROR, request, {"code": "UNSUPPORTED_VERSION", "fatal": True})
+        return False
+    wire.validate(request)
+    if args.fixture == "startup-hang":
+        write(2, b"startup-stalled\n")
+        hold()
+        return False
+    if args.fixture == "version-mismatch":
+        send(wire.Kind.READY, request, {"pid": os.getpid()}, version=wire.VERSION + 1)
+        hold()
+        return False
+    if args.fixture == "tree":
+        directory = Path(args.scratch)
+        endpoints = [*args.pipe_handles, *(msvcrt.get_osfhandle(fd) for fd in range(3))]
+        (directory / "endpoints.json").write_text(json.dumps(endpoints), encoding="utf-8")
+        spawn_descendant(directory, "child")
+    if args.probe_breakaway:
+        subprocess.Popen(
+            [sys._base_executable, "-I", "-B", args.probe_breakaway, "--breakaway", args.scratch],
+            close_fds=True, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+        )
+    if args.sentinel is not None:
+        # The parent's unrelated manual-reset event must remain unsignaled.
+        probe = native.Native().probe_handle("SetEvent", args.sentinel)
+        write(2, f"sentinel-call={probe['result']} {json.dumps(probe)}\n".encode("ascii"))
+    send(wire.Kind.READY, request, {"pid": os.getpid()})
+    if args.fixture == "no-read":
+        write(2, b"reader-paused\n")
+        hold()
+        return False
+    return True
+
+
+def _response(args, request):
+    if request.kind is wire.Kind.PING:
+        send(wire.Kind.PONG, request, {})
+        return True
+    if request.kind is wire.Kind.SHUTDOWN:
+        send(wire.Kind.ACK, request, {})
+        if args.fixture == "ack-hang":
+            write(2, b"ack-sent\n")
+            hold()
+        return False
+    if request.kind is not wire.Kind.REQUEST:
+        raise wire.ProtocolError("unexpected request type")
+    if args.fixture == "crash":
+        os._exit(71)
+    if args.fixture == "eof":
+        os._exit(0)
+    if args.fixture == "partial":
+        value = wire.encode(wire.Frame(wire.Kind.RESULT, request.request_id,
+                                       request.instance, {"text": request.payload["text"]}))
+        write(1, value[:12])
+        write(2, b"partial-response\n")
+        hold()
+        return False
+    if args.fixture == "flood":
+        write(2, b"d" * 262_144)
+    if args.fixture == "late":
+        write(2, b"request-received\n")
+        time.sleep(1)
+    if args.fixture == "bad-id":
+        request = wire.Frame(request.kind, request.request_id + 1, request.instance, request.payload)
+    send(wire.Kind.RESULT, request, {"text": request.payload["text"]})
+    if args.fixture == "late":
+        write(2, b"late-sent\n")
+    return True
+
+
+def run(args):
+    decoder, instance, last_id = wire.Decoder(), None, 0
+    while data := os.read(0, wire.READ_SIZE):
+        for request in decoder.feed(data):
+            if instance is None:
+                if request.kind is not wire.Kind.HELLO or request.request_id != 0:
+                    raise wire.ProtocolError("expected HELLO")
+                if not _on_hello(args, request):
+                    return
+                instance = request.instance
+                continue
+            if (request.version != wire.VERSION or request.instance != instance
+                    or request.request_id <= last_id):
+                raise wire.ProtocolError("version, instance or ID mismatch")
+            last_id = request.request_id
+            try:
+                wire.validate(request)
+            except wire.RequestError as exc:
+                send(wire.Kind.ERROR, request, {"code": str(exc), "fatal": False})
+                continue
+            except wire.ProtocolError:
+                send(wire.Kind.ERROR, request, {"code": "PROTOCOL_ERROR", "fatal": True})
+                raise
+            if not _response(args, request):
+                return
+    decoder.eof()
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--pipe-handles", nargs=3, type=int)
+    parser.add_argument("--fixture", choices=("tree", "startup-hang", "version-mismatch",
+                         "no-read", "crash", "eof", "partial", "flood", "late", "bad-id", "ack-hang"))
+    parser.add_argument("--scratch")
+    parser.add_argument("--descendant", choices=("child", "grandchild"))
+    parser.add_argument("--sentinel", type=int)
+    parser.add_argument("--probe-breakaway")
+    args = parser.parse_args()
+    if args.descendant:
+        descendant(args)
+        return 0
+    stdio(args.pipe_handles)
+    try:
+        run(args)
+    except (wire.ProtocolError, OSError):
+        write(2, b"worker-channel-error\n")
+        return 72
+    finally:
+        if args.fixture == "tree":
+            # The causal fixtures remain alive independently of protocol EOF.
+            hold()
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

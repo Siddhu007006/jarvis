@@ -1,0 +1,103 @@
+{
+  "native": true,
+  "checks": {
+    "Independent scratch reopen": true,
+    "Open native Lab": true,
+    "Exclusive owner": true,
+    "Inspection views": true,
+    "Overlay installed": true,
+    "Verdict needs a completed trace": true,
+    "Start slow": true,
+    "Visible evaluated motion slow": true,
+    "Persist slow": true,
+    "Distinct live trace slow": true,
+    "Start rapid": true,
+    "Pause": true,
+    "Native mesh and frame serial freeze": true,
+    "Resume": true,
+    "Visible evaluated motion rapid": true,
+    "Persist rapid": true,
+    "Distinct live trace rapid": true,
+    "Start tilt": true,
+    "Visible evaluated motion tilt": true,
+    "Persist tilt": true,
+    "Distinct live trace tilt": true,
+    "Start reversal": true,
+    "Visible evaluated motion reversal": true,
+    "Persist reversal": true,
+    "Distinct live trace reversal": true,
+    "Start body": true,
+    "Visible evaluated motion body": true,
+    "Persist body": true,
+    "Distinct live trace body": true,
+    "Start air": true,
+    "Visible evaluated motion air": true,
+    "Persist air": true,
+    "Distinct live trace air": true,
+    "Freeze exact body pose": true,
+    "Physics off changes evaluated hair at fixed pose": true,
+    "Physics resumes": true,
+    "Start contact": true,
+    "Visible evaluated motion contact": true,
+    "Persist contact": true,
+    "Distinct live trace contact": true,
+    "Start settle": true,
+    "Visible evaluated motion settle": true,
+    "Persist settle": true,
+    "Distinct live trace settle": true,
+    "Live target": true,
+    "Retarget during motion": true,
+    "Cancellation": true,
+    "Cancellation settles": true,
+    "Exact independent neutral reset": true,
+    "Overlay removed": true,
+    "Leave and restore prior controls": true
+  },
+  "cases": {
+    "slow": {
+      "max_endpoint_mm": 23.33718902254447,
+      "max_evaluated_mesh_mm": 104.92328643798828,
+      "distinct_viewport_samples": 35
+    },
+    "rapid": {
+      "max_endpoint_mm": 26.78792246331126,
+      "max_evaluated_mesh_mm": 133.96180725097656,
+      "distinct_viewport_samples": 27
+    },
+    "tilt": {
+      "max_endpoint_mm": 20.258918466875205,
+      "max_evaluated_mesh_mm": 105.5489730834961,
+      "distinct_viewport_samples": 43
+    },
+    "reversal": {
+      "max_endpoint_mm": 26.787922463311197,
+      "max_evaluated_mesh_mm": 96.84517669677734,
+      "distinct_viewport_samples": 53
+    },
+    "body": {
+      "max_endpoint_mm": 23.337189022544468,
+      "max_evaluated_mesh_mm": 100.24742126464844,
+      "distinct_viewport_samples": 20
+    },
+    "air": {
+      "max_endpoint_mm": 28.214047113674454,
+      "max_evaluated_mesh_mm": 29.46465492248535,
+      "distinct_viewport_samples": 23
+    },
+    "contact": {
+      "max_endpoint_mm": 28.214047113674475,
+      "max_evaluated_mesh_mm": 123.68169403076172,
+      "distinct_viewport_samples": 22
+    },
+    "settle": {
+      "max_endpoint_mm": 28.214047113674457,
+      "max_evaluated_mesh_mm": 97.48454284667969,
+      "distinct_viewport_samples": 54
+    }
+  },
+  "error": null,
+  "run_id": "d97d909a60784114b52ce087f18746fb",
+  "scratch": "C:\\Users\\Siddharth Reddy\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{64aa1ce6-0afd-403b-a33d-57d8ddd342c5}\\Temp\\blackprince-ues28-r_goqz0o",
+  "publication_sha256": "e9fe3465fdcfd146a6580d164ae36a3456e9fc987af4698bb197005589a21bb6",
+  "automated_verdict_file": "ues28-5038506dbe80453492d91d2f32dda53d.json"
+}

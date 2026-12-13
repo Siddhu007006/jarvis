@@ -46,6 +46,7 @@ Design Rules:
 import copy
 import enum
 import logging
+import re
 import time
 from dataclasses import dataclass, field
 from typing import Any, Optional
@@ -810,6 +811,15 @@ class Validator:
                 verification_method="result_parse",
                 failure_type=_classify_failure(result),
                 detail=f"system_control({action}) failed: {result[:100]}",
+            )
+
+        if action == "battery":
+            reading = re.fullmatch(r"Battery: ([0-9]{1,3})% \((?:plugged in|on battery)\)", result.strip())
+            valid = result.strip() == "No battery detected (desktop PC)." or (reading is not None and int(reading[1]) <= 100)
+            return ValidationResult(
+                success=valid, confidence=CONFIDENCE["result_parse"], verification_method="result_parse",
+                failure_type=FailureType.NONE if valid else FailureType.WRONG_STATE,
+                detail="Battery reading validated" if valid else "Battery reading missing or invalid",
             )
 
         # Volume: try API verification

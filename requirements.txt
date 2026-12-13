@@ -2,6 +2,7 @@
 
 # ── Core Audio ─────────────────────────────────────────────────
 sounddevice>=0.4.6
+scipy>=1.11.0
 numpy>=1.24.0
 
 # ── Wake Word (local, offline — Vosk with SetGrammar) ──────────
@@ -56,4 +57,5 @@ pytesseract>=0.3.10
 python-dotenv>=1.0.0      # Load API keys from .env (never hardcode)
 
 # ── Gemini SDK ─────────────────────────────────────────────────
-google-generativeai>=0.8.0
+google-genai>=2.34.0,<3
+av==18.1.0

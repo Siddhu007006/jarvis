@@ -1,0 +1,98 @@
+Evidence: C:\Users\Siddharth Reddy\projects\jarvis\jarvis_evidence\B2B_1A\codex\20261201T160257Z-d9a533d7
+Harness SHA-256: 1faec3b7ff3f3a6a77c15851f5c521f83837493e97b395bd5ccbd9de7f547c0b
+{"argv": ["C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe", "-I", "-B", "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\benchmarks\\isolated_worker_acceptance\\run_acceptance.py", "--mode", "codex"], "cwd": "C:\\Users\\Siddharth Reddy\\projects\\jarvis", "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]", "windows": "Windows-11-10.0.26300-SP0", "mode": "codex"}
+A1: record Windows, Python, token and ambient job evidence
+A1: PASS (0.000s)
+A2: primary suspended JOB_LIST launch completes echo and graceful cleanup
+A2: PASS (0.329s)
+A3: forced test-only fallback succeeds; injected failures never execute worker
+A3: PASS (0.406s)
+A4: complete live tree is contained and no unrelated process inherits a private endpoint
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\benchmarks\isolated_worker_acceptance\run_acceptance.py", line 680, in _case
+    evidence = call()
+               ^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\benchmarks\isolated_worker_acceptance\run_acceptance.py", line 269, in a4
+    require(completed.returncode == 0, "sibling probe failed")
+  File "C:\Users\Siddharth Reddy\projects\jarvis\benchmarks\isolated_worker_acceptance\run_acceptance.py", line 100, in require
+    raise AssertionError(message)
+AssertionError: sibling probe failed
+
+A4: FAIL (0.547s)
+A5: bounded framing, version handling and correlation reject invalid input
+test_fragmentation_and_combined_frames (test_isolated_worker_protocol.ProtocolTests.test_fragmentation_and_combined_frames) ... ok
+test_malformed_or_truncated_input (test_isolated_worker_protocol.ProtocolTests.test_malformed_or_truncated_input) ... ok
+test_oversize_is_rejected_from_prefix_alone (test_isolated_worker_protocol.ProtocolTests.test_oversize_is_rejected_from_prefix_alone) ... ok
+test_payload_limit_and_serialized_limit_are_independent (test_isolated_worker_protocol.ProtocolTests.test_payload_limit_and_serialized_limit_are_independent) ... ok
+test_schema_errors_and_unsupported_version_are_distinct (test_isolated_worker_protocol.ProtocolTests.test_schema_errors_and_unsupported_version_are_distinct) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.004s
+
+OK
+A5: PASS (1.047s)
+A6: blocked I/O, stalled handshake and ACK, and a real late response respect deadlines
+A6: PASS (30.531s)
+A7: synchronized startup/request/shutdown races and repeated cleanup are safe
+test_ack_without_process_exit_forces_cleanup (test_isolated_worker_lifecycle.LifecycleTests.test_ack_without_process_exit_forces_cleanup) ... ok
+test_active_request_cancellation_is_delivered_once (test_isolated_worker_lifecycle.LifecycleTests.test_active_request_cancellation_is_delivered_once) ... ok
+test_delayed_native_return_after_start_timeout_cannot_resume (test_isolated_worker_lifecycle.LifecycleTests.test_delayed_native_return_after_start_timeout_cannot_resume) ... ok
+test_real_handshake_request_ping_and_repeated_stop (test_isolated_worker_lifecycle.LifecycleTests.test_real_handshake_request_ping_and_repeated_stop) ... ok
+test_request_timeout_cannot_be_completed_by_a_later_response (test_isolated_worker_lifecycle.LifecycleTests.test_request_timeout_cannot_be_completed_by_a_later_response) ... ok
+test_stop_racing_startup_prevents_resume (test_isolated_worker_lifecycle.LifecycleTests.test_stop_racing_startup_prevents_resume) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 3.886s
+
+OK
+A7: PASS (3.891s)
+A8: native and channel failures surface and release owned resources
+A8: PASS (0.953s)
+A9: explicit breakaway denies creation or produces an exactly contained suspended process
+A9: PASS (0.812s)
+A10: both causal tests observe target exits and survival of a separate live control
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\benchmarks\isolated_worker_acceptance\run_acceptance.py", line 680, in _case
+    evidence = call()
+               ^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\benchmarks\isolated_worker_acceptance\run_acceptance.py", line 604, in a10
+    return {"final_handle": causal_close(*paths[:2]), "supervisor_termination": causal_supervisor(*paths[2:])}
+                            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\benchmarks\isolated_worker_acceptance\run_acceptance.py", line 523, in causal_close
+    target_info, control_info = topology(target, target_dir), topology(control, control_dir)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\benchmarks\isolated_worker_acceptance\run_acceptance.py", line 224, in topology
+    child = read_record(directory / "child.json")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\benchmarks\isolated_worker_acceptance\run_acceptance.py", line 72, in read_record
+    raise TimeoutError(f"synthetic readiness record {path.name} unavailable")
+TimeoutError: synthetic readiness record child.json unavailable
+
+A10: FAIL (6.625s)
+A11: 25 successful and 25 failed cycles return to post-warm-up counts
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\benchmarks\isolated_worker_acceptance\run_acceptance.py", line 856, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\benchmarks\isolated_worker_acceptance\run_acceptance.py", line 842, in main
+    save_json(Path(argv[1]), a11_dedicated())
+                             ^^^^^^^^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\benchmarks\isolated_worker_acceptance\run_acceptance.py", line 630, in a11_dedicated
+    require(current == baseline, f"quiescent counts changed in cycle {index + 1}: {current} vs {baseline}")
+  File "C:\Users\Siddharth Reddy\projects\jarvis\benchmarks\isolated_worker_acceptance\run_acceptance.py", line 100, in require
+    raise AssertionError(message)
+AssertionError: quiescent counts changed in cycle 26: {'native_handles': 194, 'native_threads': 4, 'owned_python_threads': 0} vs {'native_handles': 183, 'native_threads': 4, 'owned_python_threads': 0}
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\benchmarks\isolated_worker_acceptance\run_acceptance.py", line 680, in _case
+    evidence = call()
+               ^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\benchmarks\isolated_worker_acceptance\run_acceptance.py", line 640, in a11
+    require(completed.returncode == 0, "dedicated leak harness failed")
+  File "C:\Users\Siddharth Reddy\projects\jarvis\benchmarks\isolated_worker_acceptance\run_acceptance.py", line 100, in require
+    raise AssertionError(message)
+AssertionError: dedicated leak harness failed
+
+A11: FAIL (9.235s)
+A12: Git and source checks pass; owner independently verifies protected content and registry
+A12: BLOCKED (0.000s)
+Saved results: C:\Users\Siddharth Reddy\projects\jarvis\jarvis_evidence\B2B_1A\codex\20261201T160257Z-d9a533d7\results.json

@@ -1,0 +1,24 @@
+{
+  "schema": "mk37.desktop_black_prince/1",
+  "argv": [
+    "main.py",
+    "--desktop-mvp",
+    "--avatar"
+  ],
+  "result": "RENDERED",
+  "asset": "black-prince-v1.vrm",
+  "sha256": "2579b94c7253c14894985e966b1a07c74ec75dc2e4a6fac6533074aedf6b1950",
+  "pixels_sampled": 373,
+  "bones": 53,
+  "morph_targets": 18,
+  "static_mode": true,
+  "animation_timer": false,
+  "platform": "windows",
+  "graphics": "Direct3D11Rhi",
+  "resource_pressure": "moderate",
+  "elapsed_ms": 3610.0,
+  "frame_sha256": "ba2a4138487d3022d5279ec2bf0b39ffcecb744e1abd6b740a43dc564bbde0c1",
+  "qt_exit": 0,
+  "avatar_view_released": true,
+  "runtime_stopped": true
+}

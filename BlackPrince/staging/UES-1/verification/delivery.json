@@ -1,0 +1,53 @@
+{
+  "ues0": "CLOSED IN OWNER-APPROVED FOUNDATION SCOPE",
+  "ues1": "STAGED FOR OWNER REVIEW",
+  "protected_hashes_matched": 80,
+  "git_porcelain_status_unchanged": true,
+  "git_head": "0a50a7190935f73447c1b46bc03173501e92e429",
+  "git_branch": "codex/mk37-phase0-audit",
+  "staged_paths": [
+    "config/settings.template.json",
+    "docs/TEST_RESULTS.md",
+    "screen/vision.py",
+    "tests/test_vision_lifecycle.py"
+  ],
+  "unit_tests": {
+    "ues0": 20,
+    "ues1": 11
+  },
+  "python_files_compiled": 10,
+  "powershell_launcher_syntax": "PASS",
+  "dependency_check": "PASS",
+  "git_diff_check": "PASS",
+  "native_lab_checks": 16,
+  "native_lab_scratch_removed": true,
+  "qt": {
+    "default": "TIMEOUT",
+    "basic": "PASS",
+    "production_changed": false
+  },
+  "mutable_repo_scope": {
+    "existing": [
+      "AGENTS.md",
+      "BlackPrince/DEVELOPMENT.md",
+      "BlackPrince/UNIVERSAL_EMBODIMENT_SYSTEM.md",
+      "BlackPrince/capabilities/phases.json"
+    ],
+    "new_code": [
+      "BlackPrince/ues1/__init__.py",
+      "BlackPrince/ues1/benchmark.py",
+      "BlackPrince/ues1/kinematics.py",
+      "BlackPrince/ues1/lab.py",
+      "BlackPrince/ues1/motion.py",
+      "BlackPrince/ues1/native_smoke.py",
+      "BlackPrince/ues1/publication.py",
+      "BlackPrince/ues1/tests/test_physical.py",
+      "BlackPrince/ues1/verify_blender.py",
+      "BlackPrince/staging/UES-1/verification/qt_transport.py"
+    ],
+    "stage": "BlackPrince/staging/UES-1"
+  },
+  "owner_ues1_visual_review": "NOT TESTED",
+  "ues2": "NOT STARTED",
+  "commit_created": false
+}

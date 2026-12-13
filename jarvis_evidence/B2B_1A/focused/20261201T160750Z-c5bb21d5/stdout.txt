@@ -1,0 +1,26 @@
+Evidence: C:\Users\Siddharth Reddy\projects\jarvis\jarvis_evidence\B2B_1A\focused\20261201T160750Z-c5bb21d5
+Harness SHA-256: a3a6f94373696fdbc55146326226c6d53678ebe74e5a2ef0b2b68438c42eab0a
+{"argv": ["C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe", "-I", "-B", "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\benchmarks\\isolated_worker_acceptance\\run_acceptance.py", "--mode", "focused"], "cwd": "C:\\Users\\Siddharth Reddy\\projects\\jarvis", "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]", "windows": "Windows-11-10.0.26300-SP0", "mode": "focused"}
+test_native_failures_release_owned_processes_and_never_fall_back (test_isolated_worker_containment.ContainmentTests.test_native_failures_release_owned_processes_and_never_fall_back) ... ok
+test_primary_and_independently_selected_fallback (test_isolated_worker_containment.ContainmentTests.test_primary_and_independently_selected_fallback) ... ok
+test_ack_without_process_exit_forces_cleanup (test_isolated_worker_lifecycle.LifecycleTests.test_ack_without_process_exit_forces_cleanup) ... ok
+test_active_request_cancellation_is_delivered_once (test_isolated_worker_lifecycle.LifecycleTests.test_active_request_cancellation_is_delivered_once) ... ok
+test_delayed_native_return_after_start_timeout_cannot_resume (test_isolated_worker_lifecycle.LifecycleTests.test_delayed_native_return_after_start_timeout_cannot_resume) ... ok
+test_late_create_return_reaps_new_handles_without_resume (test_isolated_worker_lifecycle.LifecycleTests.test_late_create_return_reaps_new_handles_without_resume) ... ok
+test_outstanding_resume_is_contained_when_cancelled (test_isolated_worker_lifecycle.LifecycleTests.test_outstanding_resume_is_contained_when_cancelled) ... ok
+test_real_handshake_request_ping_and_repeated_stop (test_isolated_worker_lifecycle.LifecycleTests.test_real_handshake_request_ping_and_repeated_stop) ... ok
+test_request_timeout_cannot_be_completed_by_a_later_response (test_isolated_worker_lifecycle.LifecycleTests.test_request_timeout_cannot_be_completed_by_a_later_response) ... ok
+test_stop_racing_startup_prevents_resume (test_isolated_worker_lifecycle.LifecycleTests.test_stop_racing_startup_prevents_resume) ... ok
+test_fragmentation_and_combined_frames (test_isolated_worker_protocol.ProtocolTests.test_fragmentation_and_combined_frames) ... ok
+test_malformed_or_truncated_input (test_isolated_worker_protocol.ProtocolTests.test_malformed_or_truncated_input) ... ok
+test_oversize_is_rejected_from_prefix_alone (test_isolated_worker_protocol.ProtocolTests.test_oversize_is_rejected_from_prefix_alone) ... ok
+test_payload_limit_and_serialized_limit_are_independent (test_isolated_worker_protocol.ProtocolTests.test_payload_limit_and_serialized_limit_are_independent) ... ok
+test_schema_errors_and_unsupported_version_are_distinct (test_isolated_worker_protocol.ProtocolTests.test_schema_errors_and_unsupported_version_are_distinct) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 6.706s
+
+OK
+A12: Git and source checks pass; owner independently verifies protected content and registry
+A12: BLOCKED (0.000s)
+Saved results: C:\Users\Siddharth Reddy\projects\jarvis\jarvis_evidence\B2B_1A\focused\20261201T160750Z-c5bb21d5\results.json

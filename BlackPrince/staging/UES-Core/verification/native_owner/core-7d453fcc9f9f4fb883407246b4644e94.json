@@ -1,0 +1,68 @@
+{
+  "schema": "mk37.ues.core_body_owner/1",
+  "publication_sha256": "571427bd5d14c2b31db366c8397f73f7c8831ad2651a4253f29465aa365b176a",
+  "observations": [
+    {
+      "verdict": "NOT TESTED",
+      "note": "",
+      "trace": {
+        "trace_id": "57522fcd2e7242159de0a04ce5395e2c",
+        "case": "combined",
+        "command": {
+          "schema": "mk37.ues.motion_feedback/1",
+          "command_id": "073c1c3aaccf455695338e94a2a6aee1",
+          "status": "reached",
+          "pose_revision": 22,
+          "timestamp_ns": 122503293850300,
+          "progress": 1.0,
+          "residuals": [
+            {
+              "segment": "joint.neck",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.head",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.chest",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.spine",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.hips",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.left_upper_leg",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "joint.right_upper_leg",
+              "position_m": null,
+              "orientation_rad": 0.0
+            },
+            {
+              "segment": "body.core.breath",
+              "position_m": null,
+              "orientation_rad": 0.0
+            }
+          ],
+          "clearance": [],
+          "reason": ""
+        },
+        "pose_revision": 22,
+        "breath": 0.52
+      }
+    }
+  ]
+}

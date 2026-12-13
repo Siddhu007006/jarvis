@@ -23,7 +23,7 @@ log = logging.getLogger(__name__)
 VALID_STATES = {
     "IDLE", "HOVER", "LISTENING", "PROCESSING",
     "SPEAKING", "NOTIFICATION", "DRAGGING",
-    "ERROR", "SLEEP",
+    "ERROR", "SLEEP", "OBSERVING", "EXECUTING", "AWAITING_APPROVAL",
 }
 
 # Legal state transitions (from blueprint Section 8 + 9)
@@ -34,7 +34,10 @@ TRANSITIONS = {
     "IDLE":         {"LISTENING", "HOVER", "DRAGGING", "PROCESSING", "NOTIFICATION", "ERROR", "SLEEP"},
     "HOVER":        {"IDLE", "LISTENING", "DRAGGING"},
     "LISTENING":    {"IDLE", "PROCESSING", "SPEAKING", "ERROR", "SLEEP"},
-    "PROCESSING":   {"SPEAKING", "IDLE", "ERROR", "NOTIFICATION"},
+    "PROCESSING":   {"SPEAKING", "IDLE", "ERROR", "NOTIFICATION", "OBSERVING", "EXECUTING"},
+    "OBSERVING":    {"AWAITING_APPROVAL", "EXECUTING", "SPEAKING", "IDLE", "ERROR"},
+    "AWAITING_APPROVAL": {"EXECUTING", "SPEAKING", "LISTENING", "IDLE", "ERROR"},
+    "EXECUTING":    {"AWAITING_APPROVAL", "OBSERVING", "SPEAKING", "LISTENING", "IDLE", "ERROR"},
     "SPEAKING":     {"IDLE", "LISTENING", "ERROR"},
     "NOTIFICATION": {"IDLE"},
     "DRAGGING":     {"IDLE", "HOVER"},
@@ -53,17 +56,18 @@ class StateManager:
       - UI is updated atomically with state change
     """
 
-    def __init__(self, ui=None):
+    def __init__(self, ui=None, *, bus=None, react_to_wake=True):
         self._state = "IDLE"
         self._text = ""
         self._speak_text = ""
         self._sleeping = False
         self._ui = ui
-        self._bus = get_bus()
+        self._bus = get_bus() if bus is None else bus
         self._last_change = time.monotonic()
 
         # Wire bus events to state changes
-        self._bus.on(Event.WAKE_WORD_DETECTED, self._on_wake_word)
+        if react_to_wake:
+            self._bus.on(Event.WAKE_WORD_DETECTED, self._on_wake_word)
         self._bus.on(Event.LISTENING_STARTED, lambda _: self.set_state("LISTENING", "Listening…"))
         self._bus.on(Event.PROCESSING_STARTED, lambda d: self.set_state("PROCESSING", d.get("text", "Processing…") if isinstance(d, dict) else "Processing…"))
         self._bus.on(Event.SPEAKING_STARTED, lambda _: self.set_state("SPEAKING"))

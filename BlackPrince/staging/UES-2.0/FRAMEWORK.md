@@ -1,0 +1,42 @@
+# UES-2.0 anatomical framework
+
+## Asset inventory
+
+The Blender census reopened the hash-pinned Master with auto-execution disabled. It reconciled all canonical bone heads and positive skin-group membership counts with the UES-0 manifest. The source contains 166 bones, 35,557 mesh vertices, 48,422 triangles, five skinned mesh objects, 107 shape-key entries including two bases, and zero pose constraints. All five meshes currently use an Armature modifier with Preserve Volume off. The existing R6 playback remains the reference for authored correctives. [Raw inventory](verification/inventory.json)
+
+| Region | Actual evidence | Capability gaps and likely implementation boundary |
+| --- | --- | --- |
+| Root and pelvis | 2 mapped bones, pelvis weighted to skin and garments, no actuator in the UES-1 set. | Articulation and coupling need hip/root objectives and support feedback. Ground and balance need measured proxies and mass. |
+| Torso | 4 mapped bones with 2 diagnostic actuators. | Articulation and deformation need spine distribution, thoracic skin calibration and breathing control. Existing chest geometry can be used for initial tests. |
+| Neck and head | 2 mapped, weighted segments and 2 diagnostic actuators. | Regional anatomical ranges, neck skin correction and gaze coordination require owner-qualified evidence. The new diagnostic coupling is a software witness. |
+| Face, eyes, jaw and tongue | 5 mapped segments, facial shape assets and archived expression mappings, zero diagnostic actuators. | Expression control and sensory feedback need verified eye/eyelid alignment, morph binding, jaw/tongue presence and corrective authoring where the actual anatomy lacks independent deformation. |
+| Shoulder | 2 mapped girdle segments. Saved shoulder and armhole correctives and the R6 action remain available. | Articulation, coupling and deformation need clavicle/scapular calibration, topology and skin review. Deferred twisting, high-elevation volume loss and garment gaps remain open. |
+| Upper arm, elbow and forearm | 10 mapped segments and 2 diagnostic upper-arm controls. | Separate elbow and forearm axes, twist distribution, pose-dependent compression and calibrated collision remain regional work. Six deep-elbow failures remain deferred. |
+| Wrist and hand | 32 mapped segments and 4 diagnostic actuators. Bilateral weighted wrists and finger chains exist. | Independent finger DOFs, thumb opposition, hand shaping and contact require axis and skin tests. Forearm pronation remains outside the wrist profiles. |
+| Leg | 8 mapped segments and 2 diagnostic upper-leg actuators. | Hip and knee limits, skin folding, support and inter-limb contact require lower-body characterization. |
+| Foot | 8 mapped segments and 2 diagnostic foot actuators. | Ankle articulation beyond the single-axis proof, toe joints, skin/shoe compression and contact sensory feedback remain open. |
+| Hair and scalp | 24 mapped bones and archived spring metadata. | Secondary motion and simulation need verified spring mapping, collider and resource characterization. |
+| Clothing and ribbons | 69 mapped garment-region bones and separate skinned cloth/metal meshes. | Garment deformation, collision and secondary motion need scoped authoring and live tests. |
+| Other accessories | Region reserved in the canonical manifest with zero dedicated bones. | Inventory attachments and add control only when an actual asset requires it. |
+
+The census distinguishes skeletal segments, helpers, mapped humanoid roles, preview actuators, weighted vertices, poses and shape keys. Mapping is evidence of a binding. Functional control and qualification each require separate evidence.
+
+## Contract and limits
+
+`mk37.ues2.anatomical_move/1` accepts profiles and named signed angular coordinates in radians. `mk37.ues2.anatomical_feedback/1` reports live angles, pose revision, remaining active range and qualification. Unsupported regions stay inspection-only. The staged chart catalog is the source for experimental profiles. [Profile catalog](verification/profiles.json)
+
+Five profiles use the pinned rest axes and bilateral wrist and thumb landmarks. Wrist radial deviation represents the abduction direction and ulnar deviation the adduction direction. Wrist flexion/extension and deviation have separate axes. The ankle uses a single dorsiflexion/plantarflexion coordinate. The cervical profile exposes flexion/extension, lateral bend and axial rotation and sends 25% of its diagnostic flexion to the existing head segment. The proportion is a bounded coupling witness and has no clinical interpretation. ISB and OpenSim describe joint terms and coordinate practice. Those references supply terminology and orientation rationale. The art asset lacks clinical landmark calibration. [ISB ankle, hip and spine](https://pubmed.ncbi.nlm.nih.gov/11934426/) · [ISB upper limb, wrist and hand](https://doi.org/10.1016/j.jbiomech.2004.05.042) · [OpenSim wrist coordinates](https://opensimconfluence.atlassian.net/wiki/spaces/OpenSim/pages/53088644/Tutorial%202%20-%20Simulation%20and%20Analysis%20of%20a%20Tendon%20Transfer%20Surgery)
+
+The engineering active cap is ±4° per chart coordinate. The passive reference envelope is ±6° and has no executable force or passive range mode. Wrist flexion and deviation share a 5° absolute-sum budget. Cervical flexion and lateral bend share a 6° budget. Rates are capped at 0.32 rad/s and 1.25 rad/s² before compilation. The unchanged motor applies the stricter common speed scale. Neutral and preferred defaults are explicit zero angles for this specimen. The published UES-1 diagnostic profile retains its existing ±6° per-axis configuration.
+
+Charts compile to existing `Move` and `JointGoal` objects. A validated rest-to-rest quintic trajectory stays on its joint-space line. Bounds and affine coupling hold between ticks for this trajectory class. The Lab refuses active retargeting under these profiles and clears queued sweep work via **Stop After Segment**. Future nonlinear clinical coupling and retargeting require their own continuous proof. The UI drives the same UES-1 motor while its other writer UI is excluded.
+
+## Deformation and verification
+
+Existing linear-blend skinning supplies the base surface. Renderer-independent smooth response curves accept a named anatomical pose channel and emit bounded weights for authored compression, stretch, volume, twist or helper response. The same output can drive a future approved shape or deformation adapter. Skeletal twist distribution can use the existing coordinated joint goals. Region authoring must supply its calibrated geometry and couplings before activation. Blender already supports shape-key vertex masks and drivers. UES-2.0 does not replace those assets or activate prior deferred correctives. [Blender shape key controls](https://docs.blender.org/manual/en/5.0/animation/shape_keys/shape_keys_panel.html)
+
+The optional left wrist witness writes one in-memory shape restricted by the saved wrist weights. It uses a normal offset capped at 0.6 mm, driven by a bounded flexion curve, and is removed on exit. Its purpose is to verify the deformation transport and cleanup. It carries no anatomical acceptance and no saved geometry change.
+
+The test surface measures vertex displacement, edge-length ratio, triangle area and collapse, boundary and nonmanifold counts, and coincident-vertex separation candidates. Front/side projected extents are fast proxies. The optional deep comparison also rasterizes the patch triangles in shared orthographic frames and reports silhouette overlap. The owner views the full character silhouettes in Blender. Volume reports require closed, consistently oriented triangles; open skin patches report it unavailable. Seam candidate pairing at coincident vertices is diagnostic. Full surface contact uses separate collision geometry in a future phase. The current physical witness uses the existing UES-1 swept probe-plane rule.
+
+Numerical, anatomical and visual results have independent evidence. Numerical tests cover held-out deterministic targets, multi-axis sweeps, endpoint and intermediate limits, bilateral symmetry and reset. Anatomical qualification remains pending. The native report records evaluated mesh motion and actual operator outcomes, plus timings of scoped skin measurement. [Native evidence](verification/native.json) · [Portable benchmark](verification/benchmark.json) · [Independent R6 and BP8 replay](verification/blender_regression.json)

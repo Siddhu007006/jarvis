@@ -1,0 +1,1478 @@
+{
+  "schema": "mk37.ues2.hair_owner/1",
+  "publication_sha256": "077b3250b6ac87276f075ab5de63af53f243eaddcb2784241e5b16cc2d14f40e",
+  "observations": [
+    {
+      "case": "slow",
+      "verdict": "PASS",
+      "note": "Automated real Blender check",
+      "recorded_utc": "2026-12-10T17:09:36.632896+00:00",
+      "view": "quarter",
+      "closeup": true,
+      "proxy_overlay": true,
+      "inspection_settings": {
+        "schema": "mk37.ues2.hair_settings/1",
+        "gravity": 1.0,
+        "stiffness": 1.0,
+        "elasticity": 0.6499999761581421,
+        "damping": 1.0,
+        "force": 0.0,
+        "airflow": 0.0,
+        "direction": 0.0,
+        "region": "all",
+        "enabled": true,
+        "collision": true
+      },
+      "trace": {
+        "id": "dd5c6d3b406e406da5d3d8ebb55ea792",
+        "case": "slow",
+        "segments": [
+          {
+            "command_id": "02a9d42d413d4beb84cad5dce0696336",
+            "target": {
+              "neck": [
+                0.0,
+                7.0,
+                0.0
+              ],
+              "head": [
+                0.0,
+                25.0,
+                0.0
+              ],
+              "chest": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "settings": {
+              "schema": "mk37.ues2.hair_settings/1",
+              "gravity": 1.0,
+              "stiffness": 1.0,
+              "elasticity": 0.6499999761581421,
+              "damping": 1.0,
+              "force": 0.0,
+              "airflow": 0.0,
+              "direction": 0.0,
+              "region": "all",
+              "enabled": true,
+              "collision": true
+            },
+            "peak_mm": 23.337189022544493,
+            "proxy_attempts": 1160,
+            "maximum_residual_mm": 3.7420086737195017,
+            "physics_updates": 105,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "02a9d42d413d4beb84cad5dce0696336",
+              "status": "reached",
+              "pose_revision": 78,
+              "timestamp_ns": 45341513926700,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "held_feedback": {
+              "schema": "mk37.ues2.hair_feedback/1",
+              "body_revision": 78,
+              "sample": 107,
+              "deflection_mm": {
+                "bangs": 0.12040029005388549,
+                "locks": 12.667826229504861,
+                "rear": 23.33718902254444,
+                "ribbons": 0.13917570944967286
+              },
+              "proxy_contacts": 15,
+              "neighbor_projections": 0,
+              "residual_proxy_mm": {
+                "scalp": 0.0,
+                "face": 0.0,
+                "left_ear": 0.0,
+                "right_ear": 0.0,
+                "neck": 0.0,
+                "chest": 3.742008663735266,
+                "left_shoulder": 0.0009177809273674953,
+                "right_shoulder": 0.03648774773511859,
+                "left_arm": 0.0,
+                "right_arm": 0.0
+              },
+              "discontinuities": 0
+            }
+          }
+        ],
+        "body_revision": 78
+      }
+    },
+    {
+      "case": "rapid",
+      "verdict": "PASS",
+      "note": "Automated real Blender check",
+      "recorded_utc": "2026-12-10T17:09:39.829306+00:00",
+      "view": "quarter",
+      "closeup": true,
+      "proxy_overlay": true,
+      "inspection_settings": {
+        "schema": "mk37.ues2.hair_settings/1",
+        "gravity": 1.0,
+        "stiffness": 1.0,
+        "elasticity": 0.6499999761581421,
+        "damping": 1.0,
+        "force": 0.0,
+        "airflow": 0.0,
+        "direction": 0.0,
+        "region": "all",
+        "enabled": true,
+        "collision": true
+      },
+      "trace": {
+        "id": "29f65afa932f4792a917751d841abc5a",
+        "case": "rapid",
+        "segments": [
+          {
+            "command_id": "b945743778324d2fb855d5c72e75b92e",
+            "target": {
+              "neck": [
+                1.0,
+                -9.0,
+                0.0
+              ],
+              "head": [
+                3.0,
+                -29.0,
+                0.0
+              ],
+              "chest": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "settings": {
+              "schema": "mk37.ues2.hair_settings/1",
+              "gravity": 1.0,
+              "stiffness": 1.0,
+              "elasticity": 0.6499999761581421,
+              "damping": 1.0,
+              "force": 0.0,
+              "airflow": 0.0,
+              "direction": 0.0,
+              "region": "all",
+              "enabled": true,
+              "collision": true
+            },
+            "peak_mm": 26.7879224633113,
+            "proxy_attempts": 1706,
+            "maximum_residual_mm": 13.803925428595466,
+            "physics_updates": 77,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "b945743778324d2fb855d5c72e75b92e",
+              "status": "reached",
+              "pose_revision": 112,
+              "timestamp_ns": 45344143565700,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "held_feedback": {
+              "schema": "mk37.ues2.hair_feedback/1",
+              "body_revision": 112,
+              "sample": 188,
+              "deflection_mm": {
+                "bangs": 1.2658425016944794,
+                "locks": 26.78792246331122,
+                "rear": 23.574975418326787,
+                "ribbons": 1.4332619966085272
+              },
+              "proxy_contacts": 32,
+              "neighbor_projections": 0,
+              "residual_proxy_mm": {
+                "scalp": 0.0,
+                "face": 0.00047629636214241433,
+                "left_ear": 0.0,
+                "right_ear": 0.0,
+                "neck": 0.0,
+                "chest": 13.803924850148725,
+                "left_shoulder": 0.028654115180347384,
+                "right_shoulder": 3.7353175718229727,
+                "left_arm": 0.0,
+                "right_arm": 0.0
+              },
+              "discontinuities": 0
+            }
+          }
+        ],
+        "body_revision": 112
+      }
+    },
+    {
+      "case": "tilt",
+      "verdict": "PASS",
+      "note": "Automated real Blender check",
+      "recorded_utc": "2026-12-10T17:09:44.409153+00:00",
+      "view": "quarter",
+      "closeup": true,
+      "proxy_overlay": true,
+      "inspection_settings": {
+        "schema": "mk37.ues2.hair_settings/1",
+        "gravity": 1.0,
+        "stiffness": 1.0,
+        "elasticity": 0.6499999761581421,
+        "damping": 1.0,
+        "force": 0.0,
+        "airflow": 0.0,
+        "direction": 0.0,
+        "region": "all",
+        "enabled": true,
+        "collision": true
+      },
+      "trace": {
+        "id": "67d53aa5254c4485945a19f6667887ec",
+        "case": "tilt",
+        "segments": [
+          {
+            "command_id": "0287a90d47ba4889abfa6378526e5046",
+            "target": {
+              "neck": [
+                5.0,
+                0.0,
+                12.0
+              ],
+              "head": [
+                4.0,
+                0.0,
+                9.0
+              ],
+              "chest": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "settings": {
+              "schema": "mk37.ues2.hair_settings/1",
+              "gravity": 1.0,
+              "stiffness": 1.0,
+              "elasticity": 0.6499999761581421,
+              "damping": 1.0,
+              "force": 0.0,
+              "airflow": 0.0,
+              "direction": 0.0,
+              "region": "all",
+              "enabled": true,
+              "collision": true
+            },
+            "peak_mm": 20.25899626689893,
+            "proxy_attempts": 579,
+            "maximum_residual_mm": 1.7472749024909224,
+            "physics_updates": 57,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "0287a90d47ba4889abfa6378526e5046",
+              "status": "reached",
+              "pose_revision": 146,
+              "timestamp_ns": 45346981972200,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "held_feedback": {
+              "schema": "mk37.ues2.hair_feedback/1",
+              "body_revision": 146,
+              "sample": 249,
+              "deflection_mm": {
+                "bangs": 6.363811323658336,
+                "locks": 11.634641291741692,
+                "rear": 20.109485744652954,
+                "ribbons": 6.799944016090195
+              },
+              "proxy_contacts": 12,
+              "neighbor_projections": 0,
+              "residual_proxy_mm": {
+                "scalp": 0.0,
+                "face": 0.002673169724146107,
+                "left_ear": 0.0,
+                "right_ear": 0.0,
+                "neck": 0.0,
+                "chest": 1.7385621996783285,
+                "left_shoulder": 0.0,
+                "right_shoulder": 0.0,
+                "left_arm": 0.0,
+                "right_arm": 0.0
+              },
+              "discontinuities": 0
+            }
+          },
+          {
+            "command_id": "230e8f5c13ac405ebefb2118b6257bb5",
+            "target": {
+              "neck": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "head": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "chest": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "settings": {
+              "schema": "mk37.ues2.hair_settings/1",
+              "gravity": 1.0,
+              "stiffness": 1.0,
+              "elasticity": 0.6499999761581421,
+              "damping": 1.0,
+              "force": 0.0,
+              "airflow": 0.0,
+              "direction": 0.0,
+              "region": "all",
+              "enabled": true,
+              "collision": true
+            },
+            "peak_mm": 20.10358508725226,
+            "proxy_attempts": 160,
+            "maximum_residual_mm": 1.7330207447126822,
+            "physics_updates": 69,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "230e8f5c13ac405ebefb2118b6257bb5",
+              "status": "reached",
+              "pose_revision": 178,
+              "timestamp_ns": 45348960457100,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "held_feedback": {
+              "schema": "mk37.ues2.hair_feedback/1",
+              "body_revision": 178,
+              "sample": 318,
+              "deflection_mm": {
+                "bangs": 6.810595878491428e-05,
+                "locks": 0.0013598990198990706,
+                "rear": 0.0027363138430756616,
+                "ribbons": 0.0005916752612292834
+              },
+              "proxy_contacts": 0,
+              "neighbor_projections": 0,
+              "residual_proxy_mm": {
+                "scalp": 0.0,
+                "face": 0.0,
+                "left_ear": 0.0,
+                "right_ear": 0.0,
+                "neck": 0.0,
+                "chest": 0.0,
+                "left_shoulder": 0.0,
+                "right_shoulder": 0.0,
+                "left_arm": 0.0,
+                "right_arm": 0.0
+              },
+              "discontinuities": 0
+            }
+          }
+        ],
+        "body_revision": 178
+      }
+    },
+    {
+      "case": "reversal",
+      "verdict": "PASS",
+      "note": "Automated real Blender check",
+      "recorded_utc": "2026-12-10T17:09:50.111665+00:00",
+      "view": "quarter",
+      "closeup": true,
+      "proxy_overlay": true,
+      "inspection_settings": {
+        "schema": "mk37.ues2.hair_settings/1",
+        "gravity": 1.0,
+        "stiffness": 1.0,
+        "elasticity": 0.6499999761581421,
+        "damping": 1.0,
+        "force": 0.0,
+        "airflow": 0.0,
+        "direction": 0.0,
+        "region": "all",
+        "enabled": true,
+        "collision": true
+      },
+      "trace": {
+        "id": "4d376b3c7d764c8eadba1c1122970f37",
+        "case": "reversal",
+        "segments": [
+          {
+            "command_id": "568b66fedc414eaeac5874de2e84d654",
+            "target": {
+              "neck": [
+                0.0,
+                7.0,
+                -3.0
+              ],
+              "head": [
+                3.0,
+                22.0,
+                0.0
+              ],
+              "chest": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "settings": {
+              "schema": "mk37.ues2.hair_settings/1",
+              "gravity": 1.0,
+              "stiffness": 1.0,
+              "elasticity": 0.6499999761581421,
+              "damping": 1.0,
+              "force": 0.0,
+              "airflow": 0.0,
+              "direction": 0.0,
+              "region": "all",
+              "enabled": true,
+              "collision": true
+            },
+            "peak_mm": 23.33718902254448,
+            "proxy_attempts": 204,
+            "maximum_residual_mm": 3.94111549810737,
+            "physics_updates": 29,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "568b66fedc414eaeac5874de2e84d654",
+              "status": "reached",
+              "pose_revision": 205,
+              "timestamp_ns": 45351336666400,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "held_feedback": {
+              "schema": "mk37.ues2.hair_feedback/1",
+              "body_revision": 205,
+              "sample": 350,
+              "deflection_mm": {
+                "bangs": 1.8923806969259542,
+                "locks": 12.523785899359352,
+                "rear": 23.33718902254446,
+                "ribbons": 1.6786617067537746
+              },
+              "proxy_contacts": 18,
+              "neighbor_projections": 0,
+              "residual_proxy_mm": {
+                "scalp": 0.0,
+                "face": 0.0,
+                "left_ear": 0.0,
+                "right_ear": 0.0,
+                "neck": 0.0,
+                "chest": 3.9408989860759416,
+                "left_shoulder": 0.004193905878968618,
+                "right_shoulder": 0.026398723414401692,
+                "left_arm": 0.0,
+                "right_arm": 0.0
+              },
+              "discontinuities": 0
+            }
+          },
+          {
+            "command_id": "209d3ad4c5284e48aa1680530a603a03",
+            "target": {
+              "neck": [
+                0.0,
+                -7.0,
+                3.0
+              ],
+              "head": [
+                -3.0,
+                -22.0,
+                0.0
+              ],
+              "chest": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "settings": {
+              "schema": "mk37.ues2.hair_settings/1",
+              "gravity": 1.0,
+              "stiffness": 1.0,
+              "elasticity": 0.6499999761581421,
+              "damping": 1.0,
+              "force": 0.0,
+              "airflow": 0.0,
+              "direction": 0.0,
+              "region": "all",
+              "enabled": true,
+              "collision": true
+            },
+            "peak_mm": 26.787922463311272,
+            "proxy_attempts": 633,
+            "maximum_residual_mm": 12.131072119562083,
+            "physics_updates": 51,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "209d3ad4c5284e48aa1680530a603a03",
+              "status": "reached",
+              "pose_revision": 253,
+              "timestamp_ns": 45353211420000,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "held_feedback": {
+              "schema": "mk37.ues2.hair_feedback/1",
+              "body_revision": 253,
+              "sample": 401,
+              "deflection_mm": {
+                "bangs": 1.7507837976081428,
+                "locks": 26.787922463311233,
+                "rear": 19.071788598099502,
+                "ribbons": 1.4024292833251333
+              },
+              "proxy_contacts": 12,
+              "neighbor_projections": 0,
+              "residual_proxy_mm": {
+                "scalp": 0.0,
+                "face": 0.0,
+                "left_ear": 0.0,
+                "right_ear": 0.0,
+                "neck": 0.0,
+                "chest": 12.131059078401723,
+                "left_shoulder": 0.0,
+                "right_shoulder": 0.0,
+                "left_arm": 0.0,
+                "right_arm": 0.0
+              },
+              "discontinuities": 0
+            }
+          },
+          {
+            "command_id": "249f3f2f63b24dcdbfd77e92f92a3f79",
+            "target": {
+              "neck": [
+                0.0,
+                6.0,
+                0.0
+              ],
+              "head": [
+                0.0,
+                18.0,
+                0.0
+              ],
+              "chest": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "settings": {
+              "schema": "mk37.ues2.hair_settings/1",
+              "gravity": 1.0,
+              "stiffness": 1.0,
+              "elasticity": 0.6499999761581421,
+              "damping": 1.0,
+              "force": 0.0,
+              "airflow": 0.0,
+              "direction": 0.0,
+              "region": "all",
+              "enabled": true,
+              "collision": true
+            },
+            "peak_mm": 26.787922463311226,
+            "proxy_attempts": 899,
+            "maximum_residual_mm": 12.128962683393258,
+            "physics_updates": 77,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "249f3f2f63b24dcdbfd77e92f92a3f79",
+              "status": "reached",
+              "pose_revision": 299,
+              "timestamp_ns": 45354911043600,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "held_feedback": {
+              "schema": "mk37.ues2.hair_feedback/1",
+              "body_revision": 299,
+              "sample": 478,
+              "deflection_mm": {
+                "bangs": 0.07519325031545906,
+                "locks": 11.42460746463757,
+                "rear": 19.861172454255705,
+                "ribbons": 0.0863163187113277
+              },
+              "proxy_contacts": 18,
+              "neighbor_projections": 0,
+              "residual_proxy_mm": {
+                "scalp": 0.0,
+                "face": 0.0,
+                "left_ear": 0.0,
+                "right_ear": 0.0,
+                "neck": 0.0,
+                "chest": 0.0375925711243591,
+                "left_shoulder": 0.007626419864306677,
+                "right_shoulder": 0.02048619052273659,
+                "left_arm": 0.0,
+                "right_arm": 0.0
+              },
+              "discontinuities": 0
+            }
+          }
+        ],
+        "body_revision": 299
+      }
+    },
+    {
+      "case": "body",
+      "verdict": "PASS",
+      "note": "Automated real Blender check",
+      "recorded_utc": "2026-12-10T17:09:52.414300+00:00",
+      "view": "quarter",
+      "closeup": true,
+      "proxy_overlay": true,
+      "inspection_settings": {
+        "schema": "mk37.ues2.hair_settings/1",
+        "gravity": 1.0,
+        "stiffness": 1.0,
+        "elasticity": 0.6499999761581421,
+        "damping": 1.0,
+        "force": 0.0,
+        "airflow": 0.0,
+        "direction": 0.0,
+        "region": "all",
+        "enabled": true,
+        "collision": true
+      },
+      "trace": {
+        "id": "3d10e0e535d448b39509fe7e1077956f",
+        "case": "body",
+        "segments": [
+          {
+            "command_id": "755e4ae3715c4c53ab07f34624e46d49",
+            "target": {
+              "neck": [
+                5.0,
+                -7.0,
+                4.0
+              ],
+              "head": [
+                8.0,
+                17.0,
+                -4.0
+              ],
+              "chest": [
+                4.0,
+                -4.0,
+                2.0
+              ]
+            },
+            "settings": {
+              "schema": "mk37.ues2.hair_settings/1",
+              "gravity": 1.0,
+              "stiffness": 1.0,
+              "elasticity": 0.6499999761581421,
+              "damping": 1.0,
+              "force": 0.0,
+              "airflow": 0.0,
+              "direction": 0.0,
+              "region": "all",
+              "enabled": true,
+              "collision": true
+            },
+            "peak_mm": 23.33718902254449,
+            "proxy_attempts": 986,
+            "maximum_residual_mm": 3.0766928584986393,
+            "physics_updates": 60,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "755e4ae3715c4c53ab07f34624e46d49",
+              "status": "reached",
+              "pose_revision": 331,
+              "timestamp_ns": 45357260608900,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "oral.jaw",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.lips",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.corners",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "oral.tongue_shape",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.left.brow",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.left.orbital",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.left.midface",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.right.brow",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.right.orbital",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "face.right.midface",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.right_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "held_feedback": {
+              "schema": "mk37.ues2.hair_feedback/1",
+              "body_revision": 331,
+              "sample": 542,
+              "deflection_mm": {
+                "bangs": 4.665513838464903,
+                "locks": 9.147878912509505,
+                "rear": 23.33718902254444,
+                "ribbons": 5.723610078547306
+              },
+              "proxy_contacts": 15,
+              "neighbor_projections": 0,
+              "residual_proxy_mm": {
+                "scalp": 0.0,
+                "face": 0.004648830989058272,
+                "left_ear": 0.0,
+                "right_ear": 0.0,
+                "neck": 0.0,
+                "chest": 3.075017190034987,
+                "left_shoulder": 0.0,
+                "right_shoulder": 8.603452817529389e-05,
+                "left_arm": 0.0,
+                "right_arm": 0.0
+              },
+              "discontinuities": 0
+            }
+          }
+        ],
+        "body_revision": 331
+      }
+    },
+    {
+      "case": "air",
+      "verdict": "PASS",
+      "note": "Automated real Blender check",
+      "recorded_utc": "2026-12-10T17:09:54.983553+00:00",
+      "view": "quarter",
+      "closeup": true,
+      "proxy_overlay": true,
+      "inspection_settings": {
+        "schema": "mk37.ues2.hair_settings/1",
+        "gravity": 1.0,
+        "stiffness": 1.0,
+        "elasticity": 0.6499999761581421,
+        "damping": 1.0,
+        "force": 0.0,
+        "airflow": 0.0,
+        "direction": 0.0,
+        "region": "all",
+        "enabled": true,
+        "collision": true
+      },
+      "trace": {
+        "id": "534fc5e4c0144c448c60b24d28b443b4",
+        "case": "air",
+        "segments": [
+          {
+            "command_id": "086d0f12ef2948c8a618ea3edca4e4cf",
+            "target": {
+              "neck": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "head": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "chest": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "settings": {
+              "schema": "mk37.ues2.hair_settings/1",
+              "gravity": 1.0,
+              "stiffness": 1.0,
+              "elasticity": 0.6499999761581421,
+              "damping": 1.0,
+              "force": 0.0,
+              "airflow": 0.85,
+              "direction": 13.0,
+              "region": "all",
+              "enabled": true,
+              "collision": true
+            },
+            "peak_mm": 28.214047113674447,
+            "proxy_attempts": 677,
+            "maximum_residual_mm": 0.08561712672443267,
+            "physics_updates": 33,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "086d0f12ef2948c8a618ea3edca4e4cf",
+              "status": "reached",
+              "pose_revision": 332,
+              "timestamp_ns": 45358531109600,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "held_feedback": {
+              "schema": "mk37.ues2.hair_feedback/1",
+              "body_revision": 332,
+              "sample": 579,
+              "deflection_mm": {
+                "bangs": 12.023719750748562,
+                "locks": 26.872806761335937,
+                "rear": 28.214047113674443,
+                "ribbons": 19.15893719908298
+              },
+              "proxy_contacts": 21,
+              "neighbor_projections": 0,
+              "residual_proxy_mm": {
+                "scalp": 0.0,
+                "face": 0.004980239374223483,
+                "left_ear": 0.0,
+                "right_ear": 0.0,
+                "neck": 0.0,
+                "chest": 0.008976966231769024,
+                "left_shoulder": 0.014106367003184628,
+                "right_shoulder": 0.0,
+                "left_arm": 0.0,
+                "right_arm": 0.0
+              },
+              "discontinuities": 0
+            }
+          },
+          {
+            "command_id": "7e3eb2ffce1d4012accf4d67f4246504",
+            "target": {
+              "neck": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "head": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "chest": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "settings": {
+              "schema": "mk37.ues2.hair_settings/1",
+              "gravity": 1.0,
+              "stiffness": 1.0,
+              "elasticity": 0.6499999761581421,
+              "damping": 1.0,
+              "force": 0.38,
+              "airflow": 0.72,
+              "direction": 166.0,
+              "region": "all",
+              "enabled": true,
+              "collision": true
+            },
+            "peak_mm": 28.21404711367446,
+            "proxy_attempts": 447,
+            "maximum_residual_mm": 0.08008631687204254,
+            "physics_updates": 37,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "7e3eb2ffce1d4012accf4d67f4246504",
+              "status": "reached",
+              "pose_revision": 332,
+              "timestamp_ns": 45359637006300,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "held_feedback": {
+              "schema": "mk37.ues2.hair_feedback/1",
+              "body_revision": 332,
+              "sample": 616,
+              "deflection_mm": {
+                "bangs": 11.99595487202626,
+                "locks": 26.83255355521278,
+                "rear": 28.214047113674432,
+                "ribbons": 19.16069642217589
+              },
+              "proxy_contacts": 16,
+              "neighbor_projections": 0,
+              "residual_proxy_mm": {
+                "scalp": 0.0,
+                "face": 0.012364396830770452,
+                "left_ear": 0.03515679158362303,
+                "right_ear": 0.0,
+                "neck": 0.0,
+                "chest": 0.0,
+                "left_shoulder": 0.0,
+                "right_shoulder": 0.02089836741427098,
+                "left_arm": 0.0,
+                "right_arm": 0.0
+              },
+              "discontinuities": 0
+            }
+          }
+        ],
+        "body_revision": 332
+      }
+    },
+    {
+      "case": "contact",
+      "verdict": "PASS",
+      "note": "Automated real Blender check",
+      "recorded_utc": "2026-12-10T17:09:57.445608+00:00",
+      "view": "quarter",
+      "closeup": true,
+      "proxy_overlay": true,
+      "inspection_settings": {
+        "schema": "mk37.ues2.hair_settings/1",
+        "gravity": 1.0,
+        "stiffness": 1.0,
+        "elasticity": 0.6499999761581421,
+        "damping": 1.0,
+        "force": 0.0,
+        "airflow": 0.0,
+        "direction": 0.0,
+        "region": "all",
+        "enabled": true,
+        "collision": true
+      },
+      "trace": {
+        "id": "7e42760c40584a08a31d174e5c45fe5f",
+        "case": "contact",
+        "segments": [
+          {
+            "command_id": "93f74635d1a542b4ab7c3b260193f838",
+            "target": {
+              "neck": [
+                -10.0,
+                7.0,
+                -7.0
+              ],
+              "head": [
+                -14.0,
+                12.0,
+                -5.0
+              ],
+              "chest": [
+                4.0,
+                3.0,
+                0.0
+              ]
+            },
+            "settings": {
+              "schema": "mk37.ues2.hair_settings/1",
+              "gravity": 1.0,
+              "stiffness": 1.0,
+              "elasticity": 0.6499999761581421,
+              "damping": 1.0,
+              "force": 0.5,
+              "airflow": 0.91,
+              "direction": 93.0,
+              "region": "all",
+              "enabled": true,
+              "collision": true
+            },
+            "peak_mm": 28.214047113674464,
+            "proxy_attempts": 877,
+            "maximum_residual_mm": 8.093594550946712,
+            "physics_updates": 63,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "93f74635d1a542b4ab7c3b260193f838",
+              "status": "reached",
+              "pose_revision": 367,
+              "timestamp_ns": 45362295965500,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "held_feedback": {
+              "schema": "mk37.ues2.hair_feedback/1",
+              "body_revision": 367,
+              "sample": 683,
+              "deflection_mm": {
+                "bangs": 12.023719750748548,
+                "locks": 26.872806761335937,
+                "rear": 28.21404711367444,
+                "ribbons": 19.160696422175796
+              },
+              "proxy_contacts": 16,
+              "neighbor_projections": 0,
+              "residual_proxy_mm": {
+                "scalp": 0.0,
+                "face": 0.03796319482720495,
+                "left_ear": 0.0,
+                "right_ear": 0.0,
+                "neck": 0.0,
+                "chest": 0.06913986987726328,
+                "left_shoulder": 0.0,
+                "right_shoulder": 0.0,
+                "left_arm": 0.0,
+                "right_arm": 0.0
+              },
+              "discontinuities": 0
+            }
+          }
+        ],
+        "body_revision": 367
+      }
+    },
+    {
+      "case": "settle",
+      "verdict": "PASS",
+      "note": "Automated real Blender check",
+      "recorded_utc": "2026-12-10T17:10:03.132456+00:00",
+      "view": "quarter",
+      "closeup": true,
+      "proxy_overlay": true,
+      "inspection_settings": {
+        "schema": "mk37.ues2.hair_settings/1",
+        "gravity": 1.0,
+        "stiffness": 1.0,
+        "elasticity": 0.6499999761581421,
+        "damping": 1.0,
+        "force": 0.0,
+        "airflow": 0.0,
+        "direction": 0.0,
+        "region": "all",
+        "enabled": true,
+        "collision": true
+      },
+      "trace": {
+        "id": "c48ffb54a67a4c2e8940d9dc889707f1",
+        "case": "settle",
+        "segments": [
+          {
+            "command_id": "d0ec86e5863d480391fbc2105f1e2417",
+            "target": {
+              "neck": [
+                4.0,
+                7.0,
+                -4.0
+              ],
+              "head": [
+                8.0,
+                17.0,
+                -6.0
+              ],
+              "chest": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "settings": {
+              "schema": "mk37.ues2.hair_settings/1",
+              "gravity": 1.0,
+              "stiffness": 1.0,
+              "elasticity": 0.6499999761581421,
+              "damping": 1.0,
+              "force": 0.0,
+              "airflow": 0.55,
+              "direction": 8.0,
+              "region": "all",
+              "enabled": true,
+              "collision": true
+            },
+            "peak_mm": 28.21404711367447,
+            "proxy_attempts": 800,
+            "maximum_residual_mm": 10.906215526513698,
+            "physics_updates": 41,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "d0ec86e5863d480391fbc2105f1e2417",
+              "status": "reached",
+              "pose_revision": 399,
+              "timestamp_ns": 45364549740900,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "held_feedback": {
+              "schema": "mk37.ues2.hair_feedback/1",
+              "body_revision": 399,
+              "sample": 728,
+              "deflection_mm": {
+                "bangs": 12.02371975074865,
+                "locks": 24.28228043124958,
+                "rear": 28.214047113674415,
+                "ribbons": 14.852261291473184
+              },
+              "proxy_contacts": 24,
+              "neighbor_projections": 0,
+              "residual_proxy_mm": {
+                "scalp": 0.0,
+                "face": 0.0020734881678516337,
+                "left_ear": 0.0,
+                "right_ear": 0.0,
+                "neck": 0.0,
+                "chest": 10.906102125399018,
+                "left_shoulder": 0.06740565941605603,
+                "right_shoulder": 0.0,
+                "left_arm": 0.0,
+                "right_arm": 0.0
+              },
+              "discontinuities": 0
+            }
+          },
+          {
+            "command_id": "16d7a239c7e44f05a3437d933a1c1671",
+            "target": {
+              "neck": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "head": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "chest": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "settings": {
+              "schema": "mk37.ues2.hair_settings/1",
+              "gravity": 1.0,
+              "stiffness": 1.0,
+              "elasticity": 0.6499999761581421,
+              "damping": 1.0,
+              "force": 0.0,
+              "airflow": 0.0,
+              "direction": 0.0,
+              "region": "all",
+              "enabled": true,
+              "collision": true
+            },
+            "peak_mm": 27.5064370693622,
+            "proxy_attempts": 282,
+            "maximum_residual_mm": 10.895808568405933,
+            "physics_updates": 116,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "16d7a239c7e44f05a3437d933a1c1671",
+              "status": "reached",
+              "pose_revision": 431,
+              "timestamp_ns": 45366042306400,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "held_feedback": {
+              "schema": "mk37.ues2.hair_feedback/1",
+              "body_revision": 431,
+              "sample": 844,
+              "deflection_mm": {
+                "bangs": 3.6540887077137235e-10,
+                "locks": 1.0225115215531191e-07,
+                "rear": 5.618217973964208e-07,
+                "ribbons": 3.6703803874263952e-09
+              },
+              "proxy_contacts": 0,
+              "neighbor_projections": 0,
+              "residual_proxy_mm": {
+                "scalp": 0.0,
+                "face": 0.0,
+                "left_ear": 0.0,
+                "right_ear": 0.0,
+                "neck": 0.0,
+                "chest": 0.0,
+                "left_shoulder": 0.0,
+                "right_shoulder": 0.0,
+                "left_arm": 0.0,
+                "right_arm": 0.0
+              },
+              "discontinuities": 0
+            }
+          }
+        ],
+        "body_revision": 431
+      }
+    }
+  ]
+}

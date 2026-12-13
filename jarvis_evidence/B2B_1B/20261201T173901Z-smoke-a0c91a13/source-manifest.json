@@ -1,0 +1,28 @@
+{
+  "before": {
+    "core/resource_manager.py": "4125f0c511e7ca7b54245ef47c6df031e5aa78484e7605e9924d1a02d04e2508",
+    "core/isolated_worker/containment.py": "09dcc62e6a0b8f66fdb2feb4f894566fdddcd6a9b1d78ebc2483dde5c8bad025",
+    "core/isolated_worker/protocol.py": "e72a1d18ac3cdc67b5e3ab5f633ab4a7009058fbdc67f8ebee5c4d42bde428b5",
+    "core/isolated_worker/lifecycle.py": "c6e245855618006b70d79aadef25214ab2e32135b7cfe20220347bf80819d6e9",
+    "core/isolated_worker/worker.py": "a1556ce56ce068159755c8c3e79222c17c6fe32ef0fc3921502faea91360e0d3",
+    "core/isolated_worker/whisper_characterization.py": "bb31d15ac42915ccee3381ff331100d04b99cd0886928d3e243f0d95b6e49ddb",
+    "tests/test_characterization_admission.py": "2262b372edc62c91fac122652d656b6de2f5b2a4ff8d18a7b34c842f2f8cd470",
+    "tests/test_whisper_characterization_worker.py": "8ee7acd3a1ea6a17d6b9e6100f49f87f75782b005abe9f433c676c5681a8b9ca",
+    "benchmarks/stt_characterization/run_smoke.py": "fc2eb04ecfcdf28f5d5b3160085301f9db653e568b8876eda64d6b16a442e07e",
+    "benchmarks/stt_characterization/fixture_pcm.b64": "bee05285a5c8a62b37292b8ad507f07205a7d61d7b6ada8b3ba9207efbd8f4e1",
+    "docs/B2B_CHECKPOINT_1B.md": "5ef998d0bde9b7d407bef628f6cd832e8f756c586464b1965831bc6f0d568e69"
+  },
+  "after": {
+    "core/resource_manager.py": "4125f0c511e7ca7b54245ef47c6df031e5aa78484e7605e9924d1a02d04e2508",
+    "core/isolated_worker/containment.py": "09dcc62e6a0b8f66fdb2feb4f894566fdddcd6a9b1d78ebc2483dde5c8bad025",
+    "core/isolated_worker/protocol.py": "e72a1d18ac3cdc67b5e3ab5f633ab4a7009058fbdc67f8ebee5c4d42bde428b5",
+    "core/isolated_worker/lifecycle.py": "c6e245855618006b70d79aadef25214ab2e32135b7cfe20220347bf80819d6e9",
+    "core/isolated_worker/worker.py": "a1556ce56ce068159755c8c3e79222c17c6fe32ef0fc3921502faea91360e0d3",
+    "core/isolated_worker/whisper_characterization.py": "bb31d15ac42915ccee3381ff331100d04b99cd0886928d3e243f0d95b6e49ddb",
+    "tests/test_characterization_admission.py": "2262b372edc62c91fac122652d656b6de2f5b2a4ff8d18a7b34c842f2f8cd470",
+    "tests/test_whisper_characterization_worker.py": "8ee7acd3a1ea6a17d6b9e6100f49f87f75782b005abe9f433c676c5681a8b9ca",
+    "benchmarks/stt_characterization/run_smoke.py": "fc2eb04ecfcdf28f5d5b3160085301f9db653e568b8876eda64d6b16a442e07e",
+    "benchmarks/stt_characterization/fixture_pcm.b64": "bee05285a5c8a62b37292b8ad507f07205a7d61d7b6ada8b3ba9207efbd8f4e1",
+    "docs/B2B_CHECKPOINT_1B.md": "5ef998d0bde9b7d407bef628f6cd832e8f756c586464b1965831bc6f0d568e69"
+  }
+}

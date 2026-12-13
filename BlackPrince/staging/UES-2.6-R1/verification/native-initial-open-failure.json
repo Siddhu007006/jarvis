@@ -1,0 +1,12 @@
+{
+  "native": true,
+  "checks": {
+    "Hash-pinned native Lab reopen": true
+  },
+  "cases": {},
+  "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\BlackPrince\\face26r1\\native_smoke.py\", line 58, in run\n    check(\"Open native R1 mode\",command(\"enter\")=={\"FINISHED\"} and live.current())\n                                ~~~~~~~^^^^^^^^^\n  File \"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\BlackPrince\\face26r1\\native_smoke.py\", line 49, in <lambda>\n    command=lambda x:bpy.ops.ues26r1.lab(action=x)\n                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\nRuntimeError: Error: Python: Traceback (most recent call last):\n  File \"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\BlackPrince\\face26r1\\lab.py\", line 180, in execute\n    CURRENT=Review(ctx)\n  File \"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\BlackPrince\\face26r1\\lab.py\", line 44, in __init__\n    super().__init__(ctx)\n    ~~~~~~~~~~~~~~~~^^^^^\n  File \"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\BlackPrince\\face26\\lab.py\", line 128, in __init__\n    self.focus(ctx)\n    ~~~~~~~~~~^^^^^\n  File \"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\BlackPrince\\face26r1\\lab.py\", line 62, in focus\n    if self.upper_body:\n       ^^^^^^^^^^^^^^^\nAttributeError: 'Review' object has no attribute 'upper_body'\nLocation: C:\\Users\\Siddharth Reddy\\projects\\jarvis\\BlackPrince\\face26r1\\native_smoke.py:49\n\n",
+  "run_id": "108f4c5e82154923945a1489c54fe4b5",
+  "scratch": "C:\\Users\\Siddharth Reddy\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{22729bbf-35cb-4b64-8386-a53b69ebf6f0}\\Temp\\blackprince-ues26r1-ybpq4wi9",
+  "publication_sha256": "352ac01448a9463642d3770b293c004138641d02fb6e0a0240bbe302aac469e1",
+  "automated_verdict_file": "ues26r1-da72c749fb3c4932ad406c2975a97de9.json"
+}

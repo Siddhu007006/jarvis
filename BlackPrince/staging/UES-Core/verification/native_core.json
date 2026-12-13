@@ -1,0 +1,63 @@
+{
+  "schema": "mk37.ues.core_body_verification/1",
+  "source_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+  "cases": {
+    "held_breath": {
+      "body": {
+        "peak_mm": 3.231,
+        "vertices_above_0_1_mm": 434
+      },
+      "cloth1": {
+        "peak_mm": 4.174,
+        "vertices_above_0_1_mm": 3427
+      },
+      "ticks": 39
+    },
+    "chest_and_spine": {
+      "body": {
+        "peak_mm": 54.383,
+        "vertices_above_0_1_mm": 8053
+      },
+      "cloth1": {
+        "peak_mm": 82.838,
+        "vertices_above_0_1_mm": 7416
+      },
+      "ticks": 35
+    },
+    "left_hip": {
+      "body": {
+        "peak_mm": 224.067,
+        "vertices_above_0_1_mm": 791
+      },
+      "cloth1": {
+        "peak_mm": 236.689,
+        "vertices_above_0_1_mm": 768
+      },
+      "ticks": 35
+    },
+    "right_hip": {
+      "body": {
+        "peak_mm": 224.067,
+        "vertices_above_0_1_mm": 1038
+      },
+      "cloth1": {
+        "peak_mm": 236.689,
+        "vertices_above_0_1_mm": 768
+      },
+      "ticks": 35
+    },
+    "coupled": {
+      "body": {
+        "peak_mm": 227.784,
+        "vertices_above_0_1_mm": 10038
+      },
+      "cloth1": {
+        "peak_mm": 240.862,
+        "vertices_above_0_1_mm": 14370
+      },
+      "ticks": 30
+    }
+  },
+  "exact_neutral": true,
+  "owner_visual": "NOT TESTED"
+}

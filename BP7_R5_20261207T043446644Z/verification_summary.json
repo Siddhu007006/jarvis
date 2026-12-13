@@ -1,0 +1,774 @@
+{
+  "scope": {
+    "all_pose_channels_outside_edit_max_delta": 0.0,
+    "unrelated_pose_channels_all_frames_max_delta": 0.0,
+    "absolute_cinema_r4_joint_positions_max_displacement_m": 0.0,
+    "prayer_r4_pose_channels_max_delta": 0.0
+  },
+  "manifest_preservation": {
+    "rig": true,
+    "mapping": true,
+    "surfaces": true,
+    "images": true
+  },
+  "neutral_delta_m": 2.9802322387695312e-08,
+  "non_elbow_delta_in_reference_poses_m": 0.0,
+  "clap_r4": {
+    "217": {
+      "pad_center_m": [
+        2.7900046717377336e-08,
+        -0.2872718274593353,
+        1.501352071762085
+      ],
+      "palms": {
+        "L": {
+          "minimum_mm": 136.36164367198944,
+          "median_mm": 144.02339607477188,
+          "area_coverage_within_3mm_and_opposed": 0.0,
+          "pad_area_cm2": 37.52271270751953,
+          "normal": [
+            -0.9975976347923279,
+            -0.018005218356847763,
+            -0.06689334660768509
+          ]
+        },
+        "R": {
+          "minimum_mm": 136.36162877082825,
+          "median_mm": 144.02341842651367,
+          "area_coverage_within_3mm_and_opposed": 0.0,
+          "pad_area_cm2": 37.522613525390625,
+          "normal": [
+            0.9975977540016174,
+            -0.01800389029085636,
+            -0.06689305603504181
+          ]
+        },
+        "opposition_degrees": 7.9445555296009704
+      },
+      "collision": {
+        "left_right_arm": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "arm_torso": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "body_clothing": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "body_hair": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "same_arm": {
+          "pairs": 39,
+          "max_sampled_signed_intrusion_mm": 0.0
+        }
+      },
+      "sternum_height_y_m": {
+        "body": -0.10861164331436157,
+        "cloth1": null
+      }
+    },
+    "229": {
+      "pad_center_m": [
+        9.257743016632958e-08,
+        -0.252807080745697,
+        1.4502553939819336
+      ],
+      "palms": {
+        "L": {
+          "minimum_mm": 1.0999441146850586,
+          "median_mm": 4.146466962993145,
+          "area_coverage_within_3mm_and_opposed": 0.3127857446670532,
+          "pad_area_cm2": 39.294307708740234,
+          "normal": [
+            -0.997674822807312,
+            -0.0011947205057367682,
+            -0.06814403831958771
+          ]
+        },
+        "R": {
+          "minimum_mm": 1.0999441146850586,
+          "median_mm": 4.146385937929153,
+          "area_coverage_within_3mm_and_opposed": 0.3127845823764801,
+          "pad_area_cm2": 39.29403305053711,
+          "normal": [
+            0.9976747632026672,
+            -0.0011956205125898123,
+            -0.06814463436603546
+          ]
+        },
+        "opposition_degrees": 7.816000862972756
+      },
+      "collision": {
+        "left_right_arm": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "arm_torso": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "body_clothing": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "body_hair": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "same_arm": {
+          "pairs": 73,
+          "max_sampled_signed_intrusion_mm": 0.0
+        }
+      },
+      "sternum_height_y_m": {
+        "body": -0.03363978862762451,
+        "cloth1": -0.040060222148895264
+      }
+    },
+    "241": {
+      "pad_center_m": [
+        2.7900046717377336e-08,
+        -0.2872718274593353,
+        1.501352071762085
+      ],
+      "palms": {
+        "L": {
+          "minimum_mm": 136.36164367198944,
+          "median_mm": 144.02339607477188,
+          "area_coverage_within_3mm_and_opposed": 0.0,
+          "pad_area_cm2": 37.52271270751953,
+          "normal": [
+            -0.9975976347923279,
+            -0.018005218356847763,
+            -0.06689334660768509
+          ]
+        },
+        "R": {
+          "minimum_mm": 136.36162877082825,
+          "median_mm": 144.02341842651367,
+          "area_coverage_within_3mm_and_opposed": 0.0,
+          "pad_area_cm2": 37.522613525390625,
+          "normal": [
+            0.9975977540016174,
+            -0.01800389029085636,
+            -0.06689305603504181
+          ]
+        },
+        "opposition_degrees": 7.9445555296009704
+      },
+      "collision": {
+        "left_right_arm": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "arm_torso": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "body_clothing": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "body_hair": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "same_arm": {
+          "pairs": 39,
+          "max_sampled_signed_intrusion_mm": 0.0
+        }
+      },
+      "sternum_height_y_m": {
+        "body": -0.10861164331436157,
+        "cloth1": null
+      }
+    },
+    "253": {
+      "pad_center_m": [
+        9.257743016632958e-08,
+        -0.252807080745697,
+        1.4502553939819336
+      ],
+      "palms": {
+        "L": {
+          "minimum_mm": 1.0999441146850586,
+          "median_mm": 4.146466962993145,
+          "area_coverage_within_3mm_and_opposed": 0.3127857446670532,
+          "pad_area_cm2": 39.294307708740234,
+          "normal": [
+            -0.997674822807312,
+            -0.0011947205057367682,
+            -0.06814403831958771
+          ]
+        },
+        "R": {
+          "minimum_mm": 1.0999441146850586,
+          "median_mm": 4.146385937929153,
+          "area_coverage_within_3mm_and_opposed": 0.3127845823764801,
+          "pad_area_cm2": 39.29403305053711,
+          "normal": [
+            0.9976747632026672,
+            -0.0011956205125898123,
+            -0.06814463436603546
+          ]
+        },
+        "opposition_degrees": 7.816000862972756
+      },
+      "collision": {
+        "left_right_arm": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "arm_torso": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "body_clothing": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "body_hair": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "same_arm": {
+          "pairs": 73,
+          "max_sampled_signed_intrusion_mm": 0.0
+        }
+      },
+      "sternum_height_y_m": {
+        "body": -0.03363978862762451,
+        "cloth1": -0.040060222148895264
+      }
+    },
+    "265": {
+      "pad_center_m": [
+        9.257743016632958e-08,
+        -0.252807080745697,
+        1.4502553939819336
+      ],
+      "palms": {
+        "L": {
+          "minimum_mm": 1.0999441146850586,
+          "median_mm": 4.146466962993145,
+          "area_coverage_within_3mm_and_opposed": 0.3127857446670532,
+          "pad_area_cm2": 39.294307708740234,
+          "normal": [
+            -0.997674822807312,
+            -0.0011947205057367682,
+            -0.06814403831958771
+          ]
+        },
+        "R": {
+          "minimum_mm": 1.0999441146850586,
+          "median_mm": 4.146385937929153,
+          "area_coverage_within_3mm_and_opposed": 0.3127845823764801,
+          "pad_area_cm2": 39.29403305053711,
+          "normal": [
+            0.9976747632026672,
+            -0.0011956205125898123,
+            -0.06814463436603546
+          ]
+        },
+        "opposition_degrees": 7.816000862972756
+      },
+      "collision": {
+        "left_right_arm": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "arm_torso": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "body_clothing": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "body_hair": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "same_arm": {
+          "pairs": 73,
+          "max_sampled_signed_intrusion_mm": 0.0
+        }
+      },
+      "sternum_height_y_m": {
+        "body": -0.03363978862762451,
+        "cloth1": -0.040060222148895264
+      }
+    },
+    "peak_step_deg": {
+      "arm_Upper": 3.9201062263816784,
+      "arm_Lower": 12.038384707871009,
+      "hand": 12.837726484835272
+    },
+    "hold_max_humerus_drift_deg": 2.4148365394514667e-06,
+    "peak_clap_and_transition_collisions": {
+      "left_right_arm": {
+        "pairs": 0,
+        "max_sampled_signed_intrusion_mm": 0.0
+      },
+      "arm_torso": {
+        "pairs": 0,
+        "max_sampled_signed_intrusion_mm": 0.0
+      },
+      "body_clothing": {
+        "pairs": 0,
+        "max_sampled_signed_intrusion_mm": 0.0
+      },
+      "body_hair": {
+        "pairs": 0,
+        "max_sampled_signed_intrusion_mm": 0.0
+      },
+      "same_arm": {
+        "pairs": 74,
+        "max_sampled_signed_intrusion_mm": 0.0
+      }
+    }
+  },
+  "clap_r5": {
+    "217": {
+      "pad_center_m": [
+        1.0399108418823744e-07,
+        -0.32147514820098877,
+        1.3261425495147705
+      ],
+      "palms": {
+        "L": {
+          "minimum_mm": 136.35095953941345,
+          "median_mm": 144.0127044916153,
+          "area_coverage_within_3mm_and_opposed": 0.0,
+          "pad_area_cm2": 37.522701263427734,
+          "normal": [
+            -0.9975977540016174,
+            0.020855041220784187,
+            -0.0660594254732132
+          ]
+        },
+        "R": {
+          "minimum_mm": 136.35095953941345,
+          "median_mm": 144.0126970410347,
+          "area_coverage_within_3mm_and_opposed": 0.0,
+          "pad_area_cm2": 37.52268981933594,
+          "normal": [
+            0.9975977540016174,
+            0.02085464634001255,
+            -0.06605923920869827
+          ]
+        },
+        "opposition_degrees": 7.944456694554076
+      },
+      "collision": {
+        "left_right_arm": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "arm_torso": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "body_clothing": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "body_hair": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "same_arm": {
+          "pairs": 34,
+          "max_sampled_signed_intrusion_mm": 0.0
+        }
+      },
+      "sternum_height_y_m": {
+        "body": 0.05183672904968262,
+        "cloth1": -0.12970894575119019
+      }
+    },
+    "229": {
+      "pad_center_m": [
+        3.170459805801329e-08,
+        -0.27335184812545776,
+        1.3049979209899902
+      ],
+      "palms": {
+        "L": {
+          "minimum_mm": 1.0921161156147718,
+          "median_mm": 4.139576805755496,
+          "area_coverage_within_3mm_and_opposed": 0.31278562545776367,
+          "pad_area_cm2": 39.29429244995117,
+          "normal": [
+            -0.997674822807312,
+            0.03569209575653076,
+            -0.0580611377954483
+          ]
+        },
+        "R": {
+          "minimum_mm": 1.0921161156147718,
+          "median_mm": 4.1394957806915045,
+          "area_coverage_within_3mm_and_opposed": 0.312784880399704,
+          "pad_area_cm2": 39.29407501220703,
+          "normal": [
+            0.9976747632026672,
+            0.035692427307367325,
+            -0.05806109309196472
+          ]
+        },
+        "opposition_degrees": 7.815975750512224
+      },
+      "collision": {
+        "left_right_arm": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "arm_torso": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "body_clothing": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "body_hair": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "same_arm": {
+          "pairs": 51,
+          "max_sampled_signed_intrusion_mm": 0.0
+        }
+      },
+      "sternum_height_y_m": {
+        "body": 0.05119597911834717,
+        "cloth1": -0.1331700086593628
+      }
+    },
+    "241": {
+      "pad_center_m": [
+        1.0399108418823744e-07,
+        -0.32147514820098877,
+        1.3261425495147705
+      ],
+      "palms": {
+        "L": {
+          "minimum_mm": 136.35095953941345,
+          "median_mm": 144.0127044916153,
+          "area_coverage_within_3mm_and_opposed": 0.0,
+          "pad_area_cm2": 37.522701263427734,
+          "normal": [
+            -0.9975977540016174,
+            0.020855041220784187,
+            -0.0660594254732132
+          ]
+        },
+        "R": {
+          "minimum_mm": 136.35095953941345,
+          "median_mm": 144.0126970410347,
+          "area_coverage_within_3mm_and_opposed": 0.0,
+          "pad_area_cm2": 37.52268981933594,
+          "normal": [
+            0.9975977540016174,
+            0.02085464634001255,
+            -0.06605923920869827
+          ]
+        },
+        "opposition_degrees": 7.944456694554076
+      },
+      "collision": {
+        "left_right_arm": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "arm_torso": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "body_clothing": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "body_hair": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "same_arm": {
+          "pairs": 34,
+          "max_sampled_signed_intrusion_mm": 0.0
+        }
+      },
+      "sternum_height_y_m": {
+        "body": 0.05183672904968262,
+        "cloth1": -0.12970894575119019
+      }
+    },
+    "253": {
+      "pad_center_m": [
+        3.170459805801329e-08,
+        -0.27335184812545776,
+        1.3049979209899902
+      ],
+      "palms": {
+        "L": {
+          "minimum_mm": 1.0921161156147718,
+          "median_mm": 4.139576805755496,
+          "area_coverage_within_3mm_and_opposed": 0.31278562545776367,
+          "pad_area_cm2": 39.29429244995117,
+          "normal": [
+            -0.997674822807312,
+            0.03569209575653076,
+            -0.0580611377954483
+          ]
+        },
+        "R": {
+          "minimum_mm": 1.0921161156147718,
+          "median_mm": 4.1394957806915045,
+          "area_coverage_within_3mm_and_opposed": 0.312784880399704,
+          "pad_area_cm2": 39.29407501220703,
+          "normal": [
+            0.9976747632026672,
+            0.035692427307367325,
+            -0.05806109309196472
+          ]
+        },
+        "opposition_degrees": 7.815975750512224
+      },
+      "collision": {
+        "left_right_arm": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "arm_torso": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "body_clothing": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "body_hair": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "same_arm": {
+          "pairs": 51,
+          "max_sampled_signed_intrusion_mm": 0.0
+        }
+      },
+      "sternum_height_y_m": {
+        "body": 0.05119597911834717,
+        "cloth1": -0.1331700086593628
+      }
+    },
+    "265": {
+      "pad_center_m": [
+        9.257743016632958e-08,
+        -0.252807080745697,
+        1.4502553939819336
+      ],
+      "palms": {
+        "L": {
+          "minimum_mm": 1.0999441146850586,
+          "median_mm": 4.146466962993145,
+          "area_coverage_within_3mm_and_opposed": 0.3127857446670532,
+          "pad_area_cm2": 39.294307708740234,
+          "normal": [
+            -0.997674822807312,
+            -0.0011947205057367682,
+            -0.06814403831958771
+          ]
+        },
+        "R": {
+          "minimum_mm": 1.0999441146850586,
+          "median_mm": 4.146385937929153,
+          "area_coverage_within_3mm_and_opposed": 0.3127845823764801,
+          "pad_area_cm2": 39.29403305053711,
+          "normal": [
+            0.9976747632026672,
+            -0.0011956205125898123,
+            -0.06814463436603546
+          ]
+        },
+        "opposition_degrees": 7.816000862972756
+      },
+      "collision": {
+        "left_right_arm": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "arm_torso": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "body_clothing": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "body_hair": {
+          "pairs": 0,
+          "max_sampled_signed_intrusion_mm": 0.0
+        },
+        "same_arm": {
+          "pairs": 69,
+          "max_sampled_signed_intrusion_mm": 0.0
+        }
+      },
+      "sternum_height_y_m": {
+        "body": -0.03363978862762451,
+        "cloth1": -0.040060222148895264
+      }
+    },
+    "peak_step_deg": {
+      "arm_Upper": 3.6508554256401395,
+      "arm_Lower": 9.718539742882767,
+      "hand": 10.281943991546399
+    },
+    "hold_max_humerus_drift_deg": 2.4148365394514667e-06,
+    "peak_clap_and_transition_collisions": {
+      "left_right_arm": {
+        "pairs": 0,
+        "max_sampled_signed_intrusion_mm": 0.0
+      },
+      "arm_torso": {
+        "pairs": 0,
+        "max_sampled_signed_intrusion_mm": 0.0
+      },
+      "body_clothing": {
+        "pairs": 0,
+        "max_sampled_signed_intrusion_mm": 0.0
+      },
+      "body_hair": {
+        "pairs": 0,
+        "max_sampled_signed_intrusion_mm": 0.0
+      },
+      "same_arm": {
+        "pairs": 69,
+        "max_sampled_signed_intrusion_mm": 0.0
+      }
+    }
+  },
+  "elbow_distance_to_original": {
+    "body_001": {
+      "r4": {
+        "mean_mm": 2.714740730880294e-06,
+        "maximum_mm": 2.9802322387695312e-05
+      },
+      "r5": {
+        "mean_mm": 0.0,
+        "maximum_mm": 0.0
+      }
+    },
+    "body_073": {
+      "r4": {
+        "mean_mm": 3.1557483673095703,
+        "maximum_mm": 40.669246673583984
+      },
+      "r5": {
+        "mean_mm": 0.0,
+        "maximum_mm": 0.0
+      }
+    },
+    "body_085": {
+      "r4": {
+        "mean_mm": 2.5653293132781982,
+        "maximum_mm": 32.34714889526367
+      },
+      "r5": {
+        "mean_mm": 0.0,
+        "maximum_mm": 0.0
+      }
+    },
+    "body_157": {
+      "r4": {
+        "mean_mm": 5.044497013092041,
+        "maximum_mm": 32.34709930419922
+      },
+      "r5": {
+        "mean_mm": 0.0,
+        "maximum_mm": 0.0
+      }
+    },
+    "body_265": {
+      "r4": {
+        "mean_mm": 40.142234802246094,
+        "maximum_mm": 69.84844207763672
+      },
+      "r5": {
+        "mean_mm": 37.39019012451172,
+        "maximum_mm": 44.64752960205078
+      }
+    },
+    "body_283": {
+      "r4": {
+        "mean_mm": 7.665788650512695,
+        "maximum_mm": 36.37333297729492
+      },
+      "r5": {
+        "mean_mm": 0.0,
+        "maximum_mm": 0.0
+      }
+    },
+    "body_301": {
+      "r4": {
+        "mean_mm": 7.665788650512695,
+        "maximum_mm": 36.37333297729492
+      },
+      "r5": {
+        "mean_mm": 0.0,
+        "maximum_mm": 0.0
+      }
+    },
+    "body_337": {
+      "r4": {
+        "mean_mm": 2.714740730880294e-06,
+        "maximum_mm": 2.9802322387695312e-05
+      },
+      "r5": {
+        "mean_mm": 0.0,
+        "maximum_mm": 0.0
+      }
+    }
+  },
+  "file_sha256": {
+    "original": "43cd75a3188235e2fdf422308cd66193eb879e5d3392cc1266b0484846790201",
+    "r4": "1f1b7b51aa6847caae343acb8dc036c088076d03e5ade4a0f12d27b66d861949",
+    "r5": "1ffe62baa9a467427ea2273c6fe6fbb654d79eb07173e80cb3be5aff43008b35"
+  },
+  "build_clap": {
+    "target_contact_z_m": 1.305,
+    "measured_r4_center_m": [
+      9.257743016632958e-08,
+      -0.252807080745697,
+      1.4502553939819336
+    ],
+    "pitch_deg": 32.58500717813149,
+    "shared_axis_armature": [
+      1.0,
+      -5.557980742310065e-08,
+      0.0
+    ],
+    "clearance_nudge_mm": 35.0,
+    "pivot_center_armature": [
+      3.725290298461914e-09,
+      0.0029065553098917007,
+      1.4023493528366089
+    ],
+    "modified_frames": [
+      200,
+      264
+    ],
+    "clap_key_frames": [
+      217,
+      229,
+      241,
+      253
+    ],
+    "prayer_frame_unchanged": 265
+  }
+}

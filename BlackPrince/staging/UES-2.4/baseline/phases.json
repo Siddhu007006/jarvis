@@ -1,0 +1,659 @@
+{
+  "schema": 1,
+  "protocol": "DEVELOPMENT.md",
+  "baseline": {
+    "version": "Consolidation 1 / R6 character",
+    "master_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+    "lab_sha256": "9567eab587fe19b60b15c80e0893d24d457a3eacdb53a002cf03cd89fe177271",
+    "shared_character_fingerprint": "48477650e1cf2a3af100082aca9baaa1d7874065087026ca20fcb90ad7e9a25a"
+  },
+  "phases": [
+    {
+      "id": "bp7-r6",
+      "body_region_scope": [
+        "upper_limbs"
+      ],
+      "implementation_status": "PRESERVED",
+      "automated_verification_status": "337-frame playback regression PASS",
+      "owner_verification_status": "HISTORICALLY ACCEPTED FOR AUTHORED MOTIONS",
+      "known_defects": [],
+      "accepted_limitations": [
+        "R6 approval covers its authored sequence"
+      ],
+      "baseline_version": "BP7 R6",
+      "baseline_sha256": "b48d5f70ec7b104b68714362a8e60eb70723d8619972c858a51c57f1ac9134a4",
+      "approval_status": "HISTORICALLY APPROVED",
+      "regression_verification_status": "PASS"
+    },
+    {
+      "id": "bp8",
+      "body_region_scope": [
+        "upper_limbs"
+      ],
+      "implementation_status": "DIAGNOSTICS PRESERVED",
+      "automated_verification_status": {
+        "APPROXIMATED": 29,
+        "FAIL": 253,
+        "PASS": 10,
+        "UNSUPPORTED": 2
+      },
+      "owner_verification_status": "NOT TESTED",
+      "known_defects": [
+        "253 whole-pose failures",
+        "29 approximation cases",
+        "2 unsupported palm cupping cases"
+      ],
+      "accepted_limitations": [],
+      "baseline_version": "BP8 test file",
+      "baseline_sha256": "9567eab587fe19b60b15c80e0893d24d457a3eacdb53a002cf03cd89fe177271",
+      "approval_status": "PENDING",
+      "regression_verification_status": "11,593 saved frames replayed"
+    },
+    {
+      "id": "consolidation-1",
+      "body_region_scope": [
+        "whole_character_inventory",
+        "upper_limbs_preservation",
+        "movement_lab"
+      ],
+      "implementation_status": "READY FOR OWNER REVIEW",
+      "automated_verification_status": "PASS",
+      "owner_verification_status": "NOT TESTED",
+      "known_defects": [
+        "Four legacy modifier animation paths were already inert in R6",
+        "Legacy original has two unresolved external references",
+        "BP8 technical failures preserved"
+      ],
+      "accepted_limitations": [],
+      "baseline_version": "Consolidation 1 / R6 character",
+      "baseline_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+      "approval_status": "PENDING",
+      "regression_verification_status": "PASS",
+      "evidence": [
+        "verification/consolidation_regression.json",
+        "verification/movement_lab_native_smoke.json",
+        "verification/delivery_checks.json",
+        "verification/stage_regression.json"
+      ]
+    },
+    {
+      "id": "m1.1-upper-limbs",
+      "body_region_scope": [
+        "upper_limbs",
+        "shoulder_deformation",
+        "hand_contact",
+        "upper_limb_motor_contract"
+      ],
+      "implementation_status": "PARTIALLY COMPLETE - STAGED",
+      "automated_verification_status": {
+        "PASS": 38,
+        "FAIL": 4
+      },
+      "owner_verification_status": "REJECTED - VISIBLE SHOULDER DEFECTS",
+      "approval_status": "REJECTED - NO PROMOTION",
+      "regression_verification_status": "PASS - 337 authored R6 and 11593 diagnostic frames",
+      "baseline_version": "Consolidation 1 / R6 character",
+      "baseline_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+      "candidate_master_sha256": "5af980a651b2c53c643c7d6fed9d93cd6107804153152f95eaab2320558679f5",
+      "candidate_lab_sha256": "d5dac72ed4e6bd9be50afd39a82a87c69b81fffe19c2c9848a542ddf59d465ff",
+      "known_defects": [
+        "Residual side-view high-elevation crease",
+        "Dynamic palm contact and clasp remain outside target",
+        "Thumb-to-little contact misses on both sides",
+        "253 BP8 candidate endpoint failures"
+      ],
+      "accepted_limitations": [],
+      "evidence": [
+        "staging/M1.1/verification/regression.json",
+        "staging/M1.1/verification/qualification.json",
+        "staging/M1.1/verification/owner/m1_1_readiness.json",
+        "staging/M1.1/verification/native_m1_lab.json"
+      ]
+    },
+    {
+      "id": "m1.1-a-shoulders",
+      "body_region_scope": [
+        "left_shoulder",
+        "right_shoulder",
+        "armpit_deformation"
+      ],
+      "implementation_status": "REJECTED CANDIDATE RETAINED FOR EVIDENCE",
+      "automated_verification_status": "CONTINUOUS PATH AND REGRESSION CHECKS RECORDED",
+      "owner_verification_status": "REJECTED - Owner reported worse visible shoulder twisting",
+      "approval_status": "REJECTED - NO PROMOTION - DEFERRED BY OWNER",
+      "baseline_version": "Consolidation 1 / R6 character",
+      "baseline_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+      "candidate_master_sha256": "59e5227699b74249f3e63768c70e740fcc906dad25c98483d68542da606adc23",
+      "candidate_lab_sha256": "032b2746cf72027976ff3e9c3174ecd3c5e8cf7704498302d831d95e64563e41",
+      "regression_verification_status": "PASS - 337 exact R6 frames and 11593 BP8 frames",
+      "known_defects": [
+        "Shoulder twisting",
+        "High-elevation shoulder volume loss",
+        "Remaining garment gaps"
+      ],
+      "accepted_limitations": [
+        "Owner authorized deferring shoulder work for M1.1-B. Shoulder qualification remains open."
+      ],
+      "evidence": [
+        "staging/M1.1-A/verification/shoulder_release_checks.json",
+        "staging/M1.1-A/verification/regression.json",
+        "staging/M1.1-A/verification/native_review.json",
+        "staging/M1.1-A/verification/owner/shoulder_manual.json"
+      ]
+    },
+    {
+      "id": "m1.1-b-distal",
+      "body_region_scope": [
+        "elbows",
+        "forearms",
+        "wrists"
+      ],
+      "implementation_status": "STAGED; REGRESSION-SAFE CONTROLLER RETAINED IN M1.1-C",
+      "owner_verification_status": "REVIEWED; OWNER REPORTS SIMILAR MOVEMENT AND AUTHORIZES PROCEEDING",
+      "automated_verification_status": {
+        "REVIEW": 6,
+        "SCREEN_PASS": 24
+      },
+      "approval_status": "PROCEED AUTHORIZED; NO INDEPENDENT DISTAL QUALIFICATION OR PROMOTION",
+      "baseline_version": "Consolidation 1 / R6 character",
+      "baseline_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+      "candidate_master_sha256": "8cebf50cae7dca72e28ac8a59410499c3a5ab0c02449bb9c6c2c5d3cd91f7463",
+      "candidate_lab_sha256": "a21d3412d0b9731f3f326401a4b2ea06181c31c1793cd98f4c646ebbc15fc025",
+      "regression_verification_status": "PASS - 337 exact R6 frames and 11593 BP8 frames",
+      "known_defects": [
+        "Deep elbow crease in six sides/scenario checks",
+        "Localized wrist crease in demanding poses",
+        "Shoulder twisting",
+        "High-elevation shoulder volume loss",
+        "Remaining garment gaps"
+      ],
+      "accepted_limitations": [
+        "Shoulder deferral authorized by owner. This is separate from distal qualification.",
+        "Six deep-elbow compression cases deferred: elbow:L, elbow:R, elbow:B, repeat:L, repeat:R, repeat:B."
+      ],
+      "evidence": [
+        "staging/M1.1-B/verification/regression.json",
+        "staging/M1.1-B/verification/motion_verification.json",
+        "staging/M1.1-B/verification/bp8_distal_screen.json",
+        "staging/M1.1-B/verification/twist_profile.json",
+        "staging/M1.1-B/verification/native_distal.json",
+        "staging/M1.1-B/verification/owner/distal_manual.json",
+        "staging/M1.1-B/verification/delivery_checks.json"
+      ]
+    },
+    {
+      "id": "m1.1-c",
+      "body_region_scope": [
+        "upper limbs",
+        "body contact",
+        "skirt and bodice contact"
+      ],
+      "implementation_status": "STAGED FOR OWNER MANUAL REVIEW",
+      "automated_verification_status": {
+        "collision": {
+          "PASS": 179
+        },
+        "native_sidebar_checks": 22
+      },
+      "owner_verification_status": "OWNER CONFIRMED COLLISION AVOIDANCE; REJECTED NATURAL POSE GENERATION",
+      "known_defects": [
+        "Deferred M1.1-A shoulder twisting, high-elevation volume loss and garment gaps",
+        "Deferred M1.1-B deep-elbow compression in six checks",
+        "Mirrored simultaneous across-torso preset remains limited to a safe partial route"
+      ],
+      "accepted_limitations": [],
+      "baseline_version": "BP7 R6 character with the regression-verified M1.1-B distal candidate",
+      "baseline_sha256": "8cebf50cae7dca72e28ac8a59410499c3a5ab0c02449bb9c6c2c5d3cd91f7463",
+      "approval_status": "NOT PROMOTED; R1 REVIEW PENDING",
+      "regression_verification_status": "PASS - 337 exact R6 frames on both assets, 11,593 BP8 frames across 294 clips",
+      "candidate_master_sha256": "8cebf50cae7dca72e28ac8a59410499c3a5ab0c02449bb9c6c2c5d3cd91f7463",
+      "candidate_lab_sha256": "a21d3412d0b9731f3f326401a4b2ea06181c31c1793cd98f4c646ebbc15fc025",
+      "evidence": [
+        "staging/M1.1-C/verification/reopen.json",
+        "staging/M1.1-C/verification/contact_verification.json",
+        "staging/M1.1-C/verification/native_contact.json",
+        "staging/M1.1-C/verification/owner_checklist.md"
+      ]
+    },
+    {
+      "id": "m1.1-c-r1",
+      "body_region_scope": [
+        "bilateral upper-limb anatomical pose",
+        "palm and finger orientation",
+        "body and garment contact"
+      ],
+      "implementation_status": "STAGED FOR OWNER REVIEW",
+      "owner_verification_status": "NOT TESTED",
+      "automated_verification_status": {
+        "anatomical_cases_meeting_technical_criteria": 16,
+        "anatomical_cases_total": 21,
+        "native_blender_checks": 20,
+        "legacy_collision_checks": {
+          "PASS": 179
+        },
+        "diagnostic_and_rest_passthrough": true
+      },
+      "approval_status": "PENDING OWNER; NO PROMOTION",
+      "baseline_version": "M1.1-C with verified R6 and M1.1-B character",
+      "baseline_sha256": "8cebf50cae7dca72e28ac8a59410499c3a5ab0c02449bb9c6c2c5d3cd91f7463",
+      "candidate_master_sha256": "8cebf50cae7dca72e28ac8a59410499c3a5ab0c02449bb9c6c2c5d3cd91f7463",
+      "candidate_lab_sha256": "a21d3412d0b9731f3f326401a4b2ea06181c31c1793cd98f4c646ebbc15fc025",
+      "known_defects": [
+        {
+          "case": "hips_R",
+          "status": "POSE INCOMPLETE"
+        },
+        {
+          "case": "hips_LR",
+          "status": "POSE INCOMPLETE"
+        },
+        {
+          "case": "waist_L",
+          "status": "UNREACHABLE"
+        },
+        {
+          "case": "waist_LR",
+          "status": "UNREACHABLE"
+        },
+        {
+          "case": "skirt_unseen",
+          "status": "UNREACHABLE"
+        }
+      ],
+      "accepted_limitations": [],
+      "regression_verification_status": "PASS - exact R6 and BP8 replay; original rest preserved",
+      "evidence": [
+        "staging/M1.1-C-R1/verification/owner_checklist.md",
+        "staging/M1.1-C-R1/verification/references.md",
+        "staging/M1.1-C-R1/verification/anatomical_verification.json",
+        "staging/M1.1-C-R1/verification/native_anatomy.json"
+      ]
+    },
+    {
+      "id": "head-neck",
+      "body_region_scope": [
+        "head_neck"
+      ],
+      "implementation_status": "NOT STARTED",
+      "automated_verification_status": "NOT TESTED",
+      "owner_verification_status": "NOT TESTED",
+      "known_defects": [],
+      "accepted_limitations": [],
+      "baseline_version": "Consolidation 1 / R6 character",
+      "baseline_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+      "approval_status": "BLOCKED PENDING SEPARATE OWNER AUTHORIZATION AFTER M1.1-B REVIEW",
+      "regression_verification_status": "NOT TESTED"
+    },
+    {
+      "id": "ues-0",
+      "body_region_scope": [
+        "whole_body_architecture",
+        "canonical_articulation",
+        "isolated_movement_lab"
+      ],
+      "implementation_status": "CLOSED WITHIN FOUNDATION SCOPE",
+      "automated_verification_status": "PASS for UES-0 preview scope",
+      "owner_verification_status": "PASS for owner-reported representative controls and reset/exit",
+      "approval_status": "APPROVED BY OWNER FOR UES-0 FOUNDATION; UES-1 AUTHORIZED",
+      "baseline_version": "Consolidation 1 / approved R6 character",
+      "baseline_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+      "pinned_archive_lab_sha256": "9567eab587fe19b60b15c80e0893d24d457a3eacdb53a002cf03cd89fe177271",
+      "known_defects": [
+        "Deferred shoulder twisting, high-elevation volume loss and garment gaps",
+        "Six deferred deep-elbow compression cases",
+        "Historical BP8 failures preserved",
+        "Existing Qt avatar teardown timed out in the diagnostic environment"
+      ],
+      "accepted_limitations": [
+        "Fourteen bounded preview actuators only",
+        "Anatomical axes and limits unqualified",
+        "Runtime idle, calibrated physics, whole-body coordination, facial actuation and Jarvis integration deferred",
+        "Active owner-saved Lab preserved; preview uses pinned archive"
+      ],
+      "regression_verification_status": "PASS: R6 337 frames across both independently reopened copies; comparative replay of 294 BP8 clips",
+      "automated_counts": {
+        "ues_unit_tests": 20,
+        "native_blender_checks": 18,
+        "generated_fk_commands": 40,
+        "r6_frames_per_copy": 337,
+        "bp8_clips_replayed": 294,
+        "bp8_frames_replayed": 11593
+      },
+      "evidence": [
+        "staging/UES-0/verification/blender_verification.json",
+        "staging/UES-0/verification/native_ues0.json",
+        "staging/UES-0/verification/delivery.json",
+        "staging/UES-0/verification/technology.md",
+        "staging/UES-0/verification/owner_checklist.md",
+        "staging/UES-1/UES-0-closure.md"
+      ],
+      "owner_reported_scope": [
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "upper arm",
+        "wrist",
+        "upper leg",
+        "foot",
+        "reset to bind",
+        "exit preview"
+      ]
+    },
+    {
+      "id": "ues-1",
+      "body_region_scope": [
+        "generalized_kinematics",
+        "continuous_actuation",
+        "initial_physical_constraints"
+      ],
+      "implementation_status": "CLOSED WITHIN OWNER-APPROVED DIAGNOSTIC SCOPE",
+      "automated_verification_status": "PASS for the staged diagnostic scope and legacy replay; Qt integration remains separate",
+      "owner_verification_status": "PASS for seven corrected guided cases with Slow demo off; unobserved mechanisms remain unverified",
+      "approval_status": "FORMALLY CLOSED BY OWNER; UES-2.0 AUTHORIZED",
+      "baseline_version": "Consolidation 1 / approved R6 character",
+      "baseline_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+      "pinned_archive_lab_sha256": "9567eab587fe19b60b15c80e0893d24d457a3eacdb53a002cf03cd89fe177271",
+      "known_defects": [
+        "Deferred shoulder twisting, high-elevation volume loss and garment gaps",
+        "Six deferred deep-elbow compression cases",
+        "Historical BP8 failures preserved",
+        "Existing Qt avatar teardown timed out in the diagnostic environment",
+        "Qt default render-loop close timed out; basic loop passed one controlled witness"
+      ],
+      "accepted_limitations": [
+        "14 diagnostic actuators; anatomical limits and deformation remain unqualified",
+        "Static probe-plane and separation checking; no calibrated contact shapes, forces or dynamic avoidance",
+        "Disposably staged Blender Lab; no production Jarvis integration"
+      ],
+      "regression_verification_status": "PASS: R6 exact on two independent copies and 294 BP8 clip replays",
+      "evidence": [
+        "staging/UES-1/verification/blender_regression.json",
+        "staging/UES-1/verification/native_lab.json",
+        "staging/UES-1/verification/portable_benchmark.json",
+        "staging/UES-1/verification/qt_experiment.json",
+        "staging/UES-1/verification/delivery.json",
+        "staging/UES-1/README.md",
+        "staging/UES-1/verification/interface-v2/prior-owner-evidence.md",
+        "staging/UES-1/verification/interface-v2/README.md",
+        "staging/UES-1/verification/visual-review/README.md",
+        "staging/UES-1/UES-1-closure.md"
+      ],
+      "owner_reported_scope": {
+        "auto_demo": "Left hand and right foot moved",
+        "manual_left_hand": {
+          "offset_m": [
+            0.0,
+            0.0,
+            -0.02
+          ],
+          "residual_m": 0.0004
+        },
+        "unreachable_rejection": "Observed",
+        "manual_simultaneous": "Rejected with owner-entered coordinates; exact request and cause unavailable"
+      },
+      "interface_revision": "Visible guided playback within existing diagnostic bounds",
+      "prior_interface_defect": "Front projection hid depth-dominant motion; early braking limited travel; reset skipped a visible endpoint hold",
+      "guided_owner_closure": {
+        "status": "CLOSED_SCOPED_OWNER_APPROVAL",
+        "candidate_publication_sha256": "79a40f14f2ad1b7e38bd873d5581003929b9e601535339b85f3d651d68089874",
+        "owner_report_binding": "Master hash and corrected guided event signatures; source report has no publication digest field",
+        "corrected_owner_report": {
+          "path": "staging/UES-1/owner/ues1-413f0992c456455f8839af4108935369.json",
+          "sha256": "2d7af55ab5ac56645cf3c17c7b79d55f7e76c3c924bad1af24178005cb579329",
+          "pass_entries": 9,
+          "distinct_passed_cases": 7,
+          "slow_demo": false,
+          "reset_pass_entries": 3
+        },
+        "prior_owner_report": {
+          "path": "staging/UES-1/owner/ues1-32c090d69cd948bbbda0c2e537a7b9e0.json",
+          "sha256": "a2dbd5d20027c22d21d3e81f2684f893605cfc4adc327b421a99ea942753d05e",
+          "fail_entries": 9,
+          "distinct_failed_cases": 7,
+          "slow_demo": true
+        },
+        "owner_pass_scope": {
+          "single": "generated left-hand target",
+          "simultaneous": "generated left-hand and right-foot targets in one command",
+          "retarget": "guided mid-motion left-hand reversal",
+          "joint": "guided left upper-arm actuation",
+          "controls": "guided left upper-arm pause, hold, resume and cancellation",
+          "constraint": "guided left-hand diagnostic-plane rejection and reachable contact",
+          "reset": "guided left upper-arm displacement and bind reset"
+        },
+        "owner_unverified": [
+          "actual mouse dragging",
+          "manual target changes and paired submissions in the corrected Lab",
+          "standalone local joint selection and speed changes",
+          "independently operated transport, stop, reset, camera and overlay controls",
+          "corrected slow-demo playback",
+          "other diagnostic actuators and anatomical qualification"
+        ],
+        "corrected_automated_checks": {
+          "unit_tests": 36,
+          "native_blender_checks": 46
+        }
+      }
+    },
+    {
+      "id": "ues-2.0",
+      "body_region_scope": [
+        "whole_body_inventory",
+        "anatomical_articulation_framework",
+        "deformation_signal_and_verification_framework",
+        "diagnostic_wrists_ankles_and_cervical_proof"
+      ],
+      "implementation_status": "CLOSED AT FRAMEWORK SCOPE",
+      "automated_verification_status": "PASS FOR BOUNDED EXPERIMENTAL PROOF",
+      "owner_verification_status": "OWNER REPORTS ALL SIX GUIDES WORK; SAVED TRACE SUPPORTS FIVE DISTINCT CASES",
+      "approval_status": "FORMALLY CLOSED AT FRAMEWORK SCOPE; UES-2.1 AUTHORIZED",
+      "baseline_version": "Consolidation 1 / approved R6 character and closed UES-1",
+      "baseline_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+      "prior_publication_sha256": "79a40f14f2ad1b7e38bd873d5581003929b9e601535339b85f3d651d68089874",
+      "candidate_publication_sha256": "a5e2a313c5553c859bd363daff65bc718cefb4fe26f9ca1d7781f33606d58b78",
+      "known_defects": [
+        "Previously deferred shoulder twisting, high-elevation volume loss and garment gaps",
+        "Six deferred deep-elbow compression cases",
+        "Historical BP8 failures preserved",
+        "Desktop Qt teardown qualification pending"
+      ],
+      "accepted_limitations": [
+        "Five experimental profiles; clinical axes, ranges and coupling unqualified",
+        "Collision proof limited to the existing swept mathematical plane",
+        "Surface metrics plus a localized diagnostic shape witness; anatomical deformation qualification pending",
+        "Saved PASS rows include a cervical label with a duplicated ankle trace; no separate owner constraint case",
+        "Cervical and bilateral matched traces are in-progress snapshots, with no terminal owner capture"
+      ],
+      "regression_verification_status": "PASS: 337 R6 frames matched on two independently reopened copies; 294 BP8 clips replayed",
+      "automated_counts": {
+        "portable_units": 43,
+        "native_checks": 34,
+        "guided_cases": 6
+      },
+      "evidence": [
+        "staging/UES-2.0/verification/inventory.json",
+        "staging/UES-2.0/verification/profiles.json",
+        "staging/UES-2.0/verification/blender_regression.json",
+        "staging/UES-2.0/verification/native.json",
+        "staging/UES-2.0/verification/benchmark.json",
+        "staging/UES-2.0/verification/delivery.json",
+        "staging/UES-2.0/FRAMEWORK.md",
+        "staging/UES-2.0/ROADMAP.md",
+        "staging/UES-2.0/README.md",
+        "staging/UES-2.1/UES-2.0-CLOSURE.md"
+      ]
+    },
+    {
+      "id": "ues-2.1",
+      "body_region_scope": [
+        "left_and_right_shoulder_articulation",
+        "shoulder_deformation_and_garment_observation",
+        "owner_shoulder_anatomy_lab"
+      ],
+      "implementation_status": "PROVISIONALLY CLOSED FOR FUNCTIONAL ARTICULATION; ANATOMY AND DEFORMATION OPEN",
+      "automated_verification_status": "CONTROL AND REGRESSION PASS; VISUAL HIGH FORWARD FOLD UNRESOLVED",
+      "owner_verification_status": "FIVE DRESSED GUIDES PASSED; GIRDLE NOT SAVED AND OWNER REPORTS MINOR STRETCH-LIKE MOVEMENT",
+      "approval_status": "PROVISIONAL FUNCTIONAL ACCEPTANCE; UES-2.2 AUTHORIZED; NO PROMOTION",
+      "baseline_version": "Consolidation 1 / approved R6 character and closed UES-2.0 framework",
+      "baseline_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+      "prior_publication_sha256": "a5e2a313c5553c859bd363daff65bc718cefb4fe26f9ca1d7781f33606d58b78",
+      "candidate_publication_sha256": "9e6ab635923f21cd9b8f9b9ebedded083de6eeff56ad451ea09de914087e1e38",
+      "known_defects": [
+        "Shoulder girdle movement realism and independent scapular articulation",
+        "High-elevation shoulder twisting and rear armpit folding",
+        "Shoulder flesh and volume preservation",
+        "Garment separation",
+        "Shoulder collision qualification",
+        "Additional deferred defects from earlier phases remain tracked"
+      ],
+      "accepted_limitations": [],
+      "experimental_limits": [
+        "Virtual scapula has no independent deformation weights",
+        "25 to 160 degree working chart; pose-dependent posterior and axial limits",
+        "Probe clearance, dynamic collisions, across-chest reach and clinical calibration are unqualified",
+        "Posterior deformation trial retained as diagnostic evidence and excluded from the Lab"
+      ],
+      "regression_verification_status": "PASS: 337 R6 frames matched in independent Master and Lab reopens; 294 BP8 clips / 11593 frames replayed",
+      "evidence": [
+        "staging/UES-2.1/README.md",
+        "staging/UES-2.1/OWNER_REVIEW.md",
+        "staging/UES-2.1/verification/shoulder.json",
+        "staging/UES-2.1/verification/axial_fold_study.json",
+        "staging/UES-2.1/verification/posterior_trial.json",
+        "staging/UES-2.1/verification/blender_regression.json",
+        "staging/UES-2.1/verification/native.json",
+        "staging/UES-2.1/verification/delivery.json",
+        "staging/UES-2.2/UES-2.1-CLOSURE.md",
+        "staging/UES-2.2/ues21_owner_audit.json"
+      ]
+    },
+    {
+      "id": "ues-2.2",
+      "body_region_scope": [
+        "bilateral_upper_arm_elbow_forearm_articulation",
+        "shoulder_coordination",
+        "scoped_elbow_and_forearm_deformation",
+        "owner_arm_anatomy_lab"
+      ],
+      "implementation_status": "PROVISIONALLY CLOSED FOR FUNCTIONAL ARTICULATION; DEFORMATION OPEN",
+      "automated_verification_status": "PASS CONTROL AND REGRESSION; DEEP COMPRESSION AND WRIST CREASING REMAIN",
+      "owner_verification_status": "OWNER REPORTS MOVEMENT IN SIX GUIDES; FOUR SAVED PASSES REPEAT ONE RIGHT ELBOW TRACE",
+      "approval_status": "PROVISIONAL FUNCTIONAL ACCEPTANCE; UES-2.3 AUTHORIZED; NO PROMOTION",
+      "baseline_version": "Consolidation 1 / approved R6 and provisional UES-2.1 shoulder articulation",
+      "baseline_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+      "prior_publication_sha256": "9e6ab635923f21cd9b8f9b9ebedded083de6eeff56ad451ea09de914087e1e38",
+      "candidate_publication_sha256": "85da9c5530d3b7f9c025fb14d45e1e4e1a05d13be48b8dcab407b28ae91c8d1b",
+      "known_defects": [
+        "Deep elbow compression persists in the staged corrective and earlier M1.1-B record",
+        "Creasing near the wrist junction at high forearm roll",
+        "One combined endpoint retains a worse local minimum right-elbow triangle area despite fewer low-area faces",
+        "All UES-2.1 deferred shoulder defects remain open"
+      ],
+      "accepted_limitations": [],
+      "experimental_limits": [
+        "Radius/ulna-inspired axis and roll distribution use existing helper bones",
+        "Diagnostic flexion envelope 0 to 138 degrees with pose-dependent forearm roll",
+        "No independent wrist actuation, anatomy calibration or collision qualification"
+      ],
+      "regression_verification_status": "PASS: 337 R6 frames matched in independent reopens and 294 BP8 clips / 11593 frames replayed",
+      "automated_counts": {
+        "new_portable_units": 8,
+        "portable_units_including_inherited": 58,
+        "native_checks": 39,
+        "evaluated_samples": 1242,
+        "endpoint_paths": 28
+      },
+      "evidence": [
+        "staging/UES-2.2/README.md",
+        "staging/UES-2.2/OWNER_REVIEW.md",
+        "staging/UES-2.2/verification/rig.json",
+        "staging/UES-2.2/verification/arm.json",
+        "staging/UES-2.2/verification/blender_regression.json",
+        "staging/UES-2.2/verification/native.json",
+        "staging/UES-2.2/verification/delivery.json",
+        "staging/UES-2.3/UES-2.2-CLOSURE.md",
+        "staging/UES-2.3/ues22_owner_audit.json"
+      ]
+    },
+    {
+      "id": "ues-2.3",
+      "body_region_scope": ["bilateral_wrist_palm_thumb_fingers", "diagnostic_fingertip_and_object_contact"],
+      "implementation_status": "STAGED FUNCTIONAL CHARTS AND CONTACT DIAGNOSTICS",
+      "automated_verification_status": "CONTROL AND REGRESSION PASS; MESH CONTACT AND DEFORMATION OPEN",
+      "owner_verification_status": "SAVED CYLINDER FAIL; SAVED PALM PASS WITH LATER VISIBLE DEFORMATION REJECTION",
+      "approval_status": "R1 CORRECTION AUTHORIZED; NO PROMOTION OR UES-2.4",
+      "baseline_version": "Consolidation 1 / approved R6, provisional UES-2.1 and UES-2.2",
+      "baseline_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+      "prior_publication_sha256": "85da9c5530d3b7f9c025fb14d45e1e4e1a05d13be48b8dcab407b28ae91c8d1b",
+      "candidate_publication_sha256": "b66ea2cf135a39459c55a70dfd6f04f45fc8351b9da4d902ac12c0e9e2020f8d",
+      "known_defects": [
+        "Nominal thumb opposition reaches proxy targets but still has native mesh intersection candidates",
+        "Thumb-to-little clearance endpoints avoid target-pair intersections and still have a pad gap and other digit overlap",
+        "Thumb-to-index clearance reduces intersections but the tested pair still overlaps",
+        "Deep curl and wrist flexion show compression and shape limitations",
+        "Spheres fail the proxy overlap screen; other primitive contacts remain static and unqualified",
+        "Previously deferred shoulder and elbow defects remain open"
+      ],
+      "experimental_limits": [
+        "Virtual metacarpals approximate palm curvature without independent source bones",
+        "Fixed-radius and mesh endpoint diagnostics do not qualify continuous collision or dynamic grasp"
+      ],
+      "accepted_limitations": [],
+      "regression_verification_status": "PASS: 337 R6 frames matched on independent reopens; 294 BP8 clips / 11593 frames replayed",
+      "automated_counts": {
+        "new_portable_units": 10,
+        "portable_units_including_inherited": 68,
+        "native_checks": 48,
+        "evaluated_samples": 2250,
+        "endpoint_paths": 36,
+        "additional_clearance_endpoints": 72
+      },
+      "evidence": [
+        "staging/UES-2.3/README.md",
+        "staging/UES-2.3/OWNER_REVIEW.md",
+        "staging/UES-2.3/verification/rig.json",
+        "staging/UES-2.3/verification/hand.json",
+        "staging/UES-2.3/verification/clearance_study.json",
+        "staging/UES-2.3/verification/native.json",
+        "staging/UES-2.3/verification/blender_regression.json",
+        "staging/UES-2.3/verification/delivery.json",
+        "staging/UES-2.3-R1/owner_audit.json"
+      ]
+    },
+    {
+      "id": "ues-2.3-r1",
+      "body_region_scope": ["bilateral_palm_arch", "adaptive_hand_fixture_fit", "native_hand_mesh_verification"],
+      "implementation_status": "STAGED PALM IMPROVEMENT AND GRASP DIAGNOSTICS; GRASP NOT QUALIFIED",
+      "automated_verification_status": "PALM AND WORKFLOW RECHECKED; ALL GRASP CASES RETAIN MESH FAILURES",
+      "owner_verification_status": "NOT TESTED",
+      "approval_status": "PENDING OWNER; NO PROMOTION OR UES-2.4",
+      "baseline_version": "Consolidation 1 / R6 / staged UES-2.3 charts",
+      "baseline_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+      "prior_publication_sha256": "b66ea2cf135a39459c55a70dfd6f04f45fc8351b9da4d902ac12c0e9e2020f8d",
+      "candidate_publication_sha256": "66c48ae63322a9f42020d43b7c007887ae8a1ed2e6be628b738682ae15e72c07",
+      "known_defects": [
+        "Incomplete palmar seating and cross-digit surface overlap in the reference cylinder",
+        "Tilted box retains sampled object intrusion",
+        "Lower-angle palm area percentile and neighboring digit overlap require visual review",
+        "Historical shoulder, elbow, wrist and thumb limitations remain in prior records"
+      ],
+      "experimental_limits": [
+        "Virtual metacarpals and local surface morph count as a modeled palm arch",
+        "Sampled exterior motion and endpoint surfaces do not qualify continuous collision",
+        "Fixture stays fixed in rig space; physical forces, friction and manipulation are unimplemented"
+      ],
+      "accepted_limitations": [],
+      "regression_verification_status": "PASS: 337 R6 frames matched; 294 BP8 clips and 11593 frames replayed",
+      "evidence": [
+        "staging/UES-2.3-R1/README.md",
+        "staging/UES-2.3-R1/OWNER_REVIEW.md",
+        "staging/UES-2.3-R1/owner_audit.json",
+        "staging/UES-2.3-R1/verification/r1.json",
+        "staging/UES-2.3-R1/verification/native.json",
+        "staging/UES-2.3-R1/verification/blender_regression.json",
+        "staging/UES-2.3-R1/verification/delivery.json"
+      ]
+    }
+  ]
+}

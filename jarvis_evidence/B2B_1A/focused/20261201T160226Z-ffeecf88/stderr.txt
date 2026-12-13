@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\benchmarks\isolated_worker_acceptance\run_acceptance.py", line 757, in execute
+    record["focused"] = test_report(unittest.defaultTestLoader.loadTestsFromModule(module) for module in MODULES)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\benchmarks\isolated_worker_acceptance\run_acceptance.py", line 109, in test_report
+    require(result.wasSuccessful() and not result.skipped, "focused test or acceptance subcase failed")
+  File "C:\Users\Siddharth Reddy\projects\jarvis\benchmarks\isolated_worker_acceptance\run_acceptance.py", line 100, in require
+    raise AssertionError(message)
+AssertionError: focused test or acceptance subcase failed
+

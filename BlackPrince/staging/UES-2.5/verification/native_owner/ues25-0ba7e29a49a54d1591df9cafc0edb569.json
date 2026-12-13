@@ -1,0 +1,1894 @@
+{
+  "schema": "mk37.ues2.ocular_owner/1",
+  "publication_sha256": "e7d096b1a7c18ffc35036255ec5eb9d0775052ee2dd81537cf28985d977d95ce",
+  "observations": [
+    {
+      "case": "left",
+      "verdict": "PASS",
+      "note": "Automated Blender smoke only",
+      "view": "front",
+      "trace": {
+        "case": "left",
+        "segments": [
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": {
+                "turn_deg": 9.0,
+                "lift_deg": 3.0,
+                "closure": 0.0
+              },
+              "right": {
+                "turn_deg": 0.0,
+                "lift_deg": 0.0,
+                "closure": 0.0
+              },
+              "point_m": null,
+              "fixation": false,
+              "speed": 0.5
+            },
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "bcac9e9f5d5443d0bb738c911351ff11",
+              "status": "reached",
+              "pose_revision": 19,
+              "timestamp_ns": 21187071084600,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.left_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.right_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 19,
+              "point_m": null,
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    9.0,
+                    3.0
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": null
+                },
+                "right": {
+                  "angles_deg": [
+                    0.0,
+                    0.0
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": null
+                }
+              }
+            }
+          },
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": {
+                "turn_deg": -9.0,
+                "lift_deg": -3.0,
+                "closure": 0.0
+              },
+              "right": {
+                "turn_deg": 0.0,
+                "lift_deg": 0.0,
+                "closure": 0.0
+              },
+              "point_m": null,
+              "fixation": false,
+              "speed": 0.5
+            },
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "1667ee9fd47a432bb58c60c2280e64c1",
+              "status": "reached",
+              "pose_revision": 52,
+              "timestamp_ns": 21188218179800,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.left_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.right_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 52,
+              "point_m": null,
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    -9.0,
+                    -3.0
+                  ],
+                  "closure": 0.043333333333333335,
+                  "fixation_error_deg": null
+                },
+                "right": {
+                  "angles_deg": [
+                    0.0,
+                    0.0
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": null
+                }
+              }
+            }
+          }
+        ],
+        "revision": 52
+      },
+      "recorded_utc": "2026-12-09T17:54:46.550706+00:00"
+    },
+    {
+      "case": "right",
+      "verdict": "FAIL",
+      "note": "Automated Blender smoke only",
+      "view": "front",
+      "trace": {
+        "case": "right",
+        "segments": [
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": {
+                "turn_deg": 0.0,
+                "lift_deg": 0.0,
+                "closure": 0.0
+              },
+              "right": {
+                "turn_deg": -9.0,
+                "lift_deg": 3.0,
+                "closure": 0.0
+              },
+              "point_m": null,
+              "fixation": false,
+              "speed": 0.5
+            },
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "a7870d4e65dd41908e0d5415ddbbee96",
+              "status": "reached",
+              "pose_revision": 73,
+              "timestamp_ns": 21189118182400,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.left_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.right_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 73,
+              "point_m": null,
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    0.0,
+                    0.0
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": null
+                },
+                "right": {
+                  "angles_deg": [
+                    -9.0,
+                    3.0
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": null
+                }
+              }
+            }
+          },
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": {
+                "turn_deg": 0.0,
+                "lift_deg": 0.0,
+                "closure": 0.0
+              },
+              "right": {
+                "turn_deg": 9.0,
+                "lift_deg": -3.0,
+                "closure": 0.0
+              },
+              "point_m": null,
+              "fixation": false,
+              "speed": 0.5
+            },
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "8c7d33975c504c46aad969616ee1403a",
+              "status": "reached",
+              "pose_revision": 104,
+              "timestamp_ns": 21190254123100,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.left_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.right_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 104,
+              "point_m": null,
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    0.0,
+                    0.0
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": null
+                },
+                "right": {
+                  "angles_deg": [
+                    9.0,
+                    -3.0
+                  ],
+                  "closure": 0.043333333333333335,
+                  "fixation_error_deg": null
+                }
+              }
+            }
+          }
+        ],
+        "revision": 104
+      },
+      "recorded_utc": "2026-12-09T17:54:48.527262+00:00"
+    },
+    {
+      "case": "gaze",
+      "verdict": "PASS",
+      "note": "Automated Blender smoke only",
+      "view": "front",
+      "trace": {
+        "case": "gaze",
+        "segments": [
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": {
+                "turn_deg": 9.0,
+                "lift_deg": 2.0,
+                "closure": 0.0
+              },
+              "right": {
+                "turn_deg": 9.0,
+                "lift_deg": 2.0,
+                "closure": 0.0
+              },
+              "point_m": null,
+              "fixation": false,
+              "speed": 0.5
+            },
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "e6cdfea06e7e4f1f90813b6db3cde6a0",
+              "status": "reached",
+              "pose_revision": 128,
+              "timestamp_ns": 21191203271900,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.left_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.right_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 128,
+              "point_m": null,
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    9.0,
+                    2.0
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": null
+                },
+                "right": {
+                  "angles_deg": [
+                    9.0,
+                    2.0
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": null
+                }
+              }
+            }
+          },
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": {
+                "turn_deg": -9.0,
+                "lift_deg": 0.0,
+                "closure": 0.0
+              },
+              "right": {
+                "turn_deg": -9.0,
+                "lift_deg": 0.0,
+                "closure": 0.0
+              },
+              "point_m": null,
+              "fixation": false,
+              "speed": 0.5
+            },
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "9f3343b8849444b68c9e2feaee2fdc30",
+              "status": "reached",
+              "pose_revision": 159,
+              "timestamp_ns": 21192268599300,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.left_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.right_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 159,
+              "point_m": null,
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    -8.999999999999996,
+                    0.0
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": null
+                },
+                "right": {
+                  "angles_deg": [
+                    -8.999999999999996,
+                    0.0
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": null
+                }
+              }
+            }
+          },
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": {
+                "turn_deg": 0.0,
+                "lift_deg": 8.0,
+                "closure": 0.0
+              },
+              "right": {
+                "turn_deg": 0.0,
+                "lift_deg": 8.0,
+                "closure": 0.0
+              },
+              "point_m": null,
+              "fixation": false,
+              "speed": 0.5
+            },
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "dffa22c374774ba7bac8e96adc983dd5",
+              "status": "reached",
+              "pose_revision": 183,
+              "timestamp_ns": 21193091899000,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.left_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.right_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 183,
+              "point_m": null,
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    0.0,
+                    8.0
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": null
+                },
+                "right": {
+                  "angles_deg": [
+                    0.0,
+                    8.0
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": null
+                }
+              }
+            }
+          },
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": {
+                "turn_deg": -5.0,
+                "lift_deg": -6.0,
+                "closure": 0.0
+              },
+              "right": {
+                "turn_deg": -5.0,
+                "lift_deg": -6.0,
+                "closure": 0.0
+              },
+              "point_m": null,
+              "fixation": false,
+              "speed": 0.5
+            },
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "dd9f89d7d05b43a59c5a7e056411e5e7",
+              "status": "reached",
+              "pose_revision": 215,
+              "timestamp_ns": 21194194998500,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.left_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.right_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 215,
+              "point_m": null,
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    -5.000000000000002,
+                    -6.0
+                  ],
+                  "closure": 0.08666666666666667,
+                  "fixation_error_deg": null
+                },
+                "right": {
+                  "angles_deg": [
+                    -5.000000000000002,
+                    -6.0
+                  ],
+                  "closure": 0.08666666666666667,
+                  "fixation_error_deg": null
+                }
+              }
+            }
+          }
+        ],
+        "revision": 215
+      },
+      "recorded_utc": "2026-12-09T17:54:52.563661+00:00"
+    },
+    {
+      "case": "distance",
+      "verdict": "FAIL",
+      "note": "Automated Blender smoke only",
+      "view": "front",
+      "trace": {
+        "case": "distance",
+        "segments": [
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": null,
+              "right": null,
+              "point_m": [
+                -1.887907295772262e-10,
+                -0.2993438874436102,
+                1.5543617502152947
+              ],
+              "fixation": true,
+              "speed": 0.5
+            },
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "888cd93f2b2046399ba3956d8b44c89a",
+              "status": "reached",
+              "pose_revision": 240,
+              "timestamp_ns": 21195502101200,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "helper.eye_l",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 240,
+              "point_m": [
+                -1.887907295772262e-10,
+                -0.2993438874436103,
+                1.5543617502152947
+              ],
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    -6.854142891849564,
+                    -4.547266298103117e-13
+                  ],
+                  "closure": 6.568273541704502e-15,
+                  "fixation_error_deg": 0.0
+                },
+                "right": {
+                  "angles_deg": [
+                    6.854142891849589,
+                    4.547266418564555e-13
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": null,
+              "right": null,
+              "point_m": [
+                -1.887907295772262e-10,
+                -1.8993438874436102,
+                1.5543617502152947
+              ],
+              "fixation": true,
+              "speed": 0.5
+            },
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "52d77d9b430a42e8a1f3d53067efda0c",
+              "status": "reached",
+              "pose_revision": 261,
+              "timestamp_ns": 21196225143200,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "helper.eye_l",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 261,
+              "point_m": [
+                -1.887907295772262e-10,
+                -1.8993438874436095,
+                1.5543617502152947
+              ],
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    -0.9305974866260611,
+                    -6.188371145425341e-14
+                  ],
+                  "closure": 8.938758321169938e-16,
+                  "fixation_error_deg": 0.0
+                },
+                "right": {
+                  "angles_deg": [
+                    0.9305974866260637,
+                    6.188371145425348e-14
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": 0.0
+                }
+              }
+            }
+          }
+        ],
+        "revision": 261
+      },
+      "recorded_utc": "2026-12-09T17:54:54.585674+00:00"
+    },
+    {
+      "case": "lids",
+      "verdict": "PASS",
+      "note": "Automated Blender smoke only",
+      "view": "front",
+      "trace": {
+        "case": "lids",
+        "segments": [
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": {
+                "turn_deg": 0.0,
+                "lift_deg": 0.0,
+                "closure": 0.48
+              },
+              "right": {
+                "turn_deg": 0.0,
+                "lift_deg": 0.0,
+                "closure": 0.48
+              },
+              "point_m": null,
+              "fixation": false,
+              "speed": 0.5
+            },
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "de7e6969cf914406a7e9bf97975945d4",
+              "status": "reached",
+              "pose_revision": 280,
+              "timestamp_ns": 21197091400500,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.left_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.right_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 280,
+              "point_m": null,
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    0.0,
+                    0.0
+                  ],
+                  "closure": 0.4799999999999998,
+                  "fixation_error_deg": null
+                },
+                "right": {
+                  "angles_deg": [
+                    0.0,
+                    0.0
+                  ],
+                  "closure": 0.4799999999999998,
+                  "fixation_error_deg": null
+                }
+              }
+            }
+          },
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": {
+                "turn_deg": 0.0,
+                "lift_deg": 0.0,
+                "closure": 1.0
+              },
+              "right": {
+                "turn_deg": 0.0,
+                "lift_deg": 0.0,
+                "closure": 1.0
+              },
+              "point_m": null,
+              "fixation": false,
+              "speed": 0.5
+            },
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "fb9732c647c4474db4e4cc68f20f6ac9",
+              "status": "reached",
+              "pose_revision": 298,
+              "timestamp_ns": 21197718199600,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.left_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.right_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 298,
+              "point_m": null,
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    0.0,
+                    0.0
+                  ],
+                  "closure": 1.0,
+                  "fixation_error_deg": null
+                },
+                "right": {
+                  "angles_deg": [
+                    0.0,
+                    0.0
+                  ],
+                  "closure": 1.0,
+                  "fixation_error_deg": null
+                }
+              }
+            }
+          },
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": {
+                "turn_deg": 0.0,
+                "lift_deg": 0.0,
+                "closure": 0.0
+              },
+              "right": {
+                "turn_deg": 0.0,
+                "lift_deg": 0.0,
+                "closure": 0.0
+              },
+              "point_m": null,
+              "fixation": false,
+              "speed": 0.5
+            },
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "9c8d32d3106d4904b14af7956ed110fb",
+              "status": "reached",
+              "pose_revision": 322,
+              "timestamp_ns": 21198545090800,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.left_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.right_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 322,
+              "point_m": null,
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    0.0,
+                    0.0
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": null
+                },
+                "right": {
+                  "angles_deg": [
+                    0.0,
+                    0.0
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": null
+                }
+              }
+            }
+          }
+        ],
+        "revision": 322
+      },
+      "recorded_utc": "2026-12-09T17:54:56.837720+00:00"
+    },
+    {
+      "case": "one_lid",
+      "verdict": "FAIL",
+      "note": "Automated Blender smoke only",
+      "view": "front",
+      "trace": {
+        "case": "one_lid",
+        "segments": [
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": {
+                "turn_deg": 0.0,
+                "lift_deg": 0.0,
+                "closure": 1.0
+              },
+              "right": {
+                "turn_deg": 0.0,
+                "lift_deg": 0.0,
+                "closure": 0.0
+              },
+              "point_m": null,
+              "fixation": false,
+              "speed": 0.5
+            },
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "0f43420ca54342c6a56a113847e54c15",
+              "status": "reached",
+              "pose_revision": 347,
+              "timestamp_ns": 21199546953000,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.left_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.right_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 347,
+              "point_m": null,
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    0.0,
+                    0.0
+                  ],
+                  "closure": 1.0,
+                  "fixation_error_deg": null
+                },
+                "right": {
+                  "angles_deg": [
+                    0.0,
+                    0.0
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": null
+                }
+              }
+            }
+          },
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": {
+                "turn_deg": 0.0,
+                "lift_deg": 0.0,
+                "closure": 0.0
+              },
+              "right": {
+                "turn_deg": 0.0,
+                "lift_deg": 0.0,
+                "closure": 1.0
+              },
+              "point_m": null,
+              "fixation": false,
+              "speed": 0.5
+            },
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "4278d95a2bae4141b7682079a625cd5a",
+              "status": "reached",
+              "pose_revision": 371,
+              "timestamp_ns": 21200378626000,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.left_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.right_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 371,
+              "point_m": null,
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    0.0,
+                    0.0
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": null
+                },
+                "right": {
+                  "angles_deg": [
+                    0.0,
+                    0.0
+                  ],
+                  "closure": 1.0,
+                  "fixation_error_deg": null
+                }
+              }
+            }
+          },
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": {
+                "turn_deg": 0.0,
+                "lift_deg": 0.0,
+                "closure": 0.0
+              },
+              "right": {
+                "turn_deg": 0.0,
+                "lift_deg": 0.0,
+                "closure": 0.0
+              },
+              "point_m": null,
+              "fixation": false,
+              "speed": 0.5
+            },
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "ed15b2f02f6a49ebadcd61f9f9149a0e",
+              "status": "reached",
+              "pose_revision": 395,
+              "timestamp_ns": 21201206168600,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.left_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.right_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 395,
+              "point_m": null,
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    0.0,
+                    0.0
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": null
+                },
+                "right": {
+                  "angles_deg": [
+                    0.0,
+                    0.0
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": null
+                }
+              }
+            }
+          }
+        ],
+        "revision": 395
+      },
+      "recorded_utc": "2026-12-09T17:54:59.569421+00:00"
+    },
+    {
+      "case": "lids_gaze",
+      "verdict": "PASS",
+      "note": "Automated Blender smoke only",
+      "view": "front",
+      "trace": {
+        "case": "lids_gaze",
+        "segments": [
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": {
+                "turn_deg": 3.0,
+                "lift_deg": -7.0,
+                "closure": 0.15
+              },
+              "right": {
+                "turn_deg": 3.0,
+                "lift_deg": -7.0,
+                "closure": 0.15
+              },
+              "point_m": null,
+              "fixation": false,
+              "speed": 0.5
+            },
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "169b260efb054b7385bb69b7e8342acb",
+              "status": "reached",
+              "pose_revision": 417,
+              "timestamp_ns": 21202166818000,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.left_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.right_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 417,
+              "point_m": null,
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    3.0,
+                    -7.000000000000002
+                  ],
+                  "closure": 0.23594444444444446,
+                  "fixation_error_deg": null
+                },
+                "right": {
+                  "angles_deg": [
+                    3.0,
+                    -7.000000000000002
+                  ],
+                  "closure": 0.23594444444444446,
+                  "fixation_error_deg": null
+                }
+              }
+            }
+          },
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": {
+                "turn_deg": 3.0,
+                "lift_deg": -7.0,
+                "closure": 0.85
+              },
+              "right": {
+                "turn_deg": 3.0,
+                "lift_deg": -7.0,
+                "closure": 0.85
+              },
+              "point_m": null,
+              "fixation": false,
+              "speed": 0.5
+            },
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "672523a0cd5545f8a0669dc0f1b5192c",
+              "status": "reached",
+              "pose_revision": 437,
+              "timestamp_ns": 21202856462500,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.left_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.right_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 437,
+              "point_m": null,
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    3.000000000000001,
+                    -7.000000000000001
+                  ],
+                  "closure": 0.8651666666666669,
+                  "fixation_error_deg": null
+                },
+                "right": {
+                  "angles_deg": [
+                    3.000000000000001,
+                    -7.000000000000001
+                  ],
+                  "closure": 0.8651666666666669,
+                  "fixation_error_deg": null
+                }
+              }
+            }
+          },
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": {
+                "turn_deg": 0.0,
+                "lift_deg": 0.0,
+                "closure": 0.0
+              },
+              "right": {
+                "turn_deg": 0.0,
+                "lift_deg": 0.0,
+                "closure": 0.0
+              },
+              "point_m": null,
+              "fixation": false,
+              "speed": 0.5
+            },
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "4577678c05184d28a97898db3368f56b",
+              "status": "reached",
+              "pose_revision": 461,
+              "timestamp_ns": 21203683740800,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.left_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.right_eye",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 461,
+              "point_m": null,
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    0.0,
+                    0.0
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": null
+                },
+                "right": {
+                  "angles_deg": [
+                    0.0,
+                    0.0
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": null
+                }
+              }
+            }
+          }
+        ],
+        "revision": 461
+      },
+      "recorded_utc": "2026-12-09T17:55:01.957528+00:00"
+    },
+    {
+      "case": "pursuit",
+      "verdict": "FAIL",
+      "note": "Automated Blender smoke only",
+      "view": "front",
+      "trace": {
+        "case": "pursuit",
+        "segments": [
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": null,
+              "right": null,
+              "point_m": [
+                -0.09371079098204715,
+                -0.8125570317033426,
+                1.514063063908228
+              ],
+              "fixation": true,
+              "speed": 0.5
+            },
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "322bdc065d104d5aa00c410e9c399510",
+              "status": "reached",
+              "pose_revision": 486,
+              "timestamp_ns": 21204676289300,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "helper.eye_l",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 486,
+              "point_m": [
+                -0.09371079098204717,
+                -0.8125570317033426,
+                1.514063063908228
+              ],
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    -9.210794032059914,
+                    -2.9835871559771996
+                  ],
+                  "closure": 0.04309625891967066,
+                  "fixation_error_deg": 0.0
+                },
+                "right": {
+                  "angles_deg": [
+                    -4.768068023226953,
+                    -3.0120473481440317
+                  ],
+                  "closure": 0.043507350584302676,
+                  "fixation_error_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": null,
+              "right": null,
+              "point_m": [
+                -1.887907295772262e-10,
+                -0.8164138049742543,
+                1.6214716721309914
+              ],
+              "fixation": true,
+              "speed": 0.5
+            },
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "7058e8eeeac043e6bb97e1da25f429e8",
+              "status": "reached",
+              "pose_revision": 495,
+              "timestamp_ns": 21204989124100,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "helper.eye_l",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 495,
+              "point_m": [
+                -1.887907295772262e-10,
+                -0.8164138049742543,
+                1.6214716721309914
+              ],
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    -2.243441857789472,
+                    4.99618702213407
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": 0.0
+                },
+                "right": {
+                  "angles_deg": [
+                    2.243441857789478,
+                    4.9961870221343725
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": null,
+              "right": null,
+              "point_m": [
+                0.09382510203888104,
+                -0.8134880236259,
+                1.567800103172003
+              ],
+              "fixation": true,
+              "speed": 0.5
+            },
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "17fb1c64bf8841528e2a8f971d31741e",
+              "status": "reached",
+              "pose_revision": 503,
+              "timestamp_ns": 21205266193000,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "helper.eye_l",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 503,
+              "point_m": [
+                0.09382510203888103,
+                -0.8134880236259,
+                1.567800103172003
+              ],
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    4.770797527330303,
+                    1.0040183643530782
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": 0.0
+                },
+                "right": {
+                  "angles_deg": [
+                    9.208115927252656,
+                    0.9945277613026487
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": 1.4787793334710982e-06
+                }
+              }
+            }
+          }
+        ],
+        "revision": 503
+      },
+      "recorded_utc": "2026-12-09T17:55:03.717985+00:00"
+    },
+    {
+      "case": "head",
+      "verdict": "PASS",
+      "note": "Automated Blender smoke only",
+      "view": "front",
+      "trace": {
+        "case": "head",
+        "segments": [
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": null,
+              "right": null,
+              "point_m": [
+                0.020067210415147325,
+                -1.1989936129795902,
+                1.5744320176181708
+              ],
+              "fixation": true,
+              "speed": 0.5
+            },
+            "cervical": null,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "d1bd878e160942cdb9dc6346b1e1cd65",
+              "status": "reached",
+              "pose_revision": 529,
+              "timestamp_ns": 21206385441900,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "helper.eye_l",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 529,
+              "point_m": [
+                0.020067210415147325,
+                -1.1989936129795902,
+                1.5744320176181708
+              ],
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    -0.4975218892823734,
+                    1.0001145985831126
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": 0.0
+                },
+                "right": {
+                  "angles_deg": [
+                    2.496157053529503,
+                    0.9992034900675987
+                  ],
+                  "closure": 0.0,
+                  "fixation_error_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": null,
+              "right": null,
+              "point_m": null,
+              "fixation": null,
+              "speed": 0.5
+            },
+            "cervical": {
+              "schema": "mk37.ues2.cervical_goal/1",
+              "angle_unit": "deg",
+              "neck_deg": [
+                1.0,
+                -2.0,
+                0.0
+              ],
+              "head_deg": [
+                1.0,
+                -4.0,
+                0.0
+              ],
+              "chest_deg": null,
+              "speed": 0.5
+            },
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "fd6676c59f0f47729a0ea0e3bd48b8a1",
+              "status": "reached",
+              "pose_revision": 541,
+              "timestamp_ns": 21206825200700,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 541,
+              "point_m": [
+                0.020067210415147325,
+                -1.1989936129795902,
+                1.5744320176181708
+              ],
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    5.708317960924105,
+                    -1.0884984977033774
+                  ],
+                  "closure": 0.015722756077937675,
+                  "fixation_error_deg": 0.0
+                },
+                "right": {
+                  "angles_deg": [
+                    8.670053860578673,
+                    -1.0814243267312162
+                  ],
+                  "closure": 0.01562057360833979,
+                  "fixation_error_deg": 0.0
+                }
+              }
+            }
+          },
+          {
+            "objective": {
+              "schema": "mk37.ues2.ocular_goal/1",
+              "space": "rig_m",
+              "angle_unit": "deg",
+              "left": null,
+              "right": null,
+              "point_m": [
+                0.15995156834859495,
+                -1.187458435262387,
+                1.5944961714231707
+              ],
+              "fixation": true,
+              "speed": 0.5
+            },
+            "cervical": {
+              "schema": "mk37.ues2.cervical_goal/1",
+              "angle_unit": "deg",
+              "neck_deg": [
+                1.0,
+                3.0,
+                0.0
+              ],
+              "head_deg": [
+                1.0,
+                5.0,
+                0.0
+              ],
+              "chest_deg": null,
+              "speed": 0.5
+            },
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "9a0fb91335a04d1b90866ec1686297eb",
+              "status": "reached",
+              "pose_revision": 557,
+              "timestamp_ns": 21207402750400,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "helper.eye_l",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "helper.eye_r",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "ocular": {
+              "schema": "mk37.ues2.ocular_feedback/1",
+              "revision": 557,
+              "point_m": [
+                0.15995156834859495,
+                -1.187458435262387,
+                1.5944961714231707
+              ],
+              "sides": {
+                "left": {
+                  "angles_deg": [
+                    -1.775634903838426,
+                    -0.11281055064078183
+                  ],
+                  "closure": 0.0016294857314779598,
+                  "fixation_error_deg": 0.0
+                },
+                "right": {
+                  "angles_deg": [
+                    1.2107540854555128,
+                    -0.11283954638110412
+                  ],
+                  "closure": 0.0016299045588381706,
+                  "fixation_error_deg": 0.0
+                }
+              }
+            }
+          }
+        ],
+        "revision": 557
+      },
+      "recorded_utc": "2026-12-09T17:55:05.700208+00:00"
+    }
+  ]
+}

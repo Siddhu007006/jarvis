@@ -1,0 +1,3493 @@
+{
+  "checks": {
+    "thin cloth no endpoint tunnelling": true,
+    "relative bilateral crossing": true,
+    "distance-separated relative motion": true,
+    "parallel near miss": true,
+    "hips:L / guard segment clear": true,
+    "hips/intended proxy contact ('L',)": true,
+    "hips:R / guard segment clear": true,
+    "hips/intended proxy contact ('R',)": true,
+    "hips:LR / guard segment clear": true,
+    "hips/intended proxy contact ('L', 'R')": true,
+    "rear:L / guard segment clear": true,
+    "rear/reachable ('L',)": true,
+    "rear:R / guard segment clear": true,
+    "rear/reachable ('R',)": true,
+    "rear:LR / guard segment clear": true,
+    "rear/reachable ('L', 'R')": true,
+    "rest:L / guard segment clear": true,
+    "rest/reachable ('L',)": true,
+    "rest:R / guard segment clear": true,
+    "rest/reachable ('R',)": true,
+    "rest:LR / guard segment clear": true,
+    "rest/reachable ('L', 'R')": true,
+    "across:L / guard segment clear": true,
+    "across/reachable ('L',)": true,
+    "across:R / guard segment clear": true,
+    "across/reachable ('R',)": true,
+    "across:LR / guard segment clear": true,
+    "skirt:L / guard segment clear": true,
+    "skirt/intended proxy contact ('L',)": true,
+    "skirt:R / guard segment clear": true,
+    "skirt/intended proxy contact ('R',)": true,
+    "skirt:LR / guard segment clear": true,
+    "skirt/intended proxy contact ('L', 'R')": true,
+    "waist:L / guard segment clear": true,
+    "waist/reachable ('L',)": true,
+    "waist:R / guard segment clear": true,
+    "waist/reachable ('R',)": true,
+    "waist:LR / guard segment clear": true,
+    "waist/reachable ('L', 'R')": true,
+    "pelvis:L / guard segment clear": true,
+    "pelvis/intended proxy contact ('L',)": true,
+    "pelvis:R / guard segment clear": true,
+    "pelvis/intended proxy contact ('R',)": true,
+    "pelvis:LR / guard segment clear": true,
+    "pelvis/intended proxy contact ('L', 'R')": true,
+    "skirt_probe:L / guard segment clear": true,
+    "skirt_probe/inside target limited ('L',)": true,
+    "skirt_probe:R / guard segment clear": true,
+    "skirt_probe/inside target limited ('R',)": true,
+    "skirt_probe:LR / guard segment clear": true,
+    "skirt_probe/inside target limited ('L', 'R')": true,
+    "hip_probe:L / guard segment clear": true,
+    "hip_probe/inside target limited ('L',)": true,
+    "hip_probe:R / guard segment clear": true,
+    "hip_probe/inside target limited ('R',)": true,
+    "hip_probe:LR / guard segment clear": true,
+    "hip_probe/inside target limited ('L', 'R')": true,
+    "rear_probe:L / guard segment clear": true,
+    "rear_probe/inside target limited ('L',)": true,
+    "rear_probe:R / guard segment clear": true,
+    "rear_probe/inside target limited ('R',)": true,
+    "rear_probe:LR / guard segment clear": true,
+    "rear_probe/inside target limited ('L', 'R')": true,
+    "guard.skirt / guard segment clear": true,
+    "guard.rear / guard segment clear": true,
+    "guard.intersect / guard segment clear": true,
+    "skirt_probe/disabled detects entering": true,
+    "hip_probe/disabled detects entering": true,
+    "rear_probe/disabled detects entering": true,
+    "unseen:1 / guard segment clear": true,
+    "unseen:1 reachable and not frozen": true,
+    "unseen:2 / guard segment clear": true,
+    "unseen:2 reachable and not frozen": true,
+    "unseen:3 / guard segment clear": true,
+    "unseen:3 reachable and not frozen": true,
+    "unseen:4 / guard segment clear": true,
+    "unseen:4 reachable and not frozen": true,
+    "unseen:5 / guard segment clear": true,
+    "unseen:5 reachable and not frozen": true,
+    "unseen:6 / guard segment clear": true,
+    "unseen:6 reachable and not frozen": true,
+    "unseen:7 / guard segment clear": true,
+    "unseen:7 reachable and not frozen": true,
+    "unseen:8 / guard segment clear": true,
+    "unseen:8 reachable and not frozen": true,
+    "unseen:9 / guard segment clear": true,
+    "unseen:9 reachable and not frozen": true,
+    "unseen:10 / guard segment clear": true,
+    "unseen:10 reachable and not frozen": true,
+    "unseen:11 / guard segment clear": true,
+    "unseen:11 reachable and not frozen": true,
+    "unseen:12 / guard segment clear": true,
+    "unseen:12 reachable and not frozen": true,
+    "unseen:13 / guard segment clear": true,
+    "unseen:13 reachable and not frozen": true,
+    "unseen:14 / guard segment clear": true,
+    "unseen:14 reachable and not frozen": true,
+    "unseen:15 / guard segment clear": true,
+    "unseen:15 reachable and not frozen": true,
+    "unseen:16 / guard segment clear": true,
+    "unseen:16 reachable and not frozen": true,
+    "outside / guard segment clear": true,
+    "unreachable is explicitly reported": true,
+    "switched route around garment": true,
+    "rig matches analytical FK within 0.02 mm": true,
+    "continuous-cycle:1:rest / guard segment clear": true,
+    "cycle 1 advances without a reset": true,
+    "continuous-cycle:2:rear / guard segment clear": true,
+    "cycle 2 advances without a reset": true,
+    "continuous-cycle:3:rest / guard segment clear": true,
+    "cycle 3 advances without a reset": true,
+    "continuous-cycle:4:hips / guard segment clear": true,
+    "cycle 4 advances without a reset": true,
+    "continuous-cycle:5:rest / guard segment clear": true,
+    "cycle 5 advances without a reset": true,
+    "continuous-cycle:6:rear / guard segment clear": true,
+    "cycle 6 advances without a reset": true,
+    "continuous-cycle:7:rest / guard segment clear": true,
+    "cycle 7 advances without a reset": true,
+    "hips:L / independent mesh clear": true,
+    "hips:R / independent mesh clear": true,
+    "hips:LR / independent mesh clear": true,
+    "rear:L / independent mesh clear": true,
+    "rear:R / independent mesh clear": true,
+    "rear:LR / independent mesh clear": true,
+    "rest:L / independent mesh clear": true,
+    "rest:R / independent mesh clear": true,
+    "rest:LR / independent mesh clear": true,
+    "across:L / independent mesh clear": true,
+    "across:R / independent mesh clear": true,
+    "across:LR / independent mesh clear": true,
+    "skirt:L / independent mesh clear": true,
+    "skirt:R / independent mesh clear": true,
+    "skirt:LR / independent mesh clear": true,
+    "waist:L / independent mesh clear": true,
+    "waist:R / independent mesh clear": true,
+    "waist:LR / independent mesh clear": true,
+    "pelvis:L / independent mesh clear": true,
+    "pelvis:R / independent mesh clear": true,
+    "pelvis:LR / independent mesh clear": true,
+    "skirt_probe:L / independent mesh clear": true,
+    "skirt_probe:R / independent mesh clear": true,
+    "skirt_probe:LR / independent mesh clear": true,
+    "hip_probe:L / independent mesh clear": true,
+    "hip_probe:R / independent mesh clear": true,
+    "hip_probe:LR / independent mesh clear": true,
+    "rear_probe:L / independent mesh clear": true,
+    "rear_probe:R / independent mesh clear": true,
+    "rear_probe:LR / independent mesh clear": true,
+    "guard.skirt / independent mesh clear": true,
+    "guard.rear / independent mesh clear": true,
+    "guard.intersect / independent mesh clear": true,
+    "unseen:1 / independent mesh clear": true,
+    "unseen:2 / independent mesh clear": true,
+    "unseen:3 / independent mesh clear": true,
+    "unseen:4 / independent mesh clear": true,
+    "unseen:5 / independent mesh clear": true,
+    "unseen:6 / independent mesh clear": true,
+    "unseen:7 / independent mesh clear": true,
+    "unseen:8 / independent mesh clear": true,
+    "unseen:9 / independent mesh clear": true,
+    "unseen:10 / independent mesh clear": true,
+    "unseen:11 / independent mesh clear": true,
+    "unseen:12 / independent mesh clear": true,
+    "unseen:13 / independent mesh clear": true,
+    "unseen:14 / independent mesh clear": true,
+    "unseen:15 / independent mesh clear": true,
+    "unseen:16 / independent mesh clear": true,
+    "outside / independent mesh clear": true,
+    "continuous-cycle:1:rest / independent mesh clear": true,
+    "continuous-cycle:2:rear / independent mesh clear": true,
+    "continuous-cycle:3:rest / independent mesh clear": true,
+    "continuous-cycle:4:hips / independent mesh clear": true,
+    "continuous-cycle:5:rest / independent mesh clear": true,
+    "continuous-cycle:6:rear / independent mesh clear": true,
+    "continuous-cycle:7:rest / independent mesh clear": true,
+    "guard.skirt / original intersection reproduced": true,
+    "guard.rear / original intersection reproduced": true,
+    "guard.intersect / original intersection reproduced": true
+  },
+  "counts": {
+    "PASS": 179
+  },
+  "blender": "5.3.0",
+  "route_status_counts": {
+    "CONTACT": 10,
+    "REACHED": 33,
+    "LIMITED": 14,
+    "COMPARISON PENETRATION": 3
+  },
+  "routes_evaluated": 60,
+  "mesh_snapshots": 519,
+  "collider_pieces": 36,
+  "limb_spheres_per_side": 28,
+  "max_wrist_fk_error_mm": 0.0002811545414260763,
+  "timing": {
+    "planning_median_ms": 46.536549998563714,
+    "planning_max_ms": 799.3093999975827,
+    "evaluated_pose_update_median_ms": 20.746599999256432,
+    "evaluated_pose_update_max_ms": 47.71179999806918
+  },
+  "legacy": [
+    {
+      "case": "guard.skirt",
+      "exact_legacy_joint_pose_mesh": {
+        "L:body": 0,
+        "L:clothing": 251,
+        "L:clothing:depth_mm": 0.0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "ported_wrist_result": {
+        "case": "guard.skirt",
+        "side": "L",
+        "handled": true,
+        "status": "LIMITED",
+        "path": "clearance waypoint",
+        "adjusted": true,
+        "sample_count": 21,
+        "mesh_samples": 9,
+        "mesh_peak": {
+          "L:body": 0,
+          "L:clothing": 0,
+          "R:body": 0,
+          "R:clothing": 0,
+          "opposing limbs": 0
+        },
+        "mesh_endpoint": {
+          "L:body": 0,
+          "L:clothing": 0,
+          "R:body": 0,
+          "R:clothing": 0,
+          "opposing limbs": 0
+        },
+        "requested_m": {
+          "L": [
+            0.2007383406162262,
+            0.04212728142738342,
+            0.9627698659896851
+          ]
+        },
+        "contacts": {},
+        "blocker": {
+          "limb": "L",
+          "member": "forearm",
+          "obstacle": "skirt/5",
+          "category": "skirt",
+          "fraction": 0.48507686344756235,
+          "point_m": [
+            0.2662488655604896,
+            -0.043011102780364255,
+            1.0070000000000001
+          ],
+          "depth_m": 0.0,
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "target_error_mm": {
+          "L": 80.115
+        },
+        "planning_ms": 551.07
+      }
+    },
+    {
+      "case": "guard.rear",
+      "exact_legacy_joint_pose_mesh": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 27,
+        "R:body:depth_mm": 4.188,
+        "R:clothing": 408,
+        "R:clothing:depth_mm": 0.493,
+        "opposing limbs": 0
+      },
+      "ported_wrist_result": {
+        "case": "guard.rear",
+        "side": "R",
+        "handled": true,
+        "status": "LIMITED",
+        "path": "elbow redirection",
+        "adjusted": true,
+        "sample_count": 10,
+        "mesh_samples": 5,
+        "mesh_peak": {
+          "L:body": 0,
+          "L:clothing": 0,
+          "R:body": 0,
+          "R:clothing": 0,
+          "opposing limbs": 0
+        },
+        "mesh_endpoint": {
+          "L:body": 0,
+          "L:clothing": 0,
+          "R:body": 0,
+          "R:clothing": 0,
+          "opposing limbs": 0
+        },
+        "requested_m": {
+          "R": [
+            -0.16135191917419434,
+            -0.03528828173875809,
+            1.0255928039550781
+          ]
+        },
+        "contacts": {},
+        "blocker": {
+          "limb": "R",
+          "member": "palm",
+          "obstacle": "skirt/4",
+          "category": "skirt",
+          "fraction": 0.26010718689957174,
+          "point_m": [
+            -0.22575114968619459,
+            -0.08607562849252726,
+            0.9742796813768866
+          ],
+          "depth_m": 0.006729157348105372,
+          "normal": [
+            -0.8660254037844388,
+            -0.4999999999999996,
+            0.0
+          ]
+        },
+        "target_error_mm": {
+          "R": 102.265
+        },
+        "planning_ms": 547.31
+      }
+    },
+    {
+      "case": "guard.intersect",
+      "exact_legacy_joint_pose_mesh": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 129
+      },
+      "ported_wrist_result": {
+        "case": "guard.intersect",
+        "side": "LR",
+        "handled": true,
+        "status": "LIMITED",
+        "path": "clearance waypoint",
+        "adjusted": true,
+        "sample_count": 28,
+        "mesh_samples": 11,
+        "mesh_peak": {
+          "L:body": 0,
+          "L:clothing": 0,
+          "R:body": 0,
+          "R:clothing": 0,
+          "opposing limbs": 0
+        },
+        "mesh_endpoint": {
+          "L:body": 0,
+          "L:clothing": 0,
+          "R:body": 0,
+          "R:clothing": 0,
+          "opposing limbs": 0
+        },
+        "requested_m": {
+          "L": [
+            -0.006409808993339539,
+            -0.23707956075668335,
+            1.5602072477340698
+          ],
+          "R": [
+            0.0064097195863723755,
+            -0.23707956075668335,
+            1.5602071285247803
+          ]
+        },
+        "contacts": {},
+        "blocker": {
+          "limb": "L",
+          "member": "upper",
+          "obstacle": "chest/3",
+          "category": "body",
+          "fraction": 0.9499120291410895,
+          "point_m": [
+            0.1658938436346746,
+            -0.061751502073682046,
+            1.3443333333333332
+          ],
+          "depth_m": 0.0,
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "target_error_mm": {
+          "L": 127.791,
+          "R": 127.791
+        },
+        "planning_ms": 523.22
+      }
+    }
+  ],
+  "routes": [
+    {
+      "case": "hips:L",
+      "side": "L",
+      "handled": true,
+      "status": "CONTACT",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 32,
+      "mesh_samples": 12,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.203,
+          -0.035,
+          1.135
+        ]
+      },
+      "contacts": {
+        "L": [
+          0.0021794714472384655,
+          "skirt/6",
+          [
+            0.165797274612303,
+            -0.10441381051114551,
+            1.0346070528030396
+          ]
+        ]
+      },
+      "blocker": {
+        "limb": "L",
+        "member": "digit little",
+        "obstacle": "skirt/5",
+        "category": "skirt",
+        "fraction": 0.33255994301404784,
+        "point_m": [
+          0.21369651019406563,
+          -0.09528245441312679,
+          0.9972815205969687
+        ],
+        "depth_m": 0.005506591671211749,
+        "normal": [
+          0.5,
+          -0.8660254037844386,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 37.357
+      },
+      "planning_ms": 335.0
+    },
+    {
+      "case": "hips:R",
+      "side": "R",
+      "handled": true,
+      "status": "CONTACT",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 32,
+      "mesh_samples": 12,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "R": [
+          -0.203,
+          -0.035,
+          1.135
+        ]
+      },
+      "contacts": {
+        "R": [
+          0.002179570692757463,
+          "skirt/6",
+          [
+            -0.16579715048373753,
+            -0.10441388102419738,
+            1.03460693359375
+          ]
+        ]
+      },
+      "blocker": {
+        "limb": "R",
+        "member": "digit little",
+        "obstacle": "skirt/5",
+        "category": "skirt",
+        "fraction": 0.3325685290873864,
+        "point_m": [
+          -0.2136962992282011,
+          -0.09528256133512078,
+          0.9972816516757534
+        ],
+        "depth_m": 0.005506496437461752,
+        "normal": [
+          -0.5000000000000003,
+          -0.8660254037844386,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "R": 37.357
+      },
+      "planning_ms": 303.33
+    },
+    {
+      "case": "hips:LR",
+      "side": "LR",
+      "handled": true,
+      "status": "CONTACT",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 32,
+      "mesh_samples": 12,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.203,
+          -0.035,
+          1.135
+        ],
+        "R": [
+          -0.203,
+          -0.035,
+          1.135
+        ]
+      },
+      "contacts": {
+        "L": [
+          0.0021794714472384655,
+          "skirt/6",
+          [
+            0.165797274612303,
+            -0.10441381051114551,
+            1.0346070528030396
+          ]
+        ],
+        "R": [
+          0.002179570692757463,
+          "skirt/6",
+          [
+            -0.16579715048373753,
+            -0.10441388102419738,
+            1.03460693359375
+          ]
+        ]
+      },
+      "blocker": {
+        "limb": "L",
+        "member": "digit little",
+        "obstacle": "skirt/5",
+        "category": "skirt",
+        "fraction": 0.33255994301404784,
+        "point_m": [
+          0.21369651019406563,
+          -0.09528245441312679,
+          0.9972815205969687
+        ],
+        "depth_m": 0.005506591671211749,
+        "normal": [
+          0.5,
+          -0.8660254037844386,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 37.357,
+        "R": 37.357
+      },
+      "planning_ms": 508.9
+    },
+    {
+      "case": "rear:L",
+      "side": "L",
+      "handled": true,
+      "status": "REACHED",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 39,
+      "mesh_samples": 15,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.144,
+          0.171,
+          1.137
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "L",
+        "member": "palm",
+        "obstacle": "skirt/4",
+        "category": "skirt",
+        "fraction": 0.980713630922435,
+        "point_m": [
+          0.235160047245843,
+          -0.06977894546394066,
+          0.9665711682640972
+        ],
+        "depth_m": 0.0,
+        "normal": [
+          0.8660254037844384,
+          -0.5000000000000006,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 0.0
+      },
+      "planning_ms": 226.61
+    },
+    {
+      "case": "rear:R",
+      "side": "R",
+      "handled": true,
+      "status": "REACHED",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 39,
+      "mesh_samples": 15,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "R": [
+          -0.144,
+          0.171,
+          1.137
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "R",
+        "member": "palm",
+        "obstacle": "skirt/4",
+        "category": "skirt",
+        "fraction": 0.9807240602197914,
+        "point_m": [
+          -0.23516003672474317,
+          -0.06977895809908483,
+          0.9665711560073285
+        ],
+        "depth_m": 0.0,
+        "normal": [
+          -0.8660254037844388,
+          -0.4999999999999996,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "R": 0.0
+      },
+      "planning_ms": 245.35
+    },
+    {
+      "case": "rear:LR",
+      "side": "LR",
+      "handled": true,
+      "status": "REACHED",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 39,
+      "mesh_samples": 15,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.144,
+          0.171,
+          1.137
+        ],
+        "R": [
+          -0.144,
+          0.171,
+          1.137
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "L",
+        "member": "palm",
+        "obstacle": "skirt/4",
+        "category": "skirt",
+        "fraction": 0.980713630922435,
+        "point_m": [
+          0.235160047245843,
+          -0.06977894546394066,
+          0.9665711682640972
+        ],
+        "depth_m": 0.0,
+        "normal": [
+          0.8660254037844384,
+          -0.5000000000000006,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "planning_ms": 251.63
+    },
+    {
+      "case": "rest:L",
+      "side": "L",
+      "handled": true,
+      "status": "REACHED",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 14,
+      "mesh_samples": 6,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.306,
+          -0.061,
+          1.011
+        ]
+      },
+      "contacts": {},
+      "blocker": null,
+      "target_error_mm": {
+        "L": 0.0
+      },
+      "planning_ms": 14.1
+    },
+    {
+      "case": "rest:R",
+      "side": "R",
+      "handled": true,
+      "status": "REACHED",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 14,
+      "mesh_samples": 6,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "R": [
+          -0.306,
+          -0.061,
+          1.011
+        ]
+      },
+      "contacts": {},
+      "blocker": null,
+      "target_error_mm": {
+        "R": 0.0
+      },
+      "planning_ms": 10.94
+    },
+    {
+      "case": "rest:LR",
+      "side": "LR",
+      "handled": true,
+      "status": "REACHED",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 14,
+      "mesh_samples": 6,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.306,
+          -0.061,
+          1.011
+        ],
+        "R": [
+          -0.306,
+          -0.061,
+          1.011
+        ]
+      },
+      "contacts": {},
+      "blocker": null,
+      "target_error_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "planning_ms": 17.41
+    },
+    {
+      "case": "across:L",
+      "side": "L",
+      "handled": true,
+      "status": "REACHED",
+      "path": "elbow redirection",
+      "adjusted": true,
+      "sample_count": 23,
+      "mesh_samples": 9,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.035,
+          -0.31,
+          1.34
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "L",
+        "member": "upper root",
+        "obstacle": "bodice/4",
+        "category": "bodice",
+        "fraction": 0.8505513030107018,
+        "point_m": [
+          0.12131121911476324,
+          -0.04628350406423944,
+          1.3223706267174768
+        ],
+        "depth_m": 0.0,
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 0.0
+      },
+      "planning_ms": 123.59
+    },
+    {
+      "case": "across:R",
+      "side": "R",
+      "handled": true,
+      "status": "REACHED",
+      "path": "elbow redirection",
+      "adjusted": true,
+      "sample_count": 23,
+      "mesh_samples": 9,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "R": [
+          -0.035,
+          -0.31,
+          1.34
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "R",
+        "member": "upper root",
+        "obstacle": "bodice/4",
+        "category": "bodice",
+        "fraction": 0.8505479152633989,
+        "point_m": [
+          -0.12131120708089327,
+          -0.04628348322096529,
+          1.3223706241768505
+        ],
+        "depth_m": 0.0,
+        "normal": [
+          -0.8660254037844388,
+          0.49999999999999983,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "R": 0.0
+      },
+      "planning_ms": 96.98
+    },
+    {
+      "case": "across:LR",
+      "side": "LR",
+      "handled": true,
+      "status": "LIMITED",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 66,
+      "mesh_samples": 24,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.035,
+          -0.31,
+          1.34
+        ],
+        "R": [
+          -0.035,
+          -0.31,
+          1.34
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "R",
+        "member": "upper root",
+        "obstacle": "bodice/4",
+        "category": "bodice",
+        "fraction": 0.8505479152633989,
+        "point_m": [
+          -0.12131120708089327,
+          -0.04628348322096529,
+          1.3223706241768505
+        ],
+        "depth_m": 0.0,
+        "normal": [
+          -0.8660254037844388,
+          0.49999999999999983,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 64.891,
+        "R": 64.891
+      },
+      "planning_ms": 648.5
+    },
+    {
+      "case": "skirt:L",
+      "side": "L",
+      "handled": true,
+      "status": "CONTACT",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 13,
+      "mesh_samples": 6,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.244,
+          -0.113,
+          1.042
+        ]
+      },
+      "contacts": {
+        "L": [
+          0.010911355018615641,
+          "skirt/4",
+          [
+            0.23643265664577484,
+            -0.12950627505779266,
+            0.9680000000000001
+          ]
+        ]
+      },
+      "blocker": null,
+      "target_error_mm": {
+        "L": 0.0
+      },
+      "planning_ms": 14.02
+    },
+    {
+      "case": "skirt:R",
+      "side": "R",
+      "handled": true,
+      "status": "CONTACT",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 13,
+      "mesh_samples": 6,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "R": [
+          -0.244,
+          -0.113,
+          1.042
+        ]
+      },
+      "contacts": {
+        "R": [
+          0.010911355018615641,
+          "skirt/4",
+          [
+            -0.23643264174461365,
+            -0.12950626015663147,
+            0.9680000000000001
+          ]
+        ]
+      },
+      "blocker": null,
+      "target_error_mm": {
+        "R": 0.0
+      },
+      "planning_ms": 11.35
+    },
+    {
+      "case": "skirt:LR",
+      "side": "LR",
+      "handled": true,
+      "status": "CONTACT",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 13,
+      "mesh_samples": 6,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.244,
+          -0.113,
+          1.042
+        ],
+        "R": [
+          -0.244,
+          -0.113,
+          1.042
+        ]
+      },
+      "contacts": {
+        "L": [
+          0.010911355018615641,
+          "skirt/4",
+          [
+            0.23643265664577484,
+            -0.12950627505779266,
+            0.9680000000000001
+          ]
+        ],
+        "R": [
+          0.010911355018615641,
+          "skirt/4",
+          [
+            -0.23643264174461365,
+            -0.12950626015663147,
+            0.9680000000000001
+          ]
+        ]
+      },
+      "blocker": null,
+      "target_error_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "planning_ms": 10.79
+    },
+    {
+      "case": "waist:L",
+      "side": "L",
+      "handled": true,
+      "status": "REACHED",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 23,
+      "mesh_samples": 9,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.159,
+          -0.145,
+          1.125
+        ]
+      },
+      "contacts": {},
+      "blocker": null,
+      "target_error_mm": {
+        "L": 0.0
+      },
+      "planning_ms": 19.53
+    },
+    {
+      "case": "waist:R",
+      "side": "R",
+      "handled": true,
+      "status": "REACHED",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 23,
+      "mesh_samples": 9,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "R": [
+          -0.159,
+          -0.145,
+          1.125
+        ]
+      },
+      "contacts": {},
+      "blocker": null,
+      "target_error_mm": {
+        "R": 0.0
+      },
+      "planning_ms": 26.16
+    },
+    {
+      "case": "waist:LR",
+      "side": "LR",
+      "handled": true,
+      "status": "REACHED",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 23,
+      "mesh_samples": 9,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.159,
+          -0.145,
+          1.125
+        ],
+        "R": [
+          -0.159,
+          -0.145,
+          1.125
+        ]
+      },
+      "contacts": {},
+      "blocker": null,
+      "target_error_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "planning_ms": 19.07
+    },
+    {
+      "case": "pelvis:L",
+      "side": "L",
+      "handled": true,
+      "status": "CONTACT",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 27,
+      "mesh_samples": 11,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.226,
+          -0.156,
+          1.004
+        ]
+      },
+      "contacts": {
+        "L": [
+          0.0065471811844753855,
+          "skirt/3",
+          [
+            0.21997844375798542,
+            -0.11400307044616104,
+            0.9518898725509644
+          ]
+        ]
+      },
+      "blocker": {
+        "limb": "L",
+        "member": "upper",
+        "obstacle": "chest/2",
+        "category": "body",
+        "fraction": 0.4819288468478715,
+        "point_m": [
+          0.12574346160888672,
+          -0.02220302307241783,
+          1.2904472648510306
+        ],
+        "depth_m": 0.0,
+        "normal": [
+          1.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 41.599
+      },
+      "planning_ms": 291.31
+    },
+    {
+      "case": "pelvis:R",
+      "side": "R",
+      "handled": true,
+      "status": "CONTACT",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 27,
+      "mesh_samples": 11,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "R": [
+          -0.226,
+          -0.156,
+          1.004
+        ]
+      },
+      "contacts": {
+        "R": [
+          0.00666346994491495,
+          "skirt/3",
+          [
+            -0.2189794480370214,
+            -0.11573334853126567,
+            0.9521924257278442
+          ]
+        ]
+      },
+      "blocker": {
+        "limb": "R",
+        "member": "upper",
+        "obstacle": "chest/2",
+        "category": "body",
+        "fraction": 0.5761982259198034,
+        "point_m": [
+          -0.1255955526828766,
+          -0.022373270881664912,
+          1.290412596282129
+        ],
+        "depth_m": 0.0,
+        "normal": [
+          -1.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "R": 39.79
+      },
+      "planning_ms": 321.08
+    },
+    {
+      "case": "pelvis:LR",
+      "side": "LR",
+      "handled": true,
+      "status": "CONTACT",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 27,
+      "mesh_samples": 11,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.226,
+          -0.156,
+          1.004
+        ],
+        "R": [
+          -0.226,
+          -0.156,
+          1.004
+        ]
+      },
+      "contacts": {
+        "L": [
+          0.0065471811844753855,
+          "skirt/3",
+          [
+            0.21997844375798542,
+            -0.11400307044616104,
+            0.9518898725509644
+          ]
+        ],
+        "R": [
+          0.006547199275999276,
+          "skirt/3",
+          [
+            -0.2199784727937497,
+            -0.11400298689459314,
+            0.9518898129463196
+          ]
+        ]
+      },
+      "blocker": {
+        "limb": "L",
+        "member": "upper",
+        "obstacle": "chest/2",
+        "category": "body",
+        "fraction": 0.4819288468478715,
+        "point_m": [
+          0.12574346160888672,
+          -0.02220302307241783,
+          1.2904472648510306
+        ],
+        "depth_m": 0.0,
+        "normal": [
+          1.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 41.599,
+        "R": 41.599
+      },
+      "planning_ms": 365.95
+    },
+    {
+      "case": "skirt_probe:L",
+      "side": "L",
+      "handled": true,
+      "status": "LIMITED",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 21,
+      "mesh_samples": 9,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.148,
+          -0.075,
+          1.01
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "L",
+        "member": "palm",
+        "obstacle": "skirt/3",
+        "category": "skirt",
+        "fraction": 0.24875567985843558,
+        "point_m": [
+          0.21884908326738284,
+          -0.11595918019594559,
+          0.9455993892743325
+        ],
+        "depth_m": 0.004172622203826954,
+        "normal": [
+          0.8660254037844384,
+          -0.5000000000000004,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 84.679
+      },
+      "planning_ms": 664.57
+    },
+    {
+      "case": "skirt_probe:R",
+      "side": "R",
+      "handled": true,
+      "status": "LIMITED",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 21,
+      "mesh_samples": 9,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "R": [
+          -0.148,
+          -0.075,
+          1.01
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "R",
+        "member": "palm",
+        "obstacle": "skirt/3",
+        "category": "skirt",
+        "fraction": 0.24875989758910685,
+        "point_m": [
+          -0.21884907680026353,
+          -0.1159591581371759,
+          0.9455993849400083
+        ],
+        "depth_m": 0.004172622203826954,
+        "normal": [
+          -0.8660254037844386,
+          -0.4999999999999999,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "R": 84.679
+      },
+      "planning_ms": 643.65
+    },
+    {
+      "case": "skirt_probe:LR",
+      "side": "LR",
+      "handled": true,
+      "status": "LIMITED",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 21,
+      "mesh_samples": 9,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.148,
+          -0.075,
+          1.01
+        ],
+        "R": [
+          -0.148,
+          -0.075,
+          1.01
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "L",
+        "member": "palm",
+        "obstacle": "skirt/3",
+        "category": "skirt",
+        "fraction": 0.24875567985843558,
+        "point_m": [
+          0.21884908326738284,
+          -0.11595918019594559,
+          0.9455993892743325
+        ],
+        "depth_m": 0.004172622203826954,
+        "normal": [
+          0.8660254037844384,
+          -0.5000000000000004,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 84.679,
+        "R": 84.679
+      },
+      "planning_ms": 714.02
+    },
+    {
+      "case": "hip_probe:L",
+      "side": "L",
+      "handled": true,
+      "status": "LIMITED",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 21,
+      "mesh_samples": 9,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.092,
+          -0.026,
+          1.044
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "L",
+        "member": "palm",
+        "obstacle": "skirt/4",
+        "category": "skirt",
+        "fraction": 0.052665624106287515,
+        "point_m": [
+          0.2137413491410203,
+          -0.10687721881347279,
+          0.9748744455015488
+        ],
+        "depth_m": 0.010786372979894716,
+        "normal": [
+          0.8660254037844384,
+          -0.5000000000000006,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 152.836
+      },
+      "planning_ms": 799.31
+    },
+    {
+      "case": "hip_probe:R",
+      "side": "R",
+      "handled": true,
+      "status": "LIMITED",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 21,
+      "mesh_samples": 9,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "R": [
+          -0.092,
+          -0.026,
+          1.044
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "R",
+        "member": "palm",
+        "obstacle": "skirt/4",
+        "category": "skirt",
+        "fraction": 0.05266634077113574,
+        "point_m": [
+          -0.21374134707971748,
+          -0.1068772167958188,
+          0.9748744454854447
+        ],
+        "depth_m": 0.010786471695286994,
+        "normal": [
+          -0.8660254037844388,
+          -0.4999999999999996,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "R": 152.836
+      },
+      "planning_ms": 623.94
+    },
+    {
+      "case": "hip_probe:LR",
+      "side": "LR",
+      "handled": true,
+      "status": "LIMITED",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 21,
+      "mesh_samples": 9,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.092,
+          -0.026,
+          1.044
+        ],
+        "R": [
+          -0.092,
+          -0.026,
+          1.044
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "L",
+        "member": "palm",
+        "obstacle": "skirt/4",
+        "category": "skirt",
+        "fraction": 0.052665624106287515,
+        "point_m": [
+          0.2137413491410203,
+          -0.10687721881347279,
+          0.9748744455015488
+        ],
+        "depth_m": 0.010786372979894716,
+        "normal": [
+          0.8660254037844384,
+          -0.5000000000000006,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 152.836,
+        "R": 152.836
+      },
+      "planning_ms": 781.78
+    },
+    {
+      "case": "rear_probe:L",
+      "side": "L",
+      "handled": true,
+      "status": "LIMITED",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 35,
+      "mesh_samples": 13,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.085,
+          0.062,
+          1.07
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "L",
+        "member": "palm",
+        "obstacle": "skirt/3",
+        "category": "skirt",
+        "fraction": 0.11269923671035474,
+        "point_m": [
+          0.2288120040478291,
+          -0.09870289521242893,
+          0.9472777516493746
+        ],
+        "depth_m": 0.0023954501152039075,
+        "normal": [
+          0.8660254037844384,
+          -0.5000000000000004,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 142.952
+      },
+      "planning_ms": 625.07
+    },
+    {
+      "case": "rear_probe:R",
+      "side": "R",
+      "handled": true,
+      "status": "LIMITED",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 35,
+      "mesh_samples": 13,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "R": [
+          -0.085,
+          0.062,
+          1.07
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "R",
+        "member": "palm",
+        "obstacle": "skirt/3",
+        "category": "skirt",
+        "fraction": 0.11270591055420644,
+        "point_m": [
+          -0.22881198282502663,
+          -0.09870289871125208,
+          0.9472778456417813
+        ],
+        "depth_m": 0.002395509719848683,
+        "normal": [
+          -0.8660254037844386,
+          -0.4999999999999999,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "R": 142.952
+      },
+      "planning_ms": 656.05
+    },
+    {
+      "case": "rear_probe:LR",
+      "side": "LR",
+      "handled": true,
+      "status": "LIMITED",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 35,
+      "mesh_samples": 13,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.085,
+          0.062,
+          1.07
+        ],
+        "R": [
+          -0.085,
+          0.062,
+          1.07
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "L",
+        "member": "palm",
+        "obstacle": "skirt/3",
+        "category": "skirt",
+        "fraction": 0.11269923671035474,
+        "point_m": [
+          0.2288120040478291,
+          -0.09870289521242893,
+          0.9472777516493746
+        ],
+        "depth_m": 0.0023954501152039075,
+        "normal": [
+          0.8660254037844384,
+          -0.5000000000000004,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 142.952,
+        "R": 142.952
+      },
+      "planning_ms": 785.2
+    },
+    {
+      "case": "guard.skirt",
+      "side": "L",
+      "handled": true,
+      "status": "LIMITED",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 21,
+      "mesh_samples": 9,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.2007383406162262,
+          0.04212728142738342,
+          0.9627698659896851
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "L",
+        "member": "forearm",
+        "obstacle": "skirt/5",
+        "category": "skirt",
+        "fraction": 0.48507686344756235,
+        "point_m": [
+          0.2662488655604896,
+          -0.043011102780364255,
+          1.0070000000000001
+        ],
+        "depth_m": 0.0,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 80.115
+      },
+      "planning_ms": 551.07
+    },
+    {
+      "case": "guard.rear",
+      "side": "R",
+      "handled": true,
+      "status": "LIMITED",
+      "path": "elbow redirection",
+      "adjusted": true,
+      "sample_count": 10,
+      "mesh_samples": 5,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "R": [
+          -0.16135191917419434,
+          -0.03528828173875809,
+          1.0255928039550781
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "R",
+        "member": "palm",
+        "obstacle": "skirt/4",
+        "category": "skirt",
+        "fraction": 0.26010718689957174,
+        "point_m": [
+          -0.22575114968619459,
+          -0.08607562849252726,
+          0.9742796813768866
+        ],
+        "depth_m": 0.006729157348105372,
+        "normal": [
+          -0.8660254037844388,
+          -0.4999999999999996,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "R": 102.265
+      },
+      "planning_ms": 547.31
+    },
+    {
+      "case": "guard.intersect",
+      "side": "LR",
+      "handled": true,
+      "status": "LIMITED",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 28,
+      "mesh_samples": 11,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          -0.006409808993339539,
+          -0.23707956075668335,
+          1.5602072477340698
+        ],
+        "R": [
+          0.0064097195863723755,
+          -0.23707956075668335,
+          1.5602071285247803
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "L",
+        "member": "upper",
+        "obstacle": "chest/3",
+        "category": "body",
+        "fraction": 0.9499120291410895,
+        "point_m": [
+          0.1658938436346746,
+          -0.061751502073682046,
+          1.3443333333333332
+        ],
+        "depth_m": 0.0,
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 127.791,
+        "R": 127.791
+      },
+      "planning_ms": 523.22
+    },
+    {
+      "case": "skirt_probe:comparison",
+      "side": "L",
+      "handled": false,
+      "status": "COMPARISON PENETRATION",
+      "path": "comparison",
+      "adjusted": false,
+      "sample_count": 19,
+      "mesh_samples": 8,
+      "mesh_peak": {
+        "L:body": 67,
+        "L:body:depth_mm": 4.568,
+        "L:clothing": 408,
+        "L:clothing:depth_mm": 0.432,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 67,
+        "L:body:depth_mm": 4.568,
+        "L:clothing": 389,
+        "L:clothing:depth_mm": 0.3,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.148,
+          -0.075,
+          1.01
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "L",
+        "member": "palm",
+        "obstacle": "skirt/3",
+        "category": "skirt",
+        "fraction": 0.24875567985843558,
+        "point_m": [
+          0.21884908326738284,
+          -0.11595918019594559,
+          0.9455993892743325
+        ],
+        "depth_m": 0.004172622203826954,
+        "normal": [
+          0.8660254037844384,
+          -0.5000000000000004,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 0.0
+      },
+      "planning_ms": 27.0
+    },
+    {
+      "case": "hip_probe:comparison",
+      "side": "L",
+      "handled": false,
+      "status": "COMPARISON PENETRATION",
+      "path": "comparison",
+      "adjusted": false,
+      "sample_count": 23,
+      "mesh_samples": 9,
+      "mesh_peak": {
+        "L:body": 210,
+        "L:body:depth_mm": 47.895,
+        "L:clothing": 543,
+        "L:clothing:depth_mm": 3.279,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 188,
+        "L:body:depth_mm": 47.895,
+        "L:clothing": 321,
+        "L:clothing:depth_mm": 0.539,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.092,
+          -0.026,
+          1.044
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "L",
+        "member": "palm",
+        "obstacle": "skirt/4",
+        "category": "skirt",
+        "fraction": 0.052665624106287515,
+        "point_m": [
+          0.2137413491410203,
+          -0.10687721881347279,
+          0.9748744455015488
+        ],
+        "depth_m": 0.010786372979894716,
+        "normal": [
+          0.8660254037844384,
+          -0.5000000000000006,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 0.0
+      },
+      "planning_ms": 45.23
+    },
+    {
+      "case": "rear_probe:comparison",
+      "side": "L",
+      "handled": false,
+      "status": "COMPARISON PENETRATION",
+      "path": "comparison",
+      "adjusted": false,
+      "sample_count": 29,
+      "mesh_samples": 11,
+      "mesh_peak": {
+        "L:body": 244,
+        "L:body:depth_mm": 33.629,
+        "L:clothing": 430,
+        "L:clothing:depth_mm": 0.485,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 227,
+        "L:body:depth_mm": 15.682,
+        "L:clothing": 384,
+        "L:clothing:depth_mm": 0.353,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.085,
+          0.062,
+          1.07
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "L",
+        "member": "palm",
+        "obstacle": "skirt/3",
+        "category": "skirt",
+        "fraction": 0.11269923671035474,
+        "point_m": [
+          0.2288120040478291,
+          -0.09870289521242893,
+          0.9472777516493746
+        ],
+        "depth_m": 0.0023954501152039075,
+        "normal": [
+          0.8660254037844384,
+          -0.5000000000000004,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 0.0
+      },
+      "planning_ms": 54.12
+    },
+    {
+      "case": "unseen:1",
+      "side": "L",
+      "handled": true,
+      "status": "REACHED",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 12,
+      "mesh_samples": 6,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.3434558315951327,
+          -0.17172705453850684,
+          1.1225464132210556
+        ]
+      },
+      "contacts": {},
+      "blocker": null,
+      "target_error_mm": {
+        "L": 0.0
+      },
+      "planning_ms": 18.48
+    },
+    {
+      "case": "unseen:2",
+      "side": "R",
+      "handled": true,
+      "status": "REACHED",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 28,
+      "mesh_samples": 1,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "R": [
+          -0.3348646706199992,
+          -0.1072185904164709,
+          1.3481279834283038
+        ]
+      },
+      "contacts": {},
+      "blocker": null,
+      "target_error_mm": {
+        "R": 0.0
+      },
+      "planning_ms": 40.07
+    },
+    {
+      "case": "unseen:3",
+      "side": "LR",
+      "handled": true,
+      "status": "REACHED",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 22,
+      "mesh_samples": 1,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.2922494451349313,
+          -0.16275281319093493,
+          1.1965259986752301
+        ],
+        "R": [
+          -0.33683182847116183,
+          -0.19550400389219788,
+          1.254310353371742
+        ]
+      },
+      "contacts": {},
+      "blocker": null,
+      "target_error_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "planning_ms": 21.92
+    },
+    {
+      "case": "unseen:4",
+      "side": "L",
+      "handled": true,
+      "status": "REACHED",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 29,
+      "mesh_samples": 11,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.3174876258178124,
+          -0.10666696507327696,
+          1.323294609735373
+        ]
+      },
+      "contacts": {},
+      "blocker": null,
+      "target_error_mm": {
+        "L": 0.0
+      },
+      "planning_ms": 41.35
+    },
+    {
+      "case": "unseen:5",
+      "side": "R",
+      "handled": true,
+      "status": "REACHED",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 25,
+      "mesh_samples": 1,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "R": [
+          -0.3092725913878302,
+          -0.14779137810413157,
+          1.24709706185878
+        ]
+      },
+      "contacts": {},
+      "blocker": null,
+      "target_error_mm": {
+        "R": 0.0
+      },
+      "planning_ms": 39.79
+    },
+    {
+      "case": "unseen:6",
+      "side": "LR",
+      "handled": true,
+      "status": "REACHED",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 27,
+      "mesh_samples": 1,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.2941886301519483,
+          -0.16235307146061698,
+          1.286765564529736
+        ],
+        "R": [
+          -0.29961024766455446,
+          -0.16606638015907568,
+          1.1992268447515202
+        ]
+      },
+      "contacts": {},
+      "blocker": null,
+      "target_error_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "planning_ms": 46.38
+    },
+    {
+      "case": "unseen:7",
+      "side": "L",
+      "handled": true,
+      "status": "REACHED",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 18,
+      "mesh_samples": 8,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.2816670400096811,
+          -0.14160442400172396,
+          1.12031603598333
+        ]
+      },
+      "contacts": {},
+      "blocker": null,
+      "target_error_mm": {
+        "L": 0.0
+      },
+      "planning_ms": 24.0
+    },
+    {
+      "case": "unseen:8",
+      "side": "R",
+      "handled": true,
+      "status": "REACHED",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 26,
+      "mesh_samples": 1,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "R": [
+          -0.29310076317177153,
+          -0.15063741346334508,
+          1.2583428266856647
+        ]
+      },
+      "contacts": {},
+      "blocker": null,
+      "target_error_mm": {
+        "R": 0.0
+      },
+      "planning_ms": 20.67
+    },
+    {
+      "case": "unseen:9",
+      "side": "LR",
+      "handled": true,
+      "status": "REACHED",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 28,
+      "mesh_samples": 1,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.2761877024966302,
+          -0.17104890110229096,
+          1.2908654087693858
+        ],
+        "R": [
+          -0.3376175596031783,
+          -0.1906361478249284,
+          1.1419579933913975
+        ]
+      },
+      "contacts": {},
+      "blocker": null,
+      "target_error_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "planning_ms": 36.5
+    },
+    {
+      "case": "unseen:10",
+      "side": "L",
+      "handled": true,
+      "status": "REACHED",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 26,
+      "mesh_samples": 10,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.3444260881476901,
+          -0.11591473807876394,
+          1.2931774378699639
+        ]
+      },
+      "contacts": {},
+      "blocker": null,
+      "target_error_mm": {
+        "L": 0.0
+      },
+      "planning_ms": 27.53
+    },
+    {
+      "case": "unseen:11",
+      "side": "R",
+      "handled": true,
+      "status": "REACHED",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 24,
+      "mesh_samples": 1,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "R": [
+          -0.2908194941828715,
+          -0.15440633192979247,
+          1.206517991111131
+        ]
+      },
+      "contacts": {},
+      "blocker": null,
+      "target_error_mm": {
+        "R": 0.0
+      },
+      "planning_ms": 24.09
+    },
+    {
+      "case": "unseen:12",
+      "side": "LR",
+      "handled": true,
+      "status": "REACHED",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 26,
+      "mesh_samples": 1,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.3214694561616263,
+          -0.1252811324910751,
+          1.2647994245508802
+        ],
+        "R": [
+          -0.3134597923380777,
+          -0.09270682827171732,
+          1.1432482809079425
+        ]
+      },
+      "contacts": {},
+      "blocker": null,
+      "target_error_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "planning_ms": 22.49
+    },
+    {
+      "case": "unseen:13",
+      "side": "L",
+      "handled": true,
+      "status": "REACHED",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 23,
+      "mesh_samples": 9,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.3054113827705254,
+          -0.17656889548070523,
+          1.2247400954948753
+        ]
+      },
+      "contacts": {},
+      "blocker": null,
+      "target_error_mm": {
+        "L": 0.0
+      },
+      "planning_ms": 30.74
+    },
+    {
+      "case": "unseen:14",
+      "side": "R",
+      "handled": true,
+      "status": "REACHED",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 23,
+      "mesh_samples": 1,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "R": [
+          -0.33013304245375785,
+          -0.15278114864080922,
+          1.2369425577968853
+        ]
+      },
+      "contacts": {},
+      "blocker": null,
+      "target_error_mm": {
+        "R": 0.0
+      },
+      "planning_ms": 26.43
+    },
+    {
+      "case": "unseen:15",
+      "side": "LR",
+      "handled": true,
+      "status": "REACHED",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 29,
+      "mesh_samples": 1,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.32551466659032674,
+          -0.17808631938159755,
+          1.2451399676029402
+        ],
+        "R": [
+          -0.27516171623802077,
+          -0.10945419942141825,
+          1.2441695876364556
+        ]
+      },
+      "contacts": {},
+      "blocker": null,
+      "target_error_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "planning_ms": 28.4
+    },
+    {
+      "case": "unseen:16",
+      "side": "L",
+      "handled": true,
+      "status": "REACHED",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 27,
+      "mesh_samples": 11,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.3168656580863135,
+          -0.10064978351782032,
+          1.265710893640616
+        ]
+      },
+      "contacts": {},
+      "blocker": null,
+      "target_error_mm": {
+        "L": 0.0
+      },
+      "planning_ms": 24.44
+    },
+    {
+      "case": "outside",
+      "side": "L",
+      "handled": true,
+      "status": "LIMITED",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 38,
+      "mesh_samples": 1,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.0,
+          -3.0,
+          1.41
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "L",
+        "member": "upper root",
+        "obstacle": "bodice/4",
+        "category": "bodice",
+        "fraction": 0.7020124178060791,
+        "point_m": [
+          0.12345456138232248,
+          -0.04999588176966198,
+          1.3254194876657959
+        ],
+        "depth_m": 0.0,
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 2571.98
+      },
+      "planning_ms": 512.71
+    },
+    {
+      "case": "continuous-cycle:1:rest",
+      "side": "LR",
+      "handled": true,
+      "status": "REACHED",
+      "path": "direct",
+      "adjusted": false,
+      "sample_count": 14,
+      "mesh_samples": 6,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.306,
+          -0.061,
+          1.011
+        ],
+        "R": [
+          -0.306,
+          -0.061,
+          1.011
+        ]
+      },
+      "contacts": {},
+      "blocker": null,
+      "target_error_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "planning_ms": 12.28
+    },
+    {
+      "case": "continuous-cycle:2:rear",
+      "side": "LR",
+      "handled": true,
+      "status": "REACHED",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 36,
+      "mesh_samples": 14,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.144,
+          0.171,
+          1.137
+        ],
+        "R": [
+          -0.144,
+          0.171,
+          1.137
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "R",
+        "member": "palm",
+        "obstacle": "skirt/4",
+        "category": "skirt",
+        "fraction": 0.07061964679649829,
+        "point_m": [
+          -0.24908290136715516,
+          -0.04566384915152295,
+          0.9588076068827946
+        ],
+        "depth_m": 0.009105995573834798,
+        "normal": [
+          -0.8660254037844388,
+          -0.4999999999999996,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "planning_ms": 209.37
+    },
+    {
+      "case": "continuous-cycle:3:rest",
+      "side": "LR",
+      "handled": true,
+      "status": "REACHED",
+      "path": "reverse approach",
+      "adjusted": true,
+      "sample_count": 37,
+      "mesh_samples": 14,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.306,
+          -0.061,
+          1.011
+        ],
+        "R": [
+          -0.306,
+          -0.061,
+          1.011
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "L",
+        "member": "digit thumb",
+        "obstacle": "skirt/6",
+        "category": "skirt",
+        "fraction": 0.7542316103390153,
+        "point_m": [
+          0.13188196853743273,
+          0.10384154506560885,
+          1.039724387293531
+        ],
+        "depth_m": 0.0,
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844387,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "planning_ms": 43.97
+    },
+    {
+      "case": "continuous-cycle:4:hips",
+      "side": "LR",
+      "handled": true,
+      "status": "CONTACT",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 34,
+      "mesh_samples": 13,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.203,
+          -0.035,
+          1.135
+        ],
+        "R": [
+          -0.203,
+          -0.035,
+          1.135
+        ]
+      },
+      "contacts": {
+        "L": [
+          0.0021794714472384655,
+          "skirt/6",
+          [
+            0.165797274612303,
+            -0.10441381051114551,
+            1.0346070528030396
+          ]
+        ],
+        "R": [
+          0.002179570692757463,
+          "skirt/6",
+          [
+            -0.16579715048373753,
+            -0.10441388102419738,
+            1.03460693359375
+          ]
+        ]
+      },
+      "blocker": {
+        "limb": "L",
+        "member": "palm",
+        "obstacle": "skirt/4",
+        "category": "skirt",
+        "fraction": 0.12206442440220906,
+        "point_m": [
+          0.2393280806649229,
+          -0.06255969981444932,
+          0.9838487878063611
+        ],
+        "depth_m": 0.0011792323202643598,
+        "normal": [
+          0.8660254037844384,
+          -0.5000000000000006,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 37.357,
+        "R": 37.357
+      },
+      "planning_ms": 269.06
+    },
+    {
+      "case": "continuous-cycle:5:rest",
+      "side": "LR",
+      "handled": true,
+      "status": "REACHED",
+      "path": "reverse approach",
+      "adjusted": true,
+      "sample_count": 35,
+      "mesh_samples": 13,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.306,
+          -0.061,
+          1.011
+        ],
+        "R": [
+          -0.306,
+          -0.061,
+          1.011
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "R",
+        "member": "palm",
+        "obstacle": "skirt/6",
+        "category": "skirt",
+        "fraction": 0.4114644621330352,
+        "point_m": [
+          -0.19568645888551253,
+          -0.09711586154132401,
+          1.046
+        ],
+        "depth_m": 0.0034823570251465274,
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "planning_ms": 46.7
+    },
+    {
+      "case": "continuous-cycle:6:rear",
+      "side": "LR",
+      "handled": true,
+      "status": "REACHED",
+      "path": "clearance waypoint",
+      "adjusted": true,
+      "sample_count": 36,
+      "mesh_samples": 14,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.144,
+          0.171,
+          1.137
+        ],
+        "R": [
+          -0.144,
+          0.171,
+          1.137
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "R",
+        "member": "palm",
+        "obstacle": "skirt/4",
+        "category": "skirt",
+        "fraction": 0.07061964679649829,
+        "point_m": [
+          -0.24908290136715516,
+          -0.04566384915152295,
+          0.9588076068827946
+        ],
+        "depth_m": 0.009105995573834798,
+        "normal": [
+          -0.8660254037844388,
+          -0.4999999999999996,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "planning_ms": 230.63
+    },
+    {
+      "case": "continuous-cycle:7:rest",
+      "side": "LR",
+      "handled": true,
+      "status": "REACHED",
+      "path": "reverse approach",
+      "adjusted": true,
+      "sample_count": 37,
+      "mesh_samples": 14,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "mesh_endpoint": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "requested_m": {
+        "L": [
+          0.306,
+          -0.061,
+          1.011
+        ],
+        "R": [
+          -0.306,
+          -0.061,
+          1.011
+        ]
+      },
+      "contacts": {},
+      "blocker": {
+        "limb": "L",
+        "member": "digit thumb",
+        "obstacle": "skirt/6",
+        "category": "skirt",
+        "fraction": 0.7542316103390153,
+        "point_m": [
+          0.13188196853743273,
+          0.10384154506560885,
+          1.039724387293531
+        ],
+        "depth_m": 0.0,
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844387,
+          0.0
+        ]
+      },
+      "target_error_mm": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "planning_ms": 45.87
+    }
+  ]
+}

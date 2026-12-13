@@ -1,0 +1,730 @@
+{
+  "master_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+  "sides": {
+    "left": {
+      "bones": {
+        "joint.left_hand": {
+          "bone": "hand_L",
+          "parent": "arm_Lower_L",
+          "deform": true,
+          "connected": false,
+          "weight_vertices": 263,
+          "head_m": [
+            0.5551870465278625,
+            0.0029064950067549944,
+            1.4023491144180298
+          ],
+          "tail_m": [
+            0.6229460835456848,
+            0.002906473819166422,
+            1.4018512964248657
+          ],
+          "constraints": []
+        },
+        "joint.left_index_proximal": {
+          "bone": "index1_L",
+          "parent": "hand_L",
+          "deform": true,
+          "connected": false,
+          "weight_vertices": 53,
+          "head_m": [
+            0.6339206099510193,
+            -0.01268135104328394,
+            1.4003671407699585
+          ],
+          "tail_m": [
+            0.6662131547927856,
+            -0.012681346386671066,
+            1.4003673791885376
+          ],
+          "constraints": []
+        },
+        "joint.left_index_intermediate": {
+          "bone": "index2_L",
+          "parent": "index1_L",
+          "deform": true,
+          "connected": true,
+          "weight_vertices": 72,
+          "head_m": [
+            0.6662131547927856,
+            -0.012681346386671066,
+            1.4003673791885376
+          ],
+          "tail_m": [
+            0.6906114816665649,
+            -0.012681353837251663,
+            1.400367259979248
+          ],
+          "constraints": []
+        },
+        "joint.left_index_distal": {
+          "bone": "index3_L",
+          "parent": "index2_L",
+          "deform": true,
+          "connected": true,
+          "weight_vertices": 123,
+          "head_m": [
+            0.6906114816665649,
+            -0.012681353837251663,
+            1.400367259979248
+          ],
+          "tail_m": [
+            0.702799379825592,
+            -0.01280129887163639,
+            1.3998569250106812
+          ],
+          "constraints": []
+        },
+        "joint.left_middle_proximal": {
+          "bone": "middle1_L",
+          "parent": "hand_L",
+          "deform": true,
+          "connected": false,
+          "weight_vertices": 55,
+          "head_m": [
+            0.6369447112083435,
+            0.003456129925325513,
+            1.4056199789047241
+          ],
+          "tail_m": [
+            0.6707079410552979,
+            0.0034561234060674906,
+            1.4056198596954346
+          ],
+          "constraints": []
+        },
+        "joint.left_middle_intermediate": {
+          "bone": "middle2_L",
+          "parent": "middle1_L",
+          "deform": true,
+          "connected": true,
+          "weight_vertices": 72,
+          "head_m": [
+            0.6707079410552979,
+            0.0034561234060674906,
+            1.4056198596954346
+          ],
+          "tail_m": [
+            0.6954514384269714,
+            0.003456118516623974,
+            1.4056198596954346
+          ],
+          "constraints": []
+        },
+        "joint.left_middle_distal": {
+          "bone": "middle3_L",
+          "parent": "middle2_L",
+          "deform": true,
+          "connected": true,
+          "weight_vertices": 123,
+          "head_m": [
+            0.6954514384269714,
+            0.003456118516623974,
+            1.4056198596954346
+          ],
+          "tail_m": [
+            0.707813560962677,
+            0.0034561138600111008,
+            1.405132532119751
+          ],
+          "constraints": []
+        },
+        "joint.left_ring_proximal": {
+          "bone": "ring1_L",
+          "parent": "hand_L",
+          "deform": true,
+          "connected": false,
+          "weight_vertices": 55,
+          "head_m": [
+            0.6342254877090454,
+            0.019524497911334038,
+            1.4041434526443481
+          ],
+          "tail_m": [
+            0.6629390120506287,
+            0.019524501636624336,
+            1.4041435718536377
+          ],
+          "constraints": []
+        },
+        "joint.left_ring_intermediate": {
+          "bone": "ring2_L",
+          "parent": "ring1_L",
+          "deform": true,
+          "connected": true,
+          "weight_vertices": 72,
+          "head_m": [
+            0.6629390120506287,
+            0.019524501636624336,
+            1.4041435718536377
+          ],
+          "tail_m": [
+            0.6878395080566406,
+            0.019524497911334038,
+            1.4041436910629272
+          ],
+          "constraints": []
+        },
+        "joint.left_ring_distal": {
+          "bone": "ring3_L",
+          "parent": "ring2_L",
+          "deform": true,
+          "connected": true,
+          "weight_vertices": 121,
+          "head_m": [
+            0.6878395080566406,
+            0.019524497911334038,
+            1.4041436910629272
+          ],
+          "tail_m": [
+            0.7002849578857422,
+            0.019506802782416344,
+            1.4037996530532837
+          ],
+          "constraints": []
+        },
+        "joint.left_little_proximal": {
+          "bone": "little1_L",
+          "parent": "hand_L",
+          "deform": true,
+          "connected": false,
+          "weight_vertices": 54,
+          "head_m": [
+            0.629546046257019,
+            0.03501681983470917,
+            1.399266242980957
+          ],
+          "tail_m": [
+            0.6535306572914124,
+            0.035016801208257675,
+            1.399266242980957
+          ],
+          "constraints": []
+        },
+        "joint.left_little_intermediate": {
+          "bone": "little2_L",
+          "parent": "little1_L",
+          "deform": true,
+          "connected": true,
+          "weight_vertices": 66,
+          "head_m": [
+            0.6535306572914124,
+            0.035016801208257675,
+            1.399266242980957
+          ],
+          "tail_m": [
+            0.6734489798545837,
+            0.03501679375767708,
+            1.399266242980957
+          ],
+          "constraints": []
+        },
+        "joint.left_little_distal": {
+          "bone": "little3_L",
+          "parent": "little2_L",
+          "deform": true,
+          "connected": true,
+          "weight_vertices": 121,
+          "head_m": [
+            0.6734489798545837,
+            0.03501679375767708,
+            1.399266242980957
+          ],
+          "tail_m": [
+            0.6834035515785217,
+            0.03483534976840019,
+            1.3990246057510376
+          ],
+          "constraints": []
+        },
+        "joint.left_thumb_metacarpal": {
+          "bone": "thumb1_L",
+          "parent": "hand_L",
+          "deform": true,
+          "connected": false,
+          "weight_vertices": 38,
+          "head_m": [
+            0.5800853371620178,
+            -0.028394779190421104,
+            1.3987523317337036
+          ],
+          "tail_m": [
+            0.5970814824104309,
+            -0.04539092257618904,
+            1.3987524509429932
+          ],
+          "constraints": []
+        },
+        "joint.left_thumb_proximal": {
+          "bone": "thumb2_L",
+          "parent": "thumb1_L",
+          "deform": true,
+          "connected": true,
+          "weight_vertices": 75,
+          "head_m": [
+            0.5970814824104309,
+            -0.04539092257618904,
+            1.3987524509429932
+          ],
+          "tail_m": [
+            0.6168836355209351,
+            -0.06519311666488647,
+            1.3987525701522827
+          ],
+          "constraints": []
+        },
+        "joint.left_thumb_distal": {
+          "bone": "thumb3_L",
+          "parent": "thumb2_L",
+          "deform": true,
+          "connected": true,
+          "weight_vertices": 121,
+          "head_m": [
+            0.6168836355209351,
+            -0.06519311666488647,
+            1.3987525701522827
+          ],
+          "tail_m": [
+            0.6274870038032532,
+            -0.074337437748909,
+            1.3986378908157349
+          ],
+          "constraints": []
+        }
+      },
+      "axis": [
+        -0.006717529035056484,
+        0.9988574951156276,
+        0.04731362652552783
+      ],
+      "palmar": [
+        0.019380906637030588,
+        0.047435855609217946,
+        -0.9986862470568763
+      ],
+      "radial": [
+        0.9997896054978715,
+        0.0057917228831655685,
+        0.01967741559389188
+      ],
+      "palm_length_m": 0.08182493893033242,
+      "region_vertices": 1279,
+      "coincident_bind_vertex_candidates": 350,
+      "open_mesh_edges": 694
+    },
+    "right": {
+      "bones": {
+        "joint.right_hand": {
+          "bone": "hand_R",
+          "parent": "arm_Lower_R",
+          "deform": true,
+          "connected": false,
+          "weight_vertices": 234,
+          "head_m": [
+            -0.5551870465278625,
+            0.0029064950067549944,
+            1.4023491144180298
+          ],
+          "tail_m": [
+            -0.6229460835456848,
+            0.002906473819166422,
+            1.4018512964248657
+          ],
+          "constraints": []
+        },
+        "joint.right_index_proximal": {
+          "bone": "index1_R",
+          "parent": "hand_R",
+          "deform": true,
+          "connected": false,
+          "weight_vertices": 53,
+          "head_m": [
+            -0.6339206099510193,
+            -0.01268135104328394,
+            1.4003671407699585
+          ],
+          "tail_m": [
+            -0.6662131547927856,
+            -0.012681346386671066,
+            1.4003673791885376
+          ],
+          "constraints": []
+        },
+        "joint.right_index_intermediate": {
+          "bone": "index2_R",
+          "parent": "index1_R",
+          "deform": true,
+          "connected": true,
+          "weight_vertices": 72,
+          "head_m": [
+            -0.6662131547927856,
+            -0.012681346386671066,
+            1.4003673791885376
+          ],
+          "tail_m": [
+            -0.6906114816665649,
+            -0.012681353837251663,
+            1.400367259979248
+          ],
+          "constraints": []
+        },
+        "joint.right_index_distal": {
+          "bone": "index3_R",
+          "parent": "index2_R",
+          "deform": true,
+          "connected": true,
+          "weight_vertices": 123,
+          "head_m": [
+            -0.6906114816665649,
+            -0.012681353837251663,
+            1.400367259979248
+          ],
+          "tail_m": [
+            -0.702799379825592,
+            -0.01280129887163639,
+            1.3998569250106812
+          ],
+          "constraints": []
+        },
+        "joint.right_middle_proximal": {
+          "bone": "middle1_R",
+          "parent": "hand_R",
+          "deform": true,
+          "connected": false,
+          "weight_vertices": 55,
+          "head_m": [
+            -0.6369447112083435,
+            0.003456129925325513,
+            1.4056199789047241
+          ],
+          "tail_m": [
+            -0.6707079410552979,
+            0.0034561234060674906,
+            1.4056198596954346
+          ],
+          "constraints": []
+        },
+        "joint.right_middle_intermediate": {
+          "bone": "middle2_R",
+          "parent": "middle1_R",
+          "deform": true,
+          "connected": true,
+          "weight_vertices": 72,
+          "head_m": [
+            -0.6707079410552979,
+            0.0034561234060674906,
+            1.4056198596954346
+          ],
+          "tail_m": [
+            -0.6954514384269714,
+            0.003456118516623974,
+            1.4056198596954346
+          ],
+          "constraints": []
+        },
+        "joint.right_middle_distal": {
+          "bone": "middle3_R",
+          "parent": "middle2_R",
+          "deform": true,
+          "connected": true,
+          "weight_vertices": 123,
+          "head_m": [
+            -0.6954514384269714,
+            0.003456118516623974,
+            1.4056198596954346
+          ],
+          "tail_m": [
+            -0.707813560962677,
+            0.0034561138600111008,
+            1.405132532119751
+          ],
+          "constraints": []
+        },
+        "joint.right_ring_proximal": {
+          "bone": "ring1_R",
+          "parent": "hand_R",
+          "deform": true,
+          "connected": false,
+          "weight_vertices": 55,
+          "head_m": [
+            -0.6342254877090454,
+            0.019524497911334038,
+            1.4041434526443481
+          ],
+          "tail_m": [
+            -0.6629390120506287,
+            0.019524501636624336,
+            1.4041435718536377
+          ],
+          "constraints": []
+        },
+        "joint.right_ring_intermediate": {
+          "bone": "ring2_R",
+          "parent": "ring1_R",
+          "deform": true,
+          "connected": true,
+          "weight_vertices": 72,
+          "head_m": [
+            -0.6629390120506287,
+            0.019524501636624336,
+            1.4041435718536377
+          ],
+          "tail_m": [
+            -0.6878395080566406,
+            0.019524497911334038,
+            1.4041436910629272
+          ],
+          "constraints": []
+        },
+        "joint.right_ring_distal": {
+          "bone": "ring3_R",
+          "parent": "ring2_R",
+          "deform": true,
+          "connected": true,
+          "weight_vertices": 121,
+          "head_m": [
+            -0.6878395080566406,
+            0.019524497911334038,
+            1.4041436910629272
+          ],
+          "tail_m": [
+            -0.7002849578857422,
+            0.019506802782416344,
+            1.4037996530532837
+          ],
+          "constraints": []
+        },
+        "joint.right_little_proximal": {
+          "bone": "little1_R",
+          "parent": "hand_R",
+          "deform": true,
+          "connected": false,
+          "weight_vertices": 54,
+          "head_m": [
+            -0.629546046257019,
+            0.03501681983470917,
+            1.399266242980957
+          ],
+          "tail_m": [
+            -0.6535306572914124,
+            0.035016801208257675,
+            1.399266242980957
+          ],
+          "constraints": []
+        },
+        "joint.right_little_intermediate": {
+          "bone": "little2_R",
+          "parent": "little1_R",
+          "deform": true,
+          "connected": true,
+          "weight_vertices": 66,
+          "head_m": [
+            -0.6535306572914124,
+            0.035016801208257675,
+            1.399266242980957
+          ],
+          "tail_m": [
+            -0.6734489798545837,
+            0.03501679375767708,
+            1.399266242980957
+          ],
+          "constraints": []
+        },
+        "joint.right_little_distal": {
+          "bone": "little3_R",
+          "parent": "little2_R",
+          "deform": true,
+          "connected": true,
+          "weight_vertices": 121,
+          "head_m": [
+            -0.6734489798545837,
+            0.03501679375767708,
+            1.399266242980957
+          ],
+          "tail_m": [
+            -0.6834035515785217,
+            0.03483534976840019,
+            1.3990246057510376
+          ],
+          "constraints": []
+        },
+        "joint.right_thumb_metacarpal": {
+          "bone": "thumb1_R",
+          "parent": "hand_R",
+          "deform": true,
+          "connected": false,
+          "weight_vertices": 38,
+          "head_m": [
+            -0.5800853371620178,
+            -0.028394779190421104,
+            1.3987523317337036
+          ],
+          "tail_m": [
+            -0.5970814824104309,
+            -0.04539092257618904,
+            1.3987524509429932
+          ],
+          "constraints": []
+        },
+        "joint.right_thumb_proximal": {
+          "bone": "thumb2_R",
+          "parent": "thumb1_R",
+          "deform": true,
+          "connected": true,
+          "weight_vertices": 75,
+          "head_m": [
+            -0.5970814824104309,
+            -0.04539092257618904,
+            1.3987524509429932
+          ],
+          "tail_m": [
+            -0.6168836355209351,
+            -0.06519311666488647,
+            1.3987525701522827
+          ],
+          "constraints": []
+        },
+        "joint.right_thumb_distal": {
+          "bone": "thumb3_R",
+          "parent": "thumb2_R",
+          "deform": true,
+          "connected": true,
+          "weight_vertices": 121,
+          "head_m": [
+            -0.6168836355209351,
+            -0.06519311666488647,
+            1.3987525701522827
+          ],
+          "tail_m": [
+            -0.6274870038032532,
+            -0.074337437748909,
+            1.3986378908157349
+          ],
+          "constraints": []
+        }
+      },
+      "axis": [
+        0.006717532031032073,
+        0.9988574264393436,
+        0.0473150759312855
+      ],
+      "palmar": [
+        -0.019380762187183785,
+        0.047437303988652695,
+        -0.9986861810635672
+      ],
+      "radial": [
+        -0.9997896082778897,
+        0.005791704175750839,
+        0.019677279849732922
+      ],
+      "palm_length_m": 0.08182493709708998,
+      "region_vertices": 1250,
+      "coincident_bind_vertex_candidates": 345,
+      "open_mesh_edges": 684
+    }
+  },
+  "shapes": [
+    "Basis",
+    "怒り眉",
+    "困り眉",
+    "びっくり眉",
+    "ほんわか眉",
+    "怒り眉L",
+    "怒り眉R",
+    "困り眉L",
+    "困り眉R",
+    "びっくり眉L",
+    "びっくり眉R",
+    "ほんわか眉L",
+    "ほんわか眉R",
+    "blink",
+    "smile",
+    "あ",
+    "い",
+    "う",
+    "え",
+    "お",
+    "△",
+    "おー",
+    "わーん",
+    "舌出し大",
+    "舌出し小",
+    "白目",
+    "ハイライトなし",
+    "ん",
+    "口角上げ",
+    "口角下げ",
+    "大開口",
+    "vrc.v_sil",
+    "vrc.v_sil2",
+    "vrc.v_pp",
+    "vrc.v_ff",
+    "vrc.v_th",
+    "vrc.v_dd",
+    "vrc.v_kk",
+    "vrc.v_ch",
+    "vrc.v_ss",
+    "vrc.v_nn",
+    "vrc.v_rr ",
+    "vrc.v_aa",
+    "vrc.v_e",
+    "vrc.v_ih",
+    "vrc.v_oh",
+    "vrc.v_ou",
+    "vrc.v_blink",
+    "ウインク1L",
+    "ウインク1R",
+    "ウインク2L",
+    "ウインク2R",
+    "BP7_joint_corrective_019",
+    "BP7_joint_corrective_028",
+    "BP7_joint_corrective_037",
+    "BP7_joint_corrective_046",
+    "BP7_joint_corrective_055",
+    "BP7_joint_corrective_064",
+    "BP7_joint_corrective_073",
+    "BP7_joint_corrective_085",
+    "BP7_joint_corrective_097",
+    "BP7_joint_corrective_109",
+    "BP7_joint_corrective_118",
+    "BP7_joint_corrective_127",
+    "BP7_joint_corrective_136",
+    "BP7_joint_corrective_145",
+    "BP7_joint_corrective_157",
+    "BP7_joint_corrective_169",
+    "BP7_joint_corrective_181",
+    "BP7_joint_corrective_190",
+    "BP7_joint_corrective_199",
+    "BP7_joint_corrective_208",
+    "BP7_joint_corrective_217",
+    "BP7_joint_corrective_223",
+    "BP7_joint_corrective_229",
+    "BP7_joint_corrective_235",
+    "BP7_joint_corrective_241",
+    "BP7_joint_corrective_247",
+    "BP7_joint_corrective_253",
+    "BP7_joint_corrective_259",
+    "BP7_joint_corrective_265",
+    "BP7_joint_corrective_274",
+    "BP7_joint_corrective_283",
+    "BP7_joint_corrective_301",
+    "BP7_joint_corrective_310",
+    "BP7_joint_corrective_319",
+    "BP7_joint_corrective_328",
+    "BP7_R6_Armhole_L_1",
+    "BP7_R6_Armhole_L_2",
+    "BP7_R6_Armhole_L_3",
+    "BP7_R6_Armhole_L_4",
+    "BP7_R6_Armhole_R_1",
+    "BP7_R6_Armhole_R_2",
+    "BP7_R6_Armhole_R_3",
+    "BP7_R6_Armhole_R_4"
+  ],
+  "armature_flags": [
+    {
+      "name": "Armature",
+      "dual_quaternion": false
+    }
+  ]
+}

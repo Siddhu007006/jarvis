@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "blender": "5.3.0",
+  "r6_frames_exact": 337,
+  "bp8": {
+    "clips": 294,
+    "frames": 11593,
+    "max_baked_channel_error": 9.518017805021373e-07
+  },
+  "protected_files": {
+    "BlackPrince_Master.blend": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+    "BlackPrince_MovementLab.blend": "8bf13f5c09f320c64bc5cc4b569e4ba9c8bf7d0ee13d2e637323a98e9dff846f",
+    "movement_lab/binding.json": "aaf80837998b21b4824bc33e0328b365ae5d189dce563ec7896dfb67f1f0e70f",
+    "backups/M1.1_before/BlackPrince_MovementLab.blend1": "9567eab587fe19b60b15c80e0893d24d457a3eacdb53a002cf03cd89fe177271",
+    "staging/M1.1/BlackPrince_Master.blend": "5af980a651b2c53c643c7d6fed9d93cd6107804153152f95eaab2320558679f5",
+    "staging/M1.1/BlackPrince_MovementLab.blend": "70fb0e52479972f0eae717a36757499023a42ce0f826dda3363df1a73ffa4a3f",
+    "staging/M1.1-A/BlackPrince_Master.blend": "59e5227699b74249f3e63768c70e740fcc906dad25c98483d68542da606adc23",
+    "staging/M1.1-A/BlackPrince_MovementLab.blend": "c60cdfa0a59651444e0c07740244ea1daa8fc2940512ef01b882b054123a1edd",
+    "staging/M1.1-A/verification/owner/shoulder_manual.json": "e580eb28a703455f117f5f4840e486c45d3a2fd2f95bc6250785cc9e4d9b19b8"
+  },
+  "preserved_master_actions": [
+    "bodyAction",
+    "BP7 Upper Limb Motion",
+    "T-Pose"
+  ],
+  "preserved_lab_actions": [
+    "ArmatureAction",
+    "BlackPrince_UL234_V2_DeformationAwareMotion",
+    "bodyAction",
+    "BP7 Upper Limb Motion",
+    "BP8 Cylindrical or power gripAction",
+    "BP8 Master Pose Correctives",
+    "BP8 Master Upper-Limb Motion",
+    "BP8 Spherical gripAction",
+    "BP8 Typing key planeAction",
+    "T-Pose"
+  ],
+  "predecessor_asset_sha256": "9567eab587fe19b60b15c80e0893d24d457a3eacdb53a002cf03cd89fe177271",
+  "verified": [
+    "bind geometry and topology",
+    "unmodified original skin weights",
+    "shape keys",
+    "UV maps",
+    "materials and packed textures",
+    "rest bones and hierarchy",
+    "authored actions and slots"
+  ],
+  "master_sha256": "8cebf50cae7dca72e28ac8a59410499c3a5ab0c02449bb9c6c2c5d3cd91f7463",
+  "lab_sha256": "a21d3412d0b9731f3f326401a4b2ea06181c31c1793cd98f4c646ebbc15fc025"
+}

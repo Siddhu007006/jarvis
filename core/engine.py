@@ -30,28 +30,38 @@ import wave
 import tempfile
 from datetime import datetime
 from pathlib import Path
+from uuid import UUID, uuid4
+from concurrent.futures import Future
 
-import numpy as np
-import sounddevice as sd
-
-from actions.app_launcher import open_app, close_app
 from actions.system_control import system_control
 from actions.web_search import web_search
 from actions.file_manager import file_manager
 from actions.screen_vision import capture_screen
 from actions.command_runner import run_command
-from actions.computer_control import computer_control as cc_tool
 from actions.keyboard import type_text
 from actions.clipboard import clipboard_action
 from core.tools import TOOL_DECLARATIONS
 from core.planner import create_plan
-from core.executor import execute_plan
+from core.executor import execute_plan_with_outcome
 from memory.manager import (
     load, remember, format_for_prompt,
     get_cached_workflow, save_workflow, log_conversation,
 )
 
 log = logging.getLogger(__name__)
+
+
+def __getattr__(name):
+    """Load audio and computer-control dependencies only when they are used."""
+    if name == "np":
+        import numpy as dependency
+    elif name == "sd":
+        import sounddevice as dependency
+    elif name == "cc_tool":
+        from actions.computer_control import computer_control as dependency
+    else:
+        raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
+    return dependency
 
 # -- Robust Control Components (Phase 5) ------------------------------------
 # Loaded lazily to avoid circular imports, cached after first use.
@@ -95,9 +105,12 @@ MIN_RECORD_TIME   = 0.5      # minimum recording time in seconds
 
 def _load_prompt() -> str:
     try:
-        return PROMPT_PATH.read_text(encoding="utf-8")
+        from core.assistant_identity import personalize_prompt
+        return personalize_prompt(PROMPT_PATH.read_text(encoding="utf-8"))
     except Exception:
-        return "You are JARVIS, a professional AI assistant. Be concise and direct."
+        from core.assistant_identity import get_identity
+        identity = get_identity()
+        return f"You are {identity.display_name}, a professional AI assistant. Be concise and direct."
 
 
 # -- Clean transcript artifacts ----------------------------------------------
@@ -162,6 +175,10 @@ class JarvisEngine:
         self.ui = ui
         self.audio_in_queue: queue.Queue = queue.Queue()
         self._loop: asyncio.AbstractEventLoop = None
+        self._voice_approval_coordinator = None
+        self._file_cleanup_proposal_builder = None
+        self._approval_start_queue: queue.Queue = queue.Queue(maxsize=4)
+        self._approval_start_closed = False
 
         # -- Thread-safe state flags --
         self._state_lock = threading.Lock()
@@ -220,6 +237,115 @@ class JarvisEngine:
             self._speaking.clear()
             self.ui.set_state("LISTENING")
 
+    def set_voice_approval_coordinator(self, coordinator) -> None:
+        """Attach the production approval conversation before voice startup."""
+        from core.voice_approval import VoiceApprovalCoordinator
+        if not isinstance(coordinator, VoiceApprovalCoordinator):
+            raise TypeError("coordinator must be a VoiceApprovalCoordinator")
+        if self._voice_approval_coordinator is not None:
+            raise RuntimeError("a voice approval coordinator is already attached")
+        if self._approval_start_closed:
+            raise RuntimeError("voice approval intake is closed")
+        self._voice_approval_coordinator = coordinator
+
+    def set_file_cleanup_proposal_builder(self, builder) -> None:
+        """Attach the trusted, read-only cleanup proposal builder once."""
+        from core.file_cleanup import FileCleanupProposalBuilder
+        if not isinstance(builder, FileCleanupProposalBuilder):
+            raise TypeError("builder must be a FileCleanupProposalBuilder")
+        if self._file_cleanup_proposal_builder is not None:
+            raise RuntimeError("a file cleanup proposal builder is already attached")
+        self._file_cleanup_proposal_builder = builder
+
+    def _try_file_cleanup_proposal(self, user_text: str) -> str | None:
+        """Consume supported cleanup intents before router/LLM tool planning."""
+        builder = self._file_cleanup_proposal_builder
+        if builder is None:
+            return None
+        from core.file_cleanup import CleanupRequestError, parse_cleanup_request
+        from core.voice_approval import ProposalClarificationRequired
+        query = parse_cleanup_request(user_text)
+        if not query.matched:
+            return None
+        if query.refusal:
+            return query.refusal
+        proposal = None
+        try:
+            proposal = builder.create_for_utterance(user_text)
+            started = self.begin_voice_approval(proposal.request, proposal.presentation)
+        except (CleanupRequestError, ProposalClarificationRequired) as exc:
+            return str(exc)
+        except Exception as exc:
+            if proposal is not None:
+                builder.on_start_failed(proposal.request)
+            log.warning("Could not start file cleanup review; error=%s", type(exc).__name__)
+            return "I couldn't start the file review safely. No files were changed."
+
+        def report_start_failure(completed):
+            try:
+                completed.result()
+            except Exception:
+                builder.on_start_failed(proposal.request)
+
+        started.add_done_callback(report_start_failure)
+        count = len(proposal.manifest)
+        return (
+            f"I prepared a read-only review of {count} exact file candidate{'s' if count != 1 else ''}. "
+            "I will describe the proposal next. Nothing has been moved or changed."
+        )
+
+    def begin_voice_approval(self, request, presentation) -> Future:
+        """Queue a bounded approval start; Engine alone owns the existing mic loop.
+
+        The returned Future resolves once the durable request has been created
+        and its announcement has completed. Callers must not block the Qt thread
+        on this Future.
+        """
+        if self._voice_approval_coordinator is None:
+            raise RuntimeError("voice approval is unavailable")
+        if self._approval_start_closed:
+            raise RuntimeError("voice approval intake is closed")
+        future = Future()
+        try:
+            self._approval_start_queue.put_nowait((request, presentation, future))
+        except queue.Full as exc:
+            raise RuntimeError("approval request queue is full") from exc
+        coordinator = self._voice_approval_coordinator
+        future.add_done_callback(
+            lambda completed: coordinator.cancel(request.request_id, "user_interruption")
+            if completed.cancelled() else None
+        )
+        return future
+
+    def stop_voice_approvals(self) -> None:
+        """Fail queued starts and cancel active requests during application exit."""
+        self._approval_start_closed = True
+        while True:
+            try:
+                _request, _presentation, future = self._approval_start_queue.get_nowait()
+            except queue.Empty:
+                break
+            if not future.done():
+                future.set_exception(RuntimeError("application shutdown cancelled approval"))
+        coordinator = self._voice_approval_coordinator
+        if coordinator is not None:
+            coordinator.cancel_all("application_shutdown")
+
+    def interrupt_voice_approval(self) -> None:
+        while True:
+            try:
+                _request, _presentation, future = self._approval_start_queue.get_nowait()
+            except queue.Empty:
+                break
+            if not future.done():
+                future.set_exception(RuntimeError("user interrupted the approval interaction"))
+        coordinator = self._voice_approval_coordinator
+        if coordinator is not None:
+            try:
+                coordinator.cancel_active("user_interruption")
+            except Exception:
+                log.exception("Could not cancel interrupted approval")
+
     def _build_system_prompt(self) -> str:
         """
         Build system prompt with time context, memory, tool descriptions,
@@ -251,13 +377,193 @@ class JarvisEngine:
 
     # -- Tool Execution (kept from v3.0) -------------------------------------
 
-    def _execute_tool_local(self, tool_name: str, params: dict) -> str:
-        """Execute a tool call and return the result string."""
-        log.info("Tool call: %s %s", tool_name, params)
+    def read_battery_status(self) -> str:
+        """Read battery status through the normal tracked action and verification path."""
+        return self._execute_tool_local("system_control", {"action": "battery"})
+
+    def _execute_tool_local(self, tool_name: str, params: dict, *, invoke=None, gateway_factory=None,
+                            desktop_turn_id=None):
+        """Execute a registered tool through a durable one-action task."""
+        if tool_name == "agent_task":
+            return str(self._dispatch_tool_local(tool_name, params).value)
+
+        from core.action_gateway import (
+            ActionExecutionContext,
+            ActionExecutionUncertain,
+            ActionGatewayError,
+            ActionInvocationResult,
+            ActionRejected,
+            DesktopCommandAuthorization,
+            LOCAL_DEVICE_OWNER,
+            LocalActionExecutionGateway,
+        )
+        from core.execution_outcome import (
+            ExecutionOutcome, ExecutionPhase, ExecutionSignal, ExecutionStatus,
+            StepExecutionOutcome, StepExecutionStatus, VerificationStatus,
+        )
+        from core.task_contract import ExecutionLocation, TaskRecord, TaskStep
+        from core.task_lifecycle_adapter import TaskLifecycleAdapter
+
+        execution_id = str(uuid4())
+        authorization_ref = (
+            f"desktop-request:{UUID(desktop_turn_id)}" if desktop_turn_id is not None else f"local-request:{uuid4()}"
+        )
+        task_id = str(uuid4())
+        fencing_token = uuid4().int & ((1 << 63) - 1)
+        step_id = "1"
+        try:
+            from core.task_store import get_default_task_store
+            store = get_default_task_store()
+            task = TaskRecord.create(
+                task_id=task_id,
+                execution_location=ExecutionLocation.DEVICE_BOUND,
+                owner_id=LOCAL_DEVICE_OWNER,
+                fencing_token=fencing_token,
+                authorization_ref=authorization_ref,
+                steps=(TaskStep(step_id, tool_name),),
+            )
+            adapter = TaskLifecycleAdapter(task, store=store, execution_id=execution_id)
+            for phase in (
+                ExecutionPhase.VALIDATION_STARTED,
+                ExecutionPhase.PLAN_VALIDATED,
+                ExecutionPhase.EXECUTION_STARTED,
+            ):
+                adapter.on_execution_signal(ExecutionSignal(
+                    phase, execution_id=execution_id, task_id=task_id,
+                ))
+        except Exception as exc:
+            log.error("Action task could not be durably prepared; tool=%s error=%s",
+                      tool_name, type(exc).__name__)
+            return "Action was not started because durable task tracking is unavailable."
+
+        context = ActionExecutionContext(
+            task_id=task_id, execution_id=execution_id, step_id=step_id,
+            owner_id=LOCAL_DEVICE_OWNER, fencing_token=fencing_token,
+            expected_version=adapter.task.version, authorization_ref=authorization_ref,
+        )
+        try:
+            if desktop_turn_id is None:
+                gateway = (gateway_factory or LocalActionExecutionGateway)(store)
+            else:
+                scope = DesktopCommandAuthorization(
+                    task_id, execution_id, step_id, authorization_ref,
+                    LocalActionExecutionGateway.request_digest(tool_name, params),
+                )
+                gateway = gateway_factory(store, scope)
+            dispatch = gateway.execute(
+                adapter, context, tool_name, params,
+                invoke or (lambda: self._dispatch_tool_local(tool_name, params)),
+            )
+            now = datetime.now().astimezone()
+            outcome = ExecutionOutcome(
+                status=ExecutionStatus.SUCCEEDED,
+                summary="Action completed with verification evidence.",
+                steps=(StepExecutionOutcome(
+                    f"step_{step_id}", tool_name, StepExecutionStatus.COMPLETED, 1, True,
+                ),),
+                verification_status=VerificationStatus.PASSED,
+                plan_validated=True, execution_started=True, execution_stopped=True,
+                cancellation_requested=False, failure_code=None,
+                started_at=now, finished_at=now, duration_seconds=0.0,
+                execution_id=execution_id, task_id=task_id,
+            )
+            adapter.on_execution_signal(ExecutionSignal(
+                ExecutionPhase.EXECUTION_FINISHED, outcome,
+                execution_id=execution_id, task_id=task_id,
+            ))
+            return dispatch if invoke is not None else str(dispatch.value)
+        except ActionRejected as exc:
+            self._finish_direct_action_task(
+                adapter, execution_id, task_id, tool_name, ExecutionStatus.REJECTED,
+                VerificationStatus.FAILED, str(exc),
+            )
+            return f"Action blocked by policy: {exc}"
+        except ActionExecutionUncertain as exc:
+            self._finish_direct_action_task(
+                adapter, execution_id, task_id, tool_name, ExecutionStatus.UNKNOWN,
+                VerificationStatus.UNKNOWN, str(exc),
+            )
+            return "Action outcome is uncertain and requires reconciliation; it was not retried."
+        except ActionGatewayError as exc:
+            if adapter.tracking_status.value == "PERSISTENCE_UNCERTAIN":
+                return "Action tracking is uncertain; operation status requires review."
+            self._finish_direct_action_task(
+                adapter, execution_id, task_id, tool_name, ExecutionStatus.FAILED,
+                VerificationStatus.FAILED, str(exc),
+            )
+            return f"Action failed safely: {exc}"
+        except Exception as exc:
+            log.error("Action finalization failed; task_id=%s error=%s", task_id, type(exc).__name__)
+            return "Action may have run, but task finalization failed and requires review."
+
+    @staticmethod
+    def _finish_direct_action_task(
+        adapter, execution_id, task_id, tool_name, status, verification, summary,
+    ) -> None:
+        from core.execution_outcome import (
+            ExecutionOutcome, ExecutionPhase, ExecutionSignal, ExecutionStatus,
+            StepExecutionOutcome, StepExecutionStatus,
+            VerificationStatus,
+        )
+
+        if adapter.tracking_status.value == "PERSISTENCE_UNCERTAIN":
+            return
+        now = datetime.now().astimezone()
+        outcome = ExecutionOutcome(
+            status=status,
+            summary=summary,
+            steps=(StepExecutionOutcome(
+                "step_1", tool_name,
+                StepExecutionStatus.FAILED if status != ExecutionStatus.SUCCEEDED else StepExecutionStatus.COMPLETED,
+                1, verification == VerificationStatus.PASSED,
+                failure_code=None if status == ExecutionStatus.SUCCEEDED else status.value.lower(),
+            ),),
+            verification_status=verification,
+            plan_validated=True, execution_started=True, execution_stopped=True,
+            cancellation_requested=False,
+            failure_code=None if status == ExecutionStatus.SUCCEEDED else status.value.lower(),
+            started_at=now, finished_at=now, duration_seconds=0.0,
+            execution_id=execution_id, task_id=task_id,
+        )
+        adapter.on_execution_signal(ExecutionSignal(
+            ExecutionPhase.EXECUTION_FINISHED, outcome,
+            execution_id=execution_id, task_id=task_id,
+        ))
+
+    def _execute_tool_in_task(
+        self, adapter, execution_id: str, node_id: str, tool_name: str,
+        params: dict, *, internal_helper: bool = False,
+    ) -> str:
+        from core.action_gateway import ActionExecutionContext, LocalActionExecutionGateway
+
+        task = adapter.task
+        if not node_id.startswith("step_"):
+            raise RuntimeError("executor did not provide an authorized task step ID")
+        step_id = node_id.removeprefix("step_")
+        if task.owner_id is None or task.authorization_ref is None:
+            raise RuntimeError("task has no local execution authority metadata")
+        context = ActionExecutionContext(
+            task_id=task.task_id, execution_id=execution_id, step_id=step_id,
+            owner_id=task.owner_id, fencing_token=task.fencing_token,
+            expected_version=task.version, authorization_ref=task.authorization_ref,
+            internal_helper=internal_helper,
+        )
+        gateway = LocalActionExecutionGateway(adapter.durable_store)
+        result = gateway.execute(
+            adapter, context, tool_name, params,
+            lambda: self._dispatch_tool_local(tool_name, params),
+        )
+        return str(result.value)
+
+    def _dispatch_tool_local(self, tool_name: str, params: dict):
+        """Invoke a registered implementation; the caller enforces gateway policy."""
+        from core.action_gateway import ActionInvocationResult
+
+        log.info("Tool call: %s [parameter values omitted]", tool_name)
         self.ui.set_state("THINKING", f"Running {tool_name}...")
 
         # -- V5.1: Track task in WorldState --
-        task_desc = f"{tool_name}({', '.join(f'{k}={v}' for k, v in list(params.items())[:3])})"
+        task_desc = f"{tool_name} [parameter values omitted]"
         try:
             from core.world_state import get_world_state
             ws = get_world_state()
@@ -279,9 +585,13 @@ class JarvisEngine:
 
         try:
             if tool_name == "open_app":
+                from actions.app_launcher import open_app
+
                 result = open_app(params.get("app_name", ""))
 
             elif tool_name == "close_app":
+                from actions.app_launcher import close_app
+
                 result = close_app(params.get("app_name", ""))
 
             elif tool_name == "system_control":
@@ -330,7 +640,7 @@ class JarvisEngine:
             elif tool_name == "computer_control":
                 cc_action = params.get("action", "")
                 cc_kwargs = {k: v for k, v in params.items() if k != "action"}
-                result = cc_tool(cc_action, **cc_kwargs)
+                result = getattr(sys.modules[__name__], "cc_tool")(cc_action, **cc_kwargs)
 
             elif tool_name == "agent_task":
                 goal = params.get("goal", "")
@@ -338,8 +648,25 @@ class JarvisEngine:
                 self.ui.set_state("THINKING", f"Planning: {goal[:40]}...")
 
                 # _execute_tool_local is the canonical tool runner.
+                persistence_abort = threading.Event()
+
                 def _run_tool(tn, p):
-                    return self._execute_tool_local(tn, p)
+                    raise RuntimeError("gateway execution requires a task step identifier")
+
+                def _run_tool_with_context(tn, p, node_id, internal_helper=False):
+                    if persistence_abort.is_set():
+                        raise RuntimeError("task persistence failed before operation start")
+                    if task_adapter is None:
+                        raise RuntimeError("durable task tracking is unavailable")
+                    try:
+                        return self._execute_tool_in_task(
+                            task_adapter, execution_id, node_id, tn, p,
+                            internal_helper=internal_helper,
+                        )
+                    except Exception:
+                        if task_adapter.tracking_status.value == "PERSISTENCE_UNCERTAIN":
+                            persistence_abort.set()
+                        raise
 
                 # -- Phase 5 Tier 2: App Profile workflow (deterministic) --
                 # Check if goal matches a known app workflow BEFORE hitting
@@ -374,12 +701,120 @@ class JarvisEngine:
                     plan_source = "llm"
 
                 if plan:
-                    result = execute_plan(plan, _run_tool)
-                    if result and "failed" not in result.lower():
+                    from core.task_contract import ExecutionLocation, TaskRecord
+                    from core.task_lifecycle_adapter import TaskExecutionReport, TaskLifecycleAdapter
+                    from core.execution_outcome import ExecutionOutcome
+
+                    execution_id = str(uuid4())
+                    task_adapter = None
+                    try:
+                        from core.task_store import get_default_task_store
+                        from core.action_gateway import LOCAL_DEVICE_OWNER
+                        task_adapter = TaskLifecycleAdapter(
+                            TaskRecord.from_legacy_plan(
+                                plan,
+                                execution_location=ExecutionLocation.DEVICE_BOUND,
+                                owner_id=LOCAL_DEVICE_OWNER,
+                                fencing_token=uuid4().int & ((1 << 63) - 1),
+                                authorization_ref=f"local-request:{uuid4()}",
+                            ),
+                            store=get_default_task_store(),
+                            execution_id=execution_id,
+                        )
+                    except Exception as exc:
+                        # Legacy plan steps are classified UNKNOWN. Without a
+                        # durable record they are not eligible for an untracked
+                        # fallback, so do not start a possibly consequential action.
+                        log.warning("Durable task tracking unavailable; operation not started (%s)",
+                                    type(exc).__name__)
+
+                    task_id = task_adapter.task.task_id if task_adapter else None
+                    telemetry_session = None
+                    outcome = None
+                    outcome_exception_type = None
+                    if task_adapter is None:
+                        result = "Durable task tracking is unavailable; the planned operation was not started."
+                    else:
                         try:
-                            save_workflow(goal, plan)
-                        except Exception:
-                            pass
+                            from core.telemetry import TaskTelemetrySession, get_runtime_telemetry_recorder
+                            telemetry_session = TaskTelemetrySession(
+                                get_runtime_telemetry_recorder(),
+                                execution_id=execution_id,
+                                task_id=task_id,
+                                workload_type="agent_task",
+                                tracking_status=task_adapter.tracking_status.value,
+                            )
+                        except Exception as exc:
+                            log.warning("Execution telemetry unavailable (%s)", type(exc).__name__)
+
+                        def _persist_signal(signal):
+                            try:
+                                task_adapter.on_execution_signal(signal)
+                            except Exception as exc:
+                                persistence_abort.set()
+                                task_adapter.mark_tracking_uncertain(exc)
+                                raise
+
+                        try:
+                            candidate = execute_plan_with_outcome(
+                                plan,
+                                _run_tool,
+                                tool_runner_with_context=_run_tool_with_context,
+                                cancel_event=persistence_abort,
+                                on_signal=_persist_signal,
+                                execution_id=execution_id,
+                                task_id=task_id,
+                            )
+                            if isinstance(candidate, ExecutionOutcome):
+                                outcome = candidate
+                            else:
+                                outcome_exception_type = "InvalidExecutionOutcome"
+                                log.error("Typed executor returned no valid execution outcome")
+                        except Exception as exc:
+                            # Do not execute the plan a second time: the first
+                            # attempt may already have performed an external action.
+                            outcome_exception_type = type(exc).__name__
+                            log.error("Typed executor did not return an outcome (%s)", type(exc).__name__)
+
+                        if outcome is None:
+                            try:
+                                task_adapter.mark_outcome_unavailable()
+                            except Exception as exc:
+                                task_adapter.mark_tracking_uncertain(exc)
+                                log.error("Task lifecycle could not record unknown outcome (%s)",
+                                          type(exc).__name__)
+
+                        report = TaskExecutionReport.from_adapter(task_adapter, outcome)
+                        log.info(
+                            "Task execution report: execution_id=%s tracking=%s execution=%s task_id=%s lifecycle=%s "
+                            "cloud_migration=%s unattended_retry=%s",
+                            execution_id,
+                            report.tracking_status.value,
+                            report.execution_status,
+                            report.task_id or "-",
+                            report.lifecycle_state.value if report.lifecycle_state else "-",
+                            report.cloud_migration_eligible,
+                            report.unattended_retry_eligible,
+                        )
+                        if report.tracking_status.value == "PERSISTENCE_UNCERTAIN":
+                            result = "Task persistence failed; execution status is uncertain and requires review."
+                        elif outcome is None:
+                            result = "Execution outcome unavailable; task status requires review."
+                        else:
+                            result = outcome.summary
+
+                        if telemetry_session:
+                            telemetry_session.finish(
+                                outcome,
+                                tracking_status=report.tracking_status.value,
+                                lifecycle_state=report.lifecycle_state.value if report.lifecycle_state else None,
+                                exception_type=outcome_exception_type,
+                            )
+                        if report.successful_tracked_execution:
+                            try:
+                                save_workflow(goal, plan)
+                            except Exception:
+                                pass
                 else:
                     result = f"Could not create a plan for: {goal}"
 
@@ -388,7 +823,8 @@ class JarvisEngine:
                 self.ui.set_state("SLEEP", "")
                 if hasattr(self.ui, "set_sleeping"):
                     self.ui.set_sleeping(True)
-                result = "Jarvis is now sleeping."
+                from core.assistant_identity import assistant_name
+                result = f"{assistant_name()} is now sleeping."
 
             elif tool_name == "shutdown_jarvis":
                 self.ui.set_state("IDLE")
@@ -449,6 +885,10 @@ class JarvisEngine:
                     result = "Volume control not available (pip install pycaw)"
                 except Exception as e:
                     result = f"set_volume failed: {e}"
+
+            elif tool_name == "focus_window":
+                from actions.window_manager import focus_window
+                result = focus_window(params.get("title", ""))
 
             else:
                 result = f"Unknown tool: {tool_name}"
@@ -519,7 +959,15 @@ class JarvisEngine:
             log.debug("FailureLogger error: %s", fle)
 
         log.info("%s -> %s", tool_name, str(result)[:100])
-        return result
+        invocation_confirmed = validation_dict.get("success") is True
+        if tool_name == "screen_vision":
+            invocation_confirmed = bool(result and not str(result).lower().startswith("could not determine"))
+        elif tool_name == "focus_window":
+            invocation_confirmed = isinstance(result, str) and result.lower().startswith("focused")
+        return ActionInvocationResult(
+            value=str(result),
+            confirmed=invocation_confirmed,
+        )
 
     # -- Voice Pipeline ------------------------------------------------------
 
@@ -533,6 +981,8 @@ class JarvisEngine:
         Returns:
             Raw PCM bytes (int16, 16kHz, mono)
         """
+        np = getattr(sys.modules[__name__], "np")
+        sd = getattr(sys.modules[__name__], "sd")
         log.info("Recording started...")
         self.ui.set_state("LISTENING", "Listening...")
 
@@ -607,7 +1057,17 @@ class JarvisEngine:
             pcm_bytes,
             sample_rate=SEND_SAMPLE_RATE,
             context_hint="command",  # Phase 2: voice commands, speed priority
+            # This call is reachable only after wake activation and bounded
+            # command recording. Passive wake/RMS audio is never uploaded.
+            allow_cloud=True,
         )
+
+        if not text:
+            from core.stt import get_stt_status
+            status = get_stt_status()
+            if status.get("state") in ("UNAVAILABLE", "FAILED", "CANCELLED"):
+                reason = status.get("reason") or "no local speech route is currently available"
+                self.ui.set_state("ERROR", f"Speech recognition unavailable: {reason}")
 
         if text:
             log.info("[You] %s", text)
@@ -636,6 +1096,10 @@ class JarvisEngine:
         Returns:
             The final text response to speak (empty string for tool-only responses)
         """
+        cleanup_response = self._try_file_cleanup_proposal(user_text)
+        if cleanup_response is not None:
+            return cleanup_response
+
         # =====================================================================
         # TIER 1: Intent Router Fast-Path
         # Catches obvious commands (pause, open X, volume 50) in pure Python
@@ -865,10 +1329,13 @@ class JarvisEngine:
         if not text:
             return
 
-        log.info("[Jarvis] %s", text[:100])
+        from core.assistant_identity import assistant_name
+        assistant = assistant_name()
+        log.info("[%s] %s", assistant, text[:100])
         self.ui.set_speak_text(text)
 
         try:
+            # Persistent history speaker key remains stable across display-name changes.
             log_conversation("jarvis", text)
         except Exception:
             pass
@@ -927,12 +1394,16 @@ class JarvisEngine:
         """
         text_lower = text.lower().strip()
         _DEACT = [
-            "go to sleep", "sleep mode", "jarvis sleep",
-            "goodnight jarvis", "good night",
-            "bye jarvis", "stop listening",
-            "jarvis stop", "jarvis deactivate",
+            "go to sleep", "sleep mode", "good night",
+            "stop listening",
             "deactivate",
         ]
+        from core.assistant_identity import get_identity
+        identity = get_identity()
+        for name in (identity.wake_word, *identity.wake_aliases, identity.display_name, *identity.name_aliases):
+            _DEACT.extend((f"{name.casefold()} sleep", f"{name.casefold()} stop",
+                           f"{name.casefold()} deactivate", f"goodnight {name.casefold()}",
+                           f"good night {name.casefold()}", f"bye {name.casefold()}"))
         # Also match bare "sleep" as a standalone command
         if text_lower in ("sleep", "sleep."):
             return True
@@ -947,6 +1418,7 @@ class JarvisEngine:
           - Saves a snapshot of current context so it has awareness on wake
           - Waits for wake word to resume
         """
+        self.interrupt_voice_approval()
         self.awake = False
         self.ui.set_state("SLEEP", "")
         if hasattr(self.ui, "set_sleeping"):
@@ -991,6 +1463,8 @@ class JarvisEngine:
         7. Think (Groq/Gemini) -> Speak (TTS)
         8. Go back to step 3 (stay awake)
         """
+        np = getattr(sys.modules[__name__], "np")
+        sd = getattr(sys.modules[__name__], "sd")
         log.info("Voice loop started - subscribing to Event Bus")
         loop = asyncio.get_event_loop()
 
@@ -1026,6 +1500,14 @@ class JarvisEngine:
             while True:
                 await asyncio.sleep(0.1)
 
+                coordinator = self._voice_approval_coordinator
+                if coordinator is not None:
+                    try:
+                        coordinator.expire_due()
+                    except Exception:
+                        log.exception("Approval expiry check failed")
+                    await self._start_queued_voice_approval(loop, coordinator)
+
                 if not self.awake:
                     continue
 
@@ -1034,6 +1516,13 @@ class JarvisEngine:
 
                 # We're awake - record, transcribe, think, speak
                 try:
+                    # Bind this recording to the approval interaction that was
+                    # active before recording began. A request that starts while
+                    # ASR is running cannot claim this earlier speech as consent.
+                    coordinator = self._voice_approval_coordinator
+                    captured_request_id = coordinator.active_request_id if coordinator else None
+                    captured_interaction_ref = coordinator.active_interaction_ref if coordinator else None
+
                     # Stamp a new correlation ID for this voice turn
                     try:
                         from core.logger import new_turn_id
@@ -1071,10 +1560,16 @@ class JarvisEngine:
                         log.debug("Empty transcription - still listening")
                         continue
 
+                    if await self._route_approval_transcript(
+                        user_text, captured_request_id, captured_interaction_ref, loop
+                    ):
+                        continue
+
                     # -- Check for explicit sleep command --
                     if self._check_deactivation(user_text):
                         log.info("Sleep command: '%s'", user_text)
-                        self._speak_text("Going to sleep. I'll keep watching. Say Jarvis to wake me.")
+                        from core.assistant_identity import get_identity
+                        self._speak_text(f"Going to sleep. I'll keep watching. Say {get_identity().wake_word} to wake me.")
                         self._enter_sleep_mode()
                         continue
 
@@ -1105,10 +1600,73 @@ class JarvisEngine:
                     except Exception:
                         pass
 
+    async def _route_approval_transcript(self, text, captured_request_id,
+                                         captured_interaction_ref, loop) -> bool:
+        """Consume approval or boundary-crossing speech before general reasoning."""
+        if not self._approval_start_queue.empty():
+            return True
+        coordinator = self._voice_approval_coordinator
+        active_request_id = coordinator.active_request_id if coordinator else None
+        active_interaction_ref = coordinator.active_interaction_ref if coordinator else None
+        if captured_request_id is not None:
+            if (active_request_id != captured_request_id
+                    or active_interaction_ref != captured_interaction_ref):
+                log.info("Discarding speech captured for a stale approval interaction")
+                return True
+            from functools import partial
+            await loop.run_in_executor(
+                None,
+                partial(
+                    coordinator.handle_recognition,
+                    text,
+                    interaction_ref=captured_interaction_ref,
+                    request_id=captured_request_id,
+                    # STT currently returns no confidence/reliability metadata.
+                    asr_reliability=None,
+                ),
+            )
+            return True
+        if active_request_id is not None:
+            # The request became active after recording began; this utterance
+            # belongs to neither its prompt nor a safe normal turn.
+            log.info("Discarding speech spanning an approval start boundary")
+            return True
+        return False
+
+    async def _start_queued_voice_approval(self, loop, coordinator) -> None:
+        """Start one queued request at an Engine turn boundary, off the Qt thread."""
+        if coordinator.active_request_id is not None or self.muted:
+            return
+        try:
+            request, presentation, future = self._approval_start_queue.get_nowait()
+        except queue.Empty:
+            return
+        if future.cancelled():
+            return
+        if self._approval_start_closed:
+            if not future.done():
+                future.set_exception(RuntimeError("voice approval intake is closed"))
+            return
+        self.awake = True
+        try:
+            created = await loop.run_in_executor(None, coordinator.begin, request, presentation)
+        except Exception as exc:
+            if not future.done():
+                future.set_exception(exc)
+            log.exception("Could not start voice approval interaction")
+            return
+        if not future.done():
+            future.set_result(created)
+
     # -- Main Run Loop -------------------------------------------------------
 
     async def run(self):
         """Start the local voice pipeline."""
+        # Warm the installed-app cache only when starting the legacy engine.
+        from actions.app_launcher import start_app_cache
+
+        start_app_cache()
+
         log.info("Starting Jarvis Engine v4.0 - Local-First Pipeline")
         log.info("   STT: faster-whisper (local)")
         log.info("   LLM: Ollama / Groq (local/free)")
@@ -1129,28 +1687,8 @@ class JarvisEngine:
         except Exception as e:
             log.warning("Ollama not reachable: %s. Will try Groq fallback.", e)
 
-        # Pre-load only when the ResourceManager says it is safe. A wake-word
-        # request still loads STT on demand, so this preserves capability.
-        def _preload_stt():
-            try:
-                from core.resource_manager import get_resource_manager
-                admitted, reason = get_resource_manager().try_acquire_heavy_work("stt-preload")
-                if not admitted:
-                    log.info("STT preload skipped: %s", reason)
-                    return
-                from core.stt import _get_model
-                _get_model()
-            except Exception as e:
-                log.warning("STT preload failed: %s", e)
-            finally:
-                try:
-                    get_resource_manager().release_heavy_work("stt-preload")
-                except Exception:
-                    pass
-
-        threading.Thread(target=_preload_stt, daemon=True).start()
-
-        # Start voice loop
+        # Local STT models remain lazy and are loaded only from an admitted
+        # user transcription request. Jarvis startup never preloads Whisper.
         await self._voice_loop()
 
     # -- Event Bus Handlers --------------------------------------------------
@@ -1195,6 +1733,7 @@ class JarvisEngine:
         if self.awake:
             phrase = data.get("phrase", "") if isinstance(data, dict) else ""
             log.info("Deactivate event (phrase='%s') -> sleeping", phrase)
+            self.interrupt_voice_approval()
             self.awake = False
             self.ui.set_state("SLEEP", "")
             if hasattr(self.ui, "set_sleeping"):

@@ -1,0 +1,87 @@
+{
+  "scope": "paired existing replay results; optimistic clip-level gate; never a streaming cascade measurement",
+  "positive_inputs": {
+    "vosk": "vosk-natural-overlap-1536.json",
+    "sherpa": "sherpa-natural-overlap-128.json",
+    "pocketsphinx": "pocketsphinx-natural-overlap-128.json"
+  },
+  "negative_inputs": {
+    "vosk": "isolated-vosk-negative-1536.json",
+    "sherpa": "sherpa-standard-negatives-128.json",
+    "pocketsphinx": "pocketsphinx-25-negative-128.json"
+  },
+  "cases": [
+    {
+      "detectors": [
+        "vosk",
+        "sherpa"
+      ],
+      "positives": {
+        "media-bed": {
+          "n": 36,
+          "any": 36,
+          "both": 28
+        },
+        "natural": {
+          "n": 36,
+          "any": 36,
+          "both": 27
+        },
+        "playback-bed": {
+          "n": 36,
+          "any": 25,
+          "both": 5
+        }
+      },
+      "continuous_negative_events_first_detector_with_second_within_1s": 0
+    },
+    {
+      "detectors": [
+        "vosk",
+        "pocketsphinx"
+      ],
+      "positives": {
+        "media-bed": {
+          "n": 36,
+          "any": 36,
+          "both": 26
+        },
+        "natural": {
+          "n": 36,
+          "any": 36,
+          "both": 29
+        },
+        "playback-bed": {
+          "n": 36,
+          "any": 29,
+          "both": 9
+        }
+      },
+      "continuous_negative_events_first_detector_with_second_within_1s": 2
+    },
+    {
+      "detectors": [
+        "sherpa",
+        "pocketsphinx"
+      ],
+      "positives": {
+        "media-bed": {
+          "n": 36,
+          "any": 33,
+          "both": 21
+        },
+        "natural": {
+          "n": 36,
+          "any": 33,
+          "both": 23
+        },
+        "playback-bed": {
+          "n": 36,
+          "any": 27,
+          "both": 19
+        }
+      },
+      "continuous_negative_events_first_detector_with_second_within_1s": 2
+    }
+  ]
+}

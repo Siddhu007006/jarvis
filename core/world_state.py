@@ -260,6 +260,8 @@ def _default_state() -> dict:
         "windows": {
             "active_title": "",
             "active_exe": "",
+            "active_pid": 0,
+            "active_observed_at": 0.0,
             "open_windows": [],
         },
 
@@ -387,6 +389,12 @@ class WorldState:
             if isinstance(domain_data, dict):
                 return copy.deepcopy(domain_data.get(key))
             return None
+
+    def active_app_identity(self):
+        """Return only the identity and observation time of the foreground process."""
+        with self._lock:
+            current = self._state["windows"]
+            return current["active_pid"], current["active_exe"], current["active_observed_at"]
 
     def snapshot(self) -> dict:
         """
@@ -641,7 +649,8 @@ class WorldState:
                 if event:
                     with self._lock:
                         data = copy.deepcopy(self._state.get(domain, {}))
-                    self._bus.emit_async(event, data)
+                    if not self._bus.emit_async(event, data):
+                        log.error("WorldState event rejected; domain=%s event=%s", domain, event)
 
         except Exception as e:
             log.warning("Domain event emission failed: %s", e)
@@ -677,6 +686,7 @@ class WorldState:
 
             # Get the exe name from the window's process
             exe = ""
+            pid = 0
             try:
                 _, pid = win32process.GetWindowThreadProcessId(hwnd)
                 if pid > 0:
@@ -685,9 +695,14 @@ class WorldState:
             except (psutil.NoSuchProcess, psutil.AccessDenied, OSError):
                 pass
 
+            if win32gui.GetForegroundWindow() != hwnd:
+                return
+
             with self._lock:
                 self._state["windows"]["active_title"] = title
                 self._state["windows"]["active_exe"] = exe
+                self._state["windows"]["active_pid"] = pid if exe else 0
+                self._state["windows"]["active_observed_at"] = time.monotonic() if exe else 0.0
 
         except Exception as e:
             log.debug("Active window update failed: %s", e)

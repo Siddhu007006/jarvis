@@ -7,16 +7,16 @@ streaming TTS, screen vision (moondream2), and proactive AI commentary.
 
 Usage:
   python main.py           → Native PyQt6 Dynamic Island (top-center, always-on-top)
+  python main.py --desktop-mvp → Open the opt-in desktop conversation panel
+  python main.py --desktop-mvp --hands-free → Enable local wake-word listening and keep the panel closed
+  python main.py --desktop-mvp --avatar → Show the local 3D desktop companion
 """
 
-import asyncio
 import json
 import sys
 import os
 import io
 import logging
-import subprocess
-import signal
 import threading
 from pathlib import Path
 
@@ -107,6 +107,7 @@ def _start_global_hotkey(engine):
             state = "MUTED" if engine.muted else "LISTENING"
             log.info("Hotkey: %s", state)
             if engine.muted:
+                engine.interrupt_voice_approval()
                 engine.ui.set_state("IDLE", "Muted")
             else:
                 engine.ui.set_state("LISTENING")
@@ -152,23 +153,130 @@ def main():
         print(f"Auto-start: {'installed' if is_installed() else 'not installed'}")
         return
 
+    if "--desktop-mvp" in sys.argv and any(
+        flag in sys.argv for flag in ("--avatar", "--avatar-static", "--avatar-file")
+    ):
+        # The preview motor uses small matrices. Set the default before NumPy
+        # can initialize OpenBLAS and reserve a worker pool for this process.
+        os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
+
     # ── Native PyQt6 Dynamic Island ────────────────────────────────
     from ui.dynamic_island import DynamicIslandQt
 
     island = DynamicIslandQt()
 
+    if "--desktop-mvp" in sys.argv:
+        from ui.desktop_mvp import attach_desktop_mvp
+
+        try:
+            attach_desktop_mvp(island)
+        except Exception:
+            _stop_desktop_surfaces(island)
+            raise
+        return _run_qt_lifecycle(island)
+
     if not _has_api_key():
         def on_key(key):
             _save_api_key(key)
             island.set_state("PROCESSING", "Connecting...")
-            threading.Thread(target=_start_engine, args=(island,), daemon=True).start()
+            _launch_engine(island)
         island.show_setup(on_key)
     else:
         island.set_state("PROCESSING", "Connecting...")
-        threading.Thread(target=_start_engine, args=(island,), daemon=True).start()
+        _launch_engine(island)
 
     log.info("Launching Jarvis native PyQt6 Dynamic Island...")
-    island.run()  # blocks (QApplication.exec())
+    return _run_qt_lifecycle(island)
+
+
+def _run_qt_lifecycle(ui):
+    """Run the Qt loop and guarantee managed cleanup for every exit path."""
+    try:
+        exit_code = ui.run()
+        if exit_code not in (None, 0):
+            log.error("Qt event loop exited with status %s", exit_code)
+        return exit_code
+    finally:
+        _stop_desktop_surfaces(ui)
+
+
+def _stop_desktop_surfaces(ui):
+    try:
+        avatar = getattr(ui, "_avatar_controller", None)
+        if avatar is not None:
+            avatar.close()
+    finally:
+        _stop_runtime(ui)
+
+
+def _launch_engine(ui):
+    """Create the application runtime before starting asynchronous setup."""
+    from core.runtime import RuntimeManager
+
+    if getattr(ui, "_runtime_manager", None) is None:
+        ui._runtime_manager = RuntimeManager()
+    if getattr(ui, "_runtime_shutdown_event", None) is None:
+        ui._runtime_shutdown_event = threading.Event()
+    if getattr(ui, "_runtime_lifecycle_lock", None) is None:
+        ui._runtime_lifecycle_lock = threading.RLock()
+
+    worker = getattr(ui, "_engine_start_thread", None)
+    if worker is not None and worker.is_alive():
+        log.info("Jarvis startup is already in progress")
+        return worker
+    if ui._runtime_shutdown_event.is_set():
+        log.info("Jarvis startup declined because application shutdown has begun")
+        return None
+
+    worker = threading.Thread(
+        target=_start_engine, args=(ui,), daemon=True, name="jarvis-startup"
+    )
+    ui._engine_start_thread = worker
+    worker.start()
+    return worker
+
+
+def _stop_runtime(ui):
+    """Idempotently stop managed services after the Qt loop exits."""
+    lock = getattr(ui, "_runtime_lifecycle_lock", None)
+    if lock is None:
+        lock = threading.RLock()
+        ui._runtime_lifecycle_lock = lock
+    with lock:
+        if getattr(ui, "_runtime_shutdown_complete", False):
+            return getattr(ui, "_runtime_shutdown_snapshot", None)
+
+        shutdown_event = getattr(ui, "_runtime_shutdown_event", None)
+        if shutdown_event is not None:
+            shutdown_event.set()
+
+        snapshot = None
+        engine = getattr(ui, "_jarvis_engine", None)
+        approvals_stopped = engine is None or getattr(ui, "_voice_approvals_stopped", False)
+        if not approvals_stopped:
+            try:
+                engine.stop_voice_approvals()
+                approvals_stopped = ui._voice_approvals_stopped = True
+            except Exception:
+                log.exception("Could not safely stop voice approval interactions")
+        runtime = getattr(ui, "_runtime_manager", None)
+        runtime_stopped = runtime is None
+        if runtime is not None:
+            try:
+                snapshot = runtime.stop_all()
+                runtime_stopped = snapshot.get("shutdown_complete", snapshot.get("state") == "STOPPED")
+                if not runtime_stopped:
+                    log.error("Runtime shutdown incomplete (%s). Failed services: %s. Blocked services: %s.",
+                              snapshot.get("state"), snapshot.get("shutdown_failures", []),
+                              snapshot.get("shutdown_blocked", {}))
+                else:
+                    log.info("Runtime shutdown completed: %s", snapshot.get("state"))
+            except Exception:
+                log.exception("Runtime shutdown raised an exception")
+
+        ui._runtime_shutdown_snapshot = snapshot
+        ui._runtime_shutdown_complete = approvals_stopped and runtime_stopped
+        return snapshot
 
 
 def _start_engine(ui):
@@ -185,10 +293,48 @@ def _start_engine(ui):
     # ── Phase 2: Event Bus + State Manager ────────────────────
     from core.events import get_bus, Event
     from core.state import StateManager
+    from core.runtime import ServiceSpec
 
     bus = get_bus()
+    runtime = getattr(ui, "_runtime_manager", None)
+    if runtime is None:
+        from core.runtime import RuntimeManager
+        runtime = RuntimeManager()
+        ui._runtime_manager = runtime
+    if getattr(ui, "_runtime_shutdown_event", None) is None:
+        ui._runtime_shutdown_event = threading.Event()
+    if getattr(ui, "_runtime_lifecycle_lock", None) is None:
+        ui._runtime_lifecycle_lock = threading.RLock()
+    from core.terminal_observer import TerminalObserver
+    terminal_observer = TerminalObserver(bus=bus)
+    with ui._runtime_lifecycle_lock:
+        if ui._runtime_shutdown_event.is_set():
+            log.info("Jarvis initialization cancelled during shutdown")
+            return
+        try:
+            runtime.register(ServiceSpec(
+                name="event_bus",
+                service=bus,
+                optional=False,
+                restartable=True,
+            ))
+            runtime.register(ServiceSpec(
+                name="terminal_observer",
+                service=terminal_observer,
+                dependencies=("event_bus",),
+                optional=True,
+                restartable=True,
+                start_timeout_s=5.0,
+                stop_timeout_s=3.5,
+            ))
+            ui._terminal_observer = terminal_observer
+            runtime.start_all()
+        except Exception:
+            log.exception("Managed service startup failed; RuntimeManager rolled back started services")
+            ui.set_state("ERROR", "Service startup failed")
+            return
     state_mgr = StateManager(ui=ui)
-    log.info("Event bus + state manager online")
+    log.info("Event bus + managed terminal observer + state manager online")
 
     # Phase 2: Parallel subsystem initialization.
     # Concept: Memory, ProcessMonitor, WakeWord, and AutomationEngine
@@ -229,7 +375,7 @@ def _start_engine(ui):
     def _init_wake_word():
         try:
             from core.wake_word import WakeWordDetector
-            w = WakeWordDetector(bus=bus, wake_phrase="jarvis")
+            w = WakeWordDetector(bus=bus)
             w.start()
             log.info("Wake word detector started")
             return w
@@ -310,12 +456,9 @@ def _start_engine(ui):
     # Monitors terminal windows for error patterns (Traceback, npm ERR!,
     # Build failed, git conflicts) and emits semantic events.
     # Must be initialized AFTER WorldState (reads active_exe from it).
-    terminal_observer = None
     try:
-        from core.terminal_observer import TerminalObserver
-        terminal_observer = TerminalObserver(bus=bus, world_state=world_state)
-        terminal_observer.start()
-        log.info("📟 Terminal observer online (error pattern detection)")
+        terminal_observer.set_world_state(world_state)
+        log.info("📟 Terminal observer online (error pattern detection; managed lifecycle)")
     except Exception as e:
         log.warning("Terminal observer unavailable: %s", e)
 
@@ -364,6 +507,14 @@ def _start_engine(ui):
     # ── Phase 4: Local Voice Pipeline Engine ──────────────────
     from core.engine import JarvisEngine
     engine = JarvisEngine(ui)
+    ui._jarvis_engine = engine
+    try:
+        ui._voice_approval_coordinator = _configure_voice_approval(engine, ui)
+    except Exception:
+        # Approval creation fails closed; ordinary Jarvis voice interaction can
+        # continue, while the Action Execution Gateway remains default-deny.
+        ui._voice_approval_coordinator = None
+        log.exception("Production voice approval is unavailable; consequential actions remain denied")
     ui.set_audio_levels(engine.rms_levels)
 
     # Bridge engine state changes through the event bus
@@ -381,6 +532,7 @@ def _start_engine(ui):
     def _on_deactivate(data):
         """External deactivation phrase → sleep the engine."""
         log.info("💤 External deactivate → engine.awake = False")
+        engine.interrupt_voice_approval()
         engine.awake = False
         ui.set_state("SLEEP", "")
 
@@ -390,10 +542,14 @@ def _start_engine(ui):
     # Register global hotkey (Win+J mute toggle)
     _start_global_hotkey(engine)
 
-    log.info("🚀 Jarvis V5 online (Kokoro TTS + streaming + screen vision)")
-    log.info("Say 'Jarvis' to wake — fully local-first.")
+    from core.assistant_identity import get_identity
+    identity = get_identity()
+    log.info("🚀 %s V5 online (Kokoro TTS + streaming + screen vision)", identity.display_name)
+    log.info("Say '%s' to wake — fully local-first.", identity.wake_word)
 
     def run():
+        import asyncio
+
         loop = asyncio.new_event_loop()
         asyncio.set_event_loop(loop)
         try:
@@ -403,6 +559,30 @@ def _start_engine(ui):
             bus.emit(Event.ERROR_OCCURRED, {"message": "Engine failed"})
 
     threading.Thread(target=run, daemon=True, name="jarvis-engine").start()
+
+
+def _configure_voice_approval(engine, ui):
+    """Attach the real session-scoped Stage A provider to the existing Engine."""
+    from uuid import uuid4
+    from core.approval import DurableApprovalProvider
+    from core.file_cleanup import FileCleanupProposalBuilder
+    from core.task_store import get_default_task_store
+    from core.voice_approval import VoiceApprovalCoordinator
+
+    application_session_id = f"session-{uuid4().hex}"
+    store = get_default_task_store()
+    provider = DurableApprovalProvider(store, application_session_id)
+    proposal_builder = FileCleanupProposalBuilder(store, application_session_id)
+    coordinator = VoiceApprovalCoordinator(
+        provider,
+        speak=engine._speak_text,
+        show_details=ui.show_approval_inspection,
+        revise_proposal=proposal_builder.revise,
+        on_terminal=proposal_builder.on_terminal,
+    )
+    engine.set_file_cleanup_proposal_builder(proposal_builder)
+    engine.set_voice_approval_coordinator(coordinator)
+    return coordinator
 
 
 def _bridge_engine_events(engine, bus):

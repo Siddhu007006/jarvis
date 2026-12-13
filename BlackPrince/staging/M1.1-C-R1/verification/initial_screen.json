@@ -1,0 +1,1826 @@
+{
+  "cases": [
+    {
+      "case": "rear_L",
+      "target_sides": [
+        "L"
+      ],
+      "pose_status": "ANATOMICAL REACH",
+      "technical_pose_pass": true,
+      "collision_pass": true,
+      "route_policy": "exterior waypoint",
+      "planned_poses": 97,
+      "mesh_samples": 97,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "intersections": [],
+      "angle_fk_error_deg": {
+        "L": 0.0
+      },
+      "wrist_fk_error_mm": {
+        "L": 6.143906154658885e-05
+      },
+      "thumb_behind_mcp_mm": {
+        "L": 7.493205368518829
+      },
+      "planning_ms": 3567.911100006313,
+      "contacts": {
+        "L": {
+          "surface": "garment",
+          "location_m": [
+            0.0689999982714653,
+            0.042274415493011475,
+            1.1411889791488647
+          ],
+          "palm_m": [
+            0.07318153977394104,
+            0.06451364606618881,
+            1.1489533185958862
+          ],
+          "palm_gap_mm": 24.00002517970279,
+          "patch_depth_mm": 0.0,
+          "patch_points_near": 0,
+          "finger_probe_gaps_mm": [
+            26.759836822748184,
+            21.176937560085207,
+            18.591053230920807,
+            22.977842309046537,
+            22.804823121987283,
+            14.79225981165655,
+            8.066963739111088,
+            10.690239781979471,
+            34.18836003402248,
+            26.419617875944823,
+            20.96234922646545,
+            23.593044315930456,
+            34.62441003648564,
+            33.196808013599366,
+            27.498663577716798,
+            30.19540203968063,
+            38.582634704653174,
+            35.87290219729766,
+            27.557367458939552,
+            30.60637816088274
+          ],
+          "palm_angle_deg": 7.271733579097395,
+          "finger_angle_deg": 7.245054860199326,
+          "surface_error_mm": 0.7384603601594941,
+          "wrist_m": [
+            0.11337386071681976,
+            0.05567745864391327,
+            1.1702076196670532
+          ],
+          "elbow_m": [
+            0.2400745004415512,
+            0.1598920077085495,
+            1.338733196258545
+          ],
+          "elbow": 116.85811632109835,
+          "twist": -73.08117996808086,
+          "wrist": -56.81427782564743,
+          "dev": 12.81141878962517,
+          "target_wrist_error_mm": 16.22203266806592
+        }
+      }
+    },
+    {
+      "case": "rear_R",
+      "target_sides": [
+        "R"
+      ],
+      "pose_status": "ANATOMICAL REACH",
+      "technical_pose_pass": true,
+      "collision_pass": true,
+      "route_policy": "exterior waypoint",
+      "planned_poses": 97,
+      "mesh_samples": 97,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "intersections": [],
+      "angle_fk_error_deg": {
+        "R": 0.0
+      },
+      "wrist_fk_error_mm": {
+        "R": 0.0001375838019894018
+      },
+      "thumb_behind_mcp_mm": {
+        "R": 10.205231606960297
+      },
+      "planning_ms": 2389.357799998834,
+      "contacts": {
+        "R": {
+          "surface": "garment",
+          "location_m": [
+            -0.0689999982714653,
+            0.043560922145843506,
+            1.1411889791488647
+          ],
+          "palm_m": [
+            -0.07375267893075943,
+            0.06411204487085342,
+            1.1505807638168335
+          ],
+          "palm_gap_mm": 23.06290267733857,
+          "patch_depth_mm": 0.0,
+          "patch_points_near": 0,
+          "finger_probe_gaps_mm": [
+            24.626866215839982,
+            22.407744720112532,
+            19.61940439650789,
+            23.8373305182904,
+            21.849825454410166,
+            13.290613831486553,
+            6.313469377346337,
+            8.727236971026286,
+            32.45457599405199,
+            24.410121608525515,
+            18.487368593923748,
+            20.944307325407863,
+            33.61349715851247,
+            30.860045924782753,
+            24.759313673712313,
+            27.38766570109874,
+            36.494006984867156,
+            33.29940349794924,
+            24.043669807724655,
+            27.07258320879191
+          ],
+          "palm_angle_deg": 0.3109042612838831,
+          "finger_angle_deg": 0.42428492125841877,
+          "surface_error_mm": 0.2666179430609328,
+          "wrist_m": [
+            -0.1143910139799118,
+            0.05723005533218384,
+            1.1717092990875244
+          ],
+          "elbow_m": [
+            -0.241071879863739,
+            0.15996521711349487,
+            1.3411555290222168
+          ],
+          "elbow": 117.17054283411308,
+          "twist": -75.0,
+          "wrist": -54.67557892858745,
+          "dev": 12.740964868302793,
+          "target_wrist_error_mm": 21.00002421313399
+        }
+      }
+    },
+    {
+      "case": "rear_LR",
+      "target_sides": [
+        "L",
+        "R"
+      ],
+      "pose_status": "ANATOMICAL REACH",
+      "technical_pose_pass": false,
+      "collision_pass": false,
+      "route_policy": "exterior waypoint",
+      "planned_poses": 58,
+      "mesh_samples": 58,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 84,
+        "R:body": 0,
+        "R:clothing": 60,
+        "opposing limbs": 0,
+        "L:clothing:depth_mm": 0.471,
+        "R:clothing:depth_mm": 0.34
+      },
+      "intersections": [
+        {
+          "sample": 51,
+          "surface_pairs": {
+            "L:body": 0,
+            "L:clothing": 6,
+            "L:clothing:depth_mm": 0.14,
+            "R:body": 0,
+            "R:clothing": 0,
+            "opposing limbs": 0
+          }
+        },
+        {
+          "sample": 52,
+          "surface_pairs": {
+            "L:body": 0,
+            "L:clothing": 78,
+            "L:clothing:depth_mm": 0.393,
+            "R:body": 0,
+            "R:clothing": 0,
+            "opposing limbs": 0
+          }
+        },
+        {
+          "sample": 53,
+          "surface_pairs": {
+            "L:body": 0,
+            "L:clothing": 84,
+            "L:clothing:depth_mm": 0.441,
+            "R:body": 0,
+            "R:clothing": 60,
+            "R:clothing:depth_mm": 0.026,
+            "opposing limbs": 0
+          }
+        },
+        {
+          "sample": 54,
+          "surface_pairs": {
+            "L:body": 0,
+            "L:clothing": 67,
+            "L:clothing:depth_mm": 0.45,
+            "R:body": 0,
+            "R:clothing": 55,
+            "R:clothing:depth_mm": 0.34,
+            "opposing limbs": 0
+          }
+        },
+        {
+          "sample": 55,
+          "surface_pairs": {
+            "L:body": 0,
+            "L:clothing": 17,
+            "L:clothing:depth_mm": 0.471,
+            "R:body": 0,
+            "R:clothing": 46,
+            "R:clothing:depth_mm": 0.11,
+            "opposing limbs": 0
+          }
+        }
+      ],
+      "angle_fk_error_deg": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "wrist_fk_error_mm": {
+        "L": 0.00012818463544611076,
+        "R": 0.0001257802770743827
+      },
+      "thumb_behind_mcp_mm": {
+        "L": -10.438390076160431,
+        "R": -1.0470077395439148
+      },
+      "planning_ms": 6272.245700005442,
+      "contacts": {
+        "L": {
+          "surface": "garment",
+          "location_m": [
+            0.08699999749660492,
+            0.020243465900421143,
+            1.1601890325546265
+          ],
+          "palm_m": [
+            0.10185703635215759,
+            0.05619523301720619,
+            1.1695021390914917
+          ],
+          "palm_gap_mm": 39.99993880279362,
+          "patch_depth_mm": 0.0,
+          "patch_points_near": 0,
+          "finger_probe_gaps_mm": [
+            45.222103362903,
+            28.881941456347704,
+            20.273468922823668,
+            23.102981504052877,
+            34.124975092709064,
+            24.51481786556542,
+            16.054575389716774,
+            17.445815668907017,
+            41.18852247484028,
+            39.33512885123491,
+            31.684994813986123,
+            33.40428392402828,
+            53.61336539499462,
+            47.118715243414044,
+            37.031792337074876,
+            39.45031436160207,
+            42.55381249822676,
+            42.010878678411245,
+            47.078299801796675,
+            51.11378850415349
+          ],
+          "palm_angle_deg": 0.0,
+          "finger_angle_deg": 0.0,
+          "surface_error_mm": 7.202562429377925e-05,
+          "wrist_m": [
+            0.14127925038337708,
+            0.04634625464677811,
+            1.191731333732605
+          ],
+          "elbow_m": [
+            0.279988169670105,
+            0.12365755438804626,
+            1.3652173280715942
+          ],
+          "elbow": 122.56896042955108,
+          "twist": -70.64795922720897,
+          "wrist": -46.913608521812385,
+          "dev": 20.006920107362358,
+          "target_wrist_error_mm": 37.999952149675984
+        },
+        "R": {
+          "surface": "garment",
+          "location_m": [
+            -0.08699999749660492,
+            0.04155850410461426,
+            1.122188925743103
+          ],
+          "palm_m": [
+            -0.0987444669008255,
+            0.07078417390584946,
+            1.1334772109985352
+          ],
+          "palm_gap_mm": 32.235787250101566,
+          "patch_depth_mm": 0.0,
+          "patch_points_near": 0,
+          "finger_probe_gaps_mm": [
+            32.612793147563934,
+            26.958377799019217,
+            24.309407104738057,
+            28.770620469003916,
+            24.27677728701383,
+            17.33068749308586,
+            11.244262219406664,
+            13.339845929294825,
+            35.00760393217206,
+            28.475593542680144,
+            22.79538323637098,
+            25.356206810101867,
+            40.213151602074504,
+            34.12937978282571,
+            28.688746271654963,
+            31.193850096315145,
+            38.0912646651268,
+            37.6407231669873,
+            33.062278758734465,
+            35.82072467543185
+          ],
+          "palm_angle_deg": 7.185615992720936,
+          "finger_angle_deg": 8.729694660270916,
+          "surface_error_mm": 5.342818474917776,
+          "wrist_m": [
+            -0.13648954033851624,
+            0.05590621381998062,
+            1.1558201313018799
+          ],
+          "elbow_m": [
+            -0.2745670676231384,
+            0.11872439086437225,
+            1.3355506658554077
+          ],
+          "elbow": 111.95690234629144,
+          "twist": -75.0,
+          "wrist": -51.424579638390625,
+          "dev": 15.732673102133003,
+          "target_wrist_error_mm": 29.000001898027318
+        }
+      }
+    },
+    {
+      "case": "hips_L",
+      "target_sides": [
+        "L"
+      ],
+      "pose_status": "ANATOMICAL CONTACT",
+      "technical_pose_pass": true,
+      "collision_pass": true,
+      "route_policy": "direct",
+      "planned_poses": 33,
+      "mesh_samples": 33,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "intersections": [],
+      "angle_fk_error_deg": {
+        "L": 0.0
+      },
+      "wrist_fk_error_mm": {
+        "L": 0.00013514129182113003
+      },
+      "thumb_behind_mcp_mm": {
+        "L": -10.45931875705719
+      },
+      "planning_ms": 2231.9602000061423,
+      "contacts": {
+        "L": {
+          "surface": "garment",
+          "location_m": [
+            0.1251198649406433,
+            -0.05685020983219147,
+            1.125188946723938
+          ],
+          "palm_m": [
+            0.13435381650924683,
+            -0.06069766357541084,
+            1.1251977682113647
+          ],
+          "palm_gap_mm": 8.877770917024463,
+          "patch_depth_mm": 0.0,
+          "patch_points_near": 3,
+          "finger_probe_gaps_mm": [
+            24.67737626284361,
+            25.5350221414119,
+            32.715690322220325,
+            40.87870521470904,
+            42.74293780326843,
+            54.62407972663641,
+            62.468117102980614,
+            null,
+            40.41254287585616,
+            51.80604197084904,
+            59.09978086128831,
+            null,
+            28.13236741349101,
+            36.76750836893916,
+            43.456390500068665,
+            50.198569893836975,
+            15.33182105049491,
+            18.3598343282938,
+            22.432047873735428,
+            28.418221976608038
+          ],
+          "palm_angle_deg": 6.886095549029775,
+          "finger_angle_deg": 5.857622312395357,
+          "surface_error_mm": 3.2817001451490433,
+          "wrist_m": [
+            0.15820235013961792,
+            -0.026587821543216705,
+            1.145520567893982
+          ],
+          "elbow_m": [
+            0.2793194651603699,
+            0.09027773141860962,
+            1.3097997903823853
+          ],
+          "elbow": 108.83112091414846,
+          "twist": 75.0,
+          "wrist": -24.27872274865608,
+          "dev": -17.482637793014575,
+          "target_wrist_error_mm": 7.000029639003782
+        }
+      }
+    },
+    {
+      "case": "hips_R",
+      "target_sides": [
+        "R"
+      ],
+      "pose_status": "POSE INCOMPLETE",
+      "technical_pose_pass": false,
+      "collision_pass": true,
+      "route_policy": "direct",
+      "planned_poses": 33,
+      "mesh_samples": 33,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "intersections": [],
+      "angle_fk_error_deg": {
+        "R": 0.0
+      },
+      "wrist_fk_error_mm": {
+        "R": 0.0002436009455363723
+      },
+      "thumb_behind_mcp_mm": {
+        "R": -9.880229830741882
+      },
+      "planning_ms": 2460.9275000038906,
+      "contacts": {
+        "R": {
+          "surface": "garment",
+          "location_m": [
+            -0.11446300148963928,
+            -0.05365315079689026,
+            1.125188946723938
+          ],
+          "palm_m": [
+            -0.1349654197692871,
+            -0.06246621161699295,
+            1.127564787864685
+          ],
+          "palm_gap_mm": 21.493253181688488,
+          "patch_depth_mm": 0.0,
+          "patch_points_near": 0,
+          "finger_probe_gaps_mm": [
+            26.12581243738532,
+            29.079540399834514,
+            34.677054500207305,
+            42.87764732725918,
+            47.989311860874295,
+            51.00462306290865,
+            null,
+            null,
+            45.67734710872173,
+            57.87964118644595,
+            null,
+            null,
+            32.54246758297086,
+            42.39175375550985,
+            49.416333669796586,
+            56.98043340817094,
+            7.637523463927209,
+            23.048096802085638,
+            27.489110128954053,
+            33.95174606703222
+          ],
+          "palm_angle_deg": 4.318288491884419,
+          "finger_angle_deg": 6.422266367117494,
+          "surface_error_mm": 4.217360926566182,
+          "wrist_m": [
+            -0.15871715545654297,
+            -0.028084762394428253,
+            1.1475403308868408
+          ],
+          "elbow_m": [
+            -0.2794465124607086,
+            0.0908646434545517,
+            1.3106048107147217
+          ],
+          "elbow": 109.34986695142176,
+          "twist": 75.0,
+          "wrist": -24.234957444298786,
+          "dev": -17.48833957000215,
+          "target_wrist_error_mm": 20.000035854286274
+        }
+      }
+    },
+    {
+      "case": "hips_LR",
+      "target_sides": [
+        "L",
+        "R"
+      ],
+      "pose_status": "POSE INCOMPLETE",
+      "technical_pose_pass": false,
+      "collision_pass": true,
+      "route_policy": "direct",
+      "planned_poses": 33,
+      "mesh_samples": 33,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "intersections": [],
+      "angle_fk_error_deg": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "wrist_fk_error_mm": {
+        "L": 0.00013514129182113003,
+        "R": 0.0002436009455363723
+      },
+      "thumb_behind_mcp_mm": {
+        "L": -10.45931875705719,
+        "R": -9.880229830741882
+      },
+      "planning_ms": 4396.5122000008705,
+      "contacts": {
+        "L": {
+          "surface": "garment",
+          "location_m": [
+            0.1251198649406433,
+            -0.05685020983219147,
+            1.125188946723938
+          ],
+          "palm_m": [
+            0.13435381650924683,
+            -0.06069766357541084,
+            1.1251977682113647
+          ],
+          "palm_gap_mm": 8.877770917024463,
+          "patch_depth_mm": 0.0,
+          "patch_points_near": 3,
+          "finger_probe_gaps_mm": [
+            24.67737626284361,
+            25.5350221414119,
+            32.715690322220325,
+            40.87870521470904,
+            42.74293780326843,
+            54.62407972663641,
+            62.468117102980614,
+            null,
+            40.41254287585616,
+            51.80604197084904,
+            59.09978086128831,
+            null,
+            28.13236741349101,
+            36.76750836893916,
+            43.456390500068665,
+            50.198569893836975,
+            15.33182105049491,
+            18.3598343282938,
+            22.432047873735428,
+            28.418221976608038
+          ],
+          "palm_angle_deg": 6.886095549029775,
+          "finger_angle_deg": 5.857622312395357,
+          "surface_error_mm": 3.2817001451490433,
+          "wrist_m": [
+            0.15820235013961792,
+            -0.026587821543216705,
+            1.145520567893982
+          ],
+          "elbow_m": [
+            0.2793194651603699,
+            0.09027773141860962,
+            1.3097997903823853
+          ],
+          "elbow": 108.83112091414846,
+          "twist": 75.0,
+          "wrist": -24.27872274865608,
+          "dev": -17.482637793014575,
+          "target_wrist_error_mm": 7.000029639003782
+        },
+        "R": {
+          "surface": "garment",
+          "location_m": [
+            -0.11446300148963928,
+            -0.05365315079689026,
+            1.125188946723938
+          ],
+          "palm_m": [
+            -0.1349654197692871,
+            -0.06246621161699295,
+            1.127564787864685
+          ],
+          "palm_gap_mm": 21.493253181688488,
+          "patch_depth_mm": 0.0,
+          "patch_points_near": 0,
+          "finger_probe_gaps_mm": [
+            26.12581243738532,
+            29.079540399834514,
+            34.677054500207305,
+            42.87764732725918,
+            47.989311860874295,
+            51.00462306290865,
+            null,
+            null,
+            45.67734710872173,
+            57.87964118644595,
+            null,
+            null,
+            32.54246758297086,
+            42.39175375550985,
+            49.416333669796586,
+            56.98043340817094,
+            7.637523463927209,
+            23.048096802085638,
+            27.489110128954053,
+            33.95174606703222
+          ],
+          "palm_angle_deg": 4.318288491884419,
+          "finger_angle_deg": 6.422266367117494,
+          "surface_error_mm": 4.217360926566182,
+          "wrist_m": [
+            -0.15871715545654297,
+            -0.028084762394428253,
+            1.1475403308868408
+          ],
+          "elbow_m": [
+            -0.2794465124607086,
+            0.0908646434545517,
+            1.3106048107147217
+          ],
+          "elbow": 109.34986695142176,
+          "twist": 75.0,
+          "wrist": -24.234957444298786,
+          "dev": -17.48833957000215,
+          "target_wrist_error_mm": 20.000035854286274
+        }
+      }
+    },
+    {
+      "case": "across_L",
+      "target_sides": [
+        "L"
+      ],
+      "pose_status": "ANATOMICAL CONTACT",
+      "technical_pose_pass": true,
+      "collision_pass": true,
+      "route_policy": "direct",
+      "planned_poses": 33,
+      "mesh_samples": 33,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "intersections": [],
+      "angle_fk_error_deg": {
+        "L": 0.0
+      },
+      "wrist_fk_error_mm": {
+        "L": 2.9802322387695312e-05
+      },
+      "thumb_behind_mcp_mm": {
+        "L": 27.6719331741333
+      },
+      "planning_ms": 2735.615500001586,
+      "contacts": {
+        "L": {
+          "surface": "garment",
+          "location_m": [
+            -0.09071315824985504,
+            -0.14108258485794067,
+            1.3203493356704712
+          ],
+          "palm_m": [
+            -0.09690960496664047,
+            -0.1506536304950714,
+            1.3181231021881104
+          ],
+          "palm_gap_mm": 8.988211397081614,
+          "patch_depth_mm": 0.0,
+          "patch_points_near": 3,
+          "finger_probe_gaps_mm": [
+            28.806908521801233,
+            33.55923620983958,
+            36.5604585967958,
+            42.15860553085804,
+            36.751022562384605,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "palm_angle_deg": 3.332722717059433,
+          "finger_angle_deg": 9.55090196455989,
+          "surface_error_mm": 6.86330352089845,
+          "wrist_m": [
+            -0.06249047815799713,
+            -0.1813775897026062,
+            1.3221988677978516
+          ],
+          "elbow_m": [
+            0.16787715256214142,
+            -0.20252569019794464,
+            1.364603042602539
+          ],
+          "elbow": 110.71430652115853,
+          "twist": 35.749865814017,
+          "wrist": 18.514107286284514,
+          "dev": -18.282216948712623,
+          "target_wrist_error_mm": 6.999952916533697
+        }
+      }
+    },
+    {
+      "case": "across_R",
+      "target_sides": [
+        "R"
+      ],
+      "pose_status": "ANATOMICAL CONTACT",
+      "technical_pose_pass": true,
+      "collision_pass": true,
+      "route_policy": "direct",
+      "planned_poses": 33,
+      "mesh_samples": 33,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "intersections": [],
+      "angle_fk_error_deg": {
+        "R": 0.0
+      },
+      "wrist_fk_error_mm": {
+        "R": 4.712160915387242e-05
+      },
+      "thumb_behind_mcp_mm": {
+        "R": 27.672015130519867
+      },
+      "planning_ms": 2558.057199996256,
+      "contacts": {
+        "R": {
+          "surface": "garment",
+          "location_m": [
+            0.09071317315101624,
+            -0.14108261466026306,
+            1.3203493356704712
+          ],
+          "palm_m": [
+            0.09690956026315689,
+            -0.1506536602973938,
+            1.3181231021881104
+          ],
+          "palm_gap_mm": 8.988240966573358,
+          "patch_depth_mm": 0.0,
+          "patch_points_near": 3,
+          "finger_probe_gaps_mm": [
+            28.806974180042744,
+            33.55927998200059,
+            36.560452077537775,
+            42.158640921115875,
+            36.75093641504645,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "palm_angle_deg": 3.332722717059433,
+          "finger_angle_deg": 9.55090196455989,
+          "surface_error_mm": 6.863289474231745,
+          "wrist_m": [
+            0.062490448355674744,
+            -0.1813776195049286,
+            1.3221988677978516
+          ],
+          "elbow_m": [
+            -0.167877197265625,
+            -0.20252567529678345,
+            1.364603042602539
+          ],
+          "elbow": 110.71430652115853,
+          "twist": 35.74989654986827,
+          "wrist": 18.514098158827657,
+          "dev": -18.282217670339946,
+          "target_wrist_error_mm": 6.999951292424903
+        }
+      }
+    },
+    {
+      "case": "across_LR",
+      "target_sides": [
+        "L",
+        "R"
+      ],
+      "pose_status": "UNREACHABLE",
+      "technical_pose_pass": false,
+      "collision_pass": true,
+      "route_policy": "anatomical",
+      "planned_poses": 1,
+      "mesh_samples": 1,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "intersections": [],
+      "angle_fk_error_deg": {},
+      "wrist_fk_error_mm": {},
+      "thumb_behind_mcp_mm": {},
+      "planning_ms": 2262.1791000055964,
+      "contacts": {}
+    },
+    {
+      "case": "skirt_L",
+      "target_sides": [
+        "L"
+      ],
+      "pose_status": "ANATOMICAL CONTACT",
+      "technical_pose_pass": true,
+      "collision_pass": true,
+      "route_policy": "direct",
+      "planned_poses": 31,
+      "mesh_samples": 31,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "intersections": [],
+      "angle_fk_error_deg": {
+        "L": 0.0
+      },
+      "wrist_fk_error_mm": {
+        "L": 4.012260442327338e-05
+      },
+      "thumb_behind_mcp_mm": {
+        "L": -16.99669659137726
+      },
+      "planning_ms": 2682.0623999956297,
+      "contacts": {
+        "L": {
+          "surface": "garment",
+          "location_m": [
+            0.0937800258398056,
+            -0.14604401588439941,
+            0.9891889691352844
+          ],
+          "palm_m": [
+            0.09578710049390793,
+            -0.15441972017288208,
+            0.9916824102401733
+          ],
+          "palm_gap_mm": 9.017886535730213,
+          "patch_depth_mm": 0.0,
+          "patch_points_near": 4,
+          "finger_probe_gaps_mm": [
+            22.880106349475682,
+            53.301187232136726,
+            57.59706301614642,
+            63.759980257600546,
+            19.7207621531561,
+            18.542652833275497,
+            16.89513644669205,
+            21.16670284885913,
+            16.83225214947015,
+            23.08530092705041,
+            21.52909862343222,
+            25.82538709975779,
+            14.510449022054672,
+            13.841135310940444,
+            12.579301313962787,
+            17.023982480168343,
+            9.903142461553216,
+            8.717991295270622,
+            7.415623986162245,
+            11.9886418688111
+          ],
+          "palm_angle_deg": 0.2712420464647066,
+          "finger_angle_deg": 1.3466839593807902,
+          "surface_error_mm": 1.09847247648891,
+          "wrist_m": [
+            0.09618296474218369,
+            -0.15237011015415192,
+            1.037952184677124
+          ],
+          "elbow_m": [
+            0.20852330327033997,
+            -0.08792884647846222,
+            1.2342722415924072
+          ],
+          "elbow": 58.82358354738746,
+          "twist": 55.89829548815657,
+          "wrist": -9.975360662643505,
+          "dev": 31.5830998088922,
+          "target_wrist_error_mm": 7.000064832963057
+        }
+      }
+    },
+    {
+      "case": "skirt_R",
+      "target_sides": [
+        "R"
+      ],
+      "pose_status": "ANATOMICAL CONTACT",
+      "technical_pose_pass": true,
+      "collision_pass": true,
+      "route_policy": "direct",
+      "planned_poses": 31,
+      "mesh_samples": 31,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "intersections": [],
+      "angle_fk_error_deg": {
+        "R": 0.0
+      },
+      "wrist_fk_error_mm": {
+        "R": 0.0001210576058124894
+      },
+      "thumb_behind_mcp_mm": {
+        "R": -16.99669659137726
+      },
+      "planning_ms": 2584.318000001076,
+      "contacts": {
+        "R": {
+          "surface": "garment",
+          "location_m": [
+            -0.09377999603748322,
+            -0.14604398608207703,
+            0.9891889691352844
+          ],
+          "palm_m": [
+            -0.09578710794448853,
+            -0.15441972017288208,
+            0.9916824102401733
+          ],
+          "palm_gap_mm": 9.01788956252858,
+          "patch_depth_mm": 0.0,
+          "patch_points_near": 4,
+          "finger_probe_gaps_mm": [
+            22.880105185322464,
+            53.30116814002395,
+            57.59701132774353,
+            63.759945333004,
+            19.72082385327667,
+            18.542675650678575,
+            16.89516461919993,
+            21.166746970266104,
+            16.832266352139413,
+            23.08531361632049,
+            21.529100253246725,
+            25.82541503943503,
+            14.510441804304719,
+            13.841115171089768,
+            12.579312431626022,
+            17.023970605805516,
+            9.90312424255535,
+            8.717973716557026,
+            7.4156325426883996,
+            11.988637445028871
+          ],
+          "palm_angle_deg": 0.2712420464647066,
+          "finger_angle_deg": 1.3466839593807902,
+          "surface_error_mm": 1.0984439254893619,
+          "wrist_m": [
+            -0.09618296474218369,
+            -0.15237009525299072,
+            1.037952184677124
+          ],
+          "elbow_m": [
+            -0.20852330327033997,
+            -0.08792883902788162,
+            1.2342722415924072
+          ],
+          "elbow": 58.82358354738746,
+          "twist": 55.89830573344033,
+          "wrist": -9.975358200131664,
+          "dev": 31.58310001608216,
+          "target_wrist_error_mm": 7.000088512047894
+        }
+      }
+    },
+    {
+      "case": "skirt_LR",
+      "target_sides": [
+        "L",
+        "R"
+      ],
+      "pose_status": "ANATOMICAL CONTACT",
+      "technical_pose_pass": true,
+      "collision_pass": true,
+      "route_policy": "direct",
+      "planned_poses": 31,
+      "mesh_samples": 31,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "intersections": [],
+      "angle_fk_error_deg": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "wrist_fk_error_mm": {
+        "L": 4.012260442327338e-05,
+        "R": 0.0001210576058124894
+      },
+      "thumb_behind_mcp_mm": {
+        "L": -16.99669659137726,
+        "R": -16.99669659137726
+      },
+      "planning_ms": 5315.6042000046,
+      "contacts": {
+        "L": {
+          "surface": "garment",
+          "location_m": [
+            0.0937800258398056,
+            -0.14604401588439941,
+            0.9891889691352844
+          ],
+          "palm_m": [
+            0.09578710049390793,
+            -0.15441972017288208,
+            0.9916824102401733
+          ],
+          "palm_gap_mm": 9.017886535730213,
+          "patch_depth_mm": 0.0,
+          "patch_points_near": 4,
+          "finger_probe_gaps_mm": [
+            22.880106349475682,
+            53.301187232136726,
+            57.59706301614642,
+            63.759980257600546,
+            19.7207621531561,
+            18.542652833275497,
+            16.89513644669205,
+            21.16670284885913,
+            16.83225214947015,
+            23.08530092705041,
+            21.52909862343222,
+            25.82538709975779,
+            14.510449022054672,
+            13.841135310940444,
+            12.579301313962787,
+            17.023982480168343,
+            9.903142461553216,
+            8.717991295270622,
+            7.415623986162245,
+            11.9886418688111
+          ],
+          "palm_angle_deg": 0.2712420464647066,
+          "finger_angle_deg": 1.3466839593807902,
+          "surface_error_mm": 1.09847247648891,
+          "wrist_m": [
+            0.09618296474218369,
+            -0.15237011015415192,
+            1.037952184677124
+          ],
+          "elbow_m": [
+            0.20852330327033997,
+            -0.08792884647846222,
+            1.2342722415924072
+          ],
+          "elbow": 58.82358354738746,
+          "twist": 55.89829548815657,
+          "wrist": -9.975360662643505,
+          "dev": 31.5830998088922,
+          "target_wrist_error_mm": 7.000064832963057
+        },
+        "R": {
+          "surface": "garment",
+          "location_m": [
+            -0.09377999603748322,
+            -0.14604398608207703,
+            0.9891889691352844
+          ],
+          "palm_m": [
+            -0.09578710794448853,
+            -0.15441972017288208,
+            0.9916824102401733
+          ],
+          "palm_gap_mm": 9.01788956252858,
+          "patch_depth_mm": 0.0,
+          "patch_points_near": 4,
+          "finger_probe_gaps_mm": [
+            22.880105185322464,
+            53.30116814002395,
+            57.59701132774353,
+            63.759945333004,
+            19.72082385327667,
+            18.542675650678575,
+            16.89516461919993,
+            21.166746970266104,
+            16.832266352139413,
+            23.08531361632049,
+            21.529100253246725,
+            25.82541503943503,
+            14.510441804304719,
+            13.841115171089768,
+            12.579312431626022,
+            17.023970605805516,
+            9.90312424255535,
+            8.717973716557026,
+            7.4156325426883996,
+            11.988637445028871
+          ],
+          "palm_angle_deg": 0.2712420464647066,
+          "finger_angle_deg": 1.3466839593807902,
+          "surface_error_mm": 1.0984439254893619,
+          "wrist_m": [
+            -0.09618296474218369,
+            -0.15237009525299072,
+            1.037952184677124
+          ],
+          "elbow_m": [
+            -0.20852330327033997,
+            -0.08792883902788162,
+            1.2342722415924072
+          ],
+          "elbow": 58.82358354738746,
+          "twist": 55.89830573344033,
+          "wrist": -9.975358200131664,
+          "dev": 31.58310001608216,
+          "target_wrist_error_mm": 7.000088512047894
+        }
+      }
+    },
+    {
+      "case": "waist_L",
+      "target_sides": [
+        "L"
+      ],
+      "pose_status": "UNREACHABLE",
+      "technical_pose_pass": false,
+      "collision_pass": true,
+      "route_policy": "anatomical",
+      "planned_poses": 1,
+      "mesh_samples": 1,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "intersections": [],
+      "angle_fk_error_deg": {},
+      "wrist_fk_error_mm": {},
+      "thumb_behind_mcp_mm": {},
+      "planning_ms": 5232.512599999609,
+      "contacts": {}
+    },
+    {
+      "case": "waist_R",
+      "target_sides": [
+        "R"
+      ],
+      "pose_status": "POSE INCOMPLETE",
+      "technical_pose_pass": false,
+      "collision_pass": true,
+      "route_policy": "direct",
+      "planned_poses": 38,
+      "mesh_samples": 38,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "intersections": [],
+      "angle_fk_error_deg": {
+        "R": 0.0
+      },
+      "wrist_fk_error_mm": {
+        "R": 0.0001273155770498146
+      },
+      "thumb_behind_mcp_mm": {
+        "R": -8.006051182746887
+      },
+      "planning_ms": 5966.493300002185,
+      "contacts": {
+        "R": {
+          "surface": "garment",
+          "location_m": [
+            -0.08881646394729614,
+            -0.07059179246425629,
+            1.1921498775482178
+          ],
+          "palm_m": [
+            -0.11874782294034958,
+            -0.08485215157270432,
+            1.1944407224655151
+          ],
+          "palm_gap_mm": 33.15120926708914,
+          "patch_depth_mm": 0.0,
+          "patch_points_near": 0,
+          "finger_probe_gaps_mm": [
+            29.854512631573016,
+            33.86527872135048,
+            4.770892023771012,
+            9.679258148935332,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            51.894566262490116,
+            null,
+            null,
+            null
+          ],
+          "palm_angle_deg": 3.153805057977303,
+          "finger_angle_deg": 0.7651502342233859,
+          "surface_error_mm": 1.1702202010387657,
+          "wrist_m": [
+            -0.14639487862586975,
+            -0.04971387982368469,
+            1.2065316438674927
+          ],
+          "elbow_m": [
+            -0.18569989502429962,
+            0.16820332407951355,
+            1.2857893705368042
+          ],
+          "elbow": 125.71489091974559,
+          "twist": 75.0,
+          "wrist": 13.061427098876036,
+          "dev": -4.083677897196829,
+          "target_wrist_error_mm": 30.99999991135748
+        }
+      }
+    },
+    {
+      "case": "waist_LR",
+      "target_sides": [
+        "L",
+        "R"
+      ],
+      "pose_status": "UNREACHABLE",
+      "technical_pose_pass": false,
+      "collision_pass": true,
+      "route_policy": "anatomical",
+      "planned_poses": 1,
+      "mesh_samples": 1,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "intersections": [],
+      "angle_fk_error_deg": {},
+      "wrist_fk_error_mm": {},
+      "thumb_behind_mcp_mm": {},
+      "planning_ms": 11964.61100000306,
+      "contacts": {}
+    },
+    {
+      "case": "pelvis_L",
+      "target_sides": [
+        "L"
+      ],
+      "pose_status": "ANATOMICAL CONTACT",
+      "technical_pose_pass": true,
+      "collision_pass": true,
+      "route_policy": "direct",
+      "planned_poses": 28,
+      "mesh_samples": 28,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "intersections": [],
+      "angle_fk_error_deg": {
+        "L": 0.0
+      },
+      "wrist_fk_error_mm": {
+        "L": 0.00012310379476739692
+      },
+      "thumb_behind_mcp_mm": {
+        "L": -20.692288875579834
+      },
+      "planning_ms": 4816.127199999755,
+      "contacts": {
+        "L": {
+          "surface": "garment",
+          "location_m": [
+            0.11681202054023743,
+            -0.0987464189529419,
+            1.0611889362335205
+          ],
+          "palm_m": [
+            0.12188174575567245,
+            -0.1052316203713417,
+            1.0648276805877686
+          ],
+          "palm_gap_mm": 8.999957470223308,
+          "patch_depth_mm": 0.0,
+          "patch_points_near": 4,
+          "finger_probe_gaps_mm": [
+            18.517505144700408,
+            23.59752473421395,
+            32.742150127887726,
+            40.389569476246834,
+            16.74445508979261,
+            19.614935852587223,
+            21.88291889615357,
+            27.45662396773696,
+            18.78459844738245,
+            20.987198688089848,
+            23.26250495389104,
+            29.22557992860675,
+            13.791463105008006,
+            15.161088900640607,
+            16.944139963015914,
+            22.526231594383717,
+            7.1249359752982855,
+            6.619930383749306,
+            7.041351986117661,
+            12.538917595520616
+          ],
+          "palm_angle_deg": 0.0,
+          "finger_angle_deg": 0.0,
+          "surface_error_mm": 9.646075499590092e-05,
+          "wrist_m": [
+            0.1334100067615509,
+            -0.08816100656986237,
+            1.1063119173049927
+          ],
+          "elbow_m": [
+            0.2801269292831421,
+            -0.02862098067998886,
+            1.2802190780639648
+          ],
+          "elbow": 93.59024363037118,
+          "twist": 59.07972247146852,
+          "wrist": -29.607394731144552,
+          "dev": 18.711620835046336,
+          "target_wrist_error_mm": 7.00002210321839
+        }
+      }
+    },
+    {
+      "case": "pelvis_R",
+      "target_sides": [
+        "R"
+      ],
+      "pose_status": "POSE INCOMPLETE",
+      "technical_pose_pass": false,
+      "collision_pass": true,
+      "route_policy": "direct",
+      "planned_poses": 28,
+      "mesh_samples": 28,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "intersections": [],
+      "angle_fk_error_deg": {
+        "R": 0.0
+      },
+      "wrist_fk_error_mm": {
+        "R": 8.024520884654676e-05
+      },
+      "thumb_behind_mcp_mm": {
+        "R": -20.692303776741028
+      },
+      "planning_ms": 5003.9426000003,
+      "contacts": {
+        "R": {
+          "surface": "garment",
+          "location_m": [
+            -0.11681205034255981,
+            -0.09874643385410309,
+            1.0611889362335205
+          ],
+          "palm_m": [
+            -0.1292046159505844,
+            -0.11459905654191971,
+            1.0700838565826416
+          ],
+          "palm_gap_mm": 22.0000131521374,
+          "patch_depth_mm": 0.0,
+          "patch_points_near": 0,
+          "finger_probe_gaps_mm": [
+            21.19047357700765,
+            36.5975615568459,
+            45.74225842952728,
+            53.38969826698303,
+            29.744485393166542,
+            32.61502739042044,
+            34.88305350765586,
+            40.4567732475698,
+            31.7847216501832,
+            33.987368922680616,
+            36.262632347643375,
+            42.22570639103651,
+            26.791528798639774,
+            28.161152731627226,
+            29.94420100003481,
+            35.52626632153988,
+            20.12495044618845,
+            19.620028557255864,
+            20.04139358177781,
+            25.538999121636152
+          ],
+          "palm_angle_deg": 0.0,
+          "finger_angle_deg": 0.0,
+          "surface_error_mm": 1.3104870244367316e-05,
+          "wrist_m": [
+            -0.14073285460472107,
+            -0.09752841293811798,
+            1.1115680932998657
+          ],
+          "elbow_m": [
+            -0.2831096053123474,
+            -0.02332073263823986,
+            1.2834304571151733
+          ],
+          "elbow": 94.01049150962372,
+          "twist": 61.11207940995224,
+          "wrist": -25.734250584924197,
+          "dev": 19.578902887928923,
+          "target_wrist_error_mm": 20.0000217571387
+        }
+      }
+    },
+    {
+      "case": "pelvis_LR",
+      "target_sides": [
+        "L",
+        "R"
+      ],
+      "pose_status": "POSE INCOMPLETE",
+      "technical_pose_pass": false,
+      "collision_pass": true,
+      "route_policy": "direct",
+      "planned_poses": 28,
+      "mesh_samples": 28,
+      "mesh_peak": {
+        "L:body": 0,
+        "L:clothing": 0,
+        "R:body": 0,
+        "R:clothing": 0,
+        "opposing limbs": 0
+      },
+      "intersections": [],
+      "angle_fk_error_deg": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "wrist_fk_error_mm": {
+        "L": 0.00012310379476739692,
+        "R": 8.024520884654676e-05
+      },
+      "thumb_behind_mcp_mm": {
+        "L": -20.692288875579834,
+        "R": -20.692303776741028
+      },
+      "planning_ms": 9985.667599998123,
+      "contacts": {
+        "L": {
+          "surface": "garment",
+          "location_m": [
+            0.11681202054023743,
+            -0.0987464189529419,
+            1.0611889362335205
+          ],
+          "palm_m": [
+            0.12188174575567245,
+            -0.1052316203713417,
+            1.0648276805877686
+          ],
+          "palm_gap_mm": 8.999957470223308,
+          "patch_depth_mm": 0.0,
+          "patch_points_near": 4,
+          "finger_probe_gaps_mm": [
+            18.517505144700408,
+            23.59752473421395,
+            32.742150127887726,
+            40.389569476246834,
+            16.74445508979261,
+            19.614935852587223,
+            21.88291889615357,
+            27.45662396773696,
+            18.78459844738245,
+            20.987198688089848,
+            23.26250495389104,
+            29.22557992860675,
+            13.791463105008006,
+            15.161088900640607,
+            16.944139963015914,
+            22.526231594383717,
+            7.1249359752982855,
+            6.619930383749306,
+            7.041351986117661,
+            12.538917595520616
+          ],
+          "palm_angle_deg": 0.0,
+          "finger_angle_deg": 0.0,
+          "surface_error_mm": 9.646075499590092e-05,
+          "wrist_m": [
+            0.1334100067615509,
+            -0.08816100656986237,
+            1.1063119173049927
+          ],
+          "elbow_m": [
+            0.2801269292831421,
+            -0.02862098067998886,
+            1.2802190780639648
+          ],
+          "elbow": 93.59024363037118,
+          "twist": 59.07972247146852,
+          "wrist": -29.607394731144552,
+          "dev": 18.711620835046336,
+          "target_wrist_error_mm": 7.00002210321839
+        },
+        "R": {
+          "surface": "garment",
+          "location_m": [
+            -0.11681205034255981,
+            -0.09874643385410309,
+            1.0611889362335205
+          ],
+          "palm_m": [
+            -0.1292046159505844,
+            -0.11459905654191971,
+            1.0700838565826416
+          ],
+          "palm_gap_mm": 22.0000131521374,
+          "patch_depth_mm": 0.0,
+          "patch_points_near": 0,
+          "finger_probe_gaps_mm": [
+            21.19047357700765,
+            36.5975615568459,
+            45.74225842952728,
+            53.38969826698303,
+            29.744485393166542,
+            32.61502739042044,
+            34.88305350765586,
+            40.4567732475698,
+            31.7847216501832,
+            33.987368922680616,
+            36.262632347643375,
+            42.22570639103651,
+            26.791528798639774,
+            28.161152731627226,
+            29.94420100003481,
+            35.52626632153988,
+            20.12495044618845,
+            19.620028557255864,
+            20.04139358177781,
+            25.538999121636152
+          ],
+          "palm_angle_deg": 0.0,
+          "finger_angle_deg": 0.0,
+          "surface_error_mm": 1.3104870244367316e-05,
+          "wrist_m": [
+            -0.14073285460472107,
+            -0.09752841293811798,
+            1.1115680932998657
+          ],
+          "elbow_m": [
+            -0.2831096053123474,
+            -0.02332073263823986,
+            1.2834304571151733
+          ],
+          "elbow": 94.01049150962372,
+          "twist": 61.11207940995224,
+          "wrist": -25.734250584924197,
+          "dev": 19.578902887928923,
+          "target_wrist_error_mm": 20.0000217571387
+        }
+      }
+    },
+    {
+      "case": "skirt_unseen",
+      "pose_status": "UNREACHABLE",
+      "collision_pass": true,
+      "technical_pose_pass": false,
+      "mesh_samples": 1,
+      "intersections": [],
+      "contacts": {},
+      "planning_ms": 3275.542499999574
+    },
+    {
+      "case": "across_unseen",
+      "pose_status": "UNREACHABLE",
+      "collision_pass": true,
+      "technical_pose_pass": false,
+      "mesh_samples": 1,
+      "intersections": [],
+      "contacts": {},
+      "planning_ms": 2979.7231999982614
+    },
+    {
+      "case": "pelvis_unseen",
+      "pose_status": "POSE INCOMPLETE",
+      "collision_pass": true,
+      "technical_pose_pass": false,
+      "mesh_samples": 28,
+      "intersections": [],
+      "contacts": {
+        "R": {
+          "surface": "garment",
+          "location_m": [
+            -0.0990990698337555,
+            -0.1031060516834259,
+            1.0691889524459839
+          ],
+          "palm_m": [
+            -0.11550985276699066,
+            -0.1300361305475235,
+            1.0789077281951904
+          ],
+          "palm_gap_mm": 32.99989900551736,
+          "patch_depth_mm": 0.0,
+          "patch_points_near": 0,
+          "finger_probe_gaps_mm": [
+            34.52137880958617,
+            47.254669945687056,
+            54.46574231609702,
+            61.56201846897602,
+            32.15531725436449,
+            27.989708818495274,
+            29.099922627210617,
+            32.61360642500222,
+            33.23419624939561,
+            27.888967655599117,
+            23.37802527472377,
+            27.648544404655695,
+            29.6796599868685,
+            23.34873052313924,
+            17.864982946775854,
+            21.00424189120531,
+            23.767639184370637,
+            17.75599573738873,
+            13.038806733675301,
+            16.058431705459952
+          ],
+          "palm_angle_deg": 0.0,
+          "finger_angle_deg": 0.0,
+          "surface_error_mm": 0.00011187118716378527,
+          "wrist_m": [
+            -0.12998217344284058,
+            -0.11925966292619705,
+            1.121565341949463
+          ],
+          "elbow_m": [
+            -0.2777636647224426,
+            -0.019356777891516685,
+            1.274845004081726
+          ],
+          "elbow": 94.91539595200203,
+          "twist": 67.74922694345476,
+          "wrist": -10.12870779381264,
+          "dev": 26.215280317600683,
+          "target_wrist_error_mm": 30.999967928666315
+        }
+      },
+      "planning_ms": 3295.1501999996253
+    }
+  ],
+  "rest": {
+    "baseline": "REACHED",
+    "candidate": "REACHED",
+    "expected": "REACHED",
+    "max_evaluated_mesh_error_m": 0.0,
+    "pass": true
+  },
+  "asset": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\BlackPrince\\staging\\M1.1-C-R1\\BlackPrince_MovementLab.blend",
+  "reviews": "Owner NOT TESTED",
+  "diagnostic": {
+    "handling_off": {
+      "status": "COMPARISON PENETRATION",
+      "samples": 19,
+      "intersecting": 6
+    },
+    "handling_on": {
+      "status": "LIMITED",
+      "samples": 21,
+      "intersecting": 0
+    },
+    "pass": true
+  },
+  "pose_statuses": {
+    "ANATOMICAL REACH": 3,
+    "ANATOMICAL CONTACT": 7,
+    "POSE INCOMPLETE": 6,
+    "UNREACHABLE": 5
+  },
+  "technical_pose_passes": 9,
+  "collision_cases_with_intersection": [
+    "rear_LR"
+  ],
+  "no_motion_cases": [
+    "across_LR",
+    "waist_L",
+    "waist_LR"
+  ]
+}

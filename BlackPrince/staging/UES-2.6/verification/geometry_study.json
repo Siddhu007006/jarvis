@@ -1,0 +1,61 @@
+{
+  "master_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+  "projected_cheek_triangles": 286,
+  "method": "Signed depth displacement integrated over bind XZ triangle area, not closed tissue volume",
+  "cases": {
+    "eye_only": {
+      "patch_area_ratio_p05": 0.5838775038719177,
+      "patch_area_ratio_p95": 1.3118066787719727,
+      "cheek_mean_depth_mm": 0.5622068643569946,
+      "mouth_peak_delta_mm": 0.0,
+      "eye_rim_overlap_candidates": 154,
+      "non_adjacent_face_overlap_candidates": 233,
+      "projected_cheek_displacement_integral_mm3": 18.728944778442383
+    },
+    "face_only": {
+      "patch_area_ratio_p05": 0.9560757875442505,
+      "patch_area_ratio_p95": 1.0624585151672363,
+      "cheek_mean_depth_mm": 0.23643027245998383,
+      "mouth_peak_delta_mm": 0.0,
+      "eye_rim_overlap_candidates": 36,
+      "non_adjacent_face_overlap_candidates": 380,
+      "projected_cheek_displacement_integral_mm3": -716.9900512695312
+    },
+    "face_and_eyes": {
+      "patch_area_ratio_p05": 0.5883699655532837,
+      "patch_area_ratio_p95": 1.347353458404541,
+      "cheek_mean_depth_mm": 0.7966794371604919,
+      "mouth_peak_delta_mm": 0.0,
+      "eye_rim_overlap_candidates": 145,
+      "non_adjacent_face_overlap_candidates": 220,
+      "projected_cheek_displacement_integral_mm3": -694.5267333984375
+    },
+    "cheek_raise": {
+      "patch_area_ratio_p05": 0.9232065677642822,
+      "patch_area_ratio_p95": 1.0342767238616943,
+      "cheek_mean_depth_mm": -0.39625266194343567,
+      "mouth_peak_delta_mm": 0.0,
+      "eye_rim_overlap_candidates": 58,
+      "non_adjacent_face_overlap_candidates": 376,
+      "projected_cheek_displacement_integral_mm3": 1177.1318359375
+    },
+    "cheek_compress": {
+      "patch_area_ratio_p05": 0.9676221013069153,
+      "patch_area_ratio_p95": 1.020033359527588,
+      "cheek_mean_depth_mm": 0.9434586763381958,
+      "mouth_peak_delta_mm": 0.0,
+      "eye_rim_overlap_candidates": 66,
+      "non_adjacent_face_overlap_candidates": 372,
+      "projected_cheek_displacement_integral_mm3": -2802.695068359375
+    },
+    "cheek_lateral": {
+      "patch_area_ratio_p05": 0.938391923904419,
+      "patch_area_ratio_p95": 1.0629369020462036,
+      "cheek_mean_depth_mm": 0.09434597194194794,
+      "mouth_peak_delta_mm": 0.0,
+      "eye_rim_overlap_candidates": 47,
+      "non_adjacent_face_overlap_candidates": 376,
+      "projected_cheek_displacement_integral_mm3": -280.2698059082031
+    }
+  }
+}

@@ -1,0 +1,390 @@
+{
+  "checks": {
+    "Pinned scratch file": true,
+    "Enable existing Lab integration": true,
+    "One pose authority": true,
+    "Skin mode hides clothing": true,
+    "Clothing mode hides skin": true,
+    "Full view restores visibility": true,
+    "Start wrist": true,
+    "Visible evaluated movement wrist": true,
+    "Record isolated note wrist": true,
+    "Start ankle": true,
+    "Visible evaluated movement ankle": true,
+    "Record isolated note ankle": true,
+    "Start cervical": true,
+    "Visible evaluated movement cervical": true,
+    "Record isolated note cervical": true,
+    "Start combined": true,
+    "Read orthographic patch coverage combined": true,
+    "Visible evaluated movement combined": true,
+    "Record isolated note combined": true,
+    "Start constraint": true,
+    "Compiled anatomical command obeyed motor plane": true,
+    "Record isolated note constraint": true,
+    "Start witness": true,
+    "Read orthographic patch coverage witness": true,
+    "Visible evaluated movement witness": true,
+    "Pose driven witness weight": true,
+    "Localized reversible corrective": true,
+    "Off toggle removes scratch shape": true,
+    "On toggle drives already posed wrist": true,
+    "Record isolated note witness": true,
+    "Axes overlay drew": true,
+    "Return to bind": true,
+    "Restore legacy and remove scratch witness": true,
+    "Save confined to scratch": true
+  },
+  "error": null,
+  "native": true,
+  "scratch": "C:\\Users\\Siddharth Reddy\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{461f3e0b-0aef-4085-8c2a-868cb39941af}\\Temp\\blackprince-ues20-0ru8vr9b",
+  "metrics": {
+    "wrist": {
+      "vertices": 339,
+      "triangles": 487,
+      "open_boundary_edges": 173,
+      "nonmanifold_edges": 0,
+      "oriented_closed_surface": false,
+      "max_displacement_m": 0.003327790887351488,
+      "p95_displacement_m": 0.003138550256448012,
+      "edge_ratio_min": 0.9653823968551682,
+      "edge_ratio_max": 1.0292010389932376,
+      "area_change_m2": -5.462610122702199e-06,
+      "collapsed_triangles": 0,
+      "normal_reversal_candidates": 0,
+      "projected_extent_delta_m": {
+        "front_xz": [
+          0.0002015829086303711,
+          0.0
+        ],
+        "side_yz": [
+          -0.0009845979511737823,
+          0.0
+        ]
+      },
+      "signed_enclosed_volume_change_ratio": null,
+      "coincident_vertex_candidates": {
+        "pair_count": 66,
+        "max_gap_m": 0.0,
+        "max_added_gap_m": 0.0
+      },
+      "sample_ms": 1.6515999996045139,
+      "distinct_pose_revisions": 36,
+      "sample_count": 36,
+      "motor_feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "ae13959a942f4c459321e7673bae69e5",
+        "status": "reached",
+        "pose_revision": 108,
+        "timestamp_ns": 5606426683300,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.left_hand",
+            "position_m": null,
+            "orientation_rad": 0.0
+          }
+        ],
+        "clearance": [],
+        "reason": ""
+      }
+    },
+    "ankle": {
+      "vertices": 182,
+      "triangles": 260,
+      "open_boundary_edges": 100,
+      "nonmanifold_edges": 0,
+      "oriented_closed_surface": false,
+      "max_displacement_m": 0.005465947973831578,
+      "p95_displacement_m": 0.005298055490106922,
+      "edge_ratio_min": 0.7955042694171839,
+      "edge_ratio_max": 1.1423263596178155,
+      "area_change_m2": -8.381655845638881e-05,
+      "collapsed_triangles": 0,
+      "normal_reversal_candidates": 0,
+      "projected_extent_delta_m": {
+        "front_xz": [
+          -3.725290298461914e-09,
+          -0.004049304872751236
+        ],
+        "side_yz": [
+          0.0020563751459121704,
+          -0.004049304872751236
+        ]
+      },
+      "signed_enclosed_volume_change_ratio": null,
+      "coincident_vertex_candidates": {
+        "pair_count": 3,
+        "max_gap_m": 0.0,
+        "max_added_gap_m": 0.0
+      },
+      "sample_ms": 1.5493000000788015,
+      "distinct_pose_revisions": 45,
+      "sample_count": 45,
+      "motor_feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "d23018a3e9cf4cc899a2f5c8e78763c0",
+        "status": "reached",
+        "pose_revision": 240,
+        "timestamp_ns": 5611231382500,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.left_foot",
+            "position_m": null,
+            "orientation_rad": 0.0
+          }
+        ],
+        "clearance": [],
+        "reason": ""
+      }
+    },
+    "cervical": {
+      "vertices": 3283,
+      "triangles": 5582,
+      "open_boundary_edges": 946,
+      "nonmanifold_edges": 0,
+      "oriented_closed_surface": false,
+      "max_displacement_m": 0.015713591302250498,
+      "p95_displacement_m": 0.01083734208417478,
+      "edge_ratio_min": 0.9256116214796595,
+      "edge_ratio_max": 1.0701036711319993,
+      "area_change_m2": -1.255182654616454e-05,
+      "collapsed_triangles": 0,
+      "normal_reversal_candidates": 0,
+      "projected_extent_delta_m": {
+        "front_xz": [
+          0.0,
+          0.004354357719421387
+        ],
+        "side_yz": [
+          0.006531849503517151,
+          0.004354357719421387
+        ]
+      },
+      "signed_enclosed_volume_change_ratio": null,
+      "coincident_vertex_candidates": {
+        "pair_count": 296,
+        "max_gap_m": 0.0,
+        "max_added_gap_m": 0.0
+      },
+      "sample_ms": 3.7001999999120017,
+      "distinct_pose_revisions": 43,
+      "sample_count": 43,
+      "motor_feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "90d4b02216514f13ab72228bb27d7d47",
+        "status": "reached",
+        "pose_revision": 367,
+        "timestamp_ns": 5615998059000,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.head",
+            "position_m": null,
+            "orientation_rad": 0.0
+          },
+          {
+            "segment": "joint.neck",
+            "position_m": null,
+            "orientation_rad": 0.0
+          }
+        ],
+        "clearance": [],
+        "reason": ""
+      }
+    },
+    "combined": {
+      "vertices": 339,
+      "triangles": 487,
+      "open_boundary_edges": 173,
+      "nonmanifold_edges": 0,
+      "oriented_closed_surface": false,
+      "max_displacement_m": 0.005327616766083348,
+      "p95_displacement_m": 0.004974697059830551,
+      "edge_ratio_min": 0.9461743025705581,
+      "edge_ratio_max": 1.0409391783333244,
+      "area_change_m2": -1.4408102466305909e-05,
+      "collapsed_triangles": 0,
+      "normal_reversal_candidates": 0,
+      "projected_extent_delta_m": {
+        "front_xz": [
+          0.00038939714431762695,
+          0.0
+        ],
+        "side_yz": [
+          -0.0006993375718593597,
+          0.0
+        ]
+      },
+      "signed_enclosed_volume_change_ratio": null,
+      "coincident_vertex_candidates": {
+        "pair_count": 66,
+        "max_gap_m": 0.0,
+        "max_added_gap_m": 0.0
+      },
+      "sample_ms": 2.1146999997654348,
+      "distinct_pose_revisions": 13,
+      "sample_count": 13,
+      "motor_feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "1729c1c1ebc145699affbd6f6f9c322c",
+        "status": "reached",
+        "pose_revision": 402,
+        "timestamp_ns": 5617396991300,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.left_hand",
+            "position_m": null,
+            "orientation_rad": 0.0
+          },
+          {
+            "segment": "joint.right_hand",
+            "position_m": null,
+            "orientation_rad": 0.0
+          }
+        ],
+        "clearance": [],
+        "reason": ""
+      },
+      "orthographic_patch_silhouettes": {
+        "resolution": 96,
+        "views": {
+          "front_xz": {
+            "reference_pixels": 1538,
+            "pose_pixels": 1531,
+            "iou": 0.9326196473551638
+          },
+          "side_yz": {
+            "reference_pixels": 2143,
+            "pose_pixels": 2194,
+            "iou": 0.7516155088852988
+          }
+        }
+      },
+      "deep_measurement_ms": 280.4710000000341
+    },
+    "constraint": {
+      "vertices": 182,
+      "triangles": 260,
+      "open_boundary_edges": 100,
+      "nonmanifold_edges": 0,
+      "oriented_closed_surface": false,
+      "max_displacement_m": 0.0,
+      "p95_displacement_m": 0.0,
+      "edge_ratio_min": 1.0,
+      "edge_ratio_max": 1.0,
+      "area_change_m2": 0.0,
+      "collapsed_triangles": 0,
+      "normal_reversal_candidates": 0,
+      "projected_extent_delta_m": {
+        "front_xz": [
+          0.0,
+          0.0
+        ],
+        "side_yz": [
+          0.0,
+          0.0
+        ]
+      },
+      "signed_enclosed_volume_change_ratio": null,
+      "coincident_vertex_candidates": {
+        "pair_count": 3,
+        "max_gap_m": 0.0,
+        "max_added_gap_m": 0.0
+      },
+      "sample_ms": 1.333399999566609,
+      "distinct_pose_revisions": 1,
+      "sample_count": 1,
+      "motor_feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "0aec1597196f47518387b3c525814bc4",
+        "status": "unreachable",
+        "pose_revision": 403,
+        "timestamp_ns": 5617967702000,
+        "progress": 0.0,
+        "residuals": [
+          {
+            "segment": "joint.right_foot",
+            "position_m": null,
+            "orientation_rad": 0.0
+          }
+        ],
+        "clearance": [],
+        "reason": "blocked by diagnostic obstacle at path endpoint (-0.002094 m)"
+      }
+    },
+    "witness": {
+      "vertices": 339,
+      "triangles": 487,
+      "open_boundary_edges": 173,
+      "nonmanifold_edges": 0,
+      "oriented_closed_surface": false,
+      "max_displacement_m": 0.006741407720675701,
+      "p95_displacement_m": 0.006304935241327421,
+      "edge_ratio_min": 0.3429420293457673,
+      "edge_ratio_max": 2.4868427055300066,
+      "area_change_m2": 0.0002649531992434935,
+      "collapsed_triangles": 0,
+      "normal_reversal_candidates": 2,
+      "projected_extent_delta_m": {
+        "front_xz": [
+          0.0004673004150390625,
+          0.00027954578399658203
+        ],
+        "side_yz": [
+          0.00029916316270828247,
+          0.00027954578399658203
+        ]
+      },
+      "signed_enclosed_volume_change_ratio": null,
+      "coincident_vertex_candidates": {
+        "pair_count": 66,
+        "max_gap_m": 2.3914506641631306e-07,
+        "max_added_gap_m": 2.3914506641631306e-07
+      },
+      "sample_ms": 2.1526999998968677,
+      "distinct_pose_revisions": 15,
+      "sample_count": 15,
+      "motor_feedback": {
+        "schema": "mk37.ues.motion_feedback/1",
+        "command_id": "87534c7f66b64ac298816105eca123d6",
+        "status": "reached",
+        "pose_revision": 444,
+        "timestamp_ns": 5619754406900,
+        "progress": 1.0,
+        "residuals": [
+          {
+            "segment": "joint.left_hand",
+            "position_m": null,
+            "orientation_rad": 0.0
+          }
+        ],
+        "clearance": [],
+        "reason": ""
+      },
+      "orthographic_patch_silhouettes": {
+        "resolution": 96,
+        "views": {
+          "front_xz": {
+            "reference_pixels": 1540,
+            "pose_pixels": 1559,
+            "iou": 0.9059040590405905
+          },
+          "side_yz": {
+            "reference_pixels": 2151,
+            "pose_pixels": 2291,
+            "iou": 0.6928353658536586
+          }
+        }
+      },
+      "deep_measurement_ms": 224.54539999944245,
+      "corrective": {
+        "supported": 250,
+        "affected": 250,
+        "max_effect_m": 0.0006002050940878689
+      }
+    }
+  }
+}

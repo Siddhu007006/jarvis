@@ -1,0 +1,384 @@
+{
+  "owner_path": "staging\\UES-2.6\\owner\\ues26-f50ef086c47c4d24818ae6a2e64080bd.json",
+  "owner_sha256": "115f5b7a4ce15c2b0043ca652bba444c0f2fdd9d9e3ca93fb73139da27db4e69",
+  "publication_sha256": "1eae58ddf4c368225f0d3f708cd07a4ed52358010858d1173cd6bb2b2a719286",
+  "owner_saved": [
+    {
+      "case": "brow_raise",
+      "verdict": "PASS",
+      "revision": 139,
+      "corrective_enabled": true,
+      "segments": [
+        {
+          "command_id": "5dbc2ee7c69944298ab9c5fa1c06e52c",
+          "requested": {
+            "left": {
+              "inner_raise": 0.95,
+              "outer_raise": 0.0,
+              "brow_lower": 0.0,
+              "brow_draw": 0.0,
+              "cheek_raise": 0.0,
+              "orbital_tighten": 0.0,
+              "cheek_compress": 0.0,
+              "cheek_lateral": 0.0,
+              "nose_wrinkle": 0.0
+            },
+            "right": {
+              "inner_raise": 0.95,
+              "outer_raise": 0.0,
+              "brow_lower": 0.0,
+              "brow_draw": 0.0,
+              "cheek_raise": 0.0,
+              "orbital_tighten": 0.0,
+              "cheek_compress": 0.0,
+              "cheek_lateral": 0.0,
+              "nose_wrinkle": 0.0
+            }
+          },
+          "motor_achieved": {
+            "left": {
+              "inner_raise": 0.9499999999999998,
+              "outer_raise": 0.0,
+              "brow_lower": 0.0,
+              "brow_draw": 0.0,
+              "cheek_raise": 0.0,
+              "orbital_tighten": 0.0,
+              "cheek_compress": 0.0,
+              "cheek_lateral": 0.0,
+              "nose_wrinkle": 0.0
+            },
+            "right": {
+              "inner_raise": 0.9499999999999998,
+              "outer_raise": 0.0,
+              "brow_lower": 0.0,
+              "brow_draw": 0.0,
+              "cheek_raise": 0.0,
+              "orbital_tighten": 0.0,
+              "cheek_compress": 0.0,
+              "cheek_lateral": 0.0,
+              "nose_wrinkle": 0.0
+            }
+          },
+          "resolved": {
+            "left": {
+              "inner_raise": 0.9499999999999998,
+              "outer_raise": 0.0,
+              "brow_lower": 0.0,
+              "brow_draw": 0.0,
+              "cheek_raise": 0.0,
+              "orbital_tighten": 0.0,
+              "cheek_compress": 0.0,
+              "cheek_lateral": 0.0,
+              "nose_wrinkle": 0.0
+            },
+            "right": {
+              "inner_raise": 0.9499999999999998,
+              "outer_raise": 0.0,
+              "brow_lower": 0.0,
+              "brow_draw": 0.0,
+              "cheek_raise": 0.0,
+              "orbital_tighten": 0.0,
+              "cheek_compress": 0.0,
+              "cheek_lateral": 0.0,
+              "nose_wrinkle": 0.0
+            }
+          },
+          "max_intensity_error": 1.1102230246251565e-16,
+          "local_peak_mm": 2.837059736251831
+        },
+        {
+          "command_id": "d36b5b384f1345ec9412d79b1cec1524",
+          "requested": {
+            "left": {
+              "inner_raise": 0.0,
+              "outer_raise": 0.95,
+              "brow_lower": 0.0,
+              "brow_draw": 0.0,
+              "cheek_raise": 0.0,
+              "orbital_tighten": 0.0,
+              "cheek_compress": 0.0,
+              "cheek_lateral": 0.0,
+              "nose_wrinkle": 0.0
+            },
+            "right": {
+              "inner_raise": 0.0,
+              "outer_raise": 0.95,
+              "brow_lower": 0.0,
+              "brow_draw": 0.0,
+              "cheek_raise": 0.0,
+              "orbital_tighten": 0.0,
+              "cheek_compress": 0.0,
+              "cheek_lateral": 0.0,
+              "nose_wrinkle": 0.0
+            }
+          },
+          "motor_achieved": {
+            "left": {
+              "inner_raise": 0.0,
+              "outer_raise": 0.9499999999999998,
+              "brow_lower": 0.0,
+              "brow_draw": 0.0,
+              "cheek_raise": 0.0,
+              "orbital_tighten": 0.0,
+              "cheek_compress": 0.0,
+              "cheek_lateral": 0.0,
+              "nose_wrinkle": 0.0
+            },
+            "right": {
+              "inner_raise": 0.0,
+              "outer_raise": 0.9499999999999998,
+              "brow_lower": 0.0,
+              "brow_draw": 0.0,
+              "cheek_raise": 0.0,
+              "orbital_tighten": 0.0,
+              "cheek_compress": 0.0,
+              "cheek_lateral": 0.0,
+              "nose_wrinkle": 0.0
+            }
+          },
+          "resolved": {
+            "left": {
+              "inner_raise": 0.0,
+              "outer_raise": 0.9499999999999998,
+              "brow_lower": 0.0,
+              "brow_draw": 0.0,
+              "cheek_raise": 0.0,
+              "orbital_tighten": 0.0,
+              "cheek_compress": 0.0,
+              "cheek_lateral": 0.0,
+              "nose_wrinkle": 0.0
+            },
+            "right": {
+              "inner_raise": 0.0,
+              "outer_raise": 0.9499999999999998,
+              "brow_lower": 0.0,
+              "brow_draw": 0.0,
+              "cheek_raise": 0.0,
+              "orbital_tighten": 0.0,
+              "cheek_compress": 0.0,
+              "cheek_lateral": 0.0,
+              "nose_wrinkle": 0.0
+            }
+          },
+          "max_intensity_error": 1.1102230246251565e-16,
+          "local_peak_mm": 2.9273805618286133
+        },
+        {
+          "command_id": "f5e9aa6f6e964e599df2d3989963bfa4",
+          "requested": {
+            "left": {
+              "inner_raise": 0.86,
+              "outer_raise": 0.0,
+              "brow_lower": 0.0,
+              "brow_draw": 0.0,
+              "cheek_raise": 0.0,
+              "orbital_tighten": 0.0,
+              "cheek_compress": 0.0,
+              "cheek_lateral": 0.0,
+              "nose_wrinkle": 0.0
+            },
+            "right": {
+              "inner_raise": 0.0,
+              "outer_raise": 0.86,
+              "brow_lower": 0.0,
+              "brow_draw": 0.0,
+              "cheek_raise": 0.0,
+              "orbital_tighten": 0.0,
+              "cheek_compress": 0.0,
+              "cheek_lateral": 0.0,
+              "nose_wrinkle": 0.0
+            }
+          },
+          "motor_achieved": {
+            "left": {
+              "inner_raise": 0.8600000000000004,
+              "outer_raise": 0.0,
+              "brow_lower": 0.0,
+              "brow_draw": 0.0,
+              "cheek_raise": 0.0,
+              "orbital_tighten": 0.0,
+              "cheek_compress": 0.0,
+              "cheek_lateral": 0.0,
+              "nose_wrinkle": 0.0
+            },
+            "right": {
+              "inner_raise": 0.0,
+              "outer_raise": 0.8600000000000004,
+              "brow_lower": 0.0,
+              "brow_draw": 0.0,
+              "cheek_raise": 0.0,
+              "orbital_tighten": 0.0,
+              "cheek_compress": 0.0,
+              "cheek_lateral": 0.0,
+              "nose_wrinkle": 0.0
+            }
+          },
+          "resolved": {
+            "left": {
+              "inner_raise": 0.8600000000000004,
+              "outer_raise": 0.0,
+              "brow_lower": 0.0,
+              "brow_draw": 0.0,
+              "cheek_raise": 0.0,
+              "orbital_tighten": 0.0,
+              "cheek_compress": 0.0,
+              "cheek_lateral": 0.0,
+              "nose_wrinkle": 0.0
+            },
+            "right": {
+              "inner_raise": 0.0,
+              "outer_raise": 0.8600000000000004,
+              "brow_lower": 0.0,
+              "brow_draw": 0.0,
+              "cheek_raise": 0.0,
+              "orbital_tighten": 0.0,
+              "cheek_compress": 0.0,
+              "cheek_lateral": 0.0,
+              "nose_wrinkle": 0.0
+            }
+          },
+          "max_intensity_error": 4.440892098500626e-16,
+          "local_peak_mm": 2.650049924850464
+        }
+      ]
+    }
+  ],
+  "owner_reported_all_six_moved": true,
+  "carrier_axis_bound_deg": 6.000000000000001,
+  "max_clock_step_s": 0.05,
+  "cervical": {
+    "guided_pitch": {
+      "request_deg": [
+        21.16,
+        0.0,
+        0.0
+      ],
+      "decoded_deg": [
+        21.16,
+        0.0,
+        0.0
+      ],
+      "carrier_excursion_deg": 4.14,
+      "physical_excursion_deg": 21.16000000000002,
+      "skull_rig_excursion_deg": 21.16000000000002
+    },
+    "guided_yaw": {
+      "request_deg": [
+        0.0,
+        32.2,
+        0.0
+      ],
+      "decoded_deg": [
+        0.0,
+        32.199999999999996,
+        0.0
+      ],
+      "carrier_excursion_deg": 4.14,
+      "physical_excursion_deg": 32.20000000000001,
+      "skull_rig_excursion_deg": 32.20000000000001
+    },
+    "guided_tilt": {
+      "request_deg": [
+        0.0,
+        0.0,
+        11.96
+      ],
+      "decoded_deg": [
+        0.0,
+        0.0,
+        11.959999999999999
+      ],
+      "carrier_excursion_deg": 4.14,
+      "physical_excursion_deg": 11.960000000000003,
+      "skull_rig_excursion_deg": 11.960000000000003
+    },
+    "guided_neck": {
+      "request_deg": [
+        17.0,
+        6.0,
+        -4.0
+      ],
+      "decoded_deg": [
+        16.999999999999993,
+        5.9999999999999964,
+        -3.999999999999998
+      ],
+      "carrier_excursion_deg": 3.6784865796188484,
+      "physical_excursion_deg": 15.612360895885878,
+      "skull_rig_excursion_deg": 18.17130528537236
+    },
+    "chart_yaw_boundary": {
+      "request_deg": [
+        0.0,
+        35.0,
+        0.0
+      ],
+      "decoded_deg": [
+        0.0,
+        35.000000000000014,
+        0.0
+      ],
+      "carrier_excursion_deg": 4.500000000000002,
+      "physical_excursion_deg": 35.00000000000003,
+      "skull_rig_excursion_deg": 35.00000000000003
+    }
+  },
+  "shoulder_girdle": {
+    "left": {
+      "upper_arm_pivot_travel_mm": 12.892010890864027,
+      "decoded_feedback": {
+        "goal": {
+          "elevation_deg": 90.0,
+          "plane_deg": 90.0,
+          "external_deg": 0.0,
+          "girdle_lift_deg": 6.000000000000001,
+          "girdle_forward_deg": 7.0,
+          "girdle_roll_deg": 5.0
+        },
+        "measured_elevation_deg": 90.00124737413788,
+        "clavicle_xyzw": [
+          -0.027500905474305837,
+          -0.12898994011132636,
+          -0.5115420029379516,
+          0.8490760123677963
+        ],
+        "virtual_scapula_xyzw": [
+          0.04459052888856249,
+          0.003259493880248833,
+          -0.7469717723215022,
+          0.6633507607502659
+        ],
+        "scapular_upward_component_deg": 0.0,
+        "glenoid_to_humerus_axis_angle_deg": 7.563094463319071
+      }
+    },
+    "right": {
+      "upper_arm_pivot_travel_mm": 13.264107439608452,
+      "decoded_feedback": {
+        "goal": {
+          "elevation_deg": 90.0,
+          "plane_deg": 90.0,
+          "external_deg": 0.0,
+          "girdle_lift_deg": -6.000000000000001,
+          "girdle_forward_deg": -7.0,
+          "girdle_roll_deg": -5.0
+        },
+        "measured_elevation_deg": 90.0012467326634,
+        "clavicle_xyzw": [
+          -0.09952532633040649,
+          0.12137480352798992,
+          0.39198084938804334,
+          0.9064843518783962
+        ],
+        "virtual_scapula_xyzw": [
+          -0.04381826017286564,
+          0.008653906359381732,
+          0.6605628531676592,
+          0.7494409829967584
+        ],
+        "scapular_upward_component_deg": 0.0,
+        "glenoid_to_humerus_axis_angle_deg": 7.75127528365042
+      }
+    }
+  }
+}

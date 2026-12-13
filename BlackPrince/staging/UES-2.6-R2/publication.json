@@ -1,0 +1,31 @@
+{
+  "schema": "mk37.ues2.facial_reconstruction_publication/1",
+  "disposition": "STAGED_OWNER_REVIEW_LID_DEFECT_OPEN",
+  "prior_sha256": "1a0f9e78e45242da51ebc517726621ab35db0de11d292e27377c9989aa069300",
+  "assets": {
+    "BlackPrince_Master.blend": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+    "BlackPrince_MovementLab.blend": "9567eab587fe19b60b15c80e0893d24d457a3eacdb53a002cf03cd89fe177271"
+  },
+  "source": {
+    "__init__.py": "96c6498f0dd29a38867b3f7b0941ebd56c5994d8daad0dfe3851237caca06c63",
+    "audit.py": "1cccc65d348d7a8d166342af5e53cf7e5b92ebb8966fcd8692e23e14847adcb0",
+    "surface.py": "5ce7f361435c03596a978f1e20b90859791eb20af6d813e169586500a567b1ca",
+    "rim_probe.py": "0dd99d277996283eb39e99fb1d4f5976bf5586b006266d2ace4817ecd48c8279",
+    "lid_trial.py": "d362ef1a7264bbb423b55c2d51f894bde277fa906b5ec91f19f8af569cf9e528",
+    "verify.py": "270221432c71c7af77a6cc42aa512d034fccd63b25852cee6cc0ce62828163e8",
+    "replay.py": "6378b8a8cc470f4561582a5f171cd4eb02629b9205b0ff13391000b4957586bb",
+    "review_plan.py": "7d2e260ecde037755afdb4ba5049bee16a07eaa610278d0dc9adde5e6d47d277",
+    "lab.py": "95c59014ea251c750d8ccd14cb86551df784351cdaffa37f612fcb1f91a983c0",
+    "publication.py": "3400e4f72da1ed8189806c3d9d39c43df6f0db7da80dbe151da4b0090856e5e6",
+    "native_smoke.py": "5e15f3ab5c5a19d25829a3364e071ebc05baa167ed47d1b22b79bcbcd26a56e2",
+    "ocular_regression.py": "c0495e0609fd247470489086f4b281ccc46eea8749694b0e5859eb208a407a03",
+    "tests/test_review_plan.py": "5bc0a7c6d8d3c457d946b16bcfefddd3f5b9071feeadb04e37919d55ac27a210"
+  },
+  "evidence": {
+    "audit.json": "778883626f58613c3996542b071052ed377e506e22eccc8b074bff3a01452082",
+    "rim_probe.json": "b9686b5a15ba0eec6db16c1cd5f7771bf0a3ba41598ce2fc4726f0e392055481",
+    "reconstruction.json": "10f2890849af3545c4f990ed94c5364a187990237b6cdfe9e21c06e066fb92b8",
+    "ocular_regression.json": "daf0172ba039c07d854f42e92226f80c99794e9c89231b8e2efd570380e45a8d",
+    "blender_regression.json": "bf325c07685578b9ac9ef689ebaf889c676bff7ee795f17f07bb7e878627b4a1"
+  }
+}

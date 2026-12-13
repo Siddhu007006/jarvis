@@ -1,0 +1,145 @@
+{
+  "schema": "mk37.black_prince_live/1",
+  "status": "PROBE_ERROR",
+  "inputs": "synthetic local presence and playback envelope",
+  "rows": [],
+  "before": {
+    "schema_version": 2,
+    "record_type": "resource_sample",
+    "timestamp_utc": "2026-12-11T15:12:47.568413+00:00",
+    "sampling_interval_seconds": null,
+    "system": {
+      "physical_ram_total_bytes": 16395866112,
+      "physical_ram_available_bytes": 2285240320,
+      "physical_ram_used_percent": 86.1,
+      "commit_charge_bytes": 28350234624,
+      "commit_limit_bytes": 32791732224,
+      "commit_percent": 86.45543465145369,
+      "pages_per_second": null,
+      "page_reads_per_second": null,
+      "paging_activity_counters_available": false,
+      "pagefile": null,
+      "total_cpu_percent": null,
+      "cpu_percent_primed": false,
+      "logical_cpu_count": 12
+    },
+    "jarvis": {
+      "root_pid": 5200,
+      "process_count": 1,
+      "thread_count": 6,
+      "working_set_bytes": 61341696,
+      "private_bytes": 31408128,
+      "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+      "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+      "cpu_time_user_seconds": 0.390625,
+      "cpu_time_system_seconds": 0.4375,
+      "cpu_percent_one_core_sum": null,
+      "cpu_percent_system_capacity": null,
+      "cpu_percent_valid_process_count": 0,
+      "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+      "processes": [
+        {
+          "pid": 5200,
+          "parent_pid": 8644,
+          "ownership_classification": "jarvis_root",
+          "working_set_bytes": 61341696,
+          "private_bytes": 31408128,
+          "private_bytes_source": "psutil.memory_info.private",
+          "cpu_time_user_seconds": 0.390625,
+          "cpu_time_system_seconds": 0.4375,
+          "cpu_time_delta_seconds": null,
+          "cpu_percent_one_core": null,
+          "cpu_percent_system_capacity": null,
+          "thread_count": 6,
+          "cpu_delta_interval_seconds": null
+        }
+      ]
+    },
+    "runtime": null,
+    "event_bus": null,
+    "resource_manager": null,
+    "resource_retention": null
+  },
+  "diagnostic": "TypeError: unable to convert a C++ 'QQuick3DPrincipledMaterial::Lighting' instance to a Python object",
+  "qt_exit": 0,
+  "after": {
+    "schema_version": 2,
+    "record_type": "resource_sample",
+    "timestamp_utc": "2026-12-11T15:12:50.991587+00:00",
+    "sampling_interval_seconds": 3.437999999994645,
+    "system": {
+      "physical_ram_total_bytes": 16395866112,
+      "physical_ram_available_bytes": 2024607744,
+      "physical_ram_used_percent": 87.7,
+      "commit_charge_bytes": 29024501760,
+      "commit_limit_bytes": 32791732224,
+      "commit_percent": 88.51164544078951,
+      "pages_per_second": null,
+      "page_reads_per_second": null,
+      "paging_activity_counters_available": false,
+      "pagefile": null,
+      "total_cpu_percent": 46.8,
+      "cpu_percent_primed": true,
+      "logical_cpu_count": 12
+    },
+    "jarvis": {
+      "root_pid": 5200,
+      "process_count": 1,
+      "thread_count": 25,
+      "working_set_bytes": 287285248,
+      "private_bytes": 647335936,
+      "working_set_aggregation_note": "Working-set sums may double-count shared physical pages.",
+      "private_bytes_aggregation_note": "Private bytes are committed private memory, not physical RAM or system commit charge.",
+      "cpu_time_user_seconds": 2.734375,
+      "cpu_time_system_seconds": 1.5625,
+      "cpu_percent_one_core_sum": 101.4,
+      "cpu_percent_system_capacity": 8.450000000000001,
+      "cpu_percent_valid_process_count": 1,
+      "cpu_percent_note": "First sample for each process is omitted; one-core percentage may exceed 100.",
+      "processes": [
+        {
+          "pid": 5200,
+          "parent_pid": 8644,
+          "ownership_classification": "jarvis_root",
+          "working_set_bytes": 287285248,
+          "private_bytes": 647335936,
+          "private_bytes_source": "psutil.memory_info.private",
+          "cpu_time_user_seconds": 2.734375,
+          "cpu_time_system_seconds": 1.5625,
+          "cpu_time_delta_seconds": 3.46875,
+          "cpu_percent_one_core": 101.4,
+          "cpu_percent_system_capacity": 8.450000000000001,
+          "thread_count": 25,
+          "cpu_delta_interval_seconds": 3.437999999994645
+        }
+      ]
+    },
+    "runtime": null,
+    "event_bus": null,
+    "resource_manager": null,
+    "resource_retention": null
+  },
+  "released": true,
+  "runtime_stopped": true,
+  "frame_interval_ms": null,
+  "first_observed_swap_ms": 3203.91,
+  "update_ms": {
+    "count": 2,
+    "median": 8.95,
+    "p95": 10.4
+  },
+  "gpu_adapter_before_after": [
+    {
+      "adapter_vram_mib": 0,
+      "adapter_gpu_percent": 0
+    },
+    {
+      "adapter_vram_mib": 0,
+      "adapter_gpu_percent": 0
+    }
+  ],
+  "render_images": {
+    "rest_frame": false,
+    "speech_frame": false
+  }
+}

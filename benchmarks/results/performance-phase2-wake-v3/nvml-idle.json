@@ -1,0 +1,33 @@
+{
+  "kind": "native-idle-probe",
+  "samples": [
+    {
+      "adapter_index": 0,
+      "adapter_status": 0,
+      "process_status": 0,
+      "adapter_gpu_percent": 0,
+      "adapter_memory_controller_percent": 0,
+      "jarvis_root_samples": [],
+      "sample_ms": 4.74
+    },
+    {
+      "adapter_index": 0,
+      "adapter_status": 0,
+      "process_status": 0,
+      "adapter_gpu_percent": 0,
+      "adapter_memory_controller_percent": 0,
+      "jarvis_root_samples": [],
+      "sample_ms": 0.43
+    },
+    {
+      "adapter_index": 0,
+      "adapter_status": 999,
+      "process_status": 0,
+      "adapter_gpu_percent": null,
+      "adapter_memory_controller_percent": null,
+      "jarvis_root_samples": [],
+      "sample_ms": 550.73
+    }
+  ],
+  "cleanup": true
+}

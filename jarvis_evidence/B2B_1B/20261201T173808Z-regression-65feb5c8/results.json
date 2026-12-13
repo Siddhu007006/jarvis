@@ -1,0 +1,3088 @@
+{
+  "run_id": "20261201T173808Z-regression-65feb5c8",
+  "mode": "regression",
+  "executable": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "windows": 26300,
+  "argv": [
+    "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\benchmarks\\stt_characterization\\run_smoke.py",
+    "--mode",
+    "regression"
+  ],
+  "cwd": "C:\\Users\\Siddharth Reddy\\projects\\jarvis",
+  "cases": {
+    "A2": {
+      "expected": "primary suspended JOB_LIST launch completes echo and graceful cleanup",
+      "classification": "PASS",
+      "elapsed_s": 0.3279999999940628,
+      "observed": {
+        "topology": {
+          "mode": "job_list",
+          "launcher_pid": 7244,
+          "worker_pid": 36236,
+          "job_flags": 8192,
+          "assigned": 3,
+          "returned": 3,
+          "processes": [
+            {
+              "pid": 7244,
+              "image": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+              "created_filetime": 134406202883501152,
+              "parent_pid": 26428,
+              "is_member": true,
+              "alive": true
+            },
+            {
+              "pid": 23668,
+              "image": "C:\\Windows\\System32\\conhost.exe",
+              "created_filetime": 134406202883626845,
+              "parent_pid": 7244,
+              "is_member": true,
+              "alive": true
+            },
+            {
+              "pid": 36236,
+              "image": "C:\\Program Files\\Python312\\python.exe",
+              "created_filetime": 134406202883902205,
+              "parent_pid": 7244,
+              "is_member": true,
+              "alive": true
+            }
+          ],
+          "job_commit_limit_bytes": null
+        },
+        "launch": {
+          "executable": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+          "base_executable": "C:\\Program Files\\Python312\\python.exe",
+          "argv_before_handle_list": [
+            "-I",
+            "-B",
+            "-u",
+            "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\core\\isolated_worker\\worker.py"
+          ],
+          "cwd": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\core\\isolated_worker",
+          "native_command_line": "\"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe\" -I -B -u \"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\core\\isolated_worker\\worker.py\" --pipe-handles 856 872 888"
+        },
+        "apis": [
+          {
+            "api": "CreateJobObjectW",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "SetInformationJobObject",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "InitializeProcThreadAttributeList",
+            "ok": false,
+            "win32": 122,
+            "injected": false
+          },
+          {
+            "api": "InitializeProcThreadAttributeList",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "UpdateProcThreadAttribute",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "UpdateProcThreadAttribute",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "CreateProcessW",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "QueryInformationJobObject",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "ResumeThread",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "QueryInformationJobObject",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "QueryInformationJobObject",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "CancelSynchronousIo",
+            "ok": false,
+            "win32": 1168,
+            "injected": false
+          }
+        ],
+        "cleanup": {
+          "state": "STOPPED",
+          "failure": null,
+          "shutdown_error": null,
+          "cleanup_verified": true,
+          "cleanup_errors": [],
+          "stop_mode": "graceful",
+          "job_empty_verified": null,
+          "job_peak_commit_bytes": null,
+          "characterization_identity": null,
+          "close_monotonic": 41871.109,
+          "exits": {
+            "7244": {
+              "exit_code": 0,
+              "observed_monotonic": 41871.109
+            },
+            "36236": {
+              "exit_code": 0,
+              "observed_monotonic": 41871.109
+            },
+            "23668": {
+              "exit_code": 0,
+              "observed_monotonic": 41871.109
+            }
+          },
+          "diagnostics": "",
+          "diagnostic_bytes": 0,
+          "io_threads_alive": 0
+        }
+      }
+    },
+    "A3": {
+      "expected": "forced test-only fallback succeeds; injected failures never execute worker",
+      "classification": "PASS",
+      "elapsed_s": 0.375,
+      "observed": {
+        "launch": {
+          "topology": {
+            "mode": "suspended_assignment",
+            "launcher_pid": 24220,
+            "worker_pid": 13552,
+            "job_flags": 8192,
+            "assigned": 3,
+            "returned": 3,
+            "processes": [
+              {
+                "pid": 24220,
+                "image": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+                "created_filetime": 134406202886777365,
+                "parent_pid": 26428,
+                "is_member": true,
+                "alive": true
+              },
+              {
+                "pid": 36740,
+                "image": "C:\\Windows\\System32\\conhost.exe",
+                "created_filetime": 134406202886892513,
+                "parent_pid": 24220,
+                "is_member": true,
+                "alive": true
+              },
+              {
+                "pid": 13552,
+                "image": "C:\\Program Files\\Python312\\python.exe",
+                "created_filetime": 134406202887183250,
+                "parent_pid": 24220,
+                "is_member": true,
+                "alive": true
+              }
+            ],
+            "job_commit_limit_bytes": null
+          },
+          "launch": {
+            "executable": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+            "base_executable": "C:\\Program Files\\Python312\\python.exe",
+            "argv_before_handle_list": [
+              "-I",
+              "-B",
+              "-u",
+              "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\core\\isolated_worker\\worker.py"
+            ],
+            "cwd": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\core\\isolated_worker",
+            "native_command_line": "\"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe\" -I -B -u \"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\core\\isolated_worker\\worker.py\" --pipe-handles 824 468 948"
+          },
+          "apis": [
+            {
+              "api": "CreateJobObjectW",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "SetInformationJobObject",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "InitializeProcThreadAttributeList",
+              "ok": false,
+              "win32": 122,
+              "injected": false
+            },
+            {
+              "api": "InitializeProcThreadAttributeList",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "UpdateProcThreadAttribute",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "CreateProcessW",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "AssignProcessToJobObject",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "IsProcessInJob",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "QueryInformationJobObject",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "ResumeThread",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "IsProcessInJob",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "QueryInformationJobObject",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "IsProcessInJob",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "IsProcessInJob",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "IsProcessInJob",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "IsProcessInJob",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "QueryInformationJobObject",
+              "ok": true,
+              "win32": 0,
+              "injected": false
+            },
+            {
+              "api": "CancelSynchronousIo",
+              "ok": false,
+              "win32": 1168,
+              "injected": false
+            }
+          ],
+          "cleanup": {
+            "state": "STOPPED",
+            "failure": null,
+            "shutdown_error": null,
+            "cleanup_verified": true,
+            "cleanup_errors": [],
+            "stop_mode": "graceful",
+            "job_empty_verified": null,
+            "job_peak_commit_bytes": null,
+            "characterization_identity": null,
+            "close_monotonic": 41871.437,
+            "exits": {
+              "24220": {
+                "exit_code": 0,
+                "observed_monotonic": 41871.437
+              },
+              "13552": {
+                "exit_code": 0,
+                "observed_monotonic": 41871.437
+              },
+              "36740": {
+                "exit_code": 0,
+                "observed_monotonic": 41871.437
+              }
+            },
+            "diagnostics": "",
+            "diagnostic_bytes": 0,
+            "io_threads_alive": 0
+          }
+        },
+        "faults": [
+          {
+            "apis": [
+              {
+                "api": "CreateJobObjectW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "SetInformationJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": false,
+                "win32": 122,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "CreateProcessW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "AssignProcessToJobObject",
+                "ok": false,
+                "win32": 87,
+                "injected": true
+              },
+              {
+                "api": "TerminateProcess",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              }
+            ],
+            "mode": "fallback",
+            "stage": "AssignProcessToJobObject",
+            "cleanup": {
+              "state": "FAILED",
+              "failure": "AssignProcessToJobObject failed (Win32 87)",
+              "shutdown_error": null,
+              "cleanup_verified": true,
+              "cleanup_errors": [],
+              "stop_mode": null,
+              "job_empty_verified": null,
+              "job_peak_commit_bytes": null,
+              "characterization_identity": null,
+              "close_monotonic": null,
+              "exits": {},
+              "diagnostics": "",
+              "diagnostic_bytes": 0,
+              "io_threads_alive": 0
+            },
+            "retained_roots": [
+              {
+                "pid": 39052,
+                "exit_code": 91
+              }
+            ]
+          },
+          {
+            "apis": [
+              {
+                "api": "CreateJobObjectW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "SetInformationJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": false,
+                "win32": 122,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "CreateProcessW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "AssignProcessToJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "IsProcessInJob",
+                "ok": false,
+                "win32": 87,
+                "injected": true
+              }
+            ],
+            "mode": "fallback",
+            "stage": "IsProcessInJob",
+            "cleanup": {
+              "state": "FAILED",
+              "failure": "IsProcessInJob failed (Win32 87)",
+              "shutdown_error": null,
+              "cleanup_verified": true,
+              "cleanup_errors": [],
+              "stop_mode": null,
+              "job_empty_verified": null,
+              "job_peak_commit_bytes": null,
+              "characterization_identity": null,
+              "close_monotonic": null,
+              "exits": {},
+              "diagnostics": "",
+              "diagnostic_bytes": 0,
+              "io_threads_alive": 0
+            },
+            "retained_roots": [
+              {
+                "pid": 40772,
+                "exit_code": 0
+              }
+            ]
+          },
+          {
+            "apis": [
+              {
+                "api": "CreateJobObjectW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "SetInformationJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": false,
+                "win32": 122,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "CreateProcessW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "AssignProcessToJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "IsProcessInJob",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "QueryInformationJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "ResumeThread",
+                "ok": false,
+                "win32": 87,
+                "injected": true
+              }
+            ],
+            "mode": "fallback",
+            "stage": "ResumeThread",
+            "cleanup": {
+              "state": "FAILED",
+              "failure": "ResumeThread failed (Win32 87)",
+              "shutdown_error": null,
+              "cleanup_verified": true,
+              "cleanup_errors": [],
+              "stop_mode": null,
+              "job_empty_verified": null,
+              "job_peak_commit_bytes": null,
+              "characterization_identity": null,
+              "close_monotonic": null,
+              "exits": {},
+              "diagnostics": "",
+              "diagnostic_bytes": 0,
+              "io_threads_alive": 0
+            },
+            "retained_roots": [
+              {
+                "pid": 38124,
+                "exit_code": 0
+              }
+            ]
+          },
+          {
+            "apis": [
+              {
+                "api": "CreateJobObjectW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "SetInformationJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": false,
+                "win32": 122,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "CreateProcessW",
+                "ok": false,
+                "win32": 87,
+                "injected": true
+              }
+            ],
+            "mode": "primary",
+            "stage": "CreateProcessW",
+            "cleanup": {
+              "state": "FAILED",
+              "failure": "CreateProcessW failed (Win32 87)",
+              "shutdown_error": null,
+              "cleanup_verified": true,
+              "cleanup_errors": [],
+              "stop_mode": null,
+              "job_empty_verified": null,
+              "job_peak_commit_bytes": null,
+              "characterization_identity": null,
+              "close_monotonic": null,
+              "exits": {},
+              "diagnostics": "",
+              "diagnostic_bytes": 0,
+              "io_threads_alive": 0
+            },
+            "retained_roots": []
+          }
+        ]
+      }
+    },
+    "A4": {
+      "expected": "complete live tree is contained and no unrelated process inherits a private endpoint",
+      "classification": "PASS",
+      "elapsed_s": 1.312000000005355,
+      "observed": {
+        "topology": {
+          "mode": "job_list",
+          "launcher_pid": 29352,
+          "worker_pid": 32256,
+          "job_flags": 8192,
+          "assigned": 5,
+          "returned": 5,
+          "processes": [
+            {
+              "pid": 29352,
+              "image": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+              "created_filetime": 134406202895443360,
+              "parent_pid": 26428,
+              "is_member": true,
+              "alive": true
+            },
+            {
+              "pid": 31624,
+              "image": "C:\\Windows\\System32\\conhost.exe",
+              "created_filetime": 134406202895564563,
+              "parent_pid": 29352,
+              "is_member": true,
+              "alive": true
+            },
+            {
+              "pid": 8816,
+              "image": "C:\\Program Files\\Python312\\python.exe",
+              "created_filetime": 134406202898614563,
+              "parent_pid": 32256,
+              "is_member": true,
+              "alive": true
+            },
+            {
+              "pid": 40216,
+              "image": "C:\\Program Files\\Python312\\python.exe",
+              "created_filetime": 134406202901004401,
+              "parent_pid": 8816,
+              "is_member": true,
+              "alive": true
+            },
+            {
+              "pid": 32256,
+              "image": "C:\\Program Files\\Python312\\python.exe",
+              "created_filetime": 134406202895840332,
+              "parent_pid": 29352,
+              "is_member": true,
+              "alive": true
+            }
+          ],
+          "job_commit_limit_bytes": null,
+          "child": {
+            "pid": 8816,
+            "inherited_pipe_candidates": [],
+            "probes": [
+              {
+                "handle": 880,
+                "result": 0,
+                "win32": null,
+                "ntstatus": "0xc0000008"
+              },
+              {
+                "handle": 964,
+                "result": 0,
+                "win32": null,
+                "ntstatus": "0xc0000008"
+              },
+              {
+                "handle": 792,
+                "result": 0,
+                "win32": null,
+                "ntstatus": "0xc0000008"
+              },
+              {
+                "handle": 180,
+                "result": 0,
+                "win32": 6
+              },
+              {
+                "handle": 184,
+                "result": 0,
+                "win32": 6
+              },
+              {
+                "handle": 188,
+                "result": 0,
+                "win32": 6
+              }
+            ]
+          },
+          "grandchild": {
+            "pid": 40216,
+            "inherited_pipe_candidates": [],
+            "probes": [
+              {
+                "handle": 880,
+                "result": 0,
+                "win32": null,
+                "ntstatus": "0xc0000008"
+              },
+              {
+                "handle": 964,
+                "result": 0,
+                "win32": null,
+                "ntstatus": "0xc0000008"
+              },
+              {
+                "handle": 792,
+                "result": 0,
+                "win32": null,
+                "ntstatus": "0xc0000008"
+              },
+              {
+                "handle": 180,
+                "result": 0,
+                "win32": 6
+              },
+              {
+                "handle": 184,
+                "result": 0,
+                "win32": 6
+              },
+              {
+                "handle": 188,
+                "result": 0,
+                "win32": 6
+              }
+            ]
+          },
+          "console_hosts": [
+            {
+              "pid": 31624,
+              "image": "C:\\Windows\\System32\\conhost.exe",
+              "created_filetime": 134406202895564563,
+              "parent_pid": 29352,
+              "is_member": true,
+              "alive": true
+            }
+          ]
+        },
+        "concurrent_sibling": {
+          "pid": 38984,
+          "pipe_candidates": [],
+          "probes": [
+            {
+              "handle": 880,
+              "result": 0,
+              "win32": null,
+              "ntstatus": "0xc0000008"
+            },
+            {
+              "handle": 964,
+              "result": 0,
+              "win32": null,
+              "ntstatus": "0xc0000008"
+            },
+            {
+              "handle": 792,
+              "result": 0,
+              "win32": null,
+              "ntstatus": "0xc0000008"
+            }
+          ]
+        },
+        "sentinel_signaled": false,
+        "launch": {
+          "executable": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+          "base_executable": "C:\\Program Files\\Python312\\python.exe",
+          "argv_before_handle_list": [
+            "-I",
+            "-B",
+            "-u",
+            "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\core\\isolated_worker\\worker.py",
+            "--fixture",
+            "tree",
+            "--scratch",
+            "C:\\Users\\Siddharth Reddy\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{db30d490-d362-48b8-9efe-3f6ed9b24e11}\\Temp\\mk37-1a-tree-8md0tvfy",
+            "--sentinel",
+            "848"
+          ],
+          "cwd": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\core\\isolated_worker",
+          "native_command_line": "\"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe\" -I -B -u \"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\core\\isolated_worker\\worker.py\" --fixture tree --scratch \"C:\\Users\\Siddharth Reddy\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{db30d490-d362-48b8-9efe-3f6ed9b24e11}\\Temp\\mk37-1a-tree-8md0tvfy\" --sentinel 848 --pipe-handles 880 964 792"
+        },
+        "apis": [
+          {
+            "api": "CreateJobObjectW",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "SetInformationJobObject",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "InitializeProcThreadAttributeList",
+            "ok": false,
+            "win32": 122,
+            "injected": false
+          },
+          {
+            "api": "InitializeProcThreadAttributeList",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "UpdateProcThreadAttribute",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "UpdateProcThreadAttribute",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "CreateProcessW",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "QueryInformationJobObject",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "ResumeThread",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "QueryInformationJobObject",
+            "ok": false,
+            "win32": 234,
+            "injected": false
+          },
+          {
+            "api": "QueryInformationJobObject",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "IsProcessInJob",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "QueryInformationJobObject",
+            "ok": false,
+            "win32": 234,
+            "injected": false
+          },
+          {
+            "api": "QueryInformationJobObject",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "CancelSynchronousIo",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          },
+          {
+            "api": "CancelSynchronousIo",
+            "ok": true,
+            "win32": 0,
+            "injected": false
+          }
+        ],
+        "cleanup": {
+          "state": "STOPPED",
+          "failure": null,
+          "shutdown_error": null,
+          "cleanup_verified": true,
+          "cleanup_errors": [],
+          "stop_mode": "forced",
+          "job_empty_verified": null,
+          "job_peak_commit_bytes": null,
+          "characterization_identity": null,
+          "close_monotonic": 41872.781,
+          "exits": {
+            "29352": {
+              "exit_code": 0,
+              "observed_monotonic": 41872.796
+            },
+            "32256": {
+              "exit_code": 0,
+              "observed_monotonic": 41872.796
+            },
+            "31624": {
+              "exit_code": 0,
+              "observed_monotonic": 41872.796
+            },
+            "8816": {
+              "exit_code": 0,
+              "observed_monotonic": 41872.796
+            },
+            "40216": {
+              "exit_code": 0,
+              "observed_monotonic": 41872.796
+            }
+          },
+          "diagnostics": "sentinel-call=0 {\"result\": 0, \"win32\": null, \"ntstatus\": \"0xc0000008\"}\n",
+          "diagnostic_bytes": 71,
+          "io_threads_alive": 0
+        }
+      }
+    },
+    "A5": {
+      "expected": "bounded framing, version handling and correlation reject invalid input",
+      "classification": "PASS",
+      "elapsed_s": 1.1719999999986612,
+      "observed": {
+        "codec_tests": {
+          "run": 5,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "output": "test_fragmentation_and_combined_frames (test_isolated_worker_protocol.ProtocolTests.test_fragmentation_and_combined_frames) ... ok\ntest_malformed_or_truncated_input (test_isolated_worker_protocol.ProtocolTests.test_malformed_or_truncated_input) ... ok\ntest_oversize_is_rejected_from_prefix_alone (test_isolated_worker_protocol.ProtocolTests.test_oversize_is_rejected_from_prefix_alone) ... ok\ntest_payload_limit_and_serialized_limit_are_independent (test_isolated_worker_protocol.ProtocolTests.test_payload_limit_and_serialized_limit_are_independent) ... ok\ntest_schema_errors_and_unsupported_version_are_distinct (test_isolated_worker_protocol.ProtocolTests.test_schema_errors_and_unsupported_version_are_distinct) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.006s\n\nOK\n"
+        },
+        "recoverable_error": "UNSUPPORTED_OPERATION",
+        "cleanup": {
+          "state": "STOPPED",
+          "failure": null,
+          "shutdown_error": null,
+          "cleanup_verified": true,
+          "cleanup_errors": [],
+          "stop_mode": "graceful",
+          "job_empty_verified": null,
+          "job_peak_commit_bytes": null,
+          "characterization_identity": null,
+          "close_monotonic": 41873.109,
+          "exits": {
+            "32652": {
+              "exit_code": 0,
+              "observed_monotonic": 41873.109
+            },
+            "33388": {
+              "exit_code": 0,
+              "observed_monotonic": 41873.109
+            },
+            "30072": {
+              "exit_code": 0,
+              "observed_monotonic": 41873.109
+            }
+          },
+          "diagnostics": "",
+          "diagnostic_bytes": 0,
+          "io_threads_alive": 0
+        },
+        "worker_rejected_unsupported_hello": {
+          "state": "FAILED",
+          "failure": "UNSUPPORTED_VERSION",
+          "shutdown_error": null,
+          "cleanup_verified": true,
+          "cleanup_errors": [],
+          "stop_mode": "forced",
+          "job_empty_verified": null,
+          "job_peak_commit_bytes": null,
+          "characterization_identity": null,
+          "close_monotonic": 41873.375,
+          "exits": {
+            "39924": {
+              "exit_code": 0,
+              "observed_monotonic": 41873.375
+            },
+            "24652": {
+              "exit_code": 0,
+              "observed_monotonic": 41873.375
+            },
+            "17756": {
+              "exit_code": 0,
+              "observed_monotonic": 41873.375
+            }
+          },
+          "diagnostics": "",
+          "diagnostic_bytes": 0,
+          "io_threads_alive": 0
+        },
+        "version_mismatch": {
+          "fixture": "version-mismatch",
+          "elapsed_s": 0.26600000000325963,
+          "outcome": [
+            "ProtocolError",
+            "response has unsupported protocol version"
+          ],
+          "cleanup": {
+            "state": "FAILED",
+            "failure": "response has unsupported protocol version",
+            "shutdown_error": null,
+            "cleanup_verified": true,
+            "cleanup_errors": [],
+            "stop_mode": "forced",
+            "job_empty_verified": null,
+            "job_peak_commit_bytes": null,
+            "characterization_identity": null,
+            "close_monotonic": 41873.656,
+            "exits": {
+              "30336": {
+                "exit_code": 0,
+                "observed_monotonic": 41873.671
+              },
+              "37860": {
+                "exit_code": 0,
+                "observed_monotonic": 41873.671
+              },
+              "30288": {
+                "exit_code": 0,
+                "observed_monotonic": 41873.671
+              }
+            },
+            "diagnostics": "",
+            "diagnostic_bytes": 0,
+            "io_threads_alive": 0
+          }
+        },
+        "wrong_request_id": {
+          "fixture": "bad-id",
+          "elapsed_s": 0.0,
+          "outcome": [
+            "ProtocolError",
+            "unexpected, duplicate or stale response"
+          ],
+          "cleanup": {
+            "state": "FAILED",
+            "failure": "unexpected, duplicate or stale response",
+            "shutdown_error": null,
+            "cleanup_verified": true,
+            "cleanup_errors": [],
+            "stop_mode": "forced",
+            "job_empty_verified": null,
+            "job_peak_commit_bytes": null,
+            "characterization_identity": null,
+            "close_monotonic": 41873.968,
+            "exits": {
+              "27748": {
+                "exit_code": 0,
+                "observed_monotonic": 41873.968
+              },
+              "27756": {
+                "exit_code": 0,
+                "observed_monotonic": 41873.968
+              },
+              "39196": {
+                "exit_code": 0,
+                "observed_monotonic": 41873.968
+              }
+            },
+            "diagnostics": "",
+            "diagnostic_bytes": 0,
+            "io_threads_alive": 0
+          }
+        }
+      }
+    },
+    "A6": {
+      "expected": "blocked I/O, stalled handshake and ACK, and a real late response respect deadlines",
+      "classification": "PASS",
+      "elapsed_s": 30.45300000000134,
+      "observed": {
+        "startup": {
+          "fixture": "startup-hang",
+          "elapsed_s": 15.0,
+          "outcome": [
+            "TimeoutError",
+            "handshake deadline"
+          ],
+          "cleanup": {
+            "state": "FAILED",
+            "failure": "handshake deadline",
+            "shutdown_error": null,
+            "cleanup_verified": true,
+            "cleanup_errors": [],
+            "stop_mode": "forced",
+            "job_empty_verified": null,
+            "job_peak_commit_bytes": null,
+            "characterization_identity": null,
+            "close_monotonic": 41888.984,
+            "exits": {
+              "5000": {
+                "exit_code": 0,
+                "observed_monotonic": 41888.984
+              },
+              "38620": {
+                "exit_code": 0,
+                "observed_monotonic": 41888.984
+              },
+              "18484": {
+                "exit_code": 0,
+                "observed_monotonic": 41888.984
+              }
+            },
+            "diagnostics": "startup-stalled\n",
+            "diagnostic_bytes": 16,
+            "io_threads_alive": 0
+          }
+        },
+        "blocked_write": {
+          "fixture": "no-read",
+          "elapsed_s": 5.014999999999418,
+          "outcome": [
+            "TimeoutError",
+            "request deadline"
+          ],
+          "cleanup": {
+            "state": "FAILED",
+            "failure": "request deadline",
+            "shutdown_error": null,
+            "cleanup_verified": true,
+            "cleanup_errors": [],
+            "stop_mode": "forced",
+            "job_empty_verified": null,
+            "job_peak_commit_bytes": null,
+            "characterization_identity": null,
+            "close_monotonic": 41894.265,
+            "exits": {
+              "24704": {
+                "exit_code": 0,
+                "observed_monotonic": 41894.265
+              },
+              "28252": {
+                "exit_code": 0,
+                "observed_monotonic": 41894.265
+              },
+              "4884": {
+                "exit_code": 0,
+                "observed_monotonic": 41894.265
+              }
+            },
+            "diagnostics": "reader-paused\n",
+            "diagnostic_bytes": 14,
+            "io_threads_alive": 0
+          },
+          "native_write": {
+            "size_bytes": 131125,
+            "elapsed_s": 5.014999999999418,
+            "success": false,
+            "win32": 995
+          }
+        },
+        "partial_read": {
+          "fixture": "partial",
+          "elapsed_s": 5.0,
+          "outcome": [
+            "TimeoutError",
+            "request deadline"
+          ],
+          "cleanup": {
+            "state": "FAILED",
+            "failure": "request deadline",
+            "shutdown_error": null,
+            "cleanup_verified": true,
+            "cleanup_errors": [],
+            "stop_mode": "forced",
+            "job_empty_verified": null,
+            "job_peak_commit_bytes": null,
+            "characterization_identity": null,
+            "close_monotonic": 41899.578,
+            "exits": {
+              "27696": {
+                "exit_code": 0,
+                "observed_monotonic": 41899.578
+              },
+              "39920": {
+                "exit_code": 0,
+                "observed_monotonic": 41899.593
+              },
+              "31988": {
+                "exit_code": 0,
+                "observed_monotonic": 41899.593
+              }
+            },
+            "diagnostics": "partial-response\n",
+            "diagnostic_bytes": 17,
+            "io_threads_alive": 0
+          }
+        },
+        "flood": {
+          "state": "STOPPED",
+          "failure": null,
+          "shutdown_error": null,
+          "cleanup_verified": true,
+          "cleanup_errors": [],
+          "stop_mode": "graceful",
+          "job_empty_verified": null,
+          "job_peak_commit_bytes": null,
+          "characterization_identity": null,
+          "close_monotonic": 41899.875,
+          "exits": {
+            "28960": {
+              "exit_code": 0,
+              "observed_monotonic": 41899.875
+            },
+            "37508": {
+              "exit_code": 0,
+              "observed_monotonic": 41899.875
+            },
+            "37412": {
+              "exit_code": 0,
+              "observed_monotonic": 41899.875
+            }
+          },
+          "diagnostics": "<repeated synthetic bytes>",
+          "diagnostic_bytes": 262144,
+          "io_threads_alive": 0
+        },
+        "ack_hung": {
+          "elapsed_s": 3.0160000000032596,
+          "cleanup": {
+            "state": "STOPPED",
+            "failure": null,
+            "shutdown_error": "graceful shutdown deadline",
+            "cleanup_verified": true,
+            "cleanup_errors": [],
+            "stop_mode": "forced",
+            "job_empty_verified": null,
+            "job_peak_commit_bytes": null,
+            "characterization_identity": null,
+            "close_monotonic": 41903.14,
+            "exits": {
+              "23632": {
+                "exit_code": 0,
+                "observed_monotonic": 41903.14
+              },
+              "2892": {
+                "exit_code": 0,
+                "observed_monotonic": 41903.156
+              },
+              "3352": {
+                "exit_code": 0,
+                "observed_monotonic": 41903.156
+              }
+            },
+            "diagnostics": "ack-sent\n",
+            "diagnostic_bytes": 9,
+            "io_threads_alive": 0
+          }
+        },
+        "late": {
+          "state": "FAILED",
+          "failure": "request deadline",
+          "shutdown_error": null,
+          "cleanup_verified": true,
+          "cleanup_errors": [],
+          "stop_mode": "forced",
+          "job_empty_verified": null,
+          "job_peak_commit_bytes": null,
+          "characterization_identity": null,
+          "close_monotonic": 41903.718,
+          "exits": {
+            "30804": {
+              "exit_code": 0,
+              "observed_monotonic": 41904.406
+            },
+            "39828": {
+              "exit_code": 0,
+              "observed_monotonic": 41904.421
+            },
+            "34140": {
+              "exit_code": 0,
+              "observed_monotonic": 41904.421
+            }
+          },
+          "diagnostics": "request-received\nlate-sent\n",
+          "diagnostic_bytes": 27,
+          "io_threads_alive": 0
+        }
+      }
+    },
+    "A7": {
+      "expected": "synchronized startup/request/shutdown races and repeated cleanup are safe",
+      "classification": "PASS",
+      "elapsed_s": 5.7189999999973224,
+      "observed": {
+        "run": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "output": "test_ack_without_process_exit_forces_cleanup (test_isolated_worker_lifecycle.LifecycleTests.test_ack_without_process_exit_forces_cleanup) ... ok\ntest_active_request_cancellation_is_delivered_once (test_isolated_worker_lifecycle.LifecycleTests.test_active_request_cancellation_is_delivered_once) ... ok\ntest_delayed_native_return_after_start_timeout_cannot_resume (test_isolated_worker_lifecycle.LifecycleTests.test_delayed_native_return_after_start_timeout_cannot_resume) ... ok\ntest_late_create_return_reaps_new_handles_without_resume (test_isolated_worker_lifecycle.LifecycleTests.test_late_create_return_reaps_new_handles_without_resume) ... ok\ntest_outstanding_resume_is_contained_when_cancelled (test_isolated_worker_lifecycle.LifecycleTests.test_outstanding_resume_is_contained_when_cancelled) ... ok\ntest_real_handshake_request_ping_and_repeated_stop (test_isolated_worker_lifecycle.LifecycleTests.test_real_handshake_request_ping_and_repeated_stop) ... ok\ntest_request_timeout_cannot_be_completed_by_a_later_response (test_isolated_worker_lifecycle.LifecycleTests.test_request_timeout_cannot_be_completed_by_a_later_response) ... ok\ntest_stop_racing_startup_prevents_resume (test_isolated_worker_lifecycle.LifecycleTests.test_stop_racing_startup_prevents_resume) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 5.719s\n\nOK\n"
+      }
+    },
+    "A8": {
+      "expected": "native and channel failures surface and release owned resources",
+      "classification": "PASS",
+      "elapsed_s": 0.8439999999973224,
+      "observed": {
+        "native_failures": [
+          {
+            "apis": [
+              {
+                "api": "CreateJobObjectW",
+                "ok": false,
+                "win32": 87,
+                "injected": true
+              }
+            ],
+            "mode": "primary",
+            "stage": "CreateJobObjectW",
+            "cleanup": {
+              "state": "FAILED",
+              "failure": "CreateJobObjectW failed (Win32 87)",
+              "shutdown_error": null,
+              "cleanup_verified": true,
+              "cleanup_errors": [],
+              "stop_mode": null,
+              "job_empty_verified": null,
+              "job_peak_commit_bytes": null,
+              "characterization_identity": null,
+              "close_monotonic": null,
+              "exits": {},
+              "diagnostics": "",
+              "diagnostic_bytes": 0,
+              "io_threads_alive": 0
+            },
+            "retained_roots": []
+          },
+          {
+            "apis": [
+              {
+                "api": "CreateJobObjectW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "SetInformationJobObject",
+                "ok": false,
+                "win32": 87,
+                "injected": true
+              }
+            ],
+            "mode": "primary",
+            "stage": "SetInformationJobObject",
+            "cleanup": {
+              "state": "FAILED",
+              "failure": "SetInformationJobObject failed (Win32 87)",
+              "shutdown_error": null,
+              "cleanup_verified": true,
+              "cleanup_errors": [],
+              "stop_mode": null,
+              "job_empty_verified": null,
+              "job_peak_commit_bytes": null,
+              "characterization_identity": null,
+              "close_monotonic": null,
+              "exits": {},
+              "diagnostics": "",
+              "diagnostic_bytes": 0,
+              "io_threads_alive": 0
+            },
+            "retained_roots": []
+          },
+          {
+            "apis": [
+              {
+                "api": "CreateJobObjectW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "SetInformationJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": false,
+                "win32": 122,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "CreateProcessW",
+                "ok": false,
+                "win32": 87,
+                "injected": true
+              }
+            ],
+            "mode": "primary",
+            "stage": "CreateProcessW",
+            "cleanup": {
+              "state": "FAILED",
+              "failure": "CreateProcessW failed (Win32 87)",
+              "shutdown_error": null,
+              "cleanup_verified": true,
+              "cleanup_errors": [],
+              "stop_mode": null,
+              "job_empty_verified": null,
+              "job_peak_commit_bytes": null,
+              "characterization_identity": null,
+              "close_monotonic": null,
+              "exits": {},
+              "diagnostics": "",
+              "diagnostic_bytes": 0,
+              "io_threads_alive": 0
+            },
+            "retained_roots": []
+          },
+          {
+            "apis": [
+              {
+                "api": "CreateJobObjectW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "SetInformationJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": false,
+                "win32": 122,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "CreateProcessW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "IsProcessInJob",
+                "ok": false,
+                "win32": 87,
+                "injected": true
+              }
+            ],
+            "mode": "primary",
+            "stage": "IsProcessInJob",
+            "cleanup": {
+              "state": "FAILED",
+              "failure": "IsProcessInJob failed (Win32 87)",
+              "shutdown_error": null,
+              "cleanup_verified": true,
+              "cleanup_errors": [],
+              "stop_mode": null,
+              "job_empty_verified": null,
+              "job_peak_commit_bytes": null,
+              "characterization_identity": null,
+              "close_monotonic": null,
+              "exits": {},
+              "diagnostics": "",
+              "diagnostic_bytes": 0,
+              "io_threads_alive": 0
+            },
+            "retained_roots": [
+              {
+                "pid": 36108,
+                "exit_code": 0
+              }
+            ]
+          },
+          {
+            "apis": [
+              {
+                "api": "CreateJobObjectW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "SetInformationJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": false,
+                "win32": 122,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "CreateProcessW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "IsProcessInJob",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "QueryInformationJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "ResumeThread",
+                "ok": false,
+                "win32": 87,
+                "injected": true
+              }
+            ],
+            "mode": "primary",
+            "stage": "ResumeThread",
+            "cleanup": {
+              "state": "FAILED",
+              "failure": "ResumeThread failed (Win32 87)",
+              "shutdown_error": null,
+              "cleanup_verified": true,
+              "cleanup_errors": [],
+              "stop_mode": null,
+              "job_empty_verified": null,
+              "job_peak_commit_bytes": null,
+              "characterization_identity": null,
+              "close_monotonic": null,
+              "exits": {},
+              "diagnostics": "",
+              "diagnostic_bytes": 0,
+              "io_threads_alive": 0
+            },
+            "retained_roots": [
+              {
+                "pid": 28896,
+                "exit_code": 0
+              }
+            ]
+          },
+          {
+            "apis": [
+              {
+                "api": "CreateJobObjectW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "SetInformationJobObject",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": false,
+                "win32": 122,
+                "injected": false
+              },
+              {
+                "api": "InitializeProcThreadAttributeList",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "UpdateProcThreadAttribute",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "CreateProcessW",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              },
+              {
+                "api": "AssignProcessToJobObject",
+                "ok": false,
+                "win32": 87,
+                "injected": true
+              },
+              {
+                "api": "TerminateProcess",
+                "ok": true,
+                "win32": 0,
+                "injected": false
+              }
+            ],
+            "mode": "fallback",
+            "stage": "AssignProcessToJobObject",
+            "cleanup": {
+              "state": "FAILED",
+              "failure": "AssignProcessToJobObject failed (Win32 87)",
+              "shutdown_error": null,
+              "cleanup_verified": true,
+              "cleanup_errors": [],
+              "stop_mode": null,
+              "job_empty_verified": null,
+              "job_peak_commit_bytes": null,
+              "characterization_identity": null,
+              "close_monotonic": null,
+              "exits": {},
+              "diagnostics": "",
+              "diagnostic_bytes": 0,
+              "io_threads_alive": 0
+            },
+            "retained_roots": [
+              {
+                "pid": 35212,
+                "exit_code": 91
+              }
+            ]
+          }
+        ],
+        "injected_broken_pipe": {
+          "state": "FAILED",
+          "failure": "WriteFile failed (Win32 109)",
+          "shutdown_error": null,
+          "cleanup_verified": true,
+          "cleanup_errors": [],
+          "stop_mode": "forced",
+          "job_empty_verified": null,
+          "job_peak_commit_bytes": null,
+          "characterization_identity": null,
+          "close_monotonic": 41910.39,
+          "exits": {
+            "34680": {
+              "exit_code": 0,
+              "observed_monotonic": 41910.406
+            },
+            "40032": {
+              "exit_code": 0,
+              "observed_monotonic": 41910.406
+            },
+            "26192": {
+              "exit_code": 0,
+              "observed_monotonic": 41910.406
+            }
+          },
+          "diagnostics": "",
+          "diagnostic_bytes": 0,
+          "io_threads_alive": 0
+        },
+        "unexpected_eof": {
+          "fixture": "eof",
+          "elapsed_s": 0.0,
+          "outcome": [
+            "EOFError",
+            "protocol pipe closed"
+          ],
+          "cleanup": {
+            "state": "FAILED",
+            "failure": "protocol pipe closed",
+            "shutdown_error": null,
+            "cleanup_verified": true,
+            "cleanup_errors": [],
+            "stop_mode": "forced",
+            "job_empty_verified": null,
+            "job_peak_commit_bytes": null,
+            "characterization_identity": null,
+            "close_monotonic": 41910.968,
+            "exits": {
+              "39380": {
+                "exit_code": 0,
+                "observed_monotonic": 41910.968
+              },
+              "31092": {
+                "exit_code": 0,
+                "observed_monotonic": 41910.968
+              },
+              "31732": {
+                "exit_code": 0,
+                "observed_monotonic": 41910.984
+              }
+            },
+            "diagnostics": "",
+            "diagnostic_bytes": 0,
+            "io_threads_alive": 0
+          }
+        },
+        "crash": {
+          "fixture": "crash",
+          "elapsed_s": 0.014999999999417923,
+          "outcome": [
+            "EOFError",
+            "protocol pipe closed"
+          ],
+          "cleanup": {
+            "state": "FAILED",
+            "failure": "protocol pipe closed",
+            "shutdown_error": null,
+            "cleanup_verified": true,
+            "cleanup_errors": [],
+            "stop_mode": "forced",
+            "job_empty_verified": null,
+            "job_peak_commit_bytes": null,
+            "characterization_identity": null,
+            "close_monotonic": 41910.671,
+            "exits": {
+              "34968": {
+                "exit_code": 71,
+                "observed_monotonic": 41910.671
+              },
+              "4988": {
+                "exit_code": 71,
+                "observed_monotonic": 41910.671
+              },
+              "32340": {
+                "exit_code": 0,
+                "observed_monotonic": 41910.671
+              }
+            },
+            "diagnostics": "",
+            "diagnostic_bytes": 0,
+            "io_threads_alive": 0
+          }
+        }
+      }
+    },
+    "A9": {
+      "expected": "explicit breakaway denies creation or produces an exactly contained suspended process",
+      "classification": "PASS",
+      "elapsed_s": 0.7340000000040163,
+      "observed": {
+        "attempt": {
+          "created": false,
+          "win32": 5,
+          "pid": 0,
+          "resumed": false,
+          "probe_pid": 29540
+        },
+        "probe_topology": {
+          "mode": "job_list",
+          "launcher_pid": 40052,
+          "worker_pid": 17616,
+          "job_flags": 8192,
+          "assigned": 4,
+          "returned": 4,
+          "processes": [
+            {
+              "pid": 40052,
+              "image": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+              "created_filetime": 134406203285392666,
+              "parent_pid": 26428,
+              "is_member": true,
+              "alive": true
+            },
+            {
+              "pid": 26036,
+              "image": "C:\\Windows\\System32\\conhost.exe",
+              "created_filetime": 134406203285495326,
+              "parent_pid": 40052,
+              "is_member": true,
+              "alive": true
+            },
+            {
+              "pid": 29540,
+              "image": "C:\\Program Files\\Python312\\python.exe",
+              "created_filetime": 134406203287938969,
+              "parent_pid": 17616,
+              "is_member": true,
+              "alive": true
+            },
+            {
+              "pid": 17616,
+              "image": "C:\\Program Files\\Python312\\python.exe",
+              "created_filetime": 134406203285751857,
+              "parent_pid": 40052,
+              "is_member": true,
+              "alive": true
+            }
+          ],
+          "job_commit_limit_bytes": null
+        },
+        "probe_cleanup": {
+          "verified": true,
+          "pid": 0
+        },
+        "cleanup": {
+          "state": "STOPPED",
+          "failure": null,
+          "shutdown_error": null,
+          "cleanup_verified": true,
+          "cleanup_errors": [],
+          "stop_mode": "forced",
+          "job_empty_verified": null,
+          "job_peak_commit_bytes": null,
+          "characterization_identity": null,
+          "close_monotonic": 41911.718,
+          "exits": {
+            "40052": {
+              "exit_code": 0,
+              "observed_monotonic": 41911.718
+            },
+            "17616": {
+              "exit_code": 0,
+              "observed_monotonic": 41911.718
+            },
+            "26036": {
+              "exit_code": 0,
+              "observed_monotonic": 41911.718
+            },
+            "29540": {
+              "exit_code": 0,
+              "observed_monotonic": 41911.718
+            }
+          },
+          "diagnostics": "",
+          "diagnostic_bytes": 0,
+          "io_threads_alive": 0
+        }
+      }
+    },
+    "A10": {
+      "expected": "both causal tests observe target exits and survival of a separate live control",
+      "classification": "PASS",
+      "elapsed_s": 2.2819999999992433,
+      "observed": {
+        "final_handle": {
+          "target": {
+            "mode": "job_list",
+            "launcher_pid": 1680,
+            "worker_pid": 38672,
+            "job_flags": 8192,
+            "assigned": 5,
+            "returned": 5,
+            "processes": [
+              {
+                "pid": 1680,
+                "image": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+                "created_filetime": 134406203292914207,
+                "parent_pid": 26428,
+                "is_member": true,
+                "alive": true
+              },
+              {
+                "pid": 39820,
+                "image": "C:\\Windows\\System32\\conhost.exe",
+                "created_filetime": 134406203293036070,
+                "parent_pid": 1680,
+                "is_member": true,
+                "alive": true
+              },
+              {
+                "pid": 26520,
+                "image": "C:\\Program Files\\Python312\\python.exe",
+                "created_filetime": 134406203295716836,
+                "parent_pid": 38672,
+                "is_member": true,
+                "alive": true
+              },
+              {
+                "pid": 40256,
+                "image": "C:\\Program Files\\Python312\\python.exe",
+                "created_filetime": 134406203298035915,
+                "parent_pid": 26520,
+                "is_member": true,
+                "alive": true
+              },
+              {
+                "pid": 38672,
+                "image": "C:\\Program Files\\Python312\\python.exe",
+                "created_filetime": 134406203293318039,
+                "parent_pid": 1680,
+                "is_member": true,
+                "alive": true
+              }
+            ],
+            "job_commit_limit_bytes": null,
+            "child": {
+              "pid": 26520,
+              "inherited_pipe_candidates": [],
+              "probes": [
+                {
+                  "handle": 952,
+                  "result": 0,
+                  "win32": null,
+                  "ntstatus": "0xc0000008"
+                },
+                {
+                  "handle": 1508,
+                  "result": 0,
+                  "win32": null,
+                  "ntstatus": "0xc0000008"
+                },
+                {
+                  "handle": 1484,
+                  "result": 0,
+                  "win32": null,
+                  "ntstatus": "0xc0000008"
+                },
+                {
+                  "handle": 192,
+                  "result": 0,
+                  "win32": null,
+                  "ntstatus": "0xc0000008"
+                },
+                {
+                  "handle": 196,
+                  "result": 0,
+                  "win32": null,
+                  "ntstatus": "0xc0000008"
+                },
+                {
+                  "handle": 200,
+                  "result": 0,
+                  "win32": null,
+                  "ntstatus": "0xc0000008"
+                }
+              ]
+            },
+            "grandchild": {
+              "pid": 40256,
+              "inherited_pipe_candidates": [],
+              "probes": [
+                {
+                  "handle": 952,
+                  "result": 0,
+                  "win32": null,
+                  "ntstatus": "0xc0000008"
+                },
+                {
+                  "handle": 1508,
+                  "result": 0,
+                  "win32": null,
+                  "ntstatus": "0xc0000008"
+                },
+                {
+                  "handle": 1484,
+                  "result": 0,
+                  "win32": null,
+                  "ntstatus": "0xc0000008"
+                },
+                {
+                  "handle": 192,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 196,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 200,
+                  "result": 0,
+                  "win32": 6
+                }
+              ]
+            },
+            "console_hosts": [
+              {
+                "pid": 39820,
+                "image": "C:\\Windows\\System32\\conhost.exe",
+                "created_filetime": 134406203293036070,
+                "parent_pid": 1680,
+                "is_member": true,
+                "alive": true
+              }
+            ]
+          },
+          "control": {
+            "mode": "job_list",
+            "launcher_pid": 24728,
+            "worker_pid": 40640,
+            "job_flags": 8192,
+            "assigned": 5,
+            "returned": 5,
+            "processes": [
+              {
+                "pid": 24728,
+                "image": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+                "created_filetime": 134406203295840495,
+                "parent_pid": 26428,
+                "is_member": true,
+                "alive": true
+              },
+              {
+                "pid": 33476,
+                "image": "C:\\Windows\\System32\\conhost.exe",
+                "created_filetime": 134406203295974164,
+                "parent_pid": 24728,
+                "is_member": true,
+                "alive": true
+              },
+              {
+                "pid": 33808,
+                "image": "C:\\Program Files\\Python312\\python.exe",
+                "created_filetime": 134406203298521134,
+                "parent_pid": 40640,
+                "is_member": true,
+                "alive": true
+              },
+              {
+                "pid": 33140,
+                "image": "C:\\Program Files\\Python312\\python.exe",
+                "created_filetime": 134406203300698170,
+                "parent_pid": 33808,
+                "is_member": true,
+                "alive": true
+              },
+              {
+                "pid": 40640,
+                "image": "C:\\Program Files\\Python312\\python.exe",
+                "created_filetime": 134406203296234548,
+                "parent_pid": 24728,
+                "is_member": true,
+                "alive": true
+              }
+            ],
+            "job_commit_limit_bytes": null,
+            "child": {
+              "pid": 33808,
+              "inherited_pipe_candidates": [],
+              "probes": [
+                {
+                  "handle": 1104,
+                  "result": 0,
+                  "win32": null,
+                  "ntstatus": "0xc0000008"
+                },
+                {
+                  "handle": 688,
+                  "result": 0,
+                  "win32": null,
+                  "ntstatus": "0xc0000008"
+                },
+                {
+                  "handle": 1272,
+                  "result": 0,
+                  "win32": null,
+                  "ntstatus": "0xc0000008"
+                },
+                {
+                  "handle": 192,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 196,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 200,
+                  "result": 0,
+                  "win32": 6
+                }
+              ]
+            },
+            "grandchild": {
+              "pid": 33140,
+              "inherited_pipe_candidates": [],
+              "probes": [
+                {
+                  "handle": 1104,
+                  "result": 0,
+                  "win32": null,
+                  "ntstatus": "0xc0000008"
+                },
+                {
+                  "handle": 688,
+                  "result": 0,
+                  "win32": null,
+                  "ntstatus": "0xc0000008"
+                },
+                {
+                  "handle": 1272,
+                  "result": 0,
+                  "win32": null,
+                  "ntstatus": "0xc0000008"
+                },
+                {
+                  "handle": 192,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 196,
+                  "result": 0,
+                  "win32": 6
+                },
+                {
+                  "handle": 200,
+                  "result": 0,
+                  "win32": 6
+                }
+              ]
+            },
+            "console_hosts": [
+              {
+                "pid": 33476,
+                "image": "C:\\Windows\\System32\\conhost.exe",
+                "created_filetime": 134406203295974164,
+                "parent_pid": 24728,
+                "is_member": true,
+                "alive": true
+              }
+            ]
+          },
+          "target_exits": {
+            "1680": {
+              "elapsed_s": 0.014999999999417923,
+              "exit_code": 0
+            },
+            "39820": {
+              "elapsed_s": 0.014999999999417923,
+              "exit_code": 0
+            },
+            "26520": {
+              "elapsed_s": 0.014999999999417923,
+              "exit_code": 0
+            },
+            "40256": {
+              "elapsed_s": 0.014999999999417923,
+              "exit_code": 0
+            },
+            "38672": {
+              "elapsed_s": 0.014999999999417923,
+              "exit_code": 0
+            }
+          },
+          "control_alive_before_and_after": true,
+          "target_cleanup": {
+            "state": "STOPPED",
+            "failure": null,
+            "shutdown_error": null,
+            "cleanup_verified": true,
+            "cleanup_errors": [],
+            "stop_mode": "forced",
+            "job_empty_verified": null,
+            "job_peak_commit_bytes": null,
+            "characterization_identity": null,
+            "close_monotonic": 41912.75,
+            "exits": {
+              "1680": {
+                "exit_code": 0,
+                "observed_monotonic": 41912.75
+              },
+              "38672": {
+                "exit_code": 0,
+                "observed_monotonic": 41912.765
+              },
+              "39820": {
+                "exit_code": 0,
+                "observed_monotonic": 41912.765
+              },
+              "26520": {
+                "exit_code": 0,
+                "observed_monotonic": 41912.765
+              },
+              "40256": {
+                "exit_code": 0,
+                "observed_monotonic": 41912.765
+              }
+            },
+            "diagnostics": "",
+            "diagnostic_bytes": 0,
+            "io_threads_alive": 0
+          },
+          "control_cleanup": {
+            "state": "STOPPED",
+            "failure": null,
+            "shutdown_error": null,
+            "cleanup_verified": true,
+            "cleanup_errors": [],
+            "stop_mode": "forced",
+            "job_empty_verified": null,
+            "job_peak_commit_bytes": null,
+            "characterization_identity": null,
+            "close_monotonic": 41912.765,
+            "exits": {
+              "24728": {
+                "exit_code": 0,
+                "observed_monotonic": 41912.765
+              },
+              "40640": {
+                "exit_code": 0,
+                "observed_monotonic": 41912.765
+              },
+              "33476": {
+                "exit_code": 0,
+                "observed_monotonic": 41912.765
+              },
+              "33808": {
+                "exit_code": 0,
+                "observed_monotonic": 41912.765
+              },
+              "33140": {
+                "exit_code": 0,
+                "observed_monotonic": 41912.765
+              }
+            },
+            "diagnostics": "",
+            "diagnostic_bytes": 0,
+            "io_threads_alive": 0
+          }
+        },
+        "supervisor_termination": {
+          "target": {
+            "owner": {
+              "pid": 29844,
+              "image": "C:\\Program Files\\Python312\\python.exe",
+              "created_filetime": 134406203303239756,
+              "parent_pid": 26428,
+              "in_ambient_job": true,
+              "ambient_job_inventory": [
+                36592,
+                27660,
+                23628,
+                29844,
+                38024,
+                26428,
+                7812,
+                27392,
+                30284,
+                32856,
+                39172,
+                26088,
+                29800,
+                35048
+              ],
+              "elevated": false,
+              "integrity_rid": 4096
+            },
+            "tree": {
+              "mode": "job_list",
+              "launcher_pid": 7812,
+              "worker_pid": 32856,
+              "job_flags": 8192,
+              "assigned": 5,
+              "returned": 5,
+              "processes": [
+                {
+                  "pid": 7812,
+                  "image": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+                  "created_filetime": 134406203307489515,
+                  "parent_pid": 29844,
+                  "is_member": true,
+                  "alive": true
+                },
+                {
+                  "pid": 27392,
+                  "image": "C:\\Windows\\System32\\conhost.exe",
+                  "created_filetime": 134406203307596188,
+                  "parent_pid": 7812,
+                  "is_member": true,
+                  "alive": true
+                },
+                {
+                  "pid": 30284,
+                  "image": "C:\\Program Files\\Python312\\python.exe",
+                  "created_filetime": 134406203310207034,
+                  "parent_pid": 32856,
+                  "is_member": true,
+                  "alive": true
+                },
+                {
+                  "pid": 34932,
+                  "image": "C:\\Program Files\\Python312\\python.exe",
+                  "created_filetime": 134406203312577315,
+                  "parent_pid": 30284,
+                  "is_member": true,
+                  "alive": true
+                },
+                {
+                  "pid": 32856,
+                  "image": "C:\\Program Files\\Python312\\python.exe",
+                  "created_filetime": 134406203307851715,
+                  "parent_pid": 7812,
+                  "is_member": true,
+                  "alive": true
+                }
+              ],
+              "job_commit_limit_bytes": null,
+              "child": {
+                "pid": 30284,
+                "inherited_pipe_candidates": [],
+                "probes": [
+                  {
+                    "handle": 716,
+                    "result": 0,
+                    "win32": null,
+                    "ntstatus": "0xc0000008"
+                  },
+                  {
+                    "handle": 708,
+                    "result": 0,
+                    "win32": null,
+                    "ntstatus": "0xc0000008"
+                  },
+                  {
+                    "handle": 744,
+                    "result": 0,
+                    "win32": null,
+                    "ntstatus": "0xc0000008"
+                  },
+                  {
+                    "handle": 180,
+                    "result": 0,
+                    "win32": 6
+                  },
+                  {
+                    "handle": 184,
+                    "result": 0,
+                    "win32": 6
+                  },
+                  {
+                    "handle": 188,
+                    "result": 0,
+                    "win32": 6
+                  }
+                ]
+              },
+              "grandchild": {
+                "pid": 34932,
+                "inherited_pipe_candidates": [],
+                "probes": [
+                  {
+                    "handle": 716,
+                    "result": 0,
+                    "win32": null,
+                    "ntstatus": "0xc0000008"
+                  },
+                  {
+                    "handle": 708,
+                    "result": 0,
+                    "win32": null,
+                    "ntstatus": "0xc0000008"
+                  },
+                  {
+                    "handle": 744,
+                    "result": 0,
+                    "win32": null,
+                    "ntstatus": "0xc0000008"
+                  },
+                  {
+                    "handle": 180,
+                    "result": 0,
+                    "win32": 6
+                  },
+                  {
+                    "handle": 184,
+                    "result": 0,
+                    "win32": 6
+                  },
+                  {
+                    "handle": 188,
+                    "result": 0,
+                    "win32": 6
+                  }
+                ]
+              },
+              "console_hosts": [
+                {
+                  "pid": 27392,
+                  "image": "C:\\Windows\\System32\\conhost.exe",
+                  "created_filetime": 134406203307596188,
+                  "parent_pid": 7812,
+                  "is_member": true,
+                  "alive": true
+                }
+              ]
+            }
+          },
+          "control": {
+            "owner": {
+              "pid": 38024,
+              "image": "C:\\Program Files\\Python312\\python.exe",
+              "created_filetime": 134406203303341910,
+              "parent_pid": 26428,
+              "in_ambient_job": true,
+              "ambient_job_inventory": [
+                36592,
+                27660,
+                23628,
+                29844,
+                38024,
+                26428,
+                7812,
+                27392,
+                30284,
+                32856,
+                39172,
+                26088,
+                29800,
+                35048
+              ],
+              "elevated": false,
+              "integrity_rid": 4096
+            },
+            "tree": {
+              "mode": "job_list",
+              "launcher_pid": 39172,
+              "worker_pid": 35048,
+              "job_flags": 8192,
+              "assigned": 5,
+              "returned": 5,
+              "processes": [
+                {
+                  "pid": 39172,
+                  "image": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+                  "created_filetime": 134406203307583667,
+                  "parent_pid": 38024,
+                  "is_member": true,
+                  "alive": true
+                },
+                {
+                  "pid": 26088,
+                  "image": "C:\\Windows\\System32\\conhost.exe",
+                  "created_filetime": 134406203307700939,
+                  "parent_pid": 39172,
+                  "is_member": true,
+                  "alive": true
+                },
+                {
+                  "pid": 29800,
+                  "image": "C:\\Program Files\\Python312\\python.exe",
+                  "created_filetime": 134406203310291270,
+                  "parent_pid": 35048,
+                  "is_member": true,
+                  "alive": true
+                },
+                {
+                  "pid": 40076,
+                  "image": "C:\\Program Files\\Python312\\python.exe",
+                  "created_filetime": 134406203312670736,
+                  "parent_pid": 29800,
+                  "is_member": true,
+                  "alive": true
+                },
+                {
+                  "pid": 35048,
+                  "image": "C:\\Program Files\\Python312\\python.exe",
+                  "created_filetime": 134406203307964782,
+                  "parent_pid": 39172,
+                  "is_member": true,
+                  "alive": true
+                }
+              ],
+              "job_commit_limit_bytes": null,
+              "child": {
+                "pid": 29800,
+                "inherited_pipe_candidates": [],
+                "probes": [
+                  {
+                    "handle": 692,
+                    "result": 0,
+                    "win32": null,
+                    "ntstatus": "0xc0000008"
+                  },
+                  {
+                    "handle": 676,
+                    "result": 0,
+                    "win32": null,
+                    "ntstatus": "0xc0000008"
+                  },
+                  {
+                    "handle": 664,
+                    "result": 0,
+                    "win32": null,
+                    "ntstatus": "0xc0000008"
+                  },
+                  {
+                    "handle": 184,
+                    "result": 0,
+                    "win32": 6
+                  },
+                  {
+                    "handle": 188,
+                    "result": 0,
+                    "win32": 6
+                  },
+                  {
+                    "handle": 192,
+                    "result": 0,
+                    "win32": 6
+                  }
+                ]
+              },
+              "grandchild": {
+                "pid": 40076,
+                "inherited_pipe_candidates": [],
+                "probes": [
+                  {
+                    "handle": 692,
+                    "result": 0,
+                    "win32": null,
+                    "ntstatus": "0xc0000008"
+                  },
+                  {
+                    "handle": 676,
+                    "result": 0,
+                    "win32": null,
+                    "ntstatus": "0xc0000008"
+                  },
+                  {
+                    "handle": 664,
+                    "result": 0,
+                    "win32": null,
+                    "ntstatus": "0xc0000008"
+                  },
+                  {
+                    "handle": 184,
+                    "result": 0,
+                    "win32": null,
+                    "ntstatus": "0xc0000008"
+                  },
+                  {
+                    "handle": 188,
+                    "result": 0,
+                    "win32": null,
+                    "ntstatus": "0xc0000008"
+                  },
+                  {
+                    "handle": 192,
+                    "result": 0,
+                    "win32": 6
+                  }
+                ]
+              },
+              "console_hosts": [
+                {
+                  "pid": 26088,
+                  "image": "C:\\Windows\\System32\\conhost.exe",
+                  "created_filetime": 134406203307700939,
+                  "parent_pid": 39172,
+                  "is_member": true,
+                  "alive": true
+                }
+              ]
+            }
+          },
+          "supervisor_exit_code": 1,
+          "supervisor_elapsed_s": 0.01599999999598367,
+          "target_exits": {
+            "7812": {
+              "elapsed_s": 0.01599999999598367,
+              "exit_code": 0
+            },
+            "27392": {
+              "elapsed_s": 0.01599999999598367,
+              "exit_code": 0
+            },
+            "30284": {
+              "elapsed_s": 0.01599999999598367,
+              "exit_code": 0
+            },
+            "34932": {
+              "elapsed_s": 0.01599999999598367,
+              "exit_code": 0
+            },
+            "32856": {
+              "elapsed_s": 0.01599999999598367,
+              "exit_code": 0
+            }
+          },
+          "control_exits": {
+            "39172": {
+              "elapsed_s": 0.0,
+              "exit_code": 0
+            },
+            "26088": {
+              "elapsed_s": 0.0,
+              "exit_code": 0
+            },
+            "29800": {
+              "elapsed_s": 0.0,
+              "exit_code": 0
+            },
+            "40076": {
+              "elapsed_s": 0.0,
+              "exit_code": 0
+            },
+            "35048": {
+              "elapsed_s": 0.0,
+              "exit_code": 0
+            }
+          },
+          "control_alive_before_and_after": true,
+          "observer_kept_only_process_handles": true
+        }
+      }
+    },
+    "A11": {
+      "expected": "25 successful and 25 failed cycles return to post-warm-up counts",
+      "classification": "PASS",
+      "elapsed_s": 8.781000000002678,
+      "observed": {
+        "command": [
+          "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+          "-I",
+          "-B",
+          "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\benchmarks\\isolated_worker_acceptance\\run_acceptance.py",
+          "--leaks",
+          "C:\\Users\\Siddharth Reddy\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{db30d490-d362-48b8-9efe-3f6ed9b24e11}\\Temp\\mk37-1a-leaks-s9fwanms\\leaks.json"
+        ],
+        "exit_code": 0,
+        "warmup": 3,
+        "successful": 25,
+        "injected_failure": 25,
+        "baseline": {
+          "native_handles": 183,
+          "native_threads": 4,
+          "owned_python_threads": 0
+        },
+        "counts": [
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          },
+          {
+            "native_handles": 183,
+            "native_threads": 4,
+            "owned_python_threads": 0
+          }
+        ]
+      }
+    }
+  },
+  "classification": "PASS",
+  "exit_code": 0
+}

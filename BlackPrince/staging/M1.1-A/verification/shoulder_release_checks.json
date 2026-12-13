@@ -1,0 +1,324 @@
+{
+  "cases": {
+    "L_forward": {
+      "samples": 351,
+      "larger_deformation_steps": 0,
+      "max_pose_step_mm": 4.82517,
+      "max_joint_step_deg": 1.37057,
+      "pose_median_ms": 32.735,
+      "worst_side": {
+        "L": {
+          "raw_p05": 0.383547,
+          "corrected_p05": 0.47383,
+          "raw_acute_faces": 12,
+          "corrected_acute_faces": 5,
+          "raw_largest_area_factor": 2.156418,
+          "corrected_largest_area_factor": 2.752565,
+          "rim_max_mm": 12.75071
+        },
+        "R": {
+          "raw_p05": 0.539273,
+          "corrected_p05": 0.539273,
+          "raw_acute_faces": 4,
+          "corrected_acute_faces": 4,
+          "raw_largest_area_factor": 1.822554,
+          "corrected_largest_area_factor": 1.822554,
+          "rim_max_mm": 2.53395
+        }
+      }
+    },
+    "L_intermediate": {
+      "samples": 351,
+      "larger_deformation_steps": 0,
+      "max_pose_step_mm": 2.15768,
+      "max_joint_step_deg": 0.9978,
+      "pose_median_ms": 45.817,
+      "worst_side": {
+        "L": {
+          "raw_p05": 0.488269,
+          "corrected_p05": 0.521825,
+          "raw_acute_faces": 5,
+          "corrected_acute_faces": 5,
+          "raw_largest_area_factor": 1.858318,
+          "corrected_largest_area_factor": 2.67841,
+          "rim_max_mm": 9.16251
+        },
+        "R": {
+          "raw_p05": 0.539273,
+          "corrected_p05": 0.539273,
+          "raw_acute_faces": 4,
+          "corrected_acute_faces": 4,
+          "raw_largest_area_factor": 1.822554,
+          "corrected_largest_area_factor": 1.822554,
+          "rim_max_mm": 2.53395
+        }
+      }
+    },
+    "L_lateral": {
+      "samples": 351,
+      "larger_deformation_steps": 0,
+      "max_pose_step_mm": 2.34946,
+      "max_joint_step_deg": 1.16074,
+      "pose_median_ms": 42.577,
+      "worst_side": {
+        "L": {
+          "raw_p05": 0.486556,
+          "corrected_p05": 0.521825,
+          "raw_acute_faces": 5,
+          "corrected_acute_faces": 5,
+          "raw_largest_area_factor": 1.826394,
+          "corrected_largest_area_factor": 2.871595,
+          "rim_max_mm": 8.16878
+        },
+        "R": {
+          "raw_p05": 0.539273,
+          "corrected_p05": 0.539273,
+          "raw_acute_faces": 4,
+          "corrected_acute_faces": 4,
+          "raw_largest_area_factor": 1.822554,
+          "corrected_largest_area_factor": 1.822554,
+          "rim_max_mm": 2.53395
+        }
+      }
+    },
+    "R_forward": {
+      "samples": 351,
+      "larger_deformation_steps": 0,
+      "max_pose_step_mm": 4.96073,
+      "max_joint_step_deg": 1.37091,
+      "pose_median_ms": 46.545,
+      "worst_side": {
+        "L": {
+          "raw_p05": 0.521825,
+          "corrected_p05": 0.521825,
+          "raw_acute_faces": 5,
+          "corrected_acute_faces": 5,
+          "raw_largest_area_factor": 1.826394,
+          "corrected_largest_area_factor": 1.826394,
+          "rim_max_mm": 2.548
+        },
+        "R": {
+          "raw_p05": 0.375681,
+          "corrected_p05": 0.475168,
+          "raw_acute_faces": 12,
+          "corrected_acute_faces": 4,
+          "raw_largest_area_factor": 2.144939,
+          "corrected_largest_area_factor": 3.025699,
+          "rim_max_mm": 12.68677
+        }
+      }
+    },
+    "R_intermediate": {
+      "samples": 351,
+      "larger_deformation_steps": 0,
+      "max_pose_step_mm": 2.1575,
+      "max_joint_step_deg": 1.00162,
+      "pose_median_ms": 41.901,
+      "worst_side": {
+        "L": {
+          "raw_p05": 0.521825,
+          "corrected_p05": 0.521825,
+          "raw_acute_faces": 5,
+          "corrected_acute_faces": 5,
+          "raw_largest_area_factor": 1.826394,
+          "corrected_largest_area_factor": 1.826394,
+          "rim_max_mm": 2.548
+        },
+        "R": {
+          "raw_p05": 0.487965,
+          "corrected_p05": 0.539273,
+          "raw_acute_faces": 4,
+          "corrected_acute_faces": 4,
+          "raw_largest_area_factor": 1.851153,
+          "corrected_largest_area_factor": 2.964935,
+          "rim_max_mm": 9.11874
+        }
+      }
+    },
+    "R_lateral": {
+      "samples": 351,
+      "larger_deformation_steps": 0,
+      "max_pose_step_mm": 2.34951,
+      "max_joint_step_deg": 1.1601,
+      "pose_median_ms": 31.482,
+      "worst_side": {
+        "L": {
+          "raw_p05": 0.521825,
+          "corrected_p05": 0.521825,
+          "raw_acute_faces": 5,
+          "corrected_acute_faces": 5,
+          "raw_largest_area_factor": 1.826394,
+          "corrected_largest_area_factor": 1.826394,
+          "rim_max_mm": 2.548
+        },
+        "R": {
+          "raw_p05": 0.486591,
+          "corrected_p05": 0.529057,
+          "raw_acute_faces": 4,
+          "corrected_acute_faces": 4,
+          "raw_largest_area_factor": 1.822554,
+          "corrected_largest_area_factor": 3.530979,
+          "rim_max_mm": 8.40608
+        }
+      }
+    },
+    "B_forward": {
+      "samples": 351,
+      "larger_deformation_steps": 0,
+      "max_pose_step_mm": 4.96073,
+      "max_joint_step_deg": 1.37091,
+      "pose_median_ms": 35.867,
+      "worst_side": {
+        "L": {
+          "raw_p05": 0.383547,
+          "corrected_p05": 0.47383,
+          "raw_acute_faces": 12,
+          "corrected_acute_faces": 5,
+          "raw_largest_area_factor": 2.156418,
+          "corrected_largest_area_factor": 2.752565,
+          "rim_max_mm": 12.75071
+        },
+        "R": {
+          "raw_p05": 0.375681,
+          "corrected_p05": 0.475168,
+          "raw_acute_faces": 12,
+          "corrected_acute_faces": 4,
+          "raw_largest_area_factor": 2.144939,
+          "corrected_largest_area_factor": 3.025699,
+          "rim_max_mm": 12.68677
+        }
+      }
+    },
+    "B_intermediate": {
+      "samples": 351,
+      "larger_deformation_steps": 0,
+      "max_pose_step_mm": 2.15768,
+      "max_joint_step_deg": 1.00162,
+      "pose_median_ms": 21.126,
+      "worst_side": {
+        "L": {
+          "raw_p05": 0.488269,
+          "corrected_p05": 0.521825,
+          "raw_acute_faces": 5,
+          "corrected_acute_faces": 5,
+          "raw_largest_area_factor": 1.858318,
+          "corrected_largest_area_factor": 2.67841,
+          "rim_max_mm": 9.16251
+        },
+        "R": {
+          "raw_p05": 0.487965,
+          "corrected_p05": 0.539273,
+          "raw_acute_faces": 4,
+          "corrected_acute_faces": 4,
+          "raw_largest_area_factor": 1.851153,
+          "corrected_largest_area_factor": 2.964935,
+          "rim_max_mm": 9.11874
+        }
+      }
+    },
+    "B_lateral": {
+      "samples": 351,
+      "larger_deformation_steps": 0,
+      "max_pose_step_mm": 2.34951,
+      "max_joint_step_deg": 1.16074,
+      "pose_median_ms": 21.01,
+      "worst_side": {
+        "L": {
+          "raw_p05": 0.486556,
+          "corrected_p05": 0.521825,
+          "raw_acute_faces": 5,
+          "corrected_acute_faces": 5,
+          "raw_largest_area_factor": 1.826394,
+          "corrected_largest_area_factor": 2.871595,
+          "rim_max_mm": 8.16878
+        },
+        "R": {
+          "raw_p05": 0.486591,
+          "corrected_p05": 0.529057,
+          "raw_acute_faces": 4,
+          "corrected_acute_faces": 4,
+          "raw_largest_area_factor": 1.822554,
+          "corrected_largest_area_factor": 3.530979,
+          "rim_max_mm": 8.40608
+        }
+      }
+    },
+    "rotation": {
+      "samples": 177,
+      "larger_deformation_steps": 0,
+      "max_pose_step_mm": 0.43906,
+      "max_joint_step_deg": 0.72446,
+      "pose_median_ms": 48.571,
+      "worst_side": {
+        "L": {
+          "raw_p05": 0.529622,
+          "corrected_p05": 0.596156,
+          "raw_acute_faces": 2,
+          "corrected_acute_faces": 0,
+          "raw_largest_area_factor": 1.527998,
+          "corrected_largest_area_factor": 2.480933,
+          "rim_max_mm": 10.40688
+        },
+        "R": {
+          "raw_p05": 0.523282,
+          "corrected_p05": 0.596514,
+          "raw_acute_faces": 2,
+          "corrected_acute_faces": 0,
+          "raw_largest_area_factor": 1.523327,
+          "corrected_largest_area_factor": 2.91396,
+          "rim_max_mm": 10.61664
+        }
+      }
+    },
+    "asymmetric": {
+      "samples": 177,
+      "larger_deformation_steps": 0,
+      "max_pose_step_mm": 4.8824,
+      "max_joint_step_deg": 2.09413,
+      "pose_median_ms": 24.188,
+      "worst_side": {
+        "L": {
+          "raw_p05": 0.507244,
+          "corrected_p05": 0.521825,
+          "raw_acute_faces": 5,
+          "corrected_acute_faces": 5,
+          "raw_largest_area_factor": 1.957339,
+          "corrected_largest_area_factor": 2.826447,
+          "rim_max_mm": 9.2706
+        },
+        "R": {
+          "raw_p05": 0.539273,
+          "corrected_p05": 0.539273,
+          "raw_acute_faces": 4,
+          "corrected_acute_faces": 4,
+          "raw_largest_area_factor": 1.822554,
+          "corrected_largest_area_factor": 2.415532,
+          "rim_max_mm": 8.84513
+        }
+      }
+    }
+  },
+  "samples": 3513,
+  "angles": [
+    0,
+    30,
+    60,
+    90,
+    120,
+    135,
+    150,
+    160,
+    170,
+    175
+  ],
+  "solve_envelope_deg": [
+    0,
+    175.0
+  ],
+  "max_command_error_deg": 0.1,
+  "mesh_outside_patch": "exact at every tested step",
+  "weld_reduced_vertex_count": 34,
+  "retained_rest_geometry": true,
+  "status": "AUTOMATED_MOTION_CHECKS_EXECUTED; OWNER_REVIEW_PENDING",
+  "area_metric": "Faces whose area is below 32% of bind are reported, with no relaxed qualification threshold."
+}

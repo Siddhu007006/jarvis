@@ -1,0 +1,5322 @@
+{
+  "schema": "mk37.ues2.face_reconstruction/1",
+  "articulation": "PASS",
+  "lid_disposition": "FOLD PERSISTS; INHERITED PATH DEFAULT; REBUILD COMPARISON ONLY",
+  "master_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+  "levels": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "neutral_max_error_m": 0.0,
+  "lid_vertices_rebuilt": {
+    "left": 99,
+    "right": 99
+  },
+  "cases": {
+    "left.inner_raise": {
+      "levels": [
+        {
+          "intensity": 0.25,
+          "achieved": 0.2500000000000001,
+          "peak_mm": 1.8106025457382202,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              0.34487807750701904,
+              -0.15215203166007996,
+              1.3750791549682617
+            ],
+            "median_direction_mm": 1.3750791549682617,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 1.7499923706054688,
+            "above_1_mm_fraction": 0.5434782608695652,
+            "medial": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                0.42499974370002747,
+                -0.18750131130218506,
+                1.7499923706054688
+              ],
+              "median_direction_mm": 1.7499923706054688,
+              "p10_direction_mm": 1.7499923706054688,
+              "p90_direction_mm": 1.7499923706054688,
+              "above_1_mm_fraction": 1.0
+            },
+            "lateral": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                0.050999224185943604,
+                -0.02250075340270996,
+                0.0
+              ],
+              "median_direction_mm": 0.0,
+              "p10_direction_mm": 0.0,
+              "p90_direction_mm": 0.23818016052246094,
+              "above_1_mm_fraction": 0.0
+            }
+          },
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.002105474472046,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0140886306762695,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.5,
+          "achieved": 0.5000000000000002,
+          "peak_mm": 3.6212050914764404,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              0.6897542476654053,
+              -0.3043040633201599,
+              2.7501583099365234
+            ],
+            "median_direction_mm": 2.7501583099365234,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 3.4999847412109375,
+            "above_1_mm_fraction": 0.6304347826086957,
+            "medial": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                0.8499994874000549,
+                -0.3750026226043701,
+                3.4999847412109375
+              ],
+              "median_direction_mm": 3.4999847412109375,
+              "p10_direction_mm": 3.4999847412109375,
+              "p90_direction_mm": 3.4999847412109375,
+              "above_1_mm_fraction": 1.0
+            },
+            "lateral": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                0.10199844837188721,
+                -0.04500150680541992,
+                0.0
+              ],
+              "median_direction_mm": 0.0,
+              "p10_direction_mm": 0.0,
+              "p90_direction_mm": 0.4763603210449219,
+              "above_1_mm_fraction": 0.0
+            }
+          },
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.0042206048965454,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 378,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.02821946144104,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.75,
+          "achieved": 0.75,
+          "peak_mm": 5.431807518005371,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              1.0346341133117676,
+              -0.45645609498023987,
+              4.1252970695495605
+            ],
+            "median_direction_mm": 4.1252970695495605,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 5.249977111816406,
+            "above_1_mm_fraction": 0.6304347826086957,
+            "medial": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                1.2749992609024048,
+                -0.5624964833259583,
+                5.249977111816406
+              ],
+              "median_direction_mm": 5.249977111816406,
+              "p10_direction_mm": 5.249977111816406,
+              "p90_direction_mm": 5.249977111816406,
+              "above_1_mm_fraction": 1.0
+            },
+            "lateral": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                0.1529976725578308,
+                -0.06750226020812988,
+                0.0
+              ],
+              "median_direction_mm": 0.0,
+              "p10_direction_mm": 0.0,
+              "p90_direction_mm": 0.7145404815673828,
+              "above_1_mm_fraction": 0.0
+            }
+          },
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.006833553314209,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 378,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0423450469970703,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 1.0,
+          "achieved": 1.0,
+          "peak_mm": 7.242410182952881,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              1.3795123100280762,
+              -0.6086081266403198,
+              5.500376224517822
+            ],
+            "median_direction_mm": 5.500376224517822,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 6.999969482421875,
+            "above_1_mm_fraction": 0.6739130434782609,
+            "medial": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                1.7000008821487427,
+                -0.7499977946281433,
+                6.999969482421875
+              ],
+              "median_direction_mm": 6.999969482421875,
+              "p10_direction_mm": 6.999969482421875,
+              "p90_direction_mm": 6.999969482421875,
+              "above_1_mm_fraction": 1.0
+            },
+            "lateral": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                0.20399689674377441,
+                -0.09000301361083984,
+                0.0
+              ],
+              "median_direction_mm": 0.0,
+              "p10_direction_mm": 0.0,
+              "p90_direction_mm": 0.9527206420898438,
+              "above_1_mm_fraction": 0.0625
+            }
+          },
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.0092068910598755,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 378,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0564955472946167,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        }
+      ],
+      "r1_landmarks": {
+        "vertex_count": 46,
+        "median_xyz_mm": [
+          0.040413811802864075,
+          -0.2075284719467163,
+          1.5631318092346191
+        ],
+        "median_direction_mm": 1.5631318092346191,
+        "p10_direction_mm": 0.0,
+        "p90_direction_mm": 4.334926605224609,
+        "above_1_mm_fraction": 0.5434782608695652,
+        "medial": {
+          "vertex_count": 16,
+          "median_xyz_mm": [
+            0.12706592679023743,
+            -0.5725845694541931,
+            4.334926605224609
+          ],
+          "median_direction_mm": 4.334926605224609,
+          "p10_direction_mm": 4.241824150085449,
+          "p90_direction_mm": 4.376053810119629,
+          "above_1_mm_fraction": 1.0
+        },
+        "lateral": {
+          "vertex_count": 16,
+          "median_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "median_direction_mm": 0.0,
+          "p10_direction_mm": 0.0,
+          "p90_direction_mm": 0.0,
+          "above_1_mm_fraction": 0.0
+        }
+      }
+    },
+    "left.outer_raise": {
+      "levels": [
+        {
+          "intensity": 0.25,
+          "achieved": 0.2500000000000001,
+          "peak_mm": 1.6760518550872803,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              0.20076893270015717,
+              -0.07665902376174927,
+              1.1438727378845215
+            ],
+            "median_direction_mm": 1.1438727378845215,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 1.6499757766723633,
+            "above_1_mm_fraction": 0.5434782608695652,
+            "medial": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                0.033000484108924866,
+                -0.012598931789398193,
+                0.0
+              ],
+              "median_direction_mm": 0.0,
+              "p10_direction_mm": 0.0,
+              "p90_direction_mm": 0.11217594146728516,
+              "above_1_mm_fraction": 0.0
+            },
+            "lateral": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                0.2750009298324585,
+                -0.10500103235244751,
+                1.6499757766723633
+              ],
+              "median_direction_mm": 1.6499757766723633,
+              "p10_direction_mm": 1.6499757766723633,
+              "p90_direction_mm": 1.6499757766723633,
+              "above_1_mm_fraction": 1.0
+            }
+          },
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.0096832513809204,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.008270263671875,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.5,
+          "achieved": 0.5000000000000002,
+          "peak_mm": 3.3521037101745605,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              0.40153786540031433,
+              -0.15331432223320007,
+              2.287745475769043
+            ],
+            "median_direction_mm": 2.287745475769043,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 3.2999515533447266,
+            "above_1_mm_fraction": 0.6304347826086957,
+            "medial": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                0.0659991055727005,
+                -0.025197863578796387,
+                0.0
+              ],
+              "median_direction_mm": 0.0,
+              "p10_direction_mm": 0.0,
+              "p90_direction_mm": 0.22423267364501953,
+              "above_1_mm_fraction": 0.0
+            },
+            "lateral": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                0.550001859664917,
+                -0.21000206470489502,
+                3.2999515533447266
+              ],
+              "median_direction_mm": 3.2999515533447266,
+              "p10_direction_mm": 3.2999515533447266,
+              "p90_direction_mm": 3.2999515533447266,
+              "above_1_mm_fraction": 1.0
+            }
+          },
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.0195846557617188,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.016588807106018,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.75,
+          "achieved": 0.75,
+          "peak_mm": 5.02815580368042,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              0.6023067831993103,
+              -0.22996962070465088,
+              3.43167781829834
+            ],
+            "median_direction_mm": 3.43167781829834,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 4.950046539306641,
+            "above_1_mm_fraction": 0.6304347826086957,
+            "medial": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                0.09899958968162537,
+                -0.03779679536819458,
+                0.0
+              ],
+              "median_direction_mm": 0.0,
+              "p10_direction_mm": 0.0,
+              "p90_direction_mm": 0.3364086151123047,
+              "above_1_mm_fraction": 0.0
+            },
+            "lateral": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                0.8250027894973755,
+                -0.31500309705734253,
+                4.950046539306641
+              ],
+              "median_direction_mm": 4.950046539306641,
+              "p10_direction_mm": 4.950046539306641,
+              "p90_direction_mm": 4.950046539306641,
+              "above_1_mm_fraction": 1.0
+            }
+          },
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.029675006866455,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0249407291412354,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 1.0,
+          "achieved": 1.0,
+          "peak_mm": 6.704207420349121,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              0.8030738830566406,
+              -0.30662864446640015,
+              4.575550556182861
+            ],
+            "median_direction_mm": 4.575550556182861,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 6.600022315979004,
+            "above_1_mm_fraction": 0.6304347826086957,
+            "medial": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                0.13200007379055023,
+                -0.0504031777381897,
+                0.0
+              ],
+              "median_direction_mm": 0.0,
+              "p10_direction_mm": 0.0,
+              "p90_direction_mm": 0.44846534729003906,
+              "above_1_mm_fraction": 0.0
+            },
+            "lateral": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                1.100000023841858,
+                -0.4199966788291931,
+                6.600022315979004
+              ],
+              "median_direction_mm": 6.600022315979004,
+              "p10_direction_mm": 6.600022315979004,
+              "p90_direction_mm": 6.600022315979004,
+              "above_1_mm_fraction": 1.0
+            }
+          },
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.0399714708328247,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0333391427993774,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        }
+      ],
+      "r1_landmarks": {
+        "vertex_count": 46,
+        "median_xyz_mm": [
+          0.2114623785018921,
+          -0.18280744552612305,
+          1.7430782318115234
+        ],
+        "median_direction_mm": 1.7430782318115234,
+        "p10_direction_mm": 0.29218196868896484,
+        "p90_direction_mm": 3.652334213256836,
+        "above_1_mm_fraction": 0.717391304347826,
+        "medial": {
+          "vertex_count": 16,
+          "median_xyz_mm": [
+            0.045320019125938416,
+            -0.016860663890838623,
+            0.3235340118408203
+          ],
+          "median_direction_mm": 0.3235340118408203,
+          "p10_direction_mm": 0.2617835998535156,
+          "p90_direction_mm": 1.1034011840820312,
+          "above_1_mm_fraction": 0.1875
+        },
+        "lateral": {
+          "vertex_count": 16,
+          "median_xyz_mm": [
+            0.2177804708480835,
+            -0.18653273582458496,
+            1.791238784790039
+          ],
+          "median_direction_mm": 1.791238784790039,
+          "p10_direction_mm": 1.5873908996582031,
+          "p90_direction_mm": 2.964019775390625,
+          "above_1_mm_fraction": 1.0
+        }
+      }
+    },
+    "left.brow_lower": {
+      "levels": [
+        {
+          "intensity": 0.25,
+          "achieved": 0.2500000000000001,
+          "peak_mm": 1.655530571937561,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              -0.07499940693378448,
+              0.11249631643295288,
+              -1.5375018119812012
+            ],
+            "median_direction_mm": 1.5375018119812012,
+            "p10_direction_mm": 1.1249780654907227,
+            "p90_direction_mm": 1.6499757766723633,
+            "above_1_mm_fraction": 1.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9908014535903931,
+            "patch_area_ratio_p95": 1.0,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9813706278800964,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.5,
+          "achieved": 0.5000000000000002,
+          "peak_mm": 3.311061143875122,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              -0.1500006765127182,
+              0.22500008344650269,
+              -3.0750632286071777
+            ],
+            "median_direction_mm": 3.0750632286071777,
+            "p10_direction_mm": 2.2499561309814453,
+            "p90_direction_mm": 3.2999515533447266,
+            "above_1_mm_fraction": 1.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9815703630447388,
+            "patch_area_ratio_p95": 1.0,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.963700532913208,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.75,
+          "achieved": 0.75,
+          "peak_mm": 4.9665913581848145,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              -0.22500008344650269,
+              0.33749639987945557,
+              -4.612565040588379
+            ],
+            "median_direction_mm": 4.612565040588379,
+            "p10_direction_mm": 3.3750534057617188,
+            "p90_direction_mm": 4.950046539306641,
+            "above_1_mm_fraction": 1.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9723851680755615,
+            "patch_area_ratio_p95": 1.0,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 371,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9470384120941162,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 1.0,
+          "achieved": 1.0,
+          "peak_mm": 6.622122287750244,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              -0.299999475479126,
+              0.45000016689300537,
+              -6.1501264572143555
+            ],
+            "median_direction_mm": 6.1501264572143555,
+            "p10_direction_mm": 4.500031471252441,
+            "p90_direction_mm": 6.600022315979004,
+            "above_1_mm_fraction": 1.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9634177088737488,
+            "patch_area_ratio_p95": 1.0,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 371,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9318574070930481,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 0.9931789520885761
+        }
+      ],
+      "r1_landmarks": {
+        "vertex_count": 46,
+        "median_xyz_mm": [
+          -0.20843371748924255,
+          -0.15790387988090515,
+          -1.8948912620544434
+        ],
+        "median_direction_mm": 1.8948912620544434,
+        "p10_direction_mm": 0.36132335662841797,
+        "p90_direction_mm": 2.8439760208129883,
+        "above_1_mm_fraction": 0.6739130434782609
+      }
+    },
+    "left.brow_draw": {
+      "levels": [
+        {
+          "intensity": 0.25,
+          "achieved": 0.2500000000000001,
+          "peak_mm": 1.5602984428405762,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              -1.3650357723236084,
+              0.062502920627594,
+              -0.33396482467651367
+            ],
+            "median_direction_mm": 1.3650357723236084,
+            "p10_direction_mm": 0.8699968457221985,
+            "p90_direction_mm": 1.499999761581421,
+            "above_1_mm_fraction": 0.6304347826086957
+          },
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.0007789134979248,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 378,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9970080852508545,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.5,
+          "achieved": 0.5000000000000002,
+          "peak_mm": 3.1205968856811523,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              -2.730069637298584,
+              0.12499839067459106,
+              -0.667870044708252
+            ],
+            "median_direction_mm": 2.730069637298584,
+            "p10_direction_mm": 1.7400012016296387,
+            "p90_direction_mm": 3.000000476837158,
+            "above_1_mm_fraction": 1.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.0015977621078491,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 378,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9940001368522644,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.75,
+          "achieved": 0.75,
+          "peak_mm": 4.6808953285217285,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              -4.095105171203613,
+              0.18750131130218506,
+              -1.001894474029541
+            ],
+            "median_direction_mm": 4.095105171203613,
+            "p10_direction_mm": 2.6099979877471924,
+            "p90_direction_mm": 4.5,
+            "above_1_mm_fraction": 1.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.0024856328964233,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 378,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9910325407981873,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 1.0,
+          "achieved": 1.0,
+          "peak_mm": 6.241193771362305,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              -5.460139274597168,
+              0.24999678134918213,
+              -1.3357996940612793
+            ],
+            "median_direction_mm": 5.460139274597168,
+            "p10_direction_mm": 3.4800024032592773,
+            "p90_direction_mm": 6.0,
+            "above_1_mm_fraction": 1.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9999997615814209,
+            "patch_area_ratio_p95": 1.0029364824295044,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 378,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9905461668968201,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 0.7908363373706307
+        }
+      ],
+      "r1_landmarks": {
+        "vertex_count": 46,
+        "median_xyz_mm": [
+          -1.7466628551483154,
+          -0.17466768622398376,
+          -0.4054903984069824
+        ],
+        "median_direction_mm": 1.7466628551483154,
+        "p10_direction_mm": 0.33306702971458435,
+        "p90_direction_mm": 2.378217935562134,
+        "above_1_mm_fraction": 0.6739130434782609
+      }
+    },
+    "left.cheek_raise": {
+      "levels": [
+        {
+          "intensity": 0.25,
+          "achieved": 0.2500000000000001,
+          "peak_mm": 1.6382155418395996,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              -0.2500005066394806,
+              -0.3740563988685608,
+              1.5725493431091309
+            ],
+            "median_direction_mm": 1.5725493431091309,
+            "p10_direction_mm": 1.2905597686767578,
+            "p90_direction_mm": 1.5749931335449219,
+            "above_1_mm_fraction": 0.9396551724137931
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9306008815765381,
+            "patch_area_ratio_p95": 1.0000040531158447,
+            "cheek_mean_depth_mm": -0.09193623811006546,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 44,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9698998928070068,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.9149745106697083,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.5,
+          "achieved": 0.5000000000000002,
+          "peak_mm": 3.276431083679199,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              -0.5000010132789612,
+              -0.7481127977371216,
+              3.1450986862182617
+            ],
+            "median_direction_mm": 3.1450986862182617,
+            "p10_direction_mm": 2.5811195373535156,
+            "p90_direction_mm": 3.1499862670898438,
+            "above_1_mm_fraction": 0.9913793103448276
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.8616440892219543,
+            "patch_area_ratio_p95": 1.000003457069397,
+            "cheek_mean_depth_mm": -0.18387144804000854,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 56,
+            "non_adjacent_face_overlap_candidates": 375,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9398574829101562,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.8309750556945801,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.75,
+          "achieved": 0.75,
+          "peak_mm": 4.914646625518799,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              -0.7500015497207642,
+              -1.1221728324890137,
+              4.717648029327393
+            ],
+            "median_direction_mm": 4.717648029327393,
+            "p10_direction_mm": 3.8716793060302734,
+            "p90_direction_mm": 4.724979400634766,
+            "above_1_mm_fraction": 0.9913793103448276
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.7982060313224792,
+            "patch_area_ratio_p95": 1.0000088214874268,
+            "cheek_mean_depth_mm": -0.27580776810646057,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 73,
+            "non_adjacent_face_overlap_candidates": 377,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9098336696624756,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.7484474182128906,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 1.0,
+          "achieved": 1.0,
+          "peak_mm": 5.467310905456543,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              -0.834338366985321,
+              -1.2483634948730469,
+              5.248129367828369
+            ],
+            "median_direction_mm": 5.248129367828369,
+            "p10_direction_mm": 4.307031631469727,
+            "p90_direction_mm": 5.256295204162598,
+            "above_1_mm_fraction": 1.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.7756381034851074,
+            "patch_area_ratio_p95": 1.0000033378601074,
+            "cheek_mean_depth_mm": -0.3068233132362366,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 75,
+            "non_adjacent_face_overlap_candidates": 373,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.8997371792793274,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.7210134863853455,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 0.8343393859122874
+        }
+      ],
+      "r1_landmarks": {
+        "vertex_count": 116,
+        "median_xyz_mm": [
+          -0.4208516478538513,
+          -0.8837878704071045,
+          2.6092529296875
+        ],
+        "median_direction_mm": 2.6092529296875,
+        "p10_direction_mm": 1.3685822486877441,
+        "p90_direction_mm": 3.7720203399658203,
+        "above_1_mm_fraction": 0.9568965517241379
+      }
+    },
+    "left.orbital_tighten": {
+      "levels": [
+        {
+          "intensity": 0.25,
+          "achieved": 0.2500000000000001,
+          "peak_mm": 0.637499988079071,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              -0.031791627407073975,
+              -0.020388513803482056,
+              0.0972747802734375
+            ],
+            "median_direction_mm": 0.0972747802734375,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 0.2821683883666992,
+            "above_1_mm_fraction": 0.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9904734492301941,
+            "patch_area_ratio_p95": 1.0261101722717285,
+            "cheek_mean_depth_mm": -0.006642904598265886,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9687141180038452,
+                "area_ratio_p95": 1.0418707132339478,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.9836593866348267,
+                "area_ratio_p95": 1.0327056646347046,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.5,
+          "achieved": 0.5000000000000002,
+          "peak_mm": 1.274999976158142,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              -0.06358511745929718,
+              -0.04076957702636719,
+              0.194549560546875
+            ],
+            "median_direction_mm": 0.194549560546875,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 0.5643367767333984,
+            "above_1_mm_fraction": 0.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9813251495361328,
+            "patch_area_ratio_p95": 1.0526111125946045,
+            "cheek_mean_depth_mm": -0.013285791501402855,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 39,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9374167323112488,
+                "area_ratio_p95": 1.084041953086853,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.9677348136901855,
+                "area_ratio_p95": 1.0656276941299438,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.75,
+          "achieved": 0.75,
+          "peak_mm": 1.9124999046325684,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              -0.09537674486637115,
+              -0.06115809082984924,
+              0.2918243408203125
+            ],
+            "median_direction_mm": 0.2918243408203125,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 0.8465051651000977,
+            "above_1_mm_fraction": 0.07758620689655173
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9725804924964905,
+            "patch_area_ratio_p95": 1.079201102256775,
+            "cheek_mean_depth_mm": -0.01992867887020111,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 42,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9061739444732666,
+                "area_ratio_p95": 1.126380205154419,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.952121913433075,
+                "area_ratio_p95": 1.0987548828125,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 1.0,
+          "achieved": 1.0,
+          "peak_mm": 2.549999952316284,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              -0.12716837227344513,
+              -0.0815466046333313,
+              0.38909912109375
+            ],
+            "median_direction_mm": 0.38909912109375,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 1.1286139488220215,
+            "above_1_mm_fraction": 0.1206896551724138
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9642511010169983,
+            "patch_area_ratio_p95": 1.1061155796051025,
+            "cheek_mean_depth_mm": -0.026571491733193398,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 43,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.8748561143875122,
+                "area_ratio_p95": 1.1687744855880737,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.9369138479232788,
+                "area_ratio_p95": 1.1320359706878662,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        }
+      ],
+      "r1_landmarks": null
+    },
+    "left.cheek_compress": {
+      "levels": [
+        {
+          "intensity": 0.25,
+          "achieved": 0.2500000000000001,
+          "peak_mm": 1.5901083946228027,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              -0.9942222833633423,
+              0.7682256698608398,
+              0.025033950805664062
+            ],
+            "median_direction_mm": 0.9942222833633423,
+            "p10_direction_mm": 0.7370868921279907,
+            "p90_direction_mm": 1.1937581300735474,
+            "above_1_mm_fraction": 0.45689655172413796
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9844290018081665,
+            "patch_area_ratio_p95": 1.0130854845046997,
+            "cheek_mean_depth_mm": 0.19651708006858826,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 375,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9935281276702881,
+                "area_ratio_p95": 1.000991702079773,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.9774629473686218,
+                "area_ratio_p95": 1.0189402103424072,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.5,
+          "achieved": 0.5000000000000002,
+          "peak_mm": 3.1802167892456055,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              -1.9884445667266846,
+              1.5364587306976318,
+              0.049948692321777344
+            ],
+            "median_direction_mm": 1.9884445667266846,
+            "p10_direction_mm": 1.4741737842559814,
+            "p90_direction_mm": 2.3875162601470947,
+            "above_1_mm_fraction": 0.9913793103448276
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9691946506500244,
+            "patch_area_ratio_p95": 1.0299694538116455,
+            "cheek_mean_depth_mm": 0.3930340111255646,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 372,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9874110221862793,
+                "area_ratio_p95": 1.0021342039108276,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.9554837346076965,
+                "area_ratio_p95": 1.0400240421295166,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.75,
+          "achieved": 0.75,
+          "peak_mm": 4.770325183868408,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              -2.9826667308807373,
+              2.3046844005584717,
+              0.0749826431274414
+            ],
+            "median_direction_mm": 2.9826667308807373,
+            "p10_direction_mm": 2.211259603500366,
+            "p90_direction_mm": 3.5812742710113525,
+            "above_1_mm_fraction": 0.9913793103448276
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9546500444412231,
+            "patch_area_ratio_p95": 1.0489555597305298,
+            "cheek_mean_depth_mm": 0.5895510911941528,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 49,
+            "non_adjacent_face_overlap_candidates": 368,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9813524484634399,
+                "area_ratio_p95": 1.0034109354019165,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.9351909756660461,
+                "area_ratio_p95": 1.0606564283370972,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 1.0,
+          "achieved": 1.0,
+          "peak_mm": 6.360433578491211,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              -3.976889133453369,
+              3.0729174613952637,
+              0.10001659393310547
+            ],
+            "median_direction_mm": 3.976889133453369,
+            "p10_direction_mm": 2.9483466148376465,
+            "p90_direction_mm": 4.7750325202941895,
+            "above_1_mm_fraction": 0.9913793103448276
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9406523704528809,
+            "patch_area_ratio_p95": 1.074106216430664,
+            "cheek_mean_depth_mm": 0.7860680818557739,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 55,
+            "non_adjacent_face_overlap_candidates": 368,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9751362800598145,
+                "area_ratio_p95": 1.005677580833435,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.9178661704063416,
+                "area_ratio_p95": 1.0816597938537598,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        }
+      ],
+      "r1_landmarks": {
+        "vertex_count": 116,
+        "median_xyz_mm": [
+          -0.4459470510482788,
+          2.1035261154174805,
+          0.5890130996704102
+        ],
+        "median_direction_mm": 0.4459470510482788,
+        "p10_direction_mm": 0.23389607667922974,
+        "p90_direction_mm": 0.6446689367294312,
+        "above_1_mm_fraction": 0.0
+      }
+    },
+    "left.cheek_lateral": {
+      "levels": [
+        {
+          "intensity": 0.25,
+          "achieved": 0.2500000000000001,
+          "peak_mm": 0.8874999284744263,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              0.5785971879959106,
+              0.05357712507247925,
+              0.03218650817871094
+            ],
+            "median_direction_mm": 0.03218650817871094,
+            "p10_direction_mm": 0.016868114471435547,
+            "p90_direction_mm": 0.0464320182800293,
+            "above_1_mm_fraction": 0.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9864885807037354,
+            "patch_area_ratio_p95": 1.0122783184051514,
+            "cheek_mean_depth_mm": 0.014639020897448063,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 45,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9978153109550476,
+                "area_ratio_p95": 1.0022375583648682,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.975448489189148,
+                "area_ratio_p95": 1.023429274559021,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.5,
+          "achieved": 0.5000000000000002,
+          "peak_mm": 1.7749998569488525,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              1.1571953296661377,
+              0.10714679956436157,
+              0.06431341171264648
+            ],
+            "median_direction_mm": 0.06431341171264648,
+            "p10_direction_mm": 0.0336766242980957,
+            "p90_direction_mm": 0.09292364120483398,
+            "above_1_mm_fraction": 0.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9733483791351318,
+            "patch_area_ratio_p95": 1.0248709917068481,
+            "cheek_mean_depth_mm": 0.029277987778186798,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 47,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.995633602142334,
+                "area_ratio_p95": 1.0045132637023926,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.9511871933937073,
+                "area_ratio_p95": 1.0472638607025146,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.75,
+          "achieved": 0.75,
+          "peak_mm": 2.6624996662139893,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              1.7357925176620483,
+              0.16072392463684082,
+              0.09644031524658203
+            ],
+            "median_direction_mm": 0.09644031524658203,
+            "p10_direction_mm": 0.05060434341430664,
+            "p90_direction_mm": 0.13935565948486328,
+            "above_1_mm_fraction": 0.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9603033661842346,
+            "patch_area_ratio_p95": 1.0378475189208984,
+            "cheek_mean_depth_mm": 0.04391711950302124,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 46,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9934487342834473,
+                "area_ratio_p95": 1.0068260431289673,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.9271652698516846,
+                "area_ratio_p95": 1.0715045928955078,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 1.0,
+          "achieved": 1.0,
+          "peak_mm": 3.549999713897705,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              2.314389705657959,
+              0.21429359912872314,
+              0.12856721878051758
+            ],
+            "median_direction_mm": 0.12856721878051758,
+            "p10_direction_mm": 0.06747245788574219,
+            "p90_direction_mm": 0.18590688705444336,
+            "above_1_mm_fraction": 0.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9473702907562256,
+            "patch_area_ratio_p95": 1.0511581897735596,
+            "cheek_mean_depth_mm": 0.05855608358979225,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 48,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9912675023078918,
+                "area_ratio_p95": 1.0091875791549683,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.9036692380905151,
+                "area_ratio_p95": 1.0960959196090698,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        }
+      ],
+      "r1_landmarks": null
+    },
+    "left.nose_wrinkle": {
+      "levels": [
+        {
+          "intensity": 0.25,
+          "achieved": 0.2500000000000001,
+          "peak_mm": 0.6050000190734863,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "median_direction_mm": 0.0,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 0.00011920928955078125,
+            "above_1_mm_fraction": 0.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9983755350112915,
+            "patch_area_ratio_p95": 1.0000379085540771,
+            "cheek_mean_depth_mm": -0.000781817885581404,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9934006333351135,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.012736201286316,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.5,
+          "achieved": 0.5000000000000002,
+          "peak_mm": 1.2100000381469727,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "median_direction_mm": 0.0,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 0.0002384185791015625,
+            "above_1_mm_fraction": 0.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9967715740203857,
+            "patch_area_ratio_p95": 1.0000722408294678,
+            "cheek_mean_depth_mm": -0.0015636174939572811,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9868937134742737,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0254629850387573,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.75,
+          "achieved": 0.75,
+          "peak_mm": 1.815000057220459,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "median_direction_mm": 0.0,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 0.0004172325134277344,
+            "above_1_mm_fraction": 0.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9951522350311279,
+            "patch_area_ratio_p95": 1.0001158714294434,
+            "cheek_mean_depth_mm": -0.002345453714951873,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9803699851036072,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0382065773010254,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 1.0,
+          "achieved": 1.0,
+          "peak_mm": 2.4200000762939453,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "median_direction_mm": 0.0,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 0.0005960464477539062,
+            "above_1_mm_fraction": 0.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9935607314109802,
+            "patch_area_ratio_p95": 1.0001555681228638,
+            "cheek_mean_depth_mm": -0.003127271542325616,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.973858118057251,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0509517192840576,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        }
+      ],
+      "r1_landmarks": null
+    },
+    "left.lid": {
+      "levels": [
+        {
+          "intensity": 0.25,
+          "surface": {
+            "patch_area_ratio_p05": 0.8269920945167542,
+            "patch_area_ratio_p95": 1.0555733442306519,
+            "cheek_mean_depth_mm": 0.0004276961844880134,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 70,
+            "non_adjacent_face_overlap_candidates": 323,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.7850660681724548,
+                "area_ratio_p95": 1.1616520881652832,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.7809296250343323,
+                "area_ratio_p95": 1.0150631666183472,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          }
+        },
+        {
+          "intensity": 0.5,
+          "surface": {
+            "patch_area_ratio_p05": 0.6855540871620178,
+            "patch_area_ratio_p95": 1.1217074394226074,
+            "cheek_mean_depth_mm": 0.0008553193183615804,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 103,
+            "non_adjacent_face_overlap_candidates": 300,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.629059374332428,
+                "area_ratio_p95": 1.3474072217941284,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.5733482837677002,
+                "area_ratio_p95": 1.0312304496765137,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          }
+        },
+        {
+          "intensity": 0.75,
+          "surface": {
+            "patch_area_ratio_p05": 0.5780560970306396,
+            "patch_area_ratio_p95": 1.198783278465271,
+            "cheek_mean_depth_mm": 0.0012830885825678706,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 118,
+            "non_adjacent_face_overlap_candidates": 300,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.5231112837791443,
+                "area_ratio_p95": 1.572546362876892,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.3658371865749359,
+                "area_ratio_p95": 1.0485808849334717,
+                "reversed_bind_normal_count": 1
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          }
+        },
+        {
+          "intensity": 1.0,
+          "surface": {
+            "patch_area_ratio_p05": 0.5141963362693787,
+            "patch_area_ratio_p95": 1.3304721117019653,
+            "cheek_mean_depth_mm": 0.0017107847379520535,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 120,
+            "non_adjacent_face_overlap_candidates": 434,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.4674842059612274,
+                "area_ratio_p95": 1.8082629442214966,
+                "reversed_bind_normal_count": 7
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.1698395013809204,
+                "area_ratio_p95": 1.066962480545044,
+                "reversed_bind_normal_count": 3
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          }
+        }
+      ]
+    },
+    "right.inner_raise": {
+      "levels": [
+        {
+          "intensity": 0.25,
+          "achieved": 0.2500000000000001,
+          "peak_mm": 1.8106025457382202,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              -0.34487807750701904,
+              -0.15215203166007996,
+              1.3750791549682617
+            ],
+            "median_direction_mm": 1.3750791549682617,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 1.7499923706054688,
+            "above_1_mm_fraction": 0.5434782608695652,
+            "medial": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                -0.42499974370002747,
+                -0.18750131130218506,
+                1.7499923706054688
+              ],
+              "median_direction_mm": 1.7499923706054688,
+              "p10_direction_mm": 1.7499923706054688,
+              "p90_direction_mm": 1.7499923706054688,
+              "above_1_mm_fraction": 1.0
+            },
+            "lateral": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                -0.050999224185943604,
+                -0.02250075340270996,
+                0.0
+              ],
+              "median_direction_mm": 0.0,
+              "p10_direction_mm": 0.0,
+              "p90_direction_mm": 0.23818016052246094,
+              "above_1_mm_fraction": 0.0
+            }
+          },
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.0021052360534668,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0140886306762695,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.5,
+          "achieved": 0.5000000000000002,
+          "peak_mm": 3.6212050914764404,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              -0.6897542476654053,
+              -0.3043040633201599,
+              2.7501583099365234
+            ],
+            "median_direction_mm": 2.7501583099365234,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 3.4999847412109375,
+            "above_1_mm_fraction": 0.6304347826086957,
+            "medial": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                -0.8499994874000549,
+                -0.3750026226043701,
+                3.4999847412109375
+              ],
+              "median_direction_mm": 3.4999847412109375,
+              "p10_direction_mm": 3.4999847412109375,
+              "p90_direction_mm": 3.4999847412109375,
+              "above_1_mm_fraction": 1.0
+            },
+            "lateral": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                -0.10199844837188721,
+                -0.04500150680541992,
+                0.0
+              ],
+              "median_direction_mm": 0.0,
+              "p10_direction_mm": 0.0,
+              "p90_direction_mm": 0.4763603210449219,
+              "above_1_mm_fraction": 0.0
+            }
+          },
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.0042204856872559,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 378,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.02821946144104,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.75,
+          "achieved": 0.75,
+          "peak_mm": 5.431807518005371,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              -1.0346341133117676,
+              -0.45645609498023987,
+              4.1252970695495605
+            ],
+            "median_direction_mm": 4.1252970695495605,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 5.249977111816406,
+            "above_1_mm_fraction": 0.6304347826086957,
+            "medial": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                -1.2749992609024048,
+                -0.5624964833259583,
+                5.249977111816406
+              ],
+              "median_direction_mm": 5.249977111816406,
+              "p10_direction_mm": 5.249977111816406,
+              "p90_direction_mm": 5.249977111816406,
+              "above_1_mm_fraction": 1.0
+            },
+            "lateral": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                -0.1529976725578308,
+                -0.06750226020812988,
+                0.0
+              ],
+              "median_direction_mm": 0.0,
+              "p10_direction_mm": 0.0,
+              "p90_direction_mm": 0.7145404815673828,
+              "above_1_mm_fraction": 0.0
+            }
+          },
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.006833553314209,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 378,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0423448085784912,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 1.0,
+          "achieved": 1.0,
+          "peak_mm": 7.242410182952881,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              -1.3795123100280762,
+              -0.6086081266403198,
+              5.500376224517822
+            ],
+            "median_direction_mm": 5.500376224517822,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 6.999969482421875,
+            "above_1_mm_fraction": 0.6739130434782609,
+            "medial": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                -1.7000008821487427,
+                -0.7499977946281433,
+                6.999969482421875
+              ],
+              "median_direction_mm": 6.999969482421875,
+              "p10_direction_mm": 6.999969482421875,
+              "p90_direction_mm": 6.999969482421875,
+              "above_1_mm_fraction": 1.0
+            },
+            "lateral": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                -0.20399689674377441,
+                -0.09000301361083984,
+                0.0
+              ],
+              "median_direction_mm": 0.0,
+              "p10_direction_mm": 0.0,
+              "p90_direction_mm": 0.9527206420898438,
+              "above_1_mm_fraction": 0.0625
+            }
+          },
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.0092068910598755,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 378,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0564954280853271,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        }
+      ],
+      "r1_landmarks": {
+        "vertex_count": 46,
+        "median_xyz_mm": [
+          -0.040413811802864075,
+          -0.2075284719467163,
+          1.5631318092346191
+        ],
+        "median_direction_mm": 1.5631318092346191,
+        "p10_direction_mm": 0.0,
+        "p90_direction_mm": 4.334926605224609,
+        "above_1_mm_fraction": 0.5434782608695652,
+        "medial": {
+          "vertex_count": 16,
+          "median_xyz_mm": [
+            -0.12706592679023743,
+            -0.5725771188735962,
+            4.334926605224609
+          ],
+          "median_direction_mm": 4.334926605224609,
+          "p10_direction_mm": 4.241824150085449,
+          "p90_direction_mm": 4.376053810119629,
+          "above_1_mm_fraction": 1.0
+        },
+        "lateral": {
+          "vertex_count": 16,
+          "median_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "median_direction_mm": 0.0,
+          "p10_direction_mm": 0.0,
+          "p90_direction_mm": 0.0,
+          "above_1_mm_fraction": 0.0
+        }
+      }
+    },
+    "right.outer_raise": {
+      "levels": [
+        {
+          "intensity": 0.25,
+          "achieved": 0.2500000000000001,
+          "peak_mm": 1.6760518550872803,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              -0.20076893270015717,
+              -0.07665902376174927,
+              1.1438727378845215
+            ],
+            "median_direction_mm": 1.1438727378845215,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 1.6499757766723633,
+            "above_1_mm_fraction": 0.5434782608695652,
+            "medial": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                -0.033000484108924866,
+                -0.012598931789398193,
+                0.0
+              ],
+              "median_direction_mm": 0.0,
+              "p10_direction_mm": 0.0,
+              "p90_direction_mm": 0.11217594146728516,
+              "above_1_mm_fraction": 0.0
+            },
+            "lateral": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                -0.2750009298324585,
+                -0.10500103235244751,
+                1.6499757766723633
+              ],
+              "median_direction_mm": 1.6499757766723633,
+              "p10_direction_mm": 1.6499757766723633,
+              "p90_direction_mm": 1.6499757766723633,
+              "above_1_mm_fraction": 1.0
+            }
+          },
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.0096832513809204,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.008270502090454,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.5,
+          "achieved": 0.5000000000000002,
+          "peak_mm": 3.3521037101745605,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              -0.40153786540031433,
+              -0.15331432223320007,
+              2.287745475769043
+            ],
+            "median_direction_mm": 2.287745475769043,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 3.2999515533447266,
+            "above_1_mm_fraction": 0.6304347826086957,
+            "medial": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                -0.0659991055727005,
+                -0.025197863578796387,
+                0.0
+              ],
+              "median_direction_mm": 0.0,
+              "p10_direction_mm": 0.0,
+              "p90_direction_mm": 0.22423267364501953,
+              "above_1_mm_fraction": 0.0
+            },
+            "lateral": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                -0.550001859664917,
+                -0.21000206470489502,
+                3.2999515533447266
+              ],
+              "median_direction_mm": 3.2999515533447266,
+              "p10_direction_mm": 3.2999515533447266,
+              "p90_direction_mm": 3.2999515533447266,
+              "above_1_mm_fraction": 1.0
+            }
+          },
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.0195846557617188,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0165891647338867,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.75,
+          "achieved": 0.75,
+          "peak_mm": 5.02815580368042,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              -0.6023067831993103,
+              -0.22996962070465088,
+              3.43167781829834
+            ],
+            "median_direction_mm": 3.43167781829834,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 4.950046539306641,
+            "above_1_mm_fraction": 0.6304347826086957,
+            "medial": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                -0.09899958968162537,
+                -0.03779679536819458,
+                0.0
+              ],
+              "median_direction_mm": 0.0,
+              "p10_direction_mm": 0.0,
+              "p90_direction_mm": 0.3364086151123047,
+              "above_1_mm_fraction": 0.0
+            },
+            "lateral": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                -0.8250027894973755,
+                -0.31500309705734253,
+                4.950046539306641
+              ],
+              "median_direction_mm": 4.950046539306641,
+              "p10_direction_mm": 4.950046539306641,
+              "p90_direction_mm": 4.950046539306641,
+              "above_1_mm_fraction": 1.0
+            }
+          },
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.0296748876571655,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0249409675598145,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 1.0,
+          "achieved": 1.0,
+          "peak_mm": 6.704207420349121,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              -0.8030738830566406,
+              -0.30662864446640015,
+              4.575550556182861
+            ],
+            "median_direction_mm": 4.575550556182861,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 6.600022315979004,
+            "above_1_mm_fraction": 0.6304347826086957,
+            "medial": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                -0.13200007379055023,
+                -0.0504031777381897,
+                0.0
+              ],
+              "median_direction_mm": 0.0,
+              "p10_direction_mm": 0.0,
+              "p90_direction_mm": 0.44846534729003906,
+              "above_1_mm_fraction": 0.0
+            },
+            "lateral": {
+              "vertex_count": 16,
+              "median_xyz_mm": [
+                -1.100000023841858,
+                -0.4199966788291931,
+                6.600022315979004
+              ],
+              "median_direction_mm": 6.600022315979004,
+              "p10_direction_mm": 6.600022315979004,
+              "p90_direction_mm": 6.600022315979004,
+              "above_1_mm_fraction": 1.0
+            }
+          },
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.0399713516235352,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.033339262008667,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        }
+      ],
+      "r1_landmarks": {
+        "vertex_count": 46,
+        "median_xyz_mm": [
+          -0.2114623785018921,
+          -0.18280744552612305,
+          1.7430782318115234
+        ],
+        "median_direction_mm": 1.7430782318115234,
+        "p10_direction_mm": 0.29218196868896484,
+        "p90_direction_mm": 3.652334213256836,
+        "above_1_mm_fraction": 0.717391304347826,
+        "medial": {
+          "vertex_count": 16,
+          "median_xyz_mm": [
+            -0.045320019125938416,
+            -0.016860663890838623,
+            0.3235340118408203
+          ],
+          "median_direction_mm": 0.3235340118408203,
+          "p10_direction_mm": 0.2617835998535156,
+          "p90_direction_mm": 1.1034011840820312,
+          "above_1_mm_fraction": 0.1875
+        },
+        "lateral": {
+          "vertex_count": 16,
+          "median_xyz_mm": [
+            -0.2177804708480835,
+            -0.18653273582458496,
+            1.791238784790039
+          ],
+          "median_direction_mm": 1.791238784790039,
+          "p10_direction_mm": 1.5873908996582031,
+          "p90_direction_mm": 2.964019775390625,
+          "above_1_mm_fraction": 1.0
+        }
+      }
+    },
+    "right.brow_lower": {
+      "levels": [
+        {
+          "intensity": 0.25,
+          "achieved": 0.2500000000000001,
+          "peak_mm": 1.655530571937561,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              0.07499940693378448,
+              0.11249631643295288,
+              -1.5375018119812012
+            ],
+            "median_direction_mm": 1.5375018119812012,
+            "p10_direction_mm": 1.1249780654907227,
+            "p90_direction_mm": 1.6499757766723633,
+            "above_1_mm_fraction": 1.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9908014535903931,
+            "patch_area_ratio_p95": 1.0,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9813706278800964,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.5,
+          "achieved": 0.5000000000000002,
+          "peak_mm": 3.311061143875122,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              0.1500006765127182,
+              0.22500008344650269,
+              -3.0750632286071777
+            ],
+            "median_direction_mm": 3.0750632286071777,
+            "p10_direction_mm": 2.2499561309814453,
+            "p90_direction_mm": 3.2999515533447266,
+            "above_1_mm_fraction": 1.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.981570303440094,
+            "patch_area_ratio_p95": 1.0,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9637012481689453,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.75,
+          "achieved": 0.75,
+          "peak_mm": 4.9665913581848145,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              0.22500008344650269,
+              0.33749639987945557,
+              -4.612565040588379
+            ],
+            "median_direction_mm": 4.612565040588379,
+            "p10_direction_mm": 3.3750534057617188,
+            "p90_direction_mm": 4.950046539306641,
+            "above_1_mm_fraction": 1.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9723851084709167,
+            "patch_area_ratio_p95": 1.0,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 371,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9470393061637878,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 1.0,
+          "achieved": 1.0,
+          "peak_mm": 6.622122287750244,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              0.299999475479126,
+              0.45000016689300537,
+              -6.1501264572143555
+            ],
+            "median_direction_mm": 6.1501264572143555,
+            "p10_direction_mm": 4.500031471252441,
+            "p90_direction_mm": 6.600022315979004,
+            "above_1_mm_fraction": 1.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.963417649269104,
+            "patch_area_ratio_p95": 1.0,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 371,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9318588972091675,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 0.9931676397793858
+        }
+      ],
+      "r1_landmarks": {
+        "vertex_count": 46,
+        "median_xyz_mm": [
+          0.20843371748924255,
+          -0.15790387988090515,
+          -1.8948912620544434
+        ],
+        "median_direction_mm": 1.8948912620544434,
+        "p10_direction_mm": 0.36132335662841797,
+        "p90_direction_mm": 2.8439760208129883,
+        "above_1_mm_fraction": 0.6739130434782609
+      }
+    },
+    "right.brow_draw": {
+      "levels": [
+        {
+          "intensity": 0.25,
+          "achieved": 0.2500000000000001,
+          "peak_mm": 1.5602984428405762,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              1.3650357723236084,
+              0.062502920627594,
+              -0.33396482467651367
+            ],
+            "median_direction_mm": 1.3650357723236084,
+            "p10_direction_mm": 0.8699968457221985,
+            "p90_direction_mm": 1.499999761581421,
+            "above_1_mm_fraction": 0.6304347826086957
+          },
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.0007789134979248,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 378,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9970082640647888,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.5,
+          "achieved": 0.5000000000000002,
+          "peak_mm": 3.1205968856811523,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              2.730069637298584,
+              0.12499839067459106,
+              -0.667870044708252
+            ],
+            "median_direction_mm": 2.730069637298584,
+            "p10_direction_mm": 1.7400012016296387,
+            "p90_direction_mm": 3.000000476837158,
+            "above_1_mm_fraction": 1.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.0015977621078491,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 378,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9940005540847778,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.75,
+          "achieved": 0.75,
+          "peak_mm": 4.6808953285217285,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              4.095105171203613,
+              0.18750131130218506,
+              -1.001894474029541
+            ],
+            "median_direction_mm": 4.095105171203613,
+            "p10_direction_mm": 2.6099979877471924,
+            "p90_direction_mm": 4.5,
+            "above_1_mm_fraction": 1.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 1.0,
+            "patch_area_ratio_p95": 1.0024858713150024,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 378,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9910331964492798,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 1.0,
+          "achieved": 1.0,
+          "peak_mm": 6.241193771362305,
+          "landmarks": {
+            "vertex_count": 46,
+            "median_xyz_mm": [
+              5.460139274597168,
+              0.24999678134918213,
+              -1.3357996940612793
+            ],
+            "median_direction_mm": 5.460139274597168,
+            "p10_direction_mm": 3.4800024032592773,
+            "p90_direction_mm": 6.0,
+            "above_1_mm_fraction": 1.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9999997615814209,
+            "patch_area_ratio_p95": 1.002936601638794,
+            "cheek_mean_depth_mm": 0.0,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 378,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9905468225479126,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 0.7908372266454154
+        }
+      ],
+      "r1_landmarks": {
+        "vertex_count": 46,
+        "median_xyz_mm": [
+          1.746661901473999,
+          -0.17466768622398376,
+          -0.4054903984069824
+        ],
+        "median_direction_mm": 1.746661901473999,
+        "p10_direction_mm": 0.33306702971458435,
+        "p90_direction_mm": 2.378217935562134,
+        "above_1_mm_fraction": 0.6739130434782609
+      }
+    },
+    "right.cheek_raise": {
+      "levels": [
+        {
+          "intensity": 0.25,
+          "achieved": 0.2500000000000001,
+          "peak_mm": 1.6382155418395996,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              0.2500005066394806,
+              -0.3740563988685608,
+              1.5725493431091309
+            ],
+            "median_direction_mm": 1.5725493431091309,
+            "p10_direction_mm": 1.2905597686767578,
+            "p90_direction_mm": 1.5749931335449219,
+            "above_1_mm_fraction": 0.9396551724137931
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9306011199951172,
+            "patch_area_ratio_p95": 1.0000040531158447,
+            "cheek_mean_depth_mm": -0.09193632751703262,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 44,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9698997735977173,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.9149768948554993,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.5,
+          "achieved": 0.5000000000000002,
+          "peak_mm": 3.276431083679199,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              0.5000010132789612,
+              -0.7481127977371216,
+              3.1450986862182617
+            ],
+            "median_direction_mm": 3.1450986862182617,
+            "p10_direction_mm": 2.5811195373535156,
+            "p90_direction_mm": 3.1499862670898438,
+            "above_1_mm_fraction": 0.9913793103448276
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.8616446256637573,
+            "patch_area_ratio_p95": 1.000003457069397,
+            "cheek_mean_depth_mm": -0.18387149274349213,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 67,
+            "non_adjacent_face_overlap_candidates": 375,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9398574233055115,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.8309791684150696,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.75,
+          "achieved": 0.75,
+          "peak_mm": 4.914646625518799,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              0.7500015497207642,
+              -1.1221728324890137,
+              4.717648029327393
+            ],
+            "median_direction_mm": 4.717648029327393,
+            "p10_direction_mm": 3.8716793060302734,
+            "p90_direction_mm": 4.724979400634766,
+            "above_1_mm_fraction": 0.9913793103448276
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.7982060313224792,
+            "patch_area_ratio_p95": 1.0000088214874268,
+            "cheek_mean_depth_mm": -0.2758078873157501,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 67,
+            "non_adjacent_face_overlap_candidates": 377,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.909833550453186,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.7484537363052368,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 1.0,
+          "achieved": 1.0,
+          "peak_mm": 5.46738862991333,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              0.834349513053894,
+              -1.2483820915222168,
+              5.2481889724731445
+            ],
+            "median_direction_mm": 5.2481889724731445,
+            "p10_direction_mm": 4.307150840759277,
+            "p90_direction_mm": 5.256414413452148,
+            "above_1_mm_fraction": 1.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.775592029094696,
+            "patch_area_ratio_p95": 1.0000033378601074,
+            "cheek_mean_depth_mm": -0.3068273663520813,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 64,
+            "non_adjacent_face_overlap_candidates": 373,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.899736762046814,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.7209880948066711,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 0.8343513256257064
+        }
+      ],
+      "r1_landmarks": {
+        "vertex_count": 116,
+        "median_xyz_mm": [
+          0.4208516478538513,
+          -0.8837878704071045,
+          2.6092529296875
+        ],
+        "median_direction_mm": 2.6092529296875,
+        "p10_direction_mm": 1.3685822486877441,
+        "p90_direction_mm": 3.7720203399658203,
+        "above_1_mm_fraction": 0.9568965517241379
+      }
+    },
+    "right.orbital_tighten": {
+      "levels": [
+        {
+          "intensity": 0.25,
+          "achieved": 0.2500000000000001,
+          "peak_mm": 0.637499988079071,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              0.031789764761924744,
+              -0.020388513803482056,
+              0.0972747802734375
+            ],
+            "median_direction_mm": 0.0972747802734375,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 0.2821683883666992,
+            "above_1_mm_fraction": 0.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9904734492301941,
+            "patch_area_ratio_p95": 1.0261101722717285,
+            "cheek_mean_depth_mm": -0.006642850115895271,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9687141180038452,
+                "area_ratio_p95": 1.0418707132339478,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.983659029006958,
+                "area_ratio_p95": 1.032705307006836,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.5,
+          "achieved": 0.5000000000000002,
+          "peak_mm": 1.274999976158142,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              0.06358139216899872,
+              -0.04076957702636719,
+              0.194549560546875
+            ],
+            "median_direction_mm": 0.194549560546875,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 0.5643367767333984,
+            "above_1_mm_fraction": 0.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9813251495361328,
+            "patch_area_ratio_p95": 1.052610993385315,
+            "cheek_mean_depth_mm": -0.013285718858242035,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 39,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9374167323112488,
+                "area_ratio_p95": 1.084041953086853,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.9677343368530273,
+                "area_ratio_p95": 1.065627098083496,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.75,
+          "achieved": 0.75,
+          "peak_mm": 1.9124999046325684,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              0.09537115693092346,
+              -0.06115809082984924,
+              0.2918243408203125
+            ],
+            "median_direction_mm": 0.2918243408203125,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 0.8465051651000977,
+            "above_1_mm_fraction": 0.07758620689655173
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9725804924964905,
+            "patch_area_ratio_p95": 1.0792005062103271,
+            "cheek_mean_depth_mm": -0.01992851309478283,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 39,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9061739444732666,
+                "area_ratio_p95": 1.126380205154419,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.9521212577819824,
+                "area_ratio_p95": 1.0987542867660522,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 1.0,
+          "achieved": 1.0,
+          "peak_mm": 2.549999952316284,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              0.12716278433799744,
+              -0.08154287934303284,
+              0.38909912109375
+            ],
+            "median_direction_mm": 0.38909912109375,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 1.1286139488220215,
+            "above_1_mm_fraction": 0.1206896551724138
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9642511010169983,
+            "patch_area_ratio_p95": 1.1061186790466309,
+            "cheek_mean_depth_mm": -0.026571400463581085,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.8748561143875122,
+                "area_ratio_p95": 1.1687746047973633,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.936913013458252,
+                "area_ratio_p95": 1.1320350170135498,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        }
+      ],
+      "r1_landmarks": null
+    },
+    "right.cheek_compress": {
+      "levels": [
+        {
+          "intensity": 0.25,
+          "achieved": 0.2500000000000001,
+          "peak_mm": 1.5901083946228027,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              0.9942222833633423,
+              0.7682256698608398,
+              0.025033950805664062
+            ],
+            "median_direction_mm": 0.9942222833633423,
+            "p10_direction_mm": 0.7370868921279907,
+            "p90_direction_mm": 1.1937581300735474,
+            "above_1_mm_fraction": 0.45689655172413796
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9844293594360352,
+            "patch_area_ratio_p95": 1.0130854845046997,
+            "cheek_mean_depth_mm": 0.19651710987091064,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 375,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9935281276702881,
+                "area_ratio_p95": 1.000991702079773,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.9774616360664368,
+                "area_ratio_p95": 1.0189369916915894,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.5,
+          "achieved": 0.5000000000000002,
+          "peak_mm": 3.1802167892456055,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              1.9884445667266846,
+              1.5364587306976318,
+              0.049948692321777344
+            ],
+            "median_direction_mm": 1.9884445667266846,
+            "p10_direction_mm": 1.4741737842559814,
+            "p90_direction_mm": 2.3875162601470947,
+            "above_1_mm_fraction": 0.9913793103448276
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9691944718360901,
+            "patch_area_ratio_p95": 1.0299655199050903,
+            "cheek_mean_depth_mm": 0.3930341303348541,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 372,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9874110817909241,
+                "area_ratio_p95": 1.0021342039108276,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.9554824829101562,
+                "area_ratio_p95": 1.0400203466415405,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.75,
+          "achieved": 0.75,
+          "peak_mm": 4.770325183868408,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              2.9826648235321045,
+              2.3046844005584717,
+              0.0749826431274414
+            ],
+            "median_direction_mm": 2.9826648235321045,
+            "p10_direction_mm": 2.211259603500366,
+            "p90_direction_mm": 3.5812742710113525,
+            "above_1_mm_fraction": 0.9913793103448276
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9546498656272888,
+            "patch_area_ratio_p95": 1.0489583015441895,
+            "cheek_mean_depth_mm": 0.5895510911941528,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 49,
+            "non_adjacent_face_overlap_candidates": 368,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9813524484634399,
+                "area_ratio_p95": 1.0034106969833374,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.93519127368927,
+                "area_ratio_p95": 1.0606478452682495,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 1.0,
+          "achieved": 1.0,
+          "peak_mm": 6.360433578491211,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              3.976889133453369,
+              3.0729174613952637,
+              0.10001659393310547
+            ],
+            "median_direction_mm": 3.976889133453369,
+            "p10_direction_mm": 2.9483466148376465,
+            "p90_direction_mm": 4.7750325202941895,
+            "above_1_mm_fraction": 0.9913793103448276
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9406548142433167,
+            "patch_area_ratio_p95": 1.0741063356399536,
+            "cheek_mean_depth_mm": 0.7860682606697083,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 55,
+            "non_adjacent_face_overlap_candidates": 368,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9751362800598145,
+                "area_ratio_p95": 1.0056774616241455,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.9178667664527893,
+                "area_ratio_p95": 1.0816538333892822,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        }
+      ],
+      "r1_landmarks": {
+        "vertex_count": 116,
+        "median_xyz_mm": [
+          0.4459470510482788,
+          2.1035261154174805,
+          0.5890130996704102
+        ],
+        "median_direction_mm": 0.4459470510482788,
+        "p10_direction_mm": 0.23389607667922974,
+        "p90_direction_mm": 0.6446707844734192,
+        "above_1_mm_fraction": 0.0
+      }
+    },
+    "right.cheek_lateral": {
+      "levels": [
+        {
+          "intensity": 0.25,
+          "achieved": 0.2500000000000001,
+          "peak_mm": 0.8874999284744263,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              -0.5785971879959106,
+              0.05357712507247925,
+              0.03218650817871094
+            ],
+            "median_direction_mm": 0.03218650817871094,
+            "p10_direction_mm": 0.016868114471435547,
+            "p90_direction_mm": 0.0464320182800293,
+            "above_1_mm_fraction": 0.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9864885807037354,
+            "patch_area_ratio_p95": 1.0122787952423096,
+            "cheek_mean_depth_mm": 0.014639020897448063,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9978153109550476,
+                "area_ratio_p95": 1.0022376775741577,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.9754465818405151,
+                "area_ratio_p95": 1.0234291553497314,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.5,
+          "achieved": 0.5000000000000002,
+          "peak_mm": 1.7749998569488525,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              -1.1571953296661377,
+              0.10714679956436157,
+              0.06431341171264648
+            ],
+            "median_direction_mm": 0.06431341171264648,
+            "p10_direction_mm": 0.0336766242980957,
+            "p90_direction_mm": 0.09292364120483398,
+            "above_1_mm_fraction": 0.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9733482003211975,
+            "patch_area_ratio_p95": 1.024871826171875,
+            "cheek_mean_depth_mm": 0.029278025031089783,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.995633602142334,
+                "area_ratio_p95": 1.004513144493103,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.9511853456497192,
+                "area_ratio_p95": 1.047263503074646,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.75,
+          "achieved": 0.75,
+          "peak_mm": 2.6624996662139893,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              -1.7357925176620483,
+              0.16072392463684082,
+              0.09644031524658203
+            ],
+            "median_direction_mm": 0.09644031524658203,
+            "p10_direction_mm": 0.05060434341430664,
+            "p90_direction_mm": 0.13935565948486328,
+            "above_1_mm_fraction": 0.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9603020548820496,
+            "patch_area_ratio_p95": 1.0378488302230835,
+            "cheek_mean_depth_mm": 0.04391717538237572,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 38,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9934487342834473,
+                "area_ratio_p95": 1.0068258047103882,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.9271652698516846,
+                "area_ratio_p95": 1.0715038776397705,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 1.0,
+          "achieved": 1.0,
+          "peak_mm": 3.549999713897705,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              -2.314389705657959,
+              0.21429359912872314,
+              0.12856721878051758
+            ],
+            "median_direction_mm": 0.12856721878051758,
+            "p10_direction_mm": 0.06747245788574219,
+            "p90_direction_mm": 0.18590688705444336,
+            "above_1_mm_fraction": 0.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9473698139190674,
+            "patch_area_ratio_p95": 1.0511596202850342,
+            "cheek_mean_depth_mm": 0.05855613946914673,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 38,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9912675023078918,
+                "area_ratio_p95": 1.00918710231781,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.9036685228347778,
+                "area_ratio_p95": 1.0960949659347534,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        }
+      ],
+      "r1_landmarks": null
+    },
+    "right.nose_wrinkle": {
+      "levels": [
+        {
+          "intensity": 0.25,
+          "achieved": 0.2500000000000001,
+          "peak_mm": 0.6050000190734863,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "median_direction_mm": 0.0,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 0.00011920928955078125,
+            "above_1_mm_fraction": 0.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9983755946159363,
+            "patch_area_ratio_p95": 1.0000380277633667,
+            "cheek_mean_depth_mm": -0.0007817996665835381,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9934003949165344,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.012736201286316,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.5,
+          "achieved": 0.5000000000000002,
+          "peak_mm": 1.2100000381469727,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "median_direction_mm": 0.0,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 0.0002384185791015625,
+            "above_1_mm_fraction": 0.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9967717528343201,
+            "patch_area_ratio_p95": 1.0000722408294678,
+            "cheek_mean_depth_mm": -0.0015636174939572811,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9868939518928528,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0254631042480469,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 0.75,
+          "achieved": 0.75,
+          "peak_mm": 1.815000057220459,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "median_direction_mm": 0.0,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 0.0004172325134277344,
+            "above_1_mm_fraction": 0.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.995152473449707,
+            "patch_area_ratio_p95": 1.0001158714294434,
+            "cheek_mean_depth_mm": -0.002345417160540819,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9803701639175415,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0382063388824463,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        },
+        {
+          "intensity": 1.0,
+          "achieved": 1.0,
+          "peak_mm": 2.4200000762939453,
+          "landmarks": {
+            "vertex_count": 116,
+            "median_xyz_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "median_direction_mm": 0.0,
+            "p10_direction_mm": 0.0,
+            "p90_direction_mm": 0.0005960464477539062,
+            "above_1_mm_fraction": 0.0
+          },
+          "surface": {
+            "patch_area_ratio_p05": 0.9935610294342041,
+            "patch_area_ratio_p95": 1.0001556873321533,
+            "cheek_mean_depth_mm": -0.003127253381535411,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 40,
+            "non_adjacent_face_overlap_candidates": 376,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.9738582372665405,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0509518384933472,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          },
+          "scale": 1.0
+        }
+      ],
+      "r1_landmarks": null
+    },
+    "right.lid": {
+      "levels": [
+        {
+          "intensity": 0.25,
+          "surface": {
+            "patch_area_ratio_p05": 0.826991856098175,
+            "patch_area_ratio_p95": 1.0555769205093384,
+            "cheek_mean_depth_mm": 0.0004276596591807902,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 72,
+            "non_adjacent_face_overlap_candidates": 323,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.7850691676139832,
+                "area_ratio_p95": 1.1616542339324951,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.7809296250343323,
+                "area_ratio_p95": 1.0150604248046875,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          }
+        },
+        {
+          "intensity": 0.5,
+          "surface": {
+            "patch_area_ratio_p05": 0.6854977607727051,
+            "patch_area_ratio_p95": 1.1216907501220703,
+            "cheek_mean_depth_mm": 0.0008553193183615804,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 98,
+            "non_adjacent_face_overlap_candidates": 300,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.6290489435195923,
+                "area_ratio_p95": 1.3473998308181763,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.5733482837677002,
+                "area_ratio_p95": 1.0312188863754272,
+                "reversed_bind_normal_count": 0
+              }
+            }
+          }
+        },
+        {
+          "intensity": 0.75,
+          "surface": {
+            "patch_area_ratio_p05": 0.5780677795410156,
+            "patch_area_ratio_p95": 1.1988188028335571,
+            "cheek_mean_depth_mm": 0.0012830885825678706,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 118,
+            "non_adjacent_face_overlap_candidates": 300,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.52306067943573,
+                "area_ratio_p95": 1.5725345611572266,
+                "reversed_bind_normal_count": 0
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.3658371865749359,
+                "area_ratio_p95": 1.0485312938690186,
+                "reversed_bind_normal_count": 1
+              }
+            }
+          }
+        },
+        {
+          "intensity": 1.0,
+          "surface": {
+            "patch_area_ratio_p05": 0.5141879916191101,
+            "patch_area_ratio_p95": 1.33046293258667,
+            "cheek_mean_depth_mm": 0.0017107664607465267,
+            "mouth_peak_delta_mm": 0.0,
+            "eye_rim_overlap_candidates": 131,
+            "non_adjacent_face_overlap_candidates": 434,
+            "orbit": {
+              "left.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "left.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 1.0,
+                "area_ratio_p95": 1.0,
+                "reversed_bind_normal_count": 0
+              },
+              "right.upper_orbit": {
+                "samples": 390,
+                "area_ratio_p05": 0.4674842059612274,
+                "area_ratio_p95": 1.8082717657089233,
+                "reversed_bind_normal_count": 7
+              },
+              "right.lower_orbit": {
+                "samples": 249,
+                "area_ratio_p05": 0.16982001066207886,
+                "area_ratio_p95": 1.0669097900390625,
+                "reversed_bind_normal_count": 3
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "combined": {
+    "eyeball-only": {
+      "patch_area_ratio_p05": 1.0,
+      "patch_area_ratio_p95": 1.0,
+      "cheek_mean_depth_mm": 0.34558212757110596,
+      "mouth_peak_delta_mm": 0.0,
+      "eye_rim_overlap_candidates": 75,
+      "non_adjacent_face_overlap_candidates": 376,
+      "orbit": {
+        "left.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.9999953508377075,
+          "area_ratio_p95": 1.000003457069397,
+          "reversed_bind_normal_count": 0
+        },
+        "left.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.9999969005584717,
+          "area_ratio_p95": 1.0000042915344238,
+          "reversed_bind_normal_count": 0
+        },
+        "right.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.9999973177909851,
+          "area_ratio_p95": 1.0000032186508179,
+          "reversed_bind_normal_count": 0
+        },
+        "right.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.9999966025352478,
+          "area_ratio_p95": 1.0000035762786865,
+          "reversed_bind_normal_count": 0
+        }
+      }
+    },
+    "lid-only": {
+      "patch_area_ratio_p05": 0.5920507907867432,
+      "patch_area_ratio_p95": 1.2997331619262695,
+      "cheek_mean_depth_mm": 0.0016423051711171865,
+      "mouth_peak_delta_mm": 0.0,
+      "eye_rim_overlap_candidates": 161,
+      "non_adjacent_face_overlap_candidates": 244,
+      "orbit": {
+        "left.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.5517250895500183,
+          "area_ratio_p95": 1.5123251676559448,
+          "reversed_bind_normal_count": 0
+        },
+        "left.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.42301201820373535,
+          "area_ratio_p95": 1.0436123609542847,
+          "reversed_bind_normal_count": 0
+        },
+        "right.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.7610446214675903,
+          "area_ratio_p95": 1.1813894510269165,
+          "reversed_bind_normal_count": 0
+        },
+        "right.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.7557825446128845,
+          "area_ratio_p95": 1.0169448852539062,
+          "reversed_bind_normal_count": 0
+        }
+      }
+    },
+    "lid-mirrored": {
+      "patch_area_ratio_p05": 0.46300166845321655,
+      "patch_area_ratio_p95": 1.5090335607528687,
+      "cheek_mean_depth_mm": 0.0023270100355148315,
+      "mouth_peak_delta_mm": 0.0,
+      "eye_rim_overlap_candidates": 196,
+      "non_adjacent_face_overlap_candidates": 232,
+      "orbit": {
+        "left.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.5517250895500183,
+          "area_ratio_p95": 1.5123251676559448,
+          "reversed_bind_normal_count": 0
+        },
+        "left.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.42301201820373535,
+          "area_ratio_p95": 1.0436123609542847,
+          "reversed_bind_normal_count": 0
+        },
+        "right.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.5517250895500183,
+          "area_ratio_p95": 1.5123015642166138,
+          "reversed_bind_normal_count": 0
+        },
+        "right.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.42301201820373535,
+          "area_ratio_p95": 1.0435811281204224,
+          "reversed_bind_normal_count": 0
+        }
+      }
+    },
+    "cheek-only": {
+      "patch_area_ratio_p05": 0.7755967378616333,
+      "patch_area_ratio_p95": 1.0000033378601074,
+      "cheek_mean_depth_mm": -0.3069053590297699,
+      "mouth_peak_delta_mm": 0.0,
+      "eye_rim_overlap_candidates": 75,
+      "non_adjacent_face_overlap_candidates": 373,
+      "orbit": {
+        "left.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.8996887803077698,
+          "area_ratio_p95": 1.0,
+          "reversed_bind_normal_count": 0
+        },
+        "left.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.720926821231842,
+          "area_ratio_p95": 1.0,
+          "reversed_bind_normal_count": 0
+        },
+        "right.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 1.0,
+          "area_ratio_p95": 1.0,
+          "reversed_bind_normal_count": 0
+        },
+        "right.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 1.0,
+          "area_ratio_p95": 1.0,
+          "reversed_bind_normal_count": 0
+        }
+      }
+    },
+    "periocular-only": {
+      "patch_area_ratio_p05": 0.97430020570755,
+      "patch_area_ratio_p95": 1.073875904083252,
+      "cheek_mean_depth_mm": -0.018600044772028923,
+      "mouth_peak_delta_mm": 0.0,
+      "eye_rim_overlap_candidates": 42,
+      "non_adjacent_face_overlap_candidates": 376,
+      "orbit": {
+        "left.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.9124126434326172,
+          "area_ratio_p95": 1.1179070472717285,
+          "reversed_bind_normal_count": 0
+        },
+        "left.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.955236554145813,
+          "area_ratio_p95": 1.0921030044555664,
+          "reversed_bind_normal_count": 0
+        },
+        "right.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 1.0,
+          "area_ratio_p95": 1.0,
+          "reversed_bind_normal_count": 0
+        },
+        "right.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 1.0,
+          "area_ratio_p95": 1.0,
+          "reversed_bind_normal_count": 0
+        }
+      }
+    },
+    "brow-only": {
+      "patch_area_ratio_p05": 1.0,
+      "patch_area_ratio_p95": 1.0077859163284302,
+      "cheek_mean_depth_mm": 0.0,
+      "mouth_peak_delta_mm": 0.0,
+      "eye_rim_overlap_candidates": 40,
+      "non_adjacent_face_overlap_candidates": 378,
+      "orbit": {
+        "left.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 1.0,
+          "area_ratio_p95": 1.0479955673217773,
+          "reversed_bind_normal_count": 0
+        },
+        "left.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 1.0,
+          "area_ratio_p95": 1.0,
+          "reversed_bind_normal_count": 0
+        },
+        "right.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 1.0,
+          "area_ratio_p95": 1.0,
+          "reversed_bind_normal_count": 0
+        },
+        "right.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 1.0,
+          "area_ratio_p95": 1.0,
+          "reversed_bind_normal_count": 0
+        }
+      }
+    },
+    "corrective-only": {
+      "patch_area_ratio_p05": 1.0,
+      "patch_area_ratio_p95": 1.0,
+      "cheek_mean_depth_mm": 0.0,
+      "mouth_peak_delta_mm": 0.0,
+      "eye_rim_overlap_candidates": 40,
+      "non_adjacent_face_overlap_candidates": 376,
+      "orbit": {
+        "left.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 1.0,
+          "area_ratio_p95": 1.0,
+          "reversed_bind_normal_count": 0
+        },
+        "left.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 1.0,
+          "area_ratio_p95": 1.0,
+          "reversed_bind_normal_count": 0
+        },
+        "right.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 1.0,
+          "area_ratio_p95": 1.0,
+          "reversed_bind_normal_count": 0
+        },
+        "right.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 1.0,
+          "area_ratio_p95": 1.0,
+          "reversed_bind_normal_count": 0
+        }
+      }
+    },
+    "combined-off": {
+      "patch_area_ratio_p05": 0.5046645402908325,
+      "patch_area_ratio_p95": 1.4190956354141235,
+      "cheek_mean_depth_mm": 0.9620498418807983,
+      "mouth_peak_delta_mm": 0.0,
+      "eye_rim_overlap_candidates": 203,
+      "non_adjacent_face_overlap_candidates": 264,
+      "orbit": {
+        "left.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.5303114652633667,
+          "area_ratio_p95": 1.6579127311706543,
+          "reversed_bind_normal_count": 2
+        },
+        "left.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.2968851923942566,
+          "area_ratio_p95": 1.0586732625961304,
+          "reversed_bind_normal_count": 0
+        },
+        "right.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.7229268550872803,
+          "area_ratio_p95": 1.226265549659729,
+          "reversed_bind_normal_count": 0
+        },
+        "right.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.7411676049232483,
+          "area_ratio_p95": 1.0008623600006104,
+          "reversed_bind_normal_count": 0
+        }
+      }
+    },
+    "combined-on": {
+      "patch_area_ratio_p05": 0.55816650390625,
+      "patch_area_ratio_p95": 1.3672864437103271,
+      "cheek_mean_depth_mm": 0.7294225692749023,
+      "mouth_peak_delta_mm": 0.0,
+      "eye_rim_overlap_candidates": 205,
+      "non_adjacent_face_overlap_candidates": 240,
+      "orbit": {
+        "left.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.5394224524497986,
+          "area_ratio_p95": 1.545418620109558,
+          "reversed_bind_normal_count": 0
+        },
+        "left.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.3146139979362488,
+          "area_ratio_p95": 1.0503937005996704,
+          "reversed_bind_normal_count": 0
+        },
+        "right.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.7397873401641846,
+          "area_ratio_p95": 1.2031148672103882,
+          "reversed_bind_normal_count": 0
+        },
+        "right.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.7513701319694519,
+          "area_ratio_p95": 1.011638879776001,
+          "reversed_bind_normal_count": 0
+        }
+      }
+    },
+    "same-pose-original-lid-path": {
+      "patch_area_ratio_p05": 0.5436652898788452,
+      "patch_area_ratio_p95": 1.3410799503326416,
+      "cheek_mean_depth_mm": 0.7294169068336487,
+      "mouth_peak_delta_mm": 0.0,
+      "eye_rim_overlap_candidates": 174,
+      "non_adjacent_face_overlap_candidates": 234,
+      "orbit": {
+        "left.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.5157501697540283,
+          "area_ratio_p95": 1.5917400121688843,
+          "reversed_bind_normal_count": 0
+        },
+        "left.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.32649871706962585,
+          "area_ratio_p95": 1.0503937005996704,
+          "reversed_bind_normal_count": 0
+        },
+        "right.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.7490987777709961,
+          "area_ratio_p95": 1.255612850189209,
+          "reversed_bind_normal_count": 0
+        },
+        "right.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.7500332593917847,
+          "area_ratio_p95": 1.011638879776001,
+          "reversed_bind_normal_count": 0
+        }
+      }
+    },
+    "unseen-0": {
+      "patch_area_ratio_p05": 0.8103321194648743,
+      "patch_area_ratio_p95": 1.100322961807251,
+      "cheek_mean_depth_mm": 0.31741219758987427,
+      "mouth_peak_delta_mm": 0.0,
+      "eye_rim_overlap_candidates": 83,
+      "non_adjacent_face_overlap_candidates": 372,
+      "orbit": {
+        "left.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.8916639089584351,
+          "area_ratio_p95": 1.0599921941757202,
+          "reversed_bind_normal_count": 0
+        },
+        "left.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.8881668448448181,
+          "area_ratio_p95": 1.0376665592193604,
+          "reversed_bind_normal_count": 0
+        },
+        "right.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.8488143086433411,
+          "area_ratio_p95": 1.0886688232421875,
+          "reversed_bind_normal_count": 0
+        },
+        "right.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.8120822310447693,
+          "area_ratio_p95": 1.0879359245300293,
+          "reversed_bind_normal_count": 0
+        }
+      }
+    },
+    "unseen-1": {
+      "patch_area_ratio_p05": 0.793973982334137,
+      "patch_area_ratio_p95": 1.1265575885772705,
+      "cheek_mean_depth_mm": 0.4146037697792053,
+      "mouth_peak_delta_mm": 0.0,
+      "eye_rim_overlap_candidates": 76,
+      "non_adjacent_face_overlap_candidates": 372,
+      "orbit": {
+        "left.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.8602777719497681,
+          "area_ratio_p95": 1.1032648086547852,
+          "reversed_bind_normal_count": 0
+        },
+        "left.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.8578047156333923,
+          "area_ratio_p95": 1.0813398361206055,
+          "reversed_bind_normal_count": 0
+        },
+        "right.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.8689712285995483,
+          "area_ratio_p95": 1.1059616804122925,
+          "reversed_bind_normal_count": 0
+        },
+        "right.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.7983564138412476,
+          "area_ratio_p95": 1.1020315885543823,
+          "reversed_bind_normal_count": 0
+        }
+      }
+    },
+    "unseen-2": {
+      "patch_area_ratio_p05": 0.8202453255653381,
+      "patch_area_ratio_p95": 1.1303815841674805,
+      "cheek_mean_depth_mm": 0.2867167592048645,
+      "mouth_peak_delta_mm": 0.0,
+      "eye_rim_overlap_candidates": 82,
+      "non_adjacent_face_overlap_candidates": 375,
+      "orbit": {
+        "left.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.8549045324325562,
+          "area_ratio_p95": 1.1342624425888062,
+          "reversed_bind_normal_count": 0
+        },
+        "left.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.8974502682685852,
+          "area_ratio_p95": 1.1147574186325073,
+          "reversed_bind_normal_count": 0
+        },
+        "right.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.8782178163528442,
+          "area_ratio_p95": 1.108272910118103,
+          "reversed_bind_normal_count": 0
+        },
+        "right.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.8206191062927246,
+          "area_ratio_p95": 1.104392647743225,
+          "reversed_bind_normal_count": 0
+        }
+      }
+    },
+    "unseen-3": {
+      "patch_area_ratio_p05": 0.899942934513092,
+      "patch_area_ratio_p95": 1.0848816633224487,
+      "cheek_mean_depth_mm": 0.46060317754745483,
+      "mouth_peak_delta_mm": 0.0,
+      "eye_rim_overlap_candidates": 46,
+      "non_adjacent_face_overlap_candidates": 375,
+      "orbit": {
+        "left.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.914985716342926,
+          "area_ratio_p95": 1.0719718933105469,
+          "reversed_bind_normal_count": 0
+        },
+        "left.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.9177206754684448,
+          "area_ratio_p95": 1.0438100099563599,
+          "reversed_bind_normal_count": 0
+        },
+        "right.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.9251829385757446,
+          "area_ratio_p95": 1.0846526622772217,
+          "reversed_bind_normal_count": 0
+        },
+        "right.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.942755937576294,
+          "area_ratio_p95": 1.0806881189346313,
+          "reversed_bind_normal_count": 0
+        }
+      }
+    },
+    "unseen-4": {
+      "patch_area_ratio_p05": 0.7518560290336609,
+      "patch_area_ratio_p95": 1.1028199195861816,
+      "cheek_mean_depth_mm": 0.0714215412735939,
+      "mouth_peak_delta_mm": 0.0,
+      "eye_rim_overlap_candidates": 82,
+      "non_adjacent_face_overlap_candidates": 375,
+      "orbit": {
+        "left.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.9054728150367737,
+          "area_ratio_p95": 1.0374664068222046,
+          "reversed_bind_normal_count": 0
+        },
+        "left.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.7989869117736816,
+          "area_ratio_p95": 1.0,
+          "reversed_bind_normal_count": 0
+        },
+        "right.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.8632347583770752,
+          "area_ratio_p95": 1.0472347736358643,
+          "reversed_bind_normal_count": 0
+        },
+        "right.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.7366860508918762,
+          "area_ratio_p95": 1.0944077968597412,
+          "reversed_bind_normal_count": 0
+        }
+      }
+    },
+    "face-head": {
+      "patch_area_ratio_p05": 0.8094326257705688,
+      "patch_area_ratio_p95": 1.14274001121521,
+      "cheek_mean_depth_mm": 14.186707496643066,
+      "mouth_peak_delta_mm": 22.51508903503418,
+      "eye_rim_overlap_candidates": 65,
+      "non_adjacent_face_overlap_candidates": 369,
+      "orbit": {
+        "left.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.879056990146637,
+          "area_ratio_p95": 1.087448239326477,
+          "reversed_bind_normal_count": 0
+        },
+        "left.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.767304539680481,
+          "area_ratio_p95": 1.0444514751434326,
+          "reversed_bind_normal_count": 0
+        },
+        "right.upper_orbit": {
+          "samples": 390,
+          "area_ratio_p05": 0.9796128273010254,
+          "area_ratio_p95": 1.0335352420806885,
+          "reversed_bind_normal_count": 0
+        },
+        "right.lower_orbit": {
+          "samples": 249,
+          "area_ratio_p05": 0.9301285743713379,
+          "area_ratio_p95": 1.0665075778961182,
+          "reversed_bind_normal_count": 0
+        }
+      }
+    }
+  },
+  "timing_ms": {
+    "samples": 1371,
+    "median": 9.7237000009045,
+    "p95": 15.400449996377574,
+    "max": 59.663200001523364
+  }
+}

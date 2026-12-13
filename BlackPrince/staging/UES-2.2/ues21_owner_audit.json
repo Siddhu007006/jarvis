@@ -1,0 +1,56 @@
+{
+  "owner_report": "BlackPrince/staging/UES-2.1/owner/ues21-c3b6a73f3a8245668e5d9363cc549323.json",
+  "report_sha256": "88ff838264df2e03d7aa23ab02161889df53fce42d5ccb75142708c0bf74b518",
+  "publication_sha256": "9e6ab635923f21cd9b8f9b9ebedded083de6eeff56ad451ea09de914087e1e38",
+  "verified_observations": [
+    {
+      "case": "left",
+      "owner_verdict": "PASS",
+      "view": "three_quarter",
+      "skin_only": false,
+      "rim_corrective_enabled": true,
+      "note": "",
+      "terminal_segments": 5
+    },
+    {
+      "case": "right",
+      "owner_verdict": "PASS",
+      "view": "three_quarter",
+      "skin_only": false,
+      "rim_corrective_enabled": true,
+      "note": "",
+      "terminal_segments": 5
+    },
+    {
+      "case": "rotation",
+      "owner_verdict": "PASS",
+      "view": "three_quarter",
+      "skin_only": false,
+      "rim_corrective_enabled": true,
+      "note": "",
+      "terminal_segments": 4
+    },
+    {
+      "case": "high",
+      "owner_verdict": "PASS",
+      "view": "three_quarter",
+      "skin_only": false,
+      "rim_corrective_enabled": true,
+      "note": "",
+      "terminal_segments": 4
+    },
+    {
+      "case": "generated",
+      "owner_verdict": "PASS",
+      "view": "three_quarter",
+      "skin_only": false,
+      "rim_corrective_enabled": true,
+      "note": "",
+      "terminal_segments": 5
+    }
+  ],
+  "not_saved": [
+    "girdle"
+  ],
+  "separate_owner_observation": "Only minor bilateral shoulder girdle motion, resembling slight arm stretching."
+}

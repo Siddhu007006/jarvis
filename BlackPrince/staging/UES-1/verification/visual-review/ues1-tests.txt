@@ -1,0 +1,21 @@
+test_bounds_smoothness_and_speed (test_physical.MotionTests.test_bounds_smoothness_and_speed) ... ok
+test_conflicting_owner_unsupported_and_limits (test_physical.MotionTests.test_conflicting_owner_unsupported_and_limits) ... ok
+test_environment_and_self_separation_block_before_any_motion (test_physical.MotionTests.test_environment_and_self_separation_block_before_any_motion) ... ok
+test_mixed_simultaneous_unseen_position_and_orientation (test_physical.MotionTests.test_mixed_simultaneous_unseen_position_and_orientation) ... ok
+test_pause_resume_cancel_and_bind_reset (test_physical.MotionTests.test_pause_resume_cancel_and_bind_reset) ... ok
+test_prefer_a_valid_joint_configuration (test_physical.MotionTests.test_prefer_a_valid_joint_configuration) ... ok
+test_probe_contacts_a_plane_along_generated_path (test_physical.MotionTests.test_probe_contacts_a_plane_along_generated_path) ... ok
+test_relative_frame_with_moving_reference (test_physical.MotionTests.test_relative_frame_with_moving_reference) ... ok
+test_repeated_execution_and_bounded_stall (test_physical.MotionTests.test_repeated_execution_and_bounded_stall) ... ok
+test_retarget_c2_and_rollback_of_unreachable_update (test_physical.MotionTests.test_retarget_c2_and_rollback_of_unreachable_update) ... ok
+test_swept_interior_violation_with_clear_endpoints (test_physical.MotionTests.test_swept_interior_violation_with_clear_endpoints) ... ok
+test_assess_is_read_only_and_uses_same_rejection (test_review.GuidedReviewTests.test_assess_is_read_only_and_uses_same_rejection) ... ok
+test_each_existing_actuator_gets_verified_cartesian_target (test_review.GuidedReviewTests.test_each_existing_actuator_gets_verified_cartesian_target) ... ok
+test_outer_bound_contains_generated_points_for_each_actuator (test_review.GuidedReviewTests.test_outer_bound_contains_generated_points_for_each_actuator) ... ok
+test_pair_verified_and_reached_as_one_request (test_review.GuidedReviewTests.test_pair_verified_and_reached_as_one_request) ... ok
+test_seven_demos_complete_with_real_motion_and_expected_events (test_review.GuidedReviewTests.test_seven_demos_complete_with_real_motion_and_expected_events) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 5.510s
+
+OK

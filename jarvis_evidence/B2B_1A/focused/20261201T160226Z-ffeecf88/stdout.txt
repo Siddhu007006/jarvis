@@ -1,0 +1,374 @@
+Evidence: C:\Users\Siddharth Reddy\projects\jarvis\jarvis_evidence\B2B_1A\focused\20261201T160226Z-ffeecf88
+Harness SHA-256: 1faec3b7ff3f3a6a77c15851f5c521f83837493e97b395bd5ccbd9de7f547c0b
+{"argv": ["C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe", "-I", "-B", "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\benchmarks\\isolated_worker_acceptance\\run_acceptance.py", "--mode", "focused"], "cwd": "C:\\Users\\Siddharth Reddy\\projects\\jarvis", "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]", "windows": "Windows-11-10.0.26300-SP0", "mode": "focused"}
+test_native_failures_release_owned_processes_and_never_fall_back (test_isolated_worker_containment.ContainmentTests.test_native_failures_release_owned_processes_and_never_fall_back) ... 
+  test_native_failures_release_owned_processes_and_never_fall_back (test_isolated_worker_containment.ContainmentTests.test_native_failures_release_owned_processes_and_never_fall_back) (stage='CreateJobObjectW', fallback=False) ... ERROR
+  test_native_failures_release_owned_processes_and_never_fall_back (test_isolated_worker_containment.ContainmentTests.test_native_failures_release_owned_processes_and_never_fall_back) (stage='SetInformationJobObject', fallback=False) ... ERROR
+  test_native_failures_release_owned_processes_and_never_fall_back (test_isolated_worker_containment.ContainmentTests.test_native_failures_release_owned_processes_and_never_fall_back) (stage='CreateProcessW', fallback=False) ... ERROR
+  test_native_failures_release_owned_processes_and_never_fall_back (test_isolated_worker_containment.ContainmentTests.test_native_failures_release_owned_processes_and_never_fall_back) (stage='IsProcessInJob', fallback=False) ... ERROR
+  test_native_failures_release_owned_processes_and_never_fall_back (test_isolated_worker_containment.ContainmentTests.test_native_failures_release_owned_processes_and_never_fall_back) (stage='ResumeThread', fallback=False) ... ERROR
+  test_native_failures_release_owned_processes_and_never_fall_back (test_isolated_worker_containment.ContainmentTests.test_native_failures_release_owned_processes_and_never_fall_back) (stage='AssignProcessToJobObject', fallback=True) ... ERROR
+  test_native_failures_release_owned_processes_and_never_fall_back (test_isolated_worker_containment.ContainmentTests.test_native_failures_release_owned_processes_and_never_fall_back) (stage='IsProcessInJob', fallback=True) ... ERROR
+  test_native_failures_release_owned_processes_and_never_fall_back (test_isolated_worker_containment.ContainmentTests.test_native_failures_release_owned_processes_and_never_fall_back) (stage='ResumeThread', fallback=True) ... ERROR
+test_primary_and_independently_selected_fallback (test_isolated_worker_containment.ContainmentTests.test_primary_and_independently_selected_fallback) ... 
+  test_primary_and_independently_selected_fallback (test_isolated_worker_containment.ContainmentTests.test_primary_and_independently_selected_fallback) (fallback=False) ... ERROR
+  test_primary_and_independently_selected_fallback (test_isolated_worker_containment.ContainmentTests.test_primary_and_independently_selected_fallback) (fallback=True) ... ERROR
+test_ack_without_process_exit_forces_cleanup (test_isolated_worker_lifecycle.LifecycleTests.test_ack_without_process_exit_forces_cleanup) ... ERROR
+test_active_request_cancellation_is_delivered_once (test_isolated_worker_lifecycle.LifecycleTests.test_active_request_cancellation_is_delivered_once) ... ERROR
+test_delayed_native_return_after_start_timeout_cannot_resume (test_isolated_worker_lifecycle.LifecycleTests.test_delayed_native_return_after_start_timeout_cannot_resume) ... ERROR
+test_real_handshake_request_ping_and_repeated_stop (test_isolated_worker_lifecycle.LifecycleTests.test_real_handshake_request_ping_and_repeated_stop) ... ERROR
+test_request_timeout_cannot_be_completed_by_a_later_response (test_isolated_worker_lifecycle.LifecycleTests.test_request_timeout_cannot_be_completed_by_a_later_response) ... ERROR
+test_stop_racing_startup_prevents_resume (test_isolated_worker_lifecycle.LifecycleTests.test_stop_racing_startup_prevents_resume) ... ERROR
+test_fragmentation_and_combined_frames (test_isolated_worker_protocol.ProtocolTests.test_fragmentation_and_combined_frames) ... ok
+test_malformed_or_truncated_input (test_isolated_worker_protocol.ProtocolTests.test_malformed_or_truncated_input) ... ok
+test_oversize_is_rejected_from_prefix_alone (test_isolated_worker_protocol.ProtocolTests.test_oversize_is_rejected_from_prefix_alone) ... ok
+test_payload_limit_and_serialized_limit_are_independent (test_isolated_worker_protocol.ProtocolTests.test_payload_limit_and_serialized_limit_are_independent) ... ok
+test_schema_errors_and_unsupported_version_are_distinct (test_isolated_worker_protocol.ProtocolTests.test_schema_errors_and_unsupported_version_are_distinct) ... ok
+
+======================================================================
+ERROR: test_native_failures_release_owned_processes_and_never_fall_back (test_isolated_worker_containment.ContainmentTests.test_native_failures_release_owned_processes_and_never_fall_back) (stage='CreateJobObjectW', fallback=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_containment.py", line 75, in test_native_failures_release_owned_processes_and_never_fall_back
+    api = TraceNative(stage, retain_root=True)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_containment.py", line 24, in __init__
+    super().__init__()
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\containment.py", line 134, in __init__
+    fn = getattr(self.dll, name)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 392, in __getattr__
+    func = self.__getitem__(name)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 397, in __getitem__
+    func = self._FuncPtr((name_or_ordinal, self))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: function 'CompareObjectHandles' not found
+
+======================================================================
+ERROR: test_native_failures_release_owned_processes_and_never_fall_back (test_isolated_worker_containment.ContainmentTests.test_native_failures_release_owned_processes_and_never_fall_back) (stage='SetInformationJobObject', fallback=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_containment.py", line 75, in test_native_failures_release_owned_processes_and_never_fall_back
+    api = TraceNative(stage, retain_root=True)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_containment.py", line 24, in __init__
+    super().__init__()
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\containment.py", line 134, in __init__
+    fn = getattr(self.dll, name)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 392, in __getattr__
+    func = self.__getitem__(name)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 397, in __getitem__
+    func = self._FuncPtr((name_or_ordinal, self))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: function 'CompareObjectHandles' not found
+
+======================================================================
+ERROR: test_native_failures_release_owned_processes_and_never_fall_back (test_isolated_worker_containment.ContainmentTests.test_native_failures_release_owned_processes_and_never_fall_back) (stage='CreateProcessW', fallback=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_containment.py", line 75, in test_native_failures_release_owned_processes_and_never_fall_back
+    api = TraceNative(stage, retain_root=True)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_containment.py", line 24, in __init__
+    super().__init__()
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\containment.py", line 134, in __init__
+    fn = getattr(self.dll, name)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 392, in __getattr__
+    func = self.__getitem__(name)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 397, in __getitem__
+    func = self._FuncPtr((name_or_ordinal, self))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: function 'CompareObjectHandles' not found
+
+======================================================================
+ERROR: test_native_failures_release_owned_processes_and_never_fall_back (test_isolated_worker_containment.ContainmentTests.test_native_failures_release_owned_processes_and_never_fall_back) (stage='IsProcessInJob', fallback=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_containment.py", line 75, in test_native_failures_release_owned_processes_and_never_fall_back
+    api = TraceNative(stage, retain_root=True)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_containment.py", line 24, in __init__
+    super().__init__()
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\containment.py", line 134, in __init__
+    fn = getattr(self.dll, name)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 392, in __getattr__
+    func = self.__getitem__(name)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 397, in __getitem__
+    func = self._FuncPtr((name_or_ordinal, self))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: function 'CompareObjectHandles' not found
+
+======================================================================
+ERROR: test_native_failures_release_owned_processes_and_never_fall_back (test_isolated_worker_containment.ContainmentTests.test_native_failures_release_owned_processes_and_never_fall_back) (stage='ResumeThread', fallback=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_containment.py", line 75, in test_native_failures_release_owned_processes_and_never_fall_back
+    api = TraceNative(stage, retain_root=True)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_containment.py", line 24, in __init__
+    super().__init__()
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\containment.py", line 134, in __init__
+    fn = getattr(self.dll, name)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 392, in __getattr__
+    func = self.__getitem__(name)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 397, in __getitem__
+    func = self._FuncPtr((name_or_ordinal, self))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: function 'CompareObjectHandles' not found
+
+======================================================================
+ERROR: test_native_failures_release_owned_processes_and_never_fall_back (test_isolated_worker_containment.ContainmentTests.test_native_failures_release_owned_processes_and_never_fall_back) (stage='AssignProcessToJobObject', fallback=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_containment.py", line 75, in test_native_failures_release_owned_processes_and_never_fall_back
+    api = TraceNative(stage, retain_root=True)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_containment.py", line 24, in __init__
+    super().__init__()
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\containment.py", line 134, in __init__
+    fn = getattr(self.dll, name)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 392, in __getattr__
+    func = self.__getitem__(name)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 397, in __getitem__
+    func = self._FuncPtr((name_or_ordinal, self))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: function 'CompareObjectHandles' not found
+
+======================================================================
+ERROR: test_native_failures_release_owned_processes_and_never_fall_back (test_isolated_worker_containment.ContainmentTests.test_native_failures_release_owned_processes_and_never_fall_back) (stage='IsProcessInJob', fallback=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_containment.py", line 75, in test_native_failures_release_owned_processes_and_never_fall_back
+    api = TraceNative(stage, retain_root=True)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_containment.py", line 24, in __init__
+    super().__init__()
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\containment.py", line 134, in __init__
+    fn = getattr(self.dll, name)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 392, in __getattr__
+    func = self.__getitem__(name)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 397, in __getitem__
+    func = self._FuncPtr((name_or_ordinal, self))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: function 'CompareObjectHandles' not found
+
+======================================================================
+ERROR: test_native_failures_release_owned_processes_and_never_fall_back (test_isolated_worker_containment.ContainmentTests.test_native_failures_release_owned_processes_and_never_fall_back) (stage='ResumeThread', fallback=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_containment.py", line 75, in test_native_failures_release_owned_processes_and_never_fall_back
+    api = TraceNative(stage, retain_root=True)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_containment.py", line 24, in __init__
+    super().__init__()
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\containment.py", line 134, in __init__
+    fn = getattr(self.dll, name)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 392, in __getattr__
+    func = self.__getitem__(name)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 397, in __getitem__
+    func = self._FuncPtr((name_or_ordinal, self))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: function 'CompareObjectHandles' not found
+
+======================================================================
+ERROR: test_primary_and_independently_selected_fallback (test_isolated_worker_containment.ContainmentTests.test_primary_and_independently_selected_fallback) (fallback=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_containment.py", line 54, in test_primary_and_independently_selected_fallback
+    api = TraceNative()
+          ^^^^^^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_containment.py", line 24, in __init__
+    super().__init__()
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\containment.py", line 134, in __init__
+    fn = getattr(self.dll, name)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 392, in __getattr__
+    func = self.__getitem__(name)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 397, in __getitem__
+    func = self._FuncPtr((name_or_ordinal, self))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: function 'CompareObjectHandles' not found
+
+======================================================================
+ERROR: test_primary_and_independently_selected_fallback (test_isolated_worker_containment.ContainmentTests.test_primary_and_independently_selected_fallback) (fallback=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_containment.py", line 54, in test_primary_and_independently_selected_fallback
+    api = TraceNative()
+          ^^^^^^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_containment.py", line 24, in __init__
+    super().__init__()
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\containment.py", line 134, in __init__
+    fn = getattr(self.dll, name)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 392, in __getattr__
+    func = self.__getitem__(name)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 397, in __getitem__
+    func = self._FuncPtr((name_or_ordinal, self))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: function 'CompareObjectHandles' not found
+
+======================================================================
+ERROR: test_ack_without_process_exit_forces_cleanup (test_isolated_worker_lifecycle.LifecycleTests.test_ack_without_process_exit_forces_cleanup)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_lifecycle.py", line 123, in test_ack_without_process_exit_forces_cleanup
+    worker.start()
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\lifecycle.py", line 164, in start
+    raise self._failure or Unavailable("startup cancelled")
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\lifecycle.py", line 303, in _run
+    self._job = native.launch(self.executable, self.argv, self.directory, self._guard,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\containment.py", line 401, in launch
+    api = api or Native()
+                 ^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\containment.py", line 134, in __init__
+    fn = getattr(self.dll, name)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 392, in __getattr__
+    func = self.__getitem__(name)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 397, in __getitem__
+    func = self._FuncPtr((name_or_ordinal, self))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: function 'CompareObjectHandles' not found
+
+======================================================================
+ERROR: test_active_request_cancellation_is_delivered_once (test_isolated_worker_lifecycle.LifecycleTests.test_active_request_cancellation_is_delivered_once)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_lifecycle.py", line 106, in test_active_request_cancellation_is_delivered_once
+    worker.start()
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\lifecycle.py", line 164, in start
+    raise self._failure or Unavailable("startup cancelled")
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\lifecycle.py", line 303, in _run
+    self._job = native.launch(self.executable, self.argv, self.directory, self._guard,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\containment.py", line 401, in launch
+    api = api or Native()
+                 ^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\containment.py", line 134, in __init__
+    fn = getattr(self.dll, name)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 392, in __getattr__
+    func = self.__getitem__(name)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 397, in __getitem__
+    func = self._FuncPtr((name_or_ordinal, self))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: function 'CompareObjectHandles' not found
+
+======================================================================
+ERROR: test_delayed_native_return_after_start_timeout_cannot_resume (test_isolated_worker_lifecycle.LifecycleTests.test_delayed_native_return_after_start_timeout_cannot_resume)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_lifecycle.py", line 81, in test_delayed_native_return_after_start_timeout_cannot_resume
+    api = GatedNative("IsProcessInJob")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_lifecycle.py", line 16, in __init__
+    super().__init__()
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\containment.py", line 134, in __init__
+    fn = getattr(self.dll, name)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 392, in __getattr__
+    func = self.__getitem__(name)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 397, in __getitem__
+    func = self._FuncPtr((name_or_ordinal, self))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: function 'CompareObjectHandles' not found
+
+======================================================================
+ERROR: test_real_handshake_request_ping_and_repeated_stop (test_isolated_worker_lifecycle.LifecycleTests.test_real_handshake_request_ping_and_repeated_stop)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_lifecycle.py", line 44, in test_real_handshake_request_ping_and_repeated_stop
+    worker.start()
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\lifecycle.py", line 164, in start
+    raise self._failure or Unavailable("startup cancelled")
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\lifecycle.py", line 303, in _run
+    self._job = native.launch(self.executable, self.argv, self.directory, self._guard,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\containment.py", line 401, in launch
+    api = api or Native()
+                 ^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\containment.py", line 134, in __init__
+    fn = getattr(self.dll, name)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 392, in __getattr__
+    func = self.__getitem__(name)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 397, in __getitem__
+    func = self._FuncPtr((name_or_ordinal, self))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: function 'CompareObjectHandles' not found
+
+======================================================================
+ERROR: test_request_timeout_cannot_be_completed_by_a_later_response (test_isolated_worker_lifecycle.LifecycleTests.test_request_timeout_cannot_be_completed_by_a_later_response)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_lifecycle.py", line 134, in test_request_timeout_cannot_be_completed_by_a_later_response
+    worker.start()
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\lifecycle.py", line 164, in start
+    raise self._failure or Unavailable("startup cancelled")
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\lifecycle.py", line 303, in _run
+    self._job = native.launch(self.executable, self.argv, self.directory, self._guard,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\containment.py", line 401, in launch
+    api = api or Native()
+                 ^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\containment.py", line 134, in __init__
+    fn = getattr(self.dll, name)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 392, in __getattr__
+    func = self.__getitem__(name)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 397, in __getitem__
+    func = self._FuncPtr((name_or_ordinal, self))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: function 'CompareObjectHandles' not found
+
+======================================================================
+ERROR: test_stop_racing_startup_prevents_resume (test_isolated_worker_lifecycle.LifecycleTests.test_stop_racing_startup_prevents_resume)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_lifecycle.py", line 55, in test_stop_racing_startup_prevents_resume
+    api = GatedNative("IsProcessInJob")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Siddharth Reddy\projects\jarvis\tests\test_isolated_worker_lifecycle.py", line 16, in __init__
+    super().__init__()
+  File "C:\Users\Siddharth Reddy\projects\jarvis\core\isolated_worker\containment.py", line 134, in __init__
+    fn = getattr(self.dll, name)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 392, in __getattr__
+    func = self.__getitem__(name)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\ctypes\__init__.py", line 397, in __getitem__
+    func = self._FuncPtr((name_or_ordinal, self))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: function 'CompareObjectHandles' not found
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.095s
+
+FAILED (errors=16)
+A12: Git and source checks pass; owner independently verifies protected content and registry
+A12: BLOCKED (0.000s)
+Saved results: C:\Users\Siddharth Reddy\projects\jarvis\jarvis_evidence\B2B_1A\focused\20261201T160226Z-ffeecf88\results.json

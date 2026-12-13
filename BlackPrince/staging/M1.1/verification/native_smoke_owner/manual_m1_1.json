@@ -1,0 +1,171 @@
+{
+  "results": {
+    "grip.R.sphere.0.022": {
+      "verdict": "FAIL",
+      "observation": "Isolated UI smoke",
+      "frame": 15,
+      "feedback": {
+        "status": "REACHED",
+        "joint_values": {
+          "L": {
+            "elev": 0.0,
+            "pro": 0.0,
+            "abd": 25.0,
+            "flex": 0.0,
+            "horiz": 0.0,
+            "roll": 0.0,
+            "elbow": 12.0,
+            "twist": 0.0,
+            "wrist": 0.0,
+            "dev": 0.0,
+            "cup": 0.0,
+            "curl": 0.0,
+            "opp": 0.0,
+            "thumb1": 0.0,
+            "thumb2": 0.0,
+            "thumb3": 0.0,
+            "thumb_spread": 0.0,
+            "thumb_roll": 0.0,
+            "index1": 0.0,
+            "index2": 0.0,
+            "index3": 0.0,
+            "index_spread": 0.0,
+            "middle1": 0.0,
+            "middle2": 0.0,
+            "middle3": 0.0,
+            "middle_spread": 0.0,
+            "ring1": 0.0,
+            "ring2": 0.0,
+            "ring3": 0.0,
+            "ring_spread": 0.0,
+            "little1": 0.0,
+            "little2": 0.0,
+            "little3": 0.0,
+            "little_spread": 0.0,
+            "distributed": false
+          },
+          "R": {
+            "elev": 0.0,
+            "pro": 0.0,
+            "abd": 47.0,
+            "flex": 24.0,
+            "horiz": 0.0,
+            "roll": 0.0,
+            "elbow": 63.0,
+            "twist": 0.0,
+            "wrist": 0.0,
+            "dev": 0.0,
+            "cup": 0.0,
+            "curl": 0.0,
+            "opp": 1.0,
+            "thumb1": 42.0,
+            "thumb2": 22.12,
+            "thumb3": 0.0,
+            "thumb_spread": 13.0,
+            "thumb_roll": 30.0,
+            "index1": 35.0,
+            "index2": 48.0,
+            "index3": 57.06,
+            "index_spread": 0.0,
+            "middle1": 35.0,
+            "middle2": 48.0,
+            "middle3": 35.44,
+            "middle_spread": 9.36,
+            "ring1": 35.0,
+            "ring2": 48.0,
+            "ring3": 29.0,
+            "ring_spread": 0.0,
+            "little1": 61.0,
+            "little2": 62.5,
+            "little3": 45.56,
+            "little_spread": -18.0,
+            "distributed": false
+          }
+        },
+        "wrist_m": {
+          "L": [
+            0.2905092239379883,
+            -0.045992426574230194,
+            0.9949561953544617
+          ],
+          "R": [
+            -0.3391275405883789,
+            -0.2790282964706421,
+            1.2843270301818848
+          ]
+        },
+        "target_errors_mm": {},
+        "collisions_mm": {
+          "L:body": 0.0,
+          "L:clothing": 0.0,
+          "R:body": 0.0,
+          "R:clothing": 0.0,
+          "R:object": 0.0421,
+          "hands": 0.0
+        },
+        "contacts": {
+          "R:grip": {
+            "thumb": {
+              "gap_mm": 0.1709,
+              "inside_mm": 0.0
+            },
+            "index": {
+              "gap_mm": 0.0421,
+              "inside_mm": 0.0421
+            },
+            "middle": {
+              "gap_mm": 0.7099,
+              "inside_mm": 0.0
+            },
+            "ring": {
+              "gap_mm": 0.3153,
+              "inside_mm": 0.0
+            },
+            "little": {
+              "gap_mm": 4.8285,
+              "inside_mm": 0.0
+            }
+          }
+        },
+        "accepted_fraction": 1.0,
+        "corrective_mm": {
+          "L": 0.0,
+          "R": 0.0
+        },
+        "notes": []
+      },
+      "request": {
+        "joints": {
+          "R": {
+            "abd": 47,
+            "flex": 24,
+            "elbow": 63
+          }
+        },
+        "wrist_targets": {},
+        "grips": {
+          "R": {
+            "shape": "sphere",
+            "center": [
+              -0.33805564045906067,
+              -0.3639412224292755,
+              1.2641466856002808
+            ],
+            "radius": 0.022,
+            "axis": [
+              0.6516560625230471,
+              -0.16758724309282416,
+              0.739769485805886
+            ],
+            "half_length": 0.085
+          }
+        },
+        "pinches": {},
+        "bilateral_contact": "none"
+      },
+      "case": "grip.R.sphere.0.022"
+    }
+  },
+  "master": "5af980a651b2c53c643c7d6fed9d93cd6107804153152f95eaab2320558679f5",
+  "lab": "d5dac72ed4e6bd9be50afd39a82a87c69b81fffe19c2c9848a542ddf59d465ff"
+}

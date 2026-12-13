@@ -1,0 +1,17 @@
+{
+  "status": "WORKER_FAILED",
+  "engine": "sherpa",
+  "exit": 1,
+  "diagnostics": "OpenBLAS error: Memory allocation still failed after 10 retries, giving up.\nOpenBLAS error: Memory allocation still failed after 10 retries, giving up.\nOpenBLAS error: Memory allocation still failed after 10 retries, giving up.\nOpenBLAS error: Memory allocation still failed after 10 retries, giving up.\nOpenBLAS error: Memory allocation still failed after 10 retries, giving up.\nOpenBLAS error: Memory allocation still failed after 10 retries, giving up.\nOpenBLAS error: Memory allocation still failed after 10 retries, giving up.\nOpenBLAS error: Memory allocation still failed after 10 retries, giving up.",
+  "containment": {
+    "mode": "job_list",
+    "commit_cap_bytes": 134217728,
+    "verified_worker": true,
+    "native_peak_job_commit_bytes": 154476544,
+    "all_owned_processes_exited": true
+  },
+  "starting_headroom": {
+    "available_mib": 1771.75,
+    "commit_headroom_bytes": 5221871616
+  }
+}

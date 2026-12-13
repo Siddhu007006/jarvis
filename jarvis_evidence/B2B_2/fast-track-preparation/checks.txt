@@ -1,0 +1,258 @@
+"C:\Users\Siddharth Reddy\projects\jarvis\.venv\Scripts\python.exe" -B -m unittest discover -s tests -p test_checkpoint2_benchmark.py -k FastTrackTests -v
+test_classifier_counts_and_strata_preserve_full_contract (test_checkpoint2_benchmark.FastTrackTests.test_classifier_counts_and_strata_preserve_full_contract) ... ok
+test_fast_track_review_and_pilot_authorization_are_separate (test_checkpoint2_benchmark.FastTrackTests.test_fast_track_review_and_pilot_authorization_are_separate) ... ok
+test_pilot_run_and_score_open_only_development_with_fake_worker (test_checkpoint2_benchmark.FastTrackTests.test_pilot_run_and_score_open_only_development_with_fake_worker) ... ok
+test_reuse_is_byte_exact_and_resumes_the_next_three (test_checkpoint2_benchmark.FastTrackTests.test_reuse_is_byte_exact_and_resumes_the_next_three) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.002s
+
+OK
+
+exit=0
+
+"C:\Users\Siddharth Reddy\projects\jarvis\.venv\Scripts\python.exe" -B -m unittest discover -s tests -p test_checkpoint2_benchmark.py -k CorpusTests -v
+test_resume_after_interruption_and_seal (test_checkpoint2_benchmark.CorpusTests.test_resume_after_interruption_and_seal) ... ok
+test_split_leakage_format_clipping_and_speech_boundaries (test_checkpoint2_benchmark.CorpusTests.test_split_leakage_format_clipping_and_speech_boundaries) ... ok
+test_wav_header_and_checksum_validation (test_checkpoint2_benchmark.CorpusTests.test_wav_header_and_checksum_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.155s
+
+OK
+
+exit=0
+
+"C:\Users\Siddharth Reddy\projects\jarvis\.venv\Scripts\python.exe" -B -m unittest discover -s tests -p test_checkpoint2_benchmark.py -k RecorderSpeechBoundaryTests -v
+test_ambiguous_audio_produces_no_guess (test_checkpoint2_benchmark.RecorderSpeechBoundaryTests.test_ambiguous_audio_produces_no_guess) ... ok
+test_auto_confirmation_respects_hard_speech_limit (test_checkpoint2_benchmark.RecorderSpeechBoundaryTests.test_auto_confirmation_respects_hard_speech_limit) ... ok
+test_long_noisy_clip_with_short_lead_in_and_tail (test_checkpoint2_benchmark.RecorderSpeechBoundaryTests.test_long_noisy_clip_with_short_lead_in_and_tail) ... ok
+test_noisy_speech_rejects_isolated_keyboard_transients (test_checkpoint2_benchmark.RecorderSpeechBoundaryTests.test_noisy_speech_rejects_isolated_keyboard_transients) ... ok
+test_over_target_short_take_warns_and_can_be_confirmed (test_checkpoint2_benchmark.RecorderSpeechBoundaryTests.test_over_target_short_take_warns_and_can_be_confirmed) ... ok
+test_owner_can_correct_one_boundary_and_reject_invalid_edit (test_checkpoint2_benchmark.RecorderSpeechBoundaryTests.test_owner_can_correct_one_boundary_and_reject_invalid_edit) ... ok
+test_owner_can_enter_both_boundaries_when_no_estimate (test_checkpoint2_benchmark.RecorderSpeechBoundaryTests.test_owner_can_enter_both_boundaries_when_no_estimate) ... ok
+test_owner_confirms_estimate_and_playback_uses_original_pcm (test_checkpoint2_benchmark.RecorderSpeechBoundaryTests.test_owner_confirms_estimate_and_playback_uses_original_pcm) ... ok
+test_quiet_speech_keeps_internal_pause (test_checkpoint2_benchmark.RecorderSpeechBoundaryTests.test_quiet_speech_keeps_internal_pause) ... ok
+test_short_long_coverage_reports_observed_overlap (test_checkpoint2_benchmark.RecorderSpeechBoundaryTests.test_short_long_coverage_reports_observed_overlap) ... ok
+test_under_target_third_take_resumes_and_passes_seal_and_runner_reader (test_checkpoint2_benchmark.RecorderSpeechBoundaryTests.test_under_target_third_take_resumes_and_passes_seal_and_runner_reader) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.858s
+
+OK
+
+exit=0
+
+"C:\Users\Siddharth Reddy\projects\jarvis\.venv\Scripts\python.exe" -B -m unittest discover -s tests -p test_checkpoint2_benchmark.py -k MetricsAndRunnerTests -v
+test_checkpoint_resumes_pending_identity_and_rejects_uncommitted_part (test_checkpoint2_benchmark.MetricsAndRunnerTests.test_checkpoint_resumes_pending_identity_and_rejects_uncommitted_part) ... ok
+test_contained_session_ledger_using_fake_worker_and_synthetic_payload (test_checkpoint2_benchmark.MetricsAndRunnerTests.test_contained_session_ledger_using_fake_worker_and_synthetic_payload) ... ok
+test_live_gate_precedes_mutex_and_model (test_checkpoint2_benchmark.MetricsAndRunnerTests.test_live_gate_precedes_mutex_and_model) ... ok
+test_one_admission_denial_does_not_consume_entire_warm_group (test_checkpoint2_benchmark.MetricsAndRunnerTests.test_one_admission_denial_does_not_consume_entire_warm_group) ... ok
+test_run_status_and_resume_complete_same_frozen_dry_schedule (test_checkpoint2_benchmark.MetricsAndRunnerTests.test_run_status_and_resume_complete_same_frozen_dry_schedule) ... ok
+test_schedule_is_balanced_and_privacy_boundary_is_allowlisted (test_checkpoint2_benchmark.MetricsAndRunnerTests.test_schedule_is_balanced_and_privacy_boundary_is_allowlisted) ... ok
+test_strict_p95_and_failed_attempt_accounting (test_checkpoint2_benchmark.MetricsAndRunnerTests.test_strict_p95_and_failed_attempt_accounting) ... ok
+test_unverified_cleanup_boundary_cannot_resume (test_checkpoint2_benchmark.MetricsAndRunnerTests.test_unverified_cleanup_boundary_cannot_resume) ... ok
+test_warm_uncertainty_uses_physical_session_as_well_as_clip (test_checkpoint2_benchmark.MetricsAndRunnerTests.test_warm_uncertainty_uses_physical_session_as_well_as_clip) ... ok
+test_wer_counts_normalization_and_threshold (test_checkpoint2_benchmark.MetricsAndRunnerTests.test_wer_counts_normalization_and_threshold) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.262s
+
+OK
+
+exit=0
+
+git --no-optional-locks -c core.safecrlf=false diff --check
+
+exit=0
+
+git --no-optional-locks -c core.safecrlf=false diff --cached --check
+
+exit=0
+
+"C:\Users\Siddharth Reddy\projects\jarvis\.venv\Scripts\python.exe" -B -m benchmarks.stt_characterization.checkpoint2_corpus plan --profile full
+{
+  "sha256": "13522e5915bb405a8043cf5b1ef92c90b8d951a1d03c30515bc46c062f551b5b",
+  "contract": {
+    "version": "checkpoint2-statistical-v2",
+    "conditions": [
+      "quiet/process-cold",
+      "noise/process-cold",
+      "quiet/warm",
+      "noise/warm"
+    ],
+    "trials_per_condition": 500,
+    "unique_per_stratum": {
+      "development": 2,
+      "heldout": 6
+    },
+    "warm_group_max": 12,
+    "warmups_per_group": 1,
+    "seed": 371202,
+    "percentiles": "nearest rank; noncompletions beyond finite latencies; report null rank if nonfinite",
+    "latency": "worker final PCM validation through post-decode asset check",
+    "counting": "all planned measured slots; pending slots absent from the outcomes ledger; warmups separate; strict on-time comparison",
+    "wilson_confidence": 0.95,
+    "bootstrap_resamples": 2000,
+    "bootstrap_seed": 370202,
+    "cluster": "clip bootstrap for process-cold; crossed clip and physical session bootstrap for warm; clip within corpus strata for WER",
+    "progress": "frozen schedule; immutable attempted outcomes; resume only from a hash-verified cleanup boundary",
+    "rollover": "reserve full 45s staging+decode plus existing cleanup reserve; new lease and warmup for pending warm slots",
+    "cache": "fresh process only; filesystem cache not verified",
+    "speech_max_seconds": 10,
+    "clip_max_seconds": 12,
+    "normalization": "Unicode casefold then ASCII [a-z0-9]+; no expansions",
+    "heldout_wer": "first planned warm occurrence of each clip",
+    "verdict": "95% of all trials strictly below 2.4s, nearest-rank P95 below 2.4s, heldout WER <= 8%",
+    "classification": "pending slots or invalid evidence are inconclusive; on-time lower bound proves a pass; upper bound below 95% proves a miss"
+  }
+}
+
+exit=0
+
+"C:\Users\Siddharth Reddy\projects\jarvis\.venv\Scripts\python.exe" -I -B benchmarks/stt_characterization/run_checkpoint2.py plan --profile full
+{
+  "sha256": "13522e5915bb405a8043cf5b1ef92c90b8d951a1d03c30515bc46c062f551b5b",
+  "contract": {
+    "version": "checkpoint2-statistical-v2",
+    "conditions": [
+      "quiet/process-cold",
+      "noise/process-cold",
+      "quiet/warm",
+      "noise/warm"
+    ],
+    "trials_per_condition": 500,
+    "unique_per_stratum": {
+      "development": 2,
+      "heldout": 6
+    },
+    "warm_group_max": 12,
+    "warmups_per_group": 1,
+    "seed": 371202,
+    "percentiles": "nearest rank; noncompletions beyond finite latencies; report null rank if nonfinite",
+    "latency": "worker final PCM validation through post-decode asset check",
+    "counting": "all planned measured slots; pending slots absent from the outcomes ledger; warmups separate; strict on-time comparison",
+    "wilson_confidence": 0.95,
+    "bootstrap_resamples": 2000,
+    "bootstrap_seed": 370202,
+    "cluster": "clip bootstrap for process-cold; crossed clip and physical session bootstrap for warm; clip within corpus strata for WER",
+    "progress": "frozen schedule; immutable attempted outcomes; resume only from a hash-verified cleanup boundary",
+    "rollover": "reserve full 45s staging+decode plus existing cleanup reserve; new lease and warmup for pending warm slots",
+    "cache": "fresh process only; filesystem cache not verified",
+    "speech_max_seconds": 10,
+    "clip_max_seconds": 12,
+    "normalization": "Unicode casefold then ASCII [a-z0-9]+; no expansions",
+    "heldout_wer": "first planned warm occurrence of each clip",
+    "verdict": "95% of all trials strictly below 2.4s, nearest-rank P95 below 2.4s, heldout WER <= 8%",
+    "classification": "pending slots or invalid evidence are inconclusive; on-time lower bound proves a pass; upper bound below 95% proves a miss"
+  }
+}
+
+exit=0
+
+"C:\Users\Siddharth Reddy\projects\jarvis\.venv\Scripts\python.exe" -B -m benchmarks.stt_characterization.checkpoint2_corpus plan --profile fast-track
+{
+  "sha256": "c2d7e2ba209f25f18f17f43a91eb1a1f04de65929dcfd6ab538fb9dd393933e1",
+  "contract": {
+    "version": "checkpoint2-fast-track-v1",
+    "conditions": [
+      "quiet/process-cold",
+      "noise/process-cold",
+      "quiet/warm",
+      "noise/warm"
+    ],
+    "trials_per_condition": 20,
+    "warm_group_max": 12,
+    "warmups_per_group": 1,
+    "seed": 371202,
+    "percentiles": "nearest rank; noncompletions beyond finite latencies; report null rank if nonfinite",
+    "latency": "worker final PCM validation through post-decode asset check",
+    "counting": "all planned measured slots; pending slots absent from the outcomes ledger; warmups separate; strict on-time comparison",
+    "wilson_confidence": 0.95,
+    "bootstrap_resamples": 2000,
+    "bootstrap_seed": 370202,
+    "cluster": "clip bootstrap for process-cold; crossed clip and physical session bootstrap for warm; clip within corpus strata for WER",
+    "progress": "frozen schedule; immutable attempted outcomes; resume only from a hash-verified cleanup boundary",
+    "rollover": "reserve full 45s staging+decode plus existing cleanup reserve; new lease and warmup for pending warm slots",
+    "cache": "fresh process only; filesystem cache not verified",
+    "speech_max_seconds": 10,
+    "clip_max_seconds": 12,
+    "normalization": "Unicode casefold then ASCII [a-z0-9]+; no expansions",
+    "heldout_wer": "first planned warm occurrence of each clip",
+    "verdict": "95% of all trials strictly below 2.4s, nearest-rank P95 below 2.4s, heldout WER <= 8%",
+    "classification": "pending slots or invalid evidence are inconclusive; on-time lower bound proves a pass; upper bound below 95% proves a miss",
+    "recordings": {
+      "development": 8,
+      "heldout": 16
+    },
+    "development_import": {
+      "count": 5,
+      "source_contract": "13522e5915bb405a8043cf5b1ef92c90b8d951a1d03c30515bc46c062f551b5b"
+    },
+    "corpus_plan": "fast-track-prompts-v1",
+    "pilot": {
+      "scope": "development-only",
+      "cold_per_condition": 1,
+      "warm_per_condition": 2,
+      "warmups_per_warm_session": 1,
+      "qualification": false
+    },
+    "interpretation": "preliminary target references; no production qualification"
+  }
+}
+
+exit=0
+
+"C:\Users\Siddharth Reddy\projects\jarvis\.venv\Scripts\python.exe" -I -B benchmarks/stt_characterization/run_checkpoint2.py plan --profile fast-track
+{
+  "sha256": "c2d7e2ba209f25f18f17f43a91eb1a1f04de65929dcfd6ab538fb9dd393933e1",
+  "contract": {
+    "version": "checkpoint2-fast-track-v1",
+    "conditions": [
+      "quiet/process-cold",
+      "noise/process-cold",
+      "quiet/warm",
+      "noise/warm"
+    ],
+    "trials_per_condition": 20,
+    "warm_group_max": 12,
+    "warmups_per_group": 1,
+    "seed": 371202,
+    "percentiles": "nearest rank; noncompletions beyond finite latencies; report null rank if nonfinite",
+    "latency": "worker final PCM validation through post-decode asset check",
+    "counting": "all planned measured slots; pending slots absent from the outcomes ledger; warmups separate; strict on-time comparison",
+    "wilson_confidence": 0.95,
+    "bootstrap_resamples": 2000,
+    "bootstrap_seed": 370202,
+    "cluster": "clip bootstrap for process-cold; crossed clip and physical session bootstrap for warm; clip within corpus strata for WER",
+    "progress": "frozen schedule; immutable attempted outcomes; resume only from a hash-verified cleanup boundary",
+    "rollover": "reserve full 45s staging+decode plus existing cleanup reserve; new lease and warmup for pending warm slots",
+    "cache": "fresh process only; filesystem cache not verified",
+    "speech_max_seconds": 10,
+    "clip_max_seconds": 12,
+    "normalization": "Unicode casefold then ASCII [a-z0-9]+; no expansions",
+    "heldout_wer": "first planned warm occurrence of each clip",
+    "verdict": "95% of all trials strictly below 2.4s, nearest-rank P95 below 2.4s, heldout WER <= 8%",
+    "classification": "pending slots or invalid evidence are inconclusive; on-time lower bound proves a pass; upper bound below 95% proves a miss",
+    "recordings": {
+      "development": 8,
+      "heldout": 16
+    },
+    "development_import": {
+      "count": 5,
+      "source_contract": "13522e5915bb405a8043cf5b1ef92c90b8d951a1d03c30515bc46c062f551b5b"
+    },
+    "corpus_plan": "fast-track-prompts-v1",
+    "pilot": {
+      "scope": "development-only",
+      "cold_per_condition": 1,
+      "warm_per_condition": 2,
+      "warmups_per_warm_session": 1,
+      "qualification": false
+    },
+    "interpretation": "preliminary target references; no production qualification"
+  }
+}
+
+exit=0
+

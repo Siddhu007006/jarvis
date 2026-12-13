@@ -1,0 +1,203 @@
+{
+  "master_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+  "pack": {
+    "schema": "mk37.avatar_buffer_pack/1",
+    "input_sha256": "7a79fcb914c15cfe487b82d2b32c3863dc57e3d123a8aadd2a6cef28a85c89d3",
+    "output_sha256": "2579b94c7253c14894985e966b1a07c74ec75dc2e4a6fac6533074aedf6b1950",
+    "input_bytes": 28588148,
+    "output_bytes": 22396540,
+    "verified_views": 457,
+    "unique_ranges": 229
+  },
+  "black_prince_neutral": {
+    "exit": 0,
+    "result": {
+      "schema": "mk37.avatar_runtime_benchmark/1",
+      "mode": "static",
+      "platform": "windows",
+      "messages": [],
+      "gpu_before": {
+        "adapter_vram_mib": 0,
+        "adapter_gpu_percent": 0
+      },
+      "before": {
+        "working_set_mib": 49.63,
+        "private_mib": 21.87,
+        "cpu_s": 0.53125,
+        "wall_s": 122236.9494166,
+        "available_system_mib": 3258.35,
+        "pressure": "normal"
+      },
+      "show_return_ms": 1176.87,
+      "during": {
+        "working_set_mib": 382.01,
+        "private_mib": 818.94,
+        "cpu_s": 3.21875,
+        "wall_s": 122248.1219854,
+        "available_system_mib": 2974.34,
+        "pressure": "moderate"
+      },
+      "driver": "Direct3D11Rhi",
+      "rig_bindings": 53,
+      "morph_bindings": 18,
+      "frame_timer_active": false,
+      "frame_dimensions": [
+        350,
+        513
+      ],
+      "sampled_visible_pixels": 373,
+      "frames": 3,
+      "first_swap_ms": 2668.29,
+      "steady_frame_interval_ms": {
+        "median": 21.68,
+        "p95": 8.53
+      },
+      "gpu_during": {
+        "adapter_vram_mib": 0,
+        "adapter_gpu_percent": 0
+      },
+      "released": true,
+      "after": {
+        "working_set_mib": 271.32,
+        "private_mib": 637.68,
+        "cpu_s": 3.3125,
+        "wall_s": 122249.739953,
+        "available_system_mib": 3057.94,
+        "pressure": "moderate"
+      },
+      "gpu_after": {
+        "adapter_vram_mib": 0,
+        "adapter_gpu_percent": 0
+      },
+      "status": "RENDERED"
+    },
+    "diagnostics": [
+      "Resource pressure normal -> moderate"
+    ]
+  },
+  "development_static": {
+    "exit": 0,
+    "result": {
+      "schema": "mk37.avatar_runtime_benchmark/1",
+      "mode": "static",
+      "platform": "windows",
+      "messages": [],
+      "gpu_before": {
+        "adapter_vram_mib": 0,
+        "adapter_gpu_percent": 0
+      },
+      "before": {
+        "working_set_mib": 49.62,
+        "private_mib": 21.83,
+        "cpu_s": 0.59375,
+        "wall_s": 122250.637174,
+        "available_system_mib": 3267.8,
+        "pressure": "normal"
+      },
+      "show_return_ms": 372.37,
+      "during": {
+        "working_set_mib": 158.7,
+        "private_mib": 520.47,
+        "cpu_s": 1.796875,
+        "wall_s": 122261.0170006,
+        "available_system_mib": 3140.25,
+        "pressure": "normal"
+      },
+      "driver": "Direct3D11Rhi",
+      "rig_bindings": 21,
+      "morph_bindings": 12,
+      "frame_timer_active": false,
+      "frame_dimensions": [
+        350,
+        513
+      ],
+      "sampled_visible_pixels": 548,
+      "frames": 3,
+      "first_swap_ms": 1144.13,
+      "gpu_during": {
+        "adapter_vram_mib": 0,
+        "adapter_gpu_percent": 0
+      },
+      "released": true,
+      "after": {
+        "working_set_mib": 112.75,
+        "private_mib": 463.45,
+        "cpu_s": 1.84375,
+        "wall_s": 122262.5922385,
+        "available_system_mib": 3220.95,
+        "pressure": "normal"
+      },
+      "gpu_after": {
+        "adapter_vram_mib": 0,
+        "adapter_gpu_percent": 0
+      },
+      "status": "RENDERED"
+    },
+    "diagnostics": []
+  },
+  "development_animated": {
+    "exit": 0,
+    "result": {
+      "schema": "mk37.avatar_runtime_benchmark/1",
+      "mode": "animated",
+      "platform": "windows",
+      "messages": [],
+      "gpu_before": {
+        "adapter_vram_mib": 0,
+        "adapter_gpu_percent": 0
+      },
+      "before": {
+        "working_set_mib": 49.43,
+        "private_mib": 21.62,
+        "cpu_s": 0.53125,
+        "wall_s": 122263.4600616,
+        "available_system_mib": 3255.92,
+        "pressure": "normal"
+      },
+      "show_return_ms": 350.04,
+      "during": {
+        "working_set_mib": 140.73,
+        "private_mib": 506.14,
+        "cpu_s": 2.140625,
+        "wall_s": 122273.803791,
+        "available_system_mib": 3196.48,
+        "pressure": "normal"
+      },
+      "driver": "Direct3D11Rhi",
+      "rig_bindings": 21,
+      "morph_bindings": 12,
+      "frame_timer_active": true,
+      "frame_dimensions": [
+        350,
+        513
+      ],
+      "sampled_visible_pixels": 537,
+      "frames": 199,
+      "first_swap_ms": 1113.15,
+      "steady_frame_interval_ms": {
+        "median": 48.58,
+        "p95": 49.38
+      },
+      "gpu_during": {
+        "adapter_vram_mib": 0,
+        "adapter_gpu_percent": 0
+      },
+      "released": true,
+      "after": {
+        "working_set_mib": 117.18,
+        "private_mib": 464.02,
+        "cpu_s": 2.21875,
+        "wall_s": 122275.3740816,
+        "available_system_mib": 3231.93,
+        "pressure": "normal"
+      },
+      "gpu_after": {
+        "adapter_vram_mib": 0,
+        "adapter_gpu_percent": 0
+      },
+      "status": "RENDERED"
+    },
+    "diagnostics": []
+  },
+  "scratch_cleaned": true
+}

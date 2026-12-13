@@ -1,0 +1,11 @@
+Timeout (0:00:10)!
+Thread 0x000044e0 (most recent call first):
+  <no Python frame>
+
+Thread 0x000069b8 (most recent call first):
+  File "C:\Users\Siddharth Reddy\projects\jarvis\ui\avatar.py", line 387 in _release_view
+  File "C:\Users\Siddharth Reddy\projects\jarvis\ui\avatar.py", line 401 in close
+  File "C:\Users\Siddharth Reddy\projects\jarvis\BlackPrince\staging\UES-0\verification\qt_transport.py", line 69 in finish
+  File "C:\Users\Siddharth Reddy\projects\jarvis\BlackPrince\staging\UES-0\verification\qt_transport.py", line 96 in check
+  File "C:\Users\Siddharth Reddy\projects\jarvis\BlackPrince\staging\UES-0\verification\qt_transport.py", line 104 in main
+  File "C:\Users\Siddharth Reddy\projects\jarvis\BlackPrince\staging\UES-0\verification\qt_transport.py", line 133 in <module>

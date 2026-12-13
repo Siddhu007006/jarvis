@@ -1,0 +1,14 @@
+{
+  "scope": "Fresh Windows .venv Python 3.12.10 processes. psutil.Process memory immediately before and after importing each capture module.",
+  "pre_extraction_diagnostic": {"ms": 382.7, "private_bytes": 9908224, "working_set_bytes": 11874304, "module_count": 220},
+  "diagnostic_after_extraction": [
+    {"ms": 332.5, "private_bytes": 9732096, "working_set_bytes": 11923456, "module_count": 221},
+    {"ms": 365.2, "private_bytes": 9474048, "working_set_bytes": 11714560, "module_count": 221},
+    {"ms": 351.8, "private_bytes": 9969664, "working_set_bytes": 11948032, "module_count": 221}
+  ],
+  "direct_capture": [
+    {"ms": 6.4, "private_bytes": 61440, "working_set_bytes": 356352, "module_count": 90},
+    {"ms": 5.9, "private_bytes": 118784, "working_set_bytes": 376832, "module_count": 90},
+    {"ms": 6.8, "private_bytes": 471040, "working_set_bytes": 606208, "module_count": 90}
+  ]
+}

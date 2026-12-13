@@ -1,0 +1,23 @@
+{
+  "status": "PASS - delivery integrity and exercised controls",
+  "verified_protected_files": 9,
+  "python_syntax_files": 19,
+  "native_blender_checks": 24,
+  "motion_samples": 2430,
+  "angle_error_max_deg": 5.512070711977255e-05,
+  "distal_geometry_screen": {
+    "REVIEW": 6,
+    "SCREEN_PASS": 24
+  },
+  "geometry_cases_requiring_review": [
+    "elbow:L",
+    "elbow:R",
+    "elbow:B",
+    "repeat:L",
+    "repeat:R",
+    "repeat:B"
+  ],
+  "owner_scenarios_pending": 33,
+  "twist_profiles_passing": 24,
+  "full_visual_qualification": "PENDING"
+}

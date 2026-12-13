@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "mk37.ues.state/1"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "sampled_ns": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "frame": {
+      "const": "rig_m"
+    },
+    "joints": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/joint"
+      }
+    },
+    "pose": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/transform"
+      }
+    }
+  },
+  "required": [
+    "schema",
+    "revision",
+    "sampled_ns",
+    "frame",
+    "joints",
+    "pose"
+  ],
+  "$defs": {
+    "joint": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "orientation_xyzw": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 4,
+          "maxItems": 4
+        }
+      },
+      "required": [
+        "orientation_xyzw"
+      ]
+    },
+    "transform": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "position_m": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "orientation_xyzw": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 4,
+          "maxItems": 4
+        }
+      },
+      "required": [
+        "position_m",
+        "orientation_xyzw"
+      ]
+    },
+    "feedback": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "joint": {
+          "type": "string",
+          "pattern": "^(joint|helper)\\.[a-z0-9_]+$"
+        },
+        "position_error_m": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "orientation_error_rad": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "joint",
+        "position_error_m",
+        "orientation_error_rad"
+      ]
+    }
+  }
+}

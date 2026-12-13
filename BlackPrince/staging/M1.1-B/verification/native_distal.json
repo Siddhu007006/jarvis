@@ -1,0 +1,33 @@
+{
+  "native": true,
+  "success": true,
+  "checks": {
+    "panel_visible": true,
+    "distal_is_default": true,
+    "independent_elbows": true,
+    "mirrored_pronation_axis": true,
+    "separate_wrist_axes": true,
+    "live_distal_correction": true,
+    "equal_bones_comparison": true,
+    "skin_isolation": true,
+    "clothing_restored": true,
+    "view_Front": true,
+    "view_Rear": true,
+    "view_Side": true,
+    "view_3/4": true,
+    "capture_actual_target": true,
+    "solve_reachable_target": true,
+    "reject_unreachable_target": true,
+    "automatic_sweep_started": true,
+    "automatic_pose_changed": true,
+    "pause_sweep": true,
+    "inspect_selected_movement": true,
+    "save_owner_report": true,
+    "bound_report_content": true,
+    "reset_original_neutral": true,
+    "bp8_still_selectable": true
+  },
+  "error": "",
+  "blender": "5.3.0",
+  "asset_saved_unchanged": true
+}

@@ -1,0 +1,518 @@
+{
+  "operator_result": [
+    "FINISHED"
+  ],
+  "armatures": 1,
+  "binary": {
+    "sha256": "9489270a4d5a541cf62618ff2ca8eb73b8ba607de5e52f3203318195dd17ae72",
+    "bytes": 16789820,
+    "extensions_used": [
+      "KHR_materials_unlit",
+      "KHR_materials_emissive_strength",
+      "VRMC_materials_mtoon",
+      "VRMC_vrm"
+    ],
+    "extensions_required": [],
+    "animation_tracks": [
+      {
+        "name": "BP7 Upper Limb Motion",
+        "channels": {
+          "translation": 166,
+          "rotation": 166,
+          "scale": 166
+        },
+        "morph_nodes": [],
+        "max_key_samples": 2,
+        "max_time_s": 14.041666666666666
+      },
+      {
+        "name": "bodyAction",
+        "channels": {
+          "weights": 1
+        },
+        "morph_nodes": [
+          "body"
+        ],
+        "max_key_samples": 337,
+        "max_time_s": 14.041666666666666
+      }
+    ],
+    "morph_target_names": {
+      "\u5e73\u9762.001": [
+        "\u6012\u308a\u7709",
+        "\u56f0\u308a\u7709",
+        "\u3073\u3063\u304f\u308a\u7709",
+        "\u307b\u3093\u308f\u304b\u7709",
+        "\u6012\u308a\u7709L",
+        "\u6012\u308a\u7709R",
+        "\u56f0\u308a\u7709L",
+        "\u56f0\u308a\u7709R",
+        "\u3073\u3063\u304f\u308a\u7709L",
+        "\u3073\u3063\u304f\u308a\u7709R",
+        "\u307b\u3093\u308f\u304b\u7709L",
+        "\u307b\u3093\u308f\u304b\u7709R",
+        "blink",
+        "smile",
+        "\u3042",
+        "\u3044",
+        "\u3046",
+        "\u3048",
+        "\u304a",
+        "\u25b3",
+        "\u304a\u30fc",
+        "\u308f\u30fc\u3093",
+        "\u820c\u51fa\u3057\u5927",
+        "\u820c\u51fa\u3057\u5c0f",
+        "\u767d\u76ee",
+        "\u30cf\u30a4\u30e9\u30a4\u30c8\u306a\u3057",
+        "\u3093",
+        "\u53e3\u89d2\u4e0a\u3052",
+        "\u53e3\u89d2\u4e0b\u3052",
+        "\u5927\u958b\u53e3",
+        "vrc.v_sil",
+        "vrc.v_sil2",
+        "vrc.v_pp",
+        "vrc.v_ff",
+        "vrc.v_th",
+        "vrc.v_dd",
+        "vrc.v_kk",
+        "vrc.v_ch",
+        "vrc.v_ss",
+        "vrc.v_nn",
+        "vrc.v_rr ",
+        "vrc.v_aa",
+        "vrc.v_e",
+        "vrc.v_ih",
+        "vrc.v_oh",
+        "vrc.v_ou",
+        "vrc.v_blink",
+        "\u30a6\u30a4\u30f3\u30af1L",
+        "\u30a6\u30a4\u30f3\u30af1R",
+        "\u30a6\u30a4\u30f3\u30af2L",
+        "\u30a6\u30a4\u30f3\u30af2R",
+        "BP7_joint_corrective_019",
+        "BP7_joint_corrective_028",
+        "BP7_joint_corrective_037",
+        "BP7_joint_corrective_046",
+        "BP7_joint_corrective_055",
+        "BP7_joint_corrective_064",
+        "BP7_joint_corrective_073",
+        "BP7_joint_corrective_085",
+        "BP7_joint_corrective_097",
+        "BP7_joint_corrective_109",
+        "BP7_joint_corrective_118",
+        "BP7_joint_corrective_127",
+        "BP7_joint_corrective_136",
+        "BP7_joint_corrective_145",
+        "BP7_joint_corrective_157",
+        "BP7_joint_corrective_169",
+        "BP7_joint_corrective_181",
+        "BP7_joint_corrective_190",
+        "BP7_joint_corrective_199",
+        "BP7_joint_corrective_208",
+        "BP7_joint_corrective_217",
+        "BP7_joint_corrective_223",
+        "BP7_joint_corrective_229",
+        "BP7_joint_corrective_235",
+        "BP7_joint_corrective_241",
+        "BP7_joint_corrective_247",
+        "BP7_joint_corrective_253",
+        "BP7_joint_corrective_259",
+        "BP7_joint_corrective_265",
+        "BP7_joint_corrective_274",
+        "BP7_joint_corrective_283",
+        "BP7_joint_corrective_301",
+        "BP7_joint_corrective_310",
+        "BP7_joint_corrective_319",
+        "BP7_joint_corrective_328"
+      ],
+      "\u5e73\u9762.021": [],
+      "\u5e73\u9762.010": [
+        "\u6c571",
+        "\u6c572",
+        "\u3069\u3088\u30fc\u3093",
+        "\u6012\u308a",
+        "\u9752\u3056\u30811",
+        "\u9752\u3056\u30812",
+        "\u3050\u308b\u3050\u308b",
+        "\u4e38\u76ee",
+        "\u30ad\u30e9\u30ad\u30e9",
+        "\u30cf\u30fc\u30c8",
+        "\u6d99"
+      ],
+      "\u5e73\u9762.008": [],
+      "\u5e73\u9762.018": []
+    },
+    "images": 4,
+    "skins": 1
+  },
+  "after_import": {
+    "spec_version": "1.0",
+    "mapping": {
+      "hips": "hips",
+      "spine": "spine",
+      "chest": "chest",
+      "neck": "neck",
+      "head": "head",
+      "leftEye": "eyeR_L",
+      "rightEye": "eyeR_R",
+      "leftUpperLeg": "leg_Upper_L",
+      "leftLowerLeg": "leg_Lower_L",
+      "leftFoot": "leg_foot_L",
+      "leftToes": "leg_tose_L",
+      "rightUpperLeg": "leg_Upper_R",
+      "rightLowerLeg": "leg_Lower_R",
+      "rightFoot": "leg_foot_R",
+      "rightToes": "leg_tose_R",
+      "leftShoulder": "shoulder_L",
+      "leftUpperArm": "arm_Upper_L",
+      "leftLowerArm": "arm_Lower_L",
+      "leftHand": "hand_L",
+      "rightShoulder": "shoulder_R",
+      "rightUpperArm": "arm_Upper_R",
+      "rightLowerArm": "arm_Lower_R",
+      "rightHand": "hand_R",
+      "leftThumbMetacarpal": "thumb1_L",
+      "leftThumbProximal": "thumb2_L",
+      "leftThumbDistal": "thumb3_L",
+      "leftIndexProximal": "index1_L",
+      "leftIndexIntermediate": "index2_L",
+      "leftIndexDistal": "index3_L",
+      "leftMiddleProximal": "middle1_L",
+      "leftMiddleIntermediate": "middle2_L",
+      "leftMiddleDistal": "middle3_L",
+      "leftRingProximal": "ring1_L",
+      "leftRingIntermediate": "ring2_L",
+      "leftRingDistal": "ring3_L",
+      "leftLittleProximal": "little1_L",
+      "leftLittleIntermediate": "little2_L",
+      "leftLittleDistal": "little3_L",
+      "rightThumbMetacarpal": "thumb1_R",
+      "rightThumbProximal": "thumb2_R",
+      "rightThumbDistal": "thumb3_R",
+      "rightIndexProximal": "index1_R",
+      "rightIndexIntermediate": "index2_R",
+      "rightIndexDistal": "index3_R",
+      "rightMiddleProximal": "middle1_R",
+      "rightMiddleIntermediate": "middle2_R",
+      "rightMiddleDistal": "middle3_R",
+      "rightRingProximal": "ring1_R",
+      "rightRingIntermediate": "ring2_R",
+      "rightRingDistal": "ring3_R",
+      "rightLittleProximal": "little1_R",
+      "rightLittleIntermediate": "little2_R",
+      "rightLittleDistal": "little3_R"
+    },
+    "expression_bind_counts": {
+      "happy": 3,
+      "angry": 2,
+      "sad": 2,
+      "relaxed": 2,
+      "surprised": 2,
+      "neutral": 0,
+      "aa": 1,
+      "ih": 1,
+      "ou": 1,
+      "ee": 1,
+      "oh": 1,
+      "blink": 1,
+      "blinkLeft": 1,
+      "blinkRight": 1,
+      "lookUp": 0,
+      "lookDown": 0,
+      "lookLeft": 0,
+      "lookRight": 0,
+      "guruguru_BP": 3,
+      "jitome_BP": 4,
+      "viseme_aa": 1,
+      "viseme_ch": 1,
+      "viseme_dd": 1,
+      "viseme_e": 1,
+      "viseme_ff": 1,
+      "viseme_ih": 1,
+      "viseme_kk": 1,
+      "viseme_nn": 1,
+      "viseme_oh": 1,
+      "viseme_ou": 1,
+      "viseme_pp": 1,
+      "viseme_rr": 1,
+      "viseme_sil": 1,
+      "viseme_ss": 1,
+      "viseme_th": 1
+    },
+    "meshes": {
+      "cloth1": {
+        "vertices": 14397,
+        "shape_keys": [],
+        "materials": [
+          "cloth1"
+        ]
+      },
+      "emote": {
+        "vertices": 331,
+        "shape_keys": [
+          "Basis",
+          "\u6c571",
+          "\u6c572",
+          "\u3069\u3088\u30fc\u3093",
+          "\u6012\u308a",
+          "\u9752\u3056\u30811",
+          "\u9752\u3056\u30812",
+          "\u3050\u308b\u3050\u308b",
+          "\u4e38\u76ee",
+          "\u30ad\u30e9\u30ad\u30e9",
+          "\u30cf\u30fc\u30c8",
+          "\u6d99"
+        ],
+        "materials": [
+          "emote"
+        ]
+      },
+      "hair": {
+        "vertices": 3423,
+        "shape_keys": [],
+        "materials": [
+          "hair"
+        ]
+      },
+      "metal": {
+        "vertices": 7741,
+        "shape_keys": [],
+        "materials": [
+          "cloth1"
+        ]
+      },
+      "\u5e73\u9762.001": {
+        "vertices": 10107,
+        "shape_keys": [
+          "Basis",
+          "\u6012\u308a\u7709",
+          "\u56f0\u308a\u7709",
+          "\u3073\u3063\u304f\u308a\u7709",
+          "\u307b\u3093\u308f\u304b\u7709",
+          "\u6012\u308a\u7709L",
+          "\u6012\u308a\u7709R",
+          "\u56f0\u308a\u7709L",
+          "\u56f0\u308a\u7709R",
+          "\u3073\u3063\u304f\u308a\u7709L",
+          "\u3073\u3063\u304f\u308a\u7709R",
+          "\u307b\u3093\u308f\u304b\u7709L",
+          "\u307b\u3093\u308f\u304b\u7709R",
+          "blink",
+          "smile",
+          "\u3042",
+          "\u3044",
+          "\u3046",
+          "\u3048",
+          "\u304a",
+          "\u25b3",
+          "\u304a\u30fc",
+          "\u308f\u30fc\u3093",
+          "\u820c\u51fa\u3057\u5927",
+          "\u820c\u51fa\u3057\u5c0f",
+          "\u767d\u76ee",
+          "\u30cf\u30a4\u30e9\u30a4\u30c8\u306a\u3057",
+          "\u3093",
+          "\u53e3\u89d2\u4e0a\u3052",
+          "\u53e3\u89d2\u4e0b\u3052",
+          "\u5927\u958b\u53e3",
+          "vrc.v_sil",
+          "vrc.v_sil2",
+          "vrc.v_pp",
+          "vrc.v_ff",
+          "vrc.v_th",
+          "vrc.v_dd",
+          "vrc.v_kk",
+          "vrc.v_ch",
+          "vrc.v_ss",
+          "vrc.v_nn",
+          "vrc.v_rr ",
+          "vrc.v_aa",
+          "vrc.v_e",
+          "vrc.v_ih",
+          "vrc.v_oh",
+          "vrc.v_ou",
+          "vrc.v_blink",
+          "\u30a6\u30a4\u30f3\u30af1L",
+          "\u30a6\u30a4\u30f3\u30af1R",
+          "\u30a6\u30a4\u30f3\u30af2L",
+          "\u30a6\u30a4\u30f3\u30af2R",
+          "BP7_joint_corrective_019",
+          "BP7_joint_corrective_028",
+          "BP7_joint_corrective_037",
+          "BP7_joint_corrective_046",
+          "BP7_joint_corrective_055",
+          "BP7_joint_corrective_064",
+          "BP7_joint_corrective_073",
+          "BP7_joint_corrective_085",
+          "BP7_joint_corrective_097",
+          "BP7_joint_corrective_109",
+          "BP7_joint_corrective_118",
+          "BP7_joint_corrective_127",
+          "BP7_joint_corrective_136",
+          "BP7_joint_corrective_145",
+          "BP7_joint_corrective_157",
+          "BP7_joint_corrective_169",
+          "BP7_joint_corrective_181",
+          "BP7_joint_corrective_190",
+          "BP7_joint_corrective_199",
+          "BP7_joint_corrective_208",
+          "BP7_joint_corrective_217",
+          "BP7_joint_corrective_223",
+          "BP7_joint_corrective_229",
+          "BP7_joint_corrective_235",
+          "BP7_joint_corrective_241",
+          "BP7_joint_corrective_247",
+          "BP7_joint_corrective_253",
+          "BP7_joint_corrective_259",
+          "BP7_joint_corrective_265",
+          "BP7_joint_corrective_274",
+          "BP7_joint_corrective_283",
+          "BP7_joint_corrective_301",
+          "BP7_joint_corrective_310",
+          "BP7_joint_corrective_319",
+          "BP7_joint_corrective_328"
+        ],
+        "materials": [
+          "skin",
+          "skinskell"
+        ]
+      }
+    }
+  },
+  "humanoid_mapping_names_preserved": true,
+  "expression_bind_counts_preserved": true,
+  "reimport_timeline_samples": [
+    {
+      "frame": 1,
+      "left_upper_arm": [
+        0.7071065902709961,
+        2.1676651158486493e-05,
+        6.2456351770379115e-06,
+        -0.7071069478988647
+      ],
+      "active_morphs": {
+        "emote": {},
+        "\u5e73\u9762.001": {}
+      }
+    },
+    {
+      "frame": 37,
+      "left_upper_arm": [
+        0.7071065902709961,
+        2.1676651158486493e-05,
+        6.2456351770379115e-06,
+        -0.7071069478988647
+      ],
+      "active_morphs": {
+        "emote": {},
+        "\u5e73\u9762.001": {}
+      }
+    },
+    {
+      "frame": 73,
+      "left_upper_arm": [
+        0.7071065902709961,
+        2.1676651158486493e-05,
+        6.2456351770379115e-06,
+        -0.7071069478988647
+      ],
+      "active_morphs": {
+        "emote": {},
+        "\u5e73\u9762.001": {}
+      }
+    },
+    {
+      "frame": 85,
+      "left_upper_arm": [
+        0.7071065902709961,
+        2.1676651158486493e-05,
+        6.2456351770379115e-06,
+        -0.7071069478988647
+      ],
+      "active_morphs": {
+        "emote": {},
+        "\u5e73\u9762.001": {}
+      }
+    },
+    {
+      "frame": 217,
+      "left_upper_arm": [
+        0.7071065902709961,
+        2.1676651158486493e-05,
+        6.2456351770379115e-06,
+        -0.7071069478988647
+      ],
+      "active_morphs": {
+        "emote": {},
+        "\u5e73\u9762.001": {}
+      }
+    },
+    {
+      "frame": 229,
+      "left_upper_arm": [
+        0.7071065902709961,
+        2.1676651158486493e-05,
+        6.2456351770379115e-06,
+        -0.7071069478988647
+      ],
+      "active_morphs": {
+        "emote": {},
+        "\u5e73\u9762.001": {}
+      }
+    },
+    {
+      "frame": 253,
+      "left_upper_arm": [
+        0.7071065902709961,
+        2.1676651158486493e-05,
+        6.2456351770379115e-06,
+        -0.7071069478988647
+      ],
+      "active_morphs": {
+        "emote": {},
+        "\u5e73\u9762.001": {}
+      }
+    },
+    {
+      "frame": 283,
+      "left_upper_arm": [
+        0.7071065902709961,
+        2.1676651158486493e-05,
+        6.2456351770379115e-06,
+        -0.7071069478988647
+      ],
+      "active_morphs": {
+        "emote": {},
+        "\u5e73\u9762.001": {}
+      }
+    },
+    {
+      "frame": 301,
+      "left_upper_arm": [
+        0.7071065902709961,
+        2.1676651158486493e-05,
+        6.2456351770379115e-06,
+        -0.7071069478988647
+      ],
+      "active_morphs": {
+        "emote": {},
+        "\u5e73\u9762.001": {}
+      }
+    },
+    {
+      "frame": 337,
+      "left_upper_arm": [
+        0.7071065902709961,
+        2.1676651158486493e-05,
+        6.2456351770379115e-06,
+        -0.7071069478988647
+      ],
+      "active_morphs": {
+        "emote": {},
+        "\u5e73\u9762.001": {}
+      }
+    }
+  ],
+  "reimport_has_active_action": true
+}

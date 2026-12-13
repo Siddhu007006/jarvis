@@ -1,0 +1,16 @@
+{
+  "status": "WORKER_FAILED",
+  "engine": "vosk",
+  "exit": 1,
+  "diagnostics": "Traceback (most recent call last):\r\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"<local path>\", line 291, in <module>\r\n    raise SystemExit(main())\r\n                     ^^^^^^\r\n  File \"<local path>\", line 257, in main\r\n    output.write_text(json.dumps(evaluate(corpus, sys.argv[6], model)), encoding=\"utf-8\")\r\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<local path>\", line 145, in evaluate\r\n    probe = (VoskProbe if engine == \"vosk\" else PocketSphinxProbe)(model)\r\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<local path>\", line 102, in __init__\r\n    from vosk import Model, SetLogLevel\r\n  File \"<local path>\", line 36, in <module>\r\n    _c = open_dll()\r\n         ^^^^^^^^^^\r\n  File \"<local path>\", line 25, in open_dll\r\n    os.environ[\"PATH\"] = dlldir + os.pathsep + os.environ[\"PATH\"]\r\n                                               ~~~~~~~~~~^^^^^^^^\r\n  File \"<frozen os>\", line 714, in __getitem__\r\nKeyError: 'PATH'",
+  "containment": {
+    "mode": "job_list",
+    "commit_cap_bytes": 1610612736,
+    "verified_worker": true,
+    "all_owned_processes_exited": true
+  },
+  "starting_headroom": {
+    "available_mib": 1961.9765625,
+    "commit_headroom_bytes": 5229715456
+  }
+}

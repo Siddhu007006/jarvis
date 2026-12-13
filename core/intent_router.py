@@ -134,11 +134,11 @@ _WIFI_OFF = re.compile(r"^(?:(?:turn\s+)?wifi\s+off|disable\s+wifi|disconnect\s+
 
 # ── 5. JARVIS CONTROL ──────────────────────────────────────────────
 _JARVIS_SLEEP = re.compile(
-    r"^(?:jarvis\s+sleep|stop\s+listening|go\s+to\s+sleep|i(?:'?m)?\s+done)$",
+    r"^(?:stop\s+listening|go\s+to\s+sleep|i(?:'?m)?\s+done)$",
     re.IGNORECASE,
 )
 _JARVIS_SHUTDOWN = re.compile(
-    r"^(?:goodbye|bye(?:\s+jarvis)?|shut\s+down\s+jarvis|exit\s+jarvis|close\s+jarvis|quit\s+jarvis)$",
+    r"^(?:goodbye|bye)$",
     re.IGNORECASE,
 )
 
@@ -199,7 +199,103 @@ class IntentRouter:
       - No fuzzy matching — ambiguity always falls through to LLM
     """
 
-    def route(self, text: str) -> Optional[dict]:
+    def route_desktop(self, text: str):
+        """Recognize local context and scoped media requests before general chat."""
+        phrase = self._normalize(text)
+        phrase = re.sub(r"^(?:please |(?:can|could|would) you )+", "", phrase)
+        phrase = re.sub(r"[, ]+please$", "", phrase)
+        subject = r"(?:black prince|(?:the |your |my )?(?:avatar|(?:3d )?companion|embodiment|renderer))"
+        if re.fullmatch(
+            rf"(?:where(?:'s| is) {subject}|{subject} status|show {subject} status|check {subject}(?: status)?"
+            rf"|is {subject} (?:loaded|visible|running|active|enabled|paused|suspended|ready)"
+            rf"|why (?:isn't {subject} (?:visible|showing|loaded)|is {subject} (?:not (?:visible|loaded|showing)|missing|suspended)"
+            rf"|can't i see {subject})|when will {subject} (?:return|come back|show up))",
+            phrase,
+        ):
+            return "embodiment_status", ""
+        if re.fullmatch(r"(?:what (?:can|do) you (?:do|control)|(?:show |list )?(?:your )?capabilities|help)", phrase):
+            return "capabilities", ""
+        turn = re.fullmatch(r"turn your body (?:(\d{1,3}) degrees? )?(left|right)", phrase)
+        if turn:
+            degrees, side = turn.groups()
+            return "body_stance", f"turn-{side} {degrees or 10}"
+        shift = re.fullmatch(r"shift your weight (left|right)", phrase)
+        if shift:
+            return "body_stance", f"shift-{shift[1]}"
+        if phrase in ("lean forward", "stand centered"):
+            return "body_stance", "lean-forward" if phrase == "lean forward" else "center"
+        step = re.fullmatch(r"(?:take a )?step (forward|backward|left|right)(?: (\d{1,3}) (?:cm|centimet(?:er|re)s?))?", phrase)
+        if step:
+            direction, amount = step.groups()
+            return "body_stance", f"step-{direction} {amount or (5 if direction in ('forward', 'backward') else 2)}"
+        if phrase in ("stop moving", "stop stepping"):
+            return "body_stance", "stop-steps"
+        if re.fullmatch(r"(?:what(?:'s| is) (?:the )?(?:active|foreground) (?:app|window)|what (?:app|window) (?:am i (?:using|in)|is (?:active|focused))|what am i (?:doing|looking at)|(?:describe|look at|observe) (?:my |the )?(?:desktop|screen))", phrase):
+            return "active", ""
+        if re.fullmatch(r"(?:(?:what|which) (?:apps|applications|windows) (?:are )?(?:open|running)|(?:list|show)(?: me)?(?: the)? (?:open |running )?(?:apps|applications|windows))", phrase):
+            return "apps", ""
+        if re.fullmatch(r"(?:(?:show|capture)(?: me)? (?:my |the )?screen|(?:take (?:a )?)?screenshot)", phrase):
+            return "screen", ""
+        match = re.fullmatch(r"(?:(?:inspect|list|show)(?: me)? (?:the )?(?:visible |accessible )?controls)(?: (?:in|on) (.+))?", phrase)
+        if match:
+            return "inspect_ui", match[1] or ""
+        match = re.fullmatch(r"scroll (up|down)(?: (?:in|on) (.+))?", phrase)
+        if match:
+            return "scroll_" + match[1], match[2] or ""
+        if re.fullmatch(r"(?:un)?mute(?: (?:the )?(?:sound|audio|volume|speakers))?", phrase):
+            return ("volume_unmute" if phrase.startswith("unmute") else "volume_mute"), ""
+        if re.fullmatch(r"(?:what(?:'s| is) (?:my |the )?(?:volume(?: level)?|battery(?: level| status)?)|(?:get|check) (?:my |the )?volume|volume(?: level)?)", phrase):
+            return ("volume" if "volume" in phrase else "battery"), ""
+        if re.fullmatch(r"(?:what(?:'s| is) (?:currently )?playing(?: (?:on|in) spotify)?|(?:media|playback|spotify) status|(?:show|list) media sessions)", phrase):
+            return "media_status", "spotify" if "spotify" in phrase else ""
+        match = re.fullmatch(r"(?:open|launch|start) (.+?) (?:and|then|and then) (.+)", phrase)
+        if match:
+            media = self._desktop_playback(match[2])
+            if media and (not media[1] or media[1] == match[1]):
+                return "open_" + media[0], match[1]
+            return "unsupported", ""
+        media = self._desktop_playback(phrase)
+        if media:
+            return media
+        match = re.fullmatch(r"(?:open|launch|start) (?:up )?(.+)", phrase)
+        if match:
+            return "open", match[1]
+        match = re.fullmatch(r"(?:switch to|focus|bring up|minimize|close) (?:the )?(.+)", phrase)
+        if match:
+            kind = "minimize" if phrase.startswith("minimize ") else "close" if phrase.startswith("close ") else "focus"
+            return kind, match[1]
+        match = re.fullmatch(r"(?:is|check whether) (.+?) (?:open|running)", phrase)
+        if match:
+            return "app_status", match[1]
+        intent = self.route(phrase, log_content=False)
+        if intent:
+            action = intent["params"].get("action")
+            if intent["tool"] == "open_app":
+                return "open", intent["params"].get("app_name", "")
+            if intent["tool"] == "system_control":
+                if action == "battery":
+                    return "battery", ""
+                if action in {"volume_set", "volume_up", "volume_down", "volume_mute"}:
+                    return action, intent["params"].get("value", "")
+            return "unsupported", ""
+        if re.match(r"^(?:play|pause|resume|unpause|start playing|continue playing|open|switch to|minimize|set (?:the )?volume)\b", phrase):
+            if re.match(r"^resume (?:writing|composing)\b", phrase):
+                return None
+            return "clarify", ""
+        return None
+
+    @staticmethod
+    def _desktop_playback(phrase):
+        match = re.fullmatch(
+            r"(resume|unpause|play|start playing|continue playing|pause|stop playing)"
+            r"(?: (?:my |the |current )?(?:song|music|track|playback|media))?"
+            r"(?: (?:(?:on|in) )?(spotify|vlc|chrome|edge|firefox))?", phrase,
+        )
+        if match:
+            return ("pause" if match[1] in {"pause", "stop playing"} else "play"), match[2] or ""
+        return None
+
+    def route(self, text: str, *, log_content: bool = True) -> Optional[dict]:
         """
         Route user text to a tool, or return None for LLM.
 
@@ -228,6 +324,8 @@ class IntentRouter:
 
         result = self._route_internal(normalized, text)
 
+        if not log_content:
+            return result
         elapsed_ms = (time.perf_counter_ns() - start) / 1_000_000
         if result:
             log.info(
@@ -299,10 +397,17 @@ class IntentRouter:
         if _WIFI_OFF.match(text):
             return {"tool": "system_control", "params": {"action": "wifi_off"}}
 
-        # ── 4. Jarvis control ───────────────────────────────────────
-        if _JARVIS_SLEEP.match(text):
+        # ── 4. Assistant control; mutable names are configuration, tool IDs are not.
+        from core.assistant_identity import get_identity
+        identity = get_identity()
+        names = tuple(dict.fromkeys((identity.wake_word, *identity.wake_aliases,
+                                     identity.display_name, *identity.name_aliases)))
+        name_pattern = "(?:" + "|".join(re.escape(name.casefold()) for name in names) + ")"
+        named_sleep = re.fullmatch(name_pattern + r"\s+(?:sleep|deactivate|stop listening)", text)
+        if _JARVIS_SLEEP.match(text) or named_sleep:
             return {"tool": "sleep_jarvis", "params": {}}
-        if _JARVIS_SHUTDOWN.match(text):
+        named_goodbye = re.fullmatch(r"(?:goodbye|bye|shut down|exit|close|quit)\s+" + name_pattern, text)
+        if _JARVIS_SHUTDOWN.match(text) or named_goodbye:
             return {"tool": "shutdown_jarvis", "params": {}}
 
         # ── 5. Memory ──────────────────────────────────────────────

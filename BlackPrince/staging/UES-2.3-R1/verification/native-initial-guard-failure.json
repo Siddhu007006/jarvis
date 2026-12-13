@@ -1,0 +1,13 @@
+{
+  "native": true,
+  "checks": {
+    "Original scratch file independently reopened": true,
+    "Enter updated Hand Lab": true,
+    "Exclusive pose owner": false
+  },
+  "cases": {},
+  "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\BlackPrince\\hand23r1\\native_smoke.py\", line 60, in run\n    check(\"Exclusive pose owner\",not bpy.ops.ues23.lab.poll() and not bpy.ops.ues22.lab.poll()\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n          and not bpy.ops.bp8.command.poll())\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Siddharth Reddy\\projects\\jarvis\\BlackPrince\\hand23r1\\native_smoke.py\", line 26, in check\n    raise AssertionError(name)\nAssertionError: Exclusive pose owner\n",
+  "scratch": "C:\\Users\\Siddharth Reddy\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{796d4f2f-cb02-4c0d-a4ad-f160491e7052}\\Temp\\blackprince-ues23r1-4acoxr7v",
+  "run_id": "996ad9e67009494e8deabfc6514d912b",
+  "publication_sha256": "8638e049bc1419e9443545c0227d3924b239e6d48c37a6266db5631ab06efb6e"
+}

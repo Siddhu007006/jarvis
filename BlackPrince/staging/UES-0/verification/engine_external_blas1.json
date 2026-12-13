@@ -1,0 +1,88 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "architecture": "AMD64",
+  "versions": {
+    "numpy": "2.5.5",
+    "mujoco": "3.8.1",
+    "mink": "1.1.1",
+    "qpsolvers": "4.13.0",
+    "daqp": "0.8.2",
+    "scipy": "1.18.1"
+  },
+  "memory_initial": {
+    "working_set_bytes": 28712960,
+    "peak_working_set_bytes": 28942336,
+    "private_bytes": 16351232
+  },
+  "external_scope": "synthetic joints/inertia, no rendering, contacts or stepping",
+  "standard_library_fk": {
+    "count": 300,
+    "p50_ms": 2.0319000000000003,
+    "p95_ms": 2.5616,
+    "max_ms": 3.2273,
+    "batch_cpu_ms": 593.75
+  },
+  "memory_after_stdlib": {
+    "working_set_bytes": 29515776,
+    "peak_working_set_bytes": 30826496,
+    "private_bytes": 17354752
+  },
+  "numpy_fk": {
+    "count": 300,
+    "p50_ms": 0.482,
+    "p95_ms": 0.7511,
+    "max_ms": 0.9386,
+    "batch_cpu_ms": 156.25,
+    "position_parity_m": 6.713178136967714e-16
+  },
+  "memory_after_numpy": {
+    "working_set_bytes": 37629952,
+    "peak_working_set_bytes": 37629952,
+    "private_bytes": 23891968
+  },
+  "memory_after_mujoco_import": {
+    "working_set_bytes": 51433472,
+    "peak_working_set_bytes": 51433472,
+    "private_bytes": 31621120
+  },
+  "mujoco_compile_ms": 12.8471,
+  "mujoco_fk": {
+    "count": 300,
+    "p50_ms": 0.0108,
+    "p95_ms": 0.0178,
+    "max_ms": 0.0303,
+    "batch_cpu_ms": 15.625,
+    "body_count": 166,
+    "hinge_count": 14,
+    "position_parity_m": 3.1412886946383073e-15
+  },
+  "memory_after_mujoco_fk": {
+    "working_set_bytes": 55238656,
+    "peak_working_set_bytes": 55238656,
+    "private_bytes": 49434624
+  },
+  "memory_after_mink_import": {
+    "working_set_bytes": 72998912,
+    "peak_working_set_bytes": 72998912,
+    "private_bytes": 63950848
+  },
+  "mink_three_objective_step": {
+    "count": 180,
+    "p50_ms": 0.57965,
+    "p95_ms": 0.9716,
+    "max_ms": 1.4605,
+    "batch_cpu_ms": 93.75
+  },
+  "mink_final_task_error_norm": {
+    "joint.head": 1.0274212859431767e-14,
+    "joint.left_hand": 2.2887833992611187e-16,
+    "joint.right_foot": 1.3877787807814457e-17
+  },
+  "memory_after_mink_solve": {
+    "working_set_bytes": 73932800,
+    "peak_working_set_bytes": 73932800,
+    "private_bytes": 112939008
+  },
+  "blas_one_requested": true
+}

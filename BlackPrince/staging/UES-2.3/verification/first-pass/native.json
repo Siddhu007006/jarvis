@@ -1,0 +1,179 @@
+{
+  "native": true,
+  "checks": {
+    "Source pinned after independent reopen": true,
+    "Enter hand review": true,
+    "One movement authority": true,
+    "Skin and dressed modes": true,
+    "Close-up views": true,
+    "Unobserved PASS refused": true,
+    "Start wrist": true,
+    "Pause": true,
+    "Pose held during pause": true,
+    "Resume": true,
+    "Visible geometry changes wrist": true,
+    "Terminal segments wrist": true,
+    "Save case trace wrist": true,
+    "Start palm": true,
+    "Visible geometry changes palm": true,
+    "Terminal segments palm": true,
+    "Same-bone shape comparison": true,
+    "Save case trace palm": true,
+    "Start finger": true,
+    "Visible geometry changes finger": true,
+    "Terminal segments finger": true,
+    "Save case trace finger": true,
+    "Start index": true,
+    "Visible geometry changes index": true,
+    "Terminal segments index": true,
+    "Save case trace index": true,
+    "Start little": true,
+    "Visible geometry changes little": true,
+    "Terminal segments little": true,
+    "Save case trace little": true,
+    "Start object": true,
+    "Visible geometry changes object": true,
+    "Terminal segments object": true,
+    "Object fixture and independent feedback": true,
+    "Save case trace object": true,
+    "Start combined": true,
+    "Visible geometry changes combined": true,
+    "Terminal segments combined": true,
+    "Atomic 24 carrier sample": true,
+    "Save case trace combined": true,
+    "Start cancellable segment": true,
+    "Cancel requests bounded segment stop": true,
+    "Cancelled state reached": true,
+    "Reset restores skin and removes fixtures": true,
+    "Reset invalidates earlier proof": true,
+    "Restore old Lab and remove scratch shape": true,
+    "Scratch binary unchanged": true
+  },
+  "guides": {
+    "wrist": {
+      "revisions": 68,
+      "mesh_peak_m": 0.13972923159599304,
+      "segments": 4,
+      "contact": {}
+    },
+    "palm": {
+      "revisions": 58,
+      "mesh_peak_m": 0.07006905227899551,
+      "segments": 3,
+      "contact": {}
+    },
+    "finger": {
+      "revisions": 64,
+      "mesh_peak_m": 0.11868368089199066,
+      "segments": 5,
+      "contact": {}
+    },
+    "index": {
+      "revisions": 28,
+      "mesh_peak_m": 0.09718216955661774,
+      "segments": 2,
+      "contact": {
+        "left": {
+          "kind": "tip_opposition",
+          "digit": "index",
+          "error_m": 5.5153659775147106e-05,
+          "target_offset_palm_m": [
+            0.007256662918224454,
+            0.00042394680065395126,
+            -0.00791982401328978
+          ],
+          "pad_gap_m": 0.00043627689095781207,
+          "pair_penetration": [],
+          "self_overlap": [],
+          "static_status": "PROXY_CONTACT"
+        }
+      }
+    },
+    "little": {
+      "revisions": 26,
+      "mesh_peak_m": 0.1227773129940033,
+      "segments": 2,
+      "contact": {
+        "right": {
+          "kind": "tip_opposition",
+          "digit": "little",
+          "error_m": 0.0003016933712045308,
+          "target_offset_palm_m": [
+            -0.008759372043700923,
+            0.00029188954544631174,
+            -0.004918404405220242
+          ],
+          "pad_gap_m": 0.0007113478948984741,
+          "pair_penetration": [],
+          "self_overlap": [],
+          "static_status": "PROXY_CONTACT"
+        }
+      }
+    },
+    "object": {
+      "revisions": 26,
+      "mesh_peak_m": 0.09305319935083389,
+      "segments": 2,
+      "contact": {
+        "left": {
+          "object": {
+            "kind": "cylinder",
+            "center_m": [
+              0.006693452193021645,
+              0.14854281031818,
+              -0.028070897750462783
+            ],
+            "radius_m": 0.023,
+            "half_length_m": 0.048,
+            "orientation_xyzw": [
+              0.013873915072529186,
+              0.0,
+              -0.7049196075007259,
+              0.7091515081007604
+            ]
+          },
+          "digits": {
+            "index": {
+              "tip_surface_distance_m": 0.0008606415080355629,
+              "proxy_penetration_m": 0.0001444402528928664
+            },
+            "middle": {
+              "tip_surface_distance_m": 0.00035742510893822885,
+              "proxy_penetration_m": 0.0001234833574009003
+            },
+            "ring": {
+              "tip_surface_distance_m": 0.0005800446062077733,
+              "proxy_penetration_m": 0.00010778236474553657
+            },
+            "little": {
+              "tip_surface_distance_m": 0.0002633903052559304,
+              "proxy_penetration_m": 0.0
+            },
+            "thumb": {
+              "tip_surface_distance_m": 0.0324410298637481,
+              "proxy_penetration_m": 0.0
+            }
+          },
+          "static_contact_digits": [
+            "index",
+            "middle",
+            "ring",
+            "little"
+          ],
+          "self_overlap": [],
+          "static_status": "STATIC_CONTACT"
+        }
+      }
+    },
+    "combined": {
+      "revisions": 42,
+      "mesh_peak_m": 0.676410436630249,
+      "segments": 3,
+      "contact": {}
+    }
+  },
+  "error": null,
+  "scratch": "C:\\Users\\Siddharth Reddy\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{1320d76e-5d46-4c4d-b4a7-9ac2d6f7516c}\\Temp\\blackprince-ues23-5kgtx4wh",
+  "publication_sha256": "cd7eb3bb1faaf8cf5b43de18cba06b576db963b1fe9e109909084730aafba247",
+  "run_id": "837c32daea894ff0a2e593ed689fc3c6"
+}

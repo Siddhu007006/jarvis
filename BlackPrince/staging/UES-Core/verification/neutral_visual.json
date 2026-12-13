@@ -1,0 +1,129 @@
+{
+  "master_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+  "packed": {
+    "schema": "mk37.avatar_buffer_pack/1",
+    "input_sha256": "7a79fcb914c15cfe487b82d2b32c3863dc57e3d123a8aadd2a6cef28a85c89d3",
+    "output_sha256": "2579b94c7253c14894985e966b1a07c74ec75dc2e4a6fac6533074aedf6b1950",
+    "input_bytes": 28588148,
+    "output_bytes": 22396540,
+    "verified_views": 457,
+    "unique_ranges": 229
+  },
+  "qt": {
+    "schema": "mk37.avatar_runtime_benchmark/1",
+    "mode": "static",
+    "platform": "windows",
+    "messages": [],
+    "gpu_before": {
+      "adapter_vram_mib": 0,
+      "adapter_gpu_percent": 0
+    },
+    "before": {
+      "working_set_mib": 49.44,
+      "private_mib": 22.08,
+      "cpu_s": 0.515625,
+      "wall_s": 122987.760068,
+      "available_system_mib": 3227.5,
+      "pressure": "normal"
+    },
+    "show_return_ms": 938.98,
+    "warm_start": {
+      "working_set_mib": 397.44,
+      "private_mib": 823.69,
+      "cpu_s": 2.953125,
+      "wall_s": 122991.199917,
+      "available_system_mib": 2873.0,
+      "pressure": "moderate"
+    },
+    "during": {
+      "working_set_mib": 397.45,
+      "private_mib": 823.69,
+      "cpu_s": 2.96875,
+      "wall_s": 122993.6958989,
+      "available_system_mib": 2911.75,
+      "pressure": "moderate"
+    },
+    "warm_process_cpu_percent": 0.63,
+    "driver": "Direct3D11Rhi",
+    "rig_bindings": 53,
+    "morph_bindings": 18,
+    "frame_timer_active": false,
+    "frame_dimensions": [
+      350,
+      513
+    ],
+    "sampled_visible_pixels": 373,
+    "motion_probe": {
+      "arm_binding_changed": true,
+      "arm_changed_pixels": 193,
+      "mouth_weights_changed": 1,
+      "mouth_changed_pixels": 16,
+      "restored_changed_pixels": 0
+    },
+    "frames": 4,
+    "frames_retained": 4,
+    "first_swap_ms": 2171.73,
+    "gpu_during": {
+      "adapter_vram_mib": 0,
+      "adapter_gpu_percent": 0
+    },
+    "released": true,
+    "after": {
+      "working_set_mib": 283.28,
+      "private_mib": 638.73,
+      "cpu_s": 3.125,
+      "wall_s": 122995.3948474,
+      "available_system_mib": 3055.64,
+      "pressure": "moderate"
+    },
+    "gpu_after": {
+      "adapter_vram_mib": 0,
+      "adapter_gpu_percent": 0
+    },
+    "status": "RENDERED"
+  },
+  "images": {
+    "neutral_blender.png": "bfa15ac844eda039fc11d12f86ac93028c09e228830ecb90c280ff0f84335202",
+    "neutral_qt.png": "ba2a4138487d3022d5279ec2bf0b39ffcecb744e1abd6b740a43dc564bbde0c1"
+  },
+  "blender_renderer": "WORKBENCH texture preview",
+  "comparison": {
+    "overall": "PARTIAL; FULL VISUAL PARITY NOT MET",
+    "observed": [
+      "Frontal neutral silhouette and right/left textures are recognizable.",
+      "Native Qt shows brighter skin, deeper black levels on the dark sleeve and stockings, and visible sampling artifacts.",
+      "The source framing crops hand and hair tips. Proportion and silhouette equivalence across angles remain unproven."
+    ],
+    "limitations": [
+      "Blender Workbench uses its own preview lighting. The images use different camera framing.",
+      "No claim that any one shader, texture setting, or pressure setting caused the observed differences.",
+      "Only the source and native Qt avatar surfaces were captured. No desktop content was recorded."
+    ],
+    "images": {
+      "neutral_blender.png": {
+        "size": [
+          350,
+          513
+        ],
+        "visible_alpha_bbox": [
+          0,
+          0,
+          350,
+          469
+        ]
+      },
+      "neutral_qt.png": {
+        "size": [
+          350,
+          513
+        ],
+        "visible_alpha_bbox": [
+          19,
+          46,
+          331,
+          467
+        ]
+      }
+    }
+  }
+}

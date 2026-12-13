@@ -1,0 +1,132 @@
+{
+  "native": true,
+  "checks": {
+    "Independent pinned Lab reopen": true,
+    "Open in a real viewport": true,
+    "No competing review authority": true,
+    "Native close-ups": true,
+    "Hair inspection toggle": true,
+    "Unexercised movement receives no automated verdict": true,
+    "Start opening": true,
+    "Evaluated viewport motion opening": true,
+    "Held pose opening": true,
+    "Persist opening": true,
+    "Distinct matching trace opening": true,
+    "Start jaw": true,
+    "Evaluated viewport motion jaw": true,
+    "Held pose jaw": true,
+    "Persist jaw": true,
+    "Distinct matching trace jaw": true,
+    "Start lips": true,
+    "Evaluated viewport motion lips": true,
+    "Held pose lips": true,
+    "Persist lips": true,
+    "Distinct matching trace lips": true,
+    "Start shape": true,
+    "Evaluated viewport motion shape": true,
+    "Held pose shape": true,
+    "Persist shape": true,
+    "Distinct matching trace shape": true,
+    "Start corners": true,
+    "Evaluated viewport motion corners": true,
+    "Held pose corners": true,
+    "Persist corners": true,
+    "Distinct matching trace corners": true,
+    "Start tongue": true,
+    "Evaluated viewport motion tongue": true,
+    "Held pose tongue": true,
+    "Cavity close-up": true,
+    "Neutral comparison and restore": true,
+    "Persist tongue": true,
+    "Distinct matching trace tongue": true,
+    "Start speech": true,
+    "Evaluated viewport motion speech": true,
+    "Held pose speech": true,
+    "Persist speech": true,
+    "Distinct matching trace speech": true,
+    "Start face": true,
+    "Evaluated viewport motion face": true,
+    "Held pose face": true,
+    "Persist face": true,
+    "Distinct matching trace face": true,
+    "Start head": true,
+    "Evaluated viewport motion head": true,
+    "Held pose head": true,
+    "Persist head": true,
+    "Distinct matching trace head": true,
+    "Start isolation": true,
+    "Evaluated viewport motion isolated": true,
+    "Held pose isolated": true,
+    "Persist isolated": true,
+    "Distinct matching trace isolated": true,
+    "Start combined sliders": true,
+    "Evaluated viewport motion combined": true,
+    "Held pose combined": true,
+    "Persist combined": true,
+    "Distinct matching trace combined": true,
+    "Exact native reset": true,
+    "Normal review cleanup": true
+  },
+  "cases": {
+    "opening": {
+      "revisions": 16,
+      "peak_evaluated_mesh_mm": 14.33402206748724,
+      "segments": 2
+    },
+    "jaw": {
+      "revisions": 40,
+      "peak_evaluated_mesh_mm": 5.109138786792755,
+      "segments": 4
+    },
+    "lips": {
+      "revisions": 15,
+      "peak_evaluated_mesh_mm": 6.591649726033211,
+      "segments": 2
+    },
+    "shape": {
+      "revisions": 24,
+      "peak_evaluated_mesh_mm": 7.671552244573832,
+      "segments": 3
+    },
+    "corners": {
+      "revisions": 18,
+      "peak_evaluated_mesh_mm": 4.199981689453125,
+      "segments": 2
+    },
+    "tongue": {
+      "revisions": 17,
+      "peak_evaluated_mesh_mm": 19.18315328657627,
+      "segments": 2
+    },
+    "speech": {
+      "revisions": 22,
+      "peak_evaluated_mesh_mm": 10.003012605011463,
+      "segments": 3
+    },
+    "face": {
+      "revisions": 7,
+      "peak_evaluated_mesh_mm": 8.748088963329792,
+      "segments": 1
+    },
+    "head": {
+      "revisions": 8,
+      "peak_evaluated_mesh_mm": 44.217247515916824,
+      "segments": 1
+    },
+    "isolated": {
+      "revisions": 7,
+      "peak_evaluated_mesh_mm": 44.21727731823921,
+      "segments": 1
+    },
+    "combined": {
+      "revisions": 7,
+      "peak_evaluated_mesh_mm": 44.21727731823921,
+      "segments": 1
+    }
+  },
+  "error": null,
+  "run_id": "ab047c248145442c81e88f64591d5eb7",
+  "scratch": "C:\\Users\\Siddharth Reddy\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{838c79aa-18cc-4d1b-a43e-2597676da9ad}\\Temp\\blackprince-ues27-a98gxfbt",
+  "publication_sha256": "9636a30d635741f1765cb6a3502bf2cd9703f7e1fcc1cefe4c4c49a73e6affc3",
+  "automated_verdict_file": "ues27-968e869902b242c989a38baf97914f74.json"
+}

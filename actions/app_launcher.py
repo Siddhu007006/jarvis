@@ -25,10 +25,12 @@ log = logging.getLogger(__name__)
 # Format: { "app name lowercase": "AppId" }
 _installed_apps: dict[str, str] = {}
 _apps_loaded = threading.Event()
+_cache_lock = threading.Lock()
+_cache_worker = None
 
 
 def _build_app_cache():
-    """Scan all installed apps via PowerShell Get-StartApps. Runs once at import."""
+    """Scan all installed apps via PowerShell Get-StartApps."""
     global _installed_apps
     try:
         # Use pipe-separated output (more reliable than JSON for large lists)
@@ -60,8 +62,13 @@ def _build_app_cache():
         _apps_loaded.set()
 
 
-# Build cache in background thread at import time
-threading.Thread(target=_build_app_cache, daemon=True).start()
+def start_app_cache():
+    """Warm the legacy launcher's dynamic app cache once."""
+    global _cache_worker
+    with _cache_lock:
+        if _cache_worker is None:
+            _cache_worker = threading.Thread(target=_build_app_cache, name="jarvis-app-cache", daemon=True)
+            _cache_worker.start()
 
 
 # ── Known exe shortcuts (fast path, no PowerShell needed) ─────
@@ -217,6 +224,7 @@ _WEBSITE_SHORTCUTS = {
 
 def _fuzzy_find_installed(name: str) -> str | None:
     """Fuzzy match against all installed apps. Returns AppId or None."""
+    start_app_cache()
     _apps_loaded.wait(timeout=5)  # wait for cache to build
 
     if not _installed_apps:
@@ -252,6 +260,16 @@ def _fuzzy_find_installed(name: str) -> str | None:
         return best_match
 
     return None
+
+
+def open_registered_desktop_app(app_name: str) -> None:
+    """Open only a fixed local registration. Never use a shell or kill a process."""
+    targets = {
+        "Spotify": "spotify:", "Notepad": "notepad.exe", "Calculator": "calc.exe",
+        "File Explorer": "explorer.exe", "Edge": "msedge.exe", "Chrome": "chrome.exe",
+        "Firefox": "firefox.exe", "VS Code": "Code.exe", "Paint": "mspaint.exe",
+    }
+    os.startfile(targets[app_name])
 
 
 def open_app(app_name: str) -> str:

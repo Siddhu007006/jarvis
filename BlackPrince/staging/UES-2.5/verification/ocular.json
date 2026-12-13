@@ -1,0 +1,765 @@
+{
+  "master_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+  "articulation": "PASS",
+  "cases": {
+    "left-0": {
+      "end": {
+        "schema": "mk37.ues2.ocular_feedback/1",
+        "revision": 28,
+        "point_m": null,
+        "sides": {
+          "left": {
+            "angles_deg": [
+              12.0,
+              0.0
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": null
+          },
+          "right": {
+            "angles_deg": [
+              0.0,
+              0.0
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": null
+          }
+        }
+      },
+      "samples": 27,
+      "peak_mesh_motion_mm": 8.239551447331905,
+      "max_path_fixation_error_deg": null,
+      "surface": {
+        "joint.left_eye": {
+          "forward_excursion_mm": 0.19469857215881348,
+          "mesh_displacement_mm": 8.239551544189453,
+          "eye_rim_overlap_candidates": 10
+        },
+        "joint.right_eye": {
+          "forward_excursion_mm": 0.0,
+          "mesh_displacement_mm": 0.0,
+          "eye_rim_overlap_candidates": 20
+        }
+      }
+    },
+    "left-1": {
+      "end": {
+        "schema": "mk37.ues2.ocular_feedback/1",
+        "revision": 56,
+        "point_m": null,
+        "sides": {
+          "left": {
+            "angles_deg": [
+              -12.0,
+              0.0
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": null
+          },
+          "right": {
+            "angles_deg": [
+              0.0,
+              0.0
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": null
+          }
+        }
+      },
+      "samples": 27,
+      "peak_mesh_motion_mm": 8.2395663484931,
+      "max_path_fixation_error_deg": null,
+      "surface": {
+        "joint.left_eye": {
+          "forward_excursion_mm": 4.507184028625488,
+          "mesh_displacement_mm": 8.239566802978516,
+          "eye_rim_overlap_candidates": 75
+        },
+        "joint.right_eye": {
+          "forward_excursion_mm": 0.0,
+          "mesh_displacement_mm": 0.0,
+          "eye_rim_overlap_candidates": 20
+        }
+      }
+    },
+    "left-2": {
+      "end": {
+        "schema": "mk37.ues2.ocular_feedback/1",
+        "revision": 84,
+        "point_m": null,
+        "sides": {
+          "left": {
+            "angles_deg": [
+              0.0,
+              9.0
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": null
+          },
+          "right": {
+            "angles_deg": [
+              0.0,
+              0.0
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": null
+          }
+        }
+      },
+      "samples": 27,
+      "peak_mesh_motion_mm": 6.3236472196877,
+      "max_path_fixation_error_deg": null,
+      "surface": {
+        "joint.left_eye": {
+          "forward_excursion_mm": 2.1347551345825195,
+          "mesh_displacement_mm": 6.3236470222473145,
+          "eye_rim_overlap_candidates": 15
+        },
+        "joint.right_eye": {
+          "forward_excursion_mm": 0.0,
+          "mesh_displacement_mm": 0.0,
+          "eye_rim_overlap_candidates": 20
+        }
+      }
+    },
+    "left-3": {
+      "end": {
+        "schema": "mk37.ues2.ocular_feedback/1",
+        "revision": 112,
+        "point_m": null,
+        "sides": {
+          "left": {
+            "angles_deg": [
+              0.0,
+              -9.0
+            ],
+            "closure": 0.13,
+            "fixation_error_deg": null
+          },
+          "right": {
+            "angles_deg": [
+              0.0,
+              0.0
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": null
+          }
+        }
+      },
+      "samples": 27,
+      "peak_mesh_motion_mm": 7.272013928741217,
+      "max_path_fixation_error_deg": null,
+      "surface": {
+        "joint.left_eye": {
+          "forward_excursion_mm": 2.185948133468628,
+          "mesh_displacement_mm": 7.272014141082764,
+          "eye_rim_overlap_candidates": 52
+        },
+        "joint.right_eye": {
+          "forward_excursion_mm": 0.0,
+          "mesh_displacement_mm": 0.0,
+          "eye_rim_overlap_candidates": 20
+        }
+      }
+    },
+    "left-4": {
+      "end": {
+        "schema": "mk37.ues2.ocular_feedback/1",
+        "revision": 137,
+        "point_m": null,
+        "sides": {
+          "left": {
+            "angles_deg": [
+              7.999999999999998,
+              4.999999999999999
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": null
+          },
+          "right": {
+            "angles_deg": [
+              0.0,
+              0.0
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": null
+          }
+        }
+      },
+      "samples": 24,
+      "peak_mesh_motion_mm": 6.810582708567381,
+      "max_path_fixation_error_deg": null,
+      "surface": {
+        "joint.left_eye": {
+          "forward_excursion_mm": 0.38492679595947266,
+          "mesh_displacement_mm": 6.810582637786865,
+          "eye_rim_overlap_candidates": 6
+        },
+        "joint.right_eye": {
+          "forward_excursion_mm": 0.0,
+          "mesh_displacement_mm": 0.0,
+          "eye_rim_overlap_candidates": 20
+        }
+      }
+    },
+    "right-0": {
+      "end": {
+        "schema": "mk37.ues2.ocular_feedback/1",
+        "revision": 165,
+        "point_m": null,
+        "sides": {
+          "left": {
+            "angles_deg": [
+              0.0,
+              0.0
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": null
+          },
+          "right": {
+            "angles_deg": [
+              12.0,
+              0.0
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": null
+          }
+        }
+      },
+      "samples": 27,
+      "peak_mesh_motion_mm": 8.239549584686756,
+      "max_path_fixation_error_deg": null,
+      "surface": {
+        "joint.left_eye": {
+          "forward_excursion_mm": 0.0,
+          "mesh_displacement_mm": 0.0,
+          "eye_rim_overlap_candidates": 20
+        },
+        "joint.right_eye": {
+          "forward_excursion_mm": 4.6257452964782715,
+          "mesh_displacement_mm": 8.23954963684082,
+          "eye_rim_overlap_candidates": 74
+        }
+      }
+    },
+    "right-1": {
+      "end": {
+        "schema": "mk37.ues2.ocular_feedback/1",
+        "revision": 193,
+        "point_m": null,
+        "sides": {
+          "left": {
+            "angles_deg": [
+              0.0,
+              0.0
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": null
+          },
+          "right": {
+            "angles_deg": [
+              -12.0,
+              0.0
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": null
+          }
+        }
+      },
+      "samples": 27,
+      "peak_mesh_motion_mm": 8.2395626232028,
+      "max_path_fixation_error_deg": null,
+      "surface": {
+        "joint.left_eye": {
+          "forward_excursion_mm": 0.0,
+          "mesh_displacement_mm": 0.0,
+          "eye_rim_overlap_candidates": 20
+        },
+        "joint.right_eye": {
+          "forward_excursion_mm": -0.11264532804489136,
+          "mesh_displacement_mm": 8.23956298828125,
+          "eye_rim_overlap_candidates": 10
+        }
+      }
+    },
+    "right-2": {
+      "end": {
+        "schema": "mk37.ues2.ocular_feedback/1",
+        "revision": 221,
+        "point_m": null,
+        "sides": {
+          "left": {
+            "angles_deg": [
+              0.0,
+              0.0
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": null
+          },
+          "right": {
+            "angles_deg": [
+              0.0,
+              9.0
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": null
+          }
+        }
+      },
+      "samples": 27,
+      "peak_mesh_motion_mm": 6.3236430287361145,
+      "max_path_fixation_error_deg": null,
+      "surface": {
+        "joint.left_eye": {
+          "forward_excursion_mm": 0.0,
+          "mesh_displacement_mm": 0.0,
+          "eye_rim_overlap_candidates": 20
+        },
+        "joint.right_eye": {
+          "forward_excursion_mm": 2.134762763977051,
+          "mesh_displacement_mm": 6.323643207550049,
+          "eye_rim_overlap_candidates": 15
+        }
+      }
+    },
+    "right-3": {
+      "end": {
+        "schema": "mk37.ues2.ocular_feedback/1",
+        "revision": 249,
+        "point_m": null,
+        "sides": {
+          "left": {
+            "angles_deg": [
+              0.0,
+              0.0
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": null
+          },
+          "right": {
+            "angles_deg": [
+              0.0,
+              -9.0
+            ],
+            "closure": 0.13,
+            "fixation_error_deg": null
+          }
+        }
+      },
+      "samples": 27,
+      "peak_mesh_motion_mm": 7.272015791386366,
+      "max_path_fixation_error_deg": null,
+      "surface": {
+        "joint.left_eye": {
+          "forward_excursion_mm": 0.0,
+          "mesh_displacement_mm": 0.0,
+          "eye_rim_overlap_candidates": 20
+        },
+        "joint.right_eye": {
+          "forward_excursion_mm": 2.18595552444458,
+          "mesh_displacement_mm": 7.272015571594238,
+          "eye_rim_overlap_candidates": 43
+        }
+      }
+    },
+    "right-4": {
+      "end": {
+        "schema": "mk37.ues2.ocular_feedback/1",
+        "revision": 274,
+        "point_m": null,
+        "sides": {
+          "left": {
+            "angles_deg": [
+              0.0,
+              0.0
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": null
+          },
+          "right": {
+            "angles_deg": [
+              7.999999999999998,
+              4.999999999999999
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": null
+          }
+        }
+      },
+      "samples": 24,
+      "peak_mesh_motion_mm": 6.148696877062321,
+      "max_path_fixation_error_deg": null,
+      "surface": {
+        "joint.left_eye": {
+          "forward_excursion_mm": 0.0,
+          "mesh_displacement_mm": 0.0,
+          "eye_rim_overlap_candidates": 20
+        },
+        "joint.right_eye": {
+          "forward_excursion_mm": 3.403686046600342,
+          "mesh_displacement_mm": 6.1486968994140625,
+          "eye_rim_overlap_candidates": 70
+        }
+      }
+    },
+    "half-lids": {
+      "end": {
+        "schema": "mk37.ues2.ocular_feedback/1",
+        "revision": 294,
+        "point_m": null,
+        "sides": {
+          "left": {
+            "angles_deg": [
+              0.0,
+              0.0
+            ],
+            "closure": 0.5,
+            "fixation_error_deg": null
+          },
+          "right": {
+            "angles_deg": [
+              0.0,
+              0.0
+            ],
+            "closure": 0.5,
+            "fixation_error_deg": null
+          }
+        }
+      },
+      "samples": 19,
+      "peak_mesh_motion_mm": 19.029095768928528,
+      "max_path_fixation_error_deg": null,
+      "surface": {
+        "joint.left_eye": {
+          "forward_excursion_mm": -1.4901161193847656e-05,
+          "mesh_displacement_mm": 4.885787010192871,
+          "eye_rim_overlap_candidates": 56
+        },
+        "joint.right_eye": {
+          "forward_excursion_mm": -1.4901161193847656e-05,
+          "mesh_displacement_mm": 4.885787010192871,
+          "eye_rim_overlap_candidates": 56
+        }
+      }
+    },
+    "closed-lids": {
+      "end": {
+        "schema": "mk37.ues2.ocular_feedback/1",
+        "revision": 322,
+        "point_m": null,
+        "sides": {
+          "left": {
+            "angles_deg": [
+              0.0,
+              0.0
+            ],
+            "closure": 1.0,
+            "fixation_error_deg": null
+          },
+          "right": {
+            "angles_deg": [
+              0.0,
+              0.0
+            ],
+            "closure": 1.0,
+            "fixation_error_deg": null
+          }
+        }
+      },
+      "samples": 27,
+      "peak_mesh_motion_mm": 38.058072328567505,
+      "max_path_fixation_error_deg": null,
+      "surface": {
+        "joint.left_eye": {
+          "forward_excursion_mm": -2.9802322387695312e-05,
+          "mesh_displacement_mm": 9.771574020385742,
+          "eye_rim_overlap_candidates": 79
+        },
+        "joint.right_eye": {
+          "forward_excursion_mm": -2.9802322387695312e-05,
+          "mesh_displacement_mm": 9.771574020385742,
+          "eye_rim_overlap_candidates": 71
+        }
+      }
+    },
+    "left-closed": {
+      "end": {
+        "schema": "mk37.ues2.ocular_feedback/1",
+        "revision": 350,
+        "point_m": null,
+        "sides": {
+          "left": {
+            "angles_deg": [
+              0.0,
+              0.0
+            ],
+            "closure": 1.0,
+            "fixation_error_deg": null
+          },
+          "right": {
+            "angles_deg": [
+              0.0,
+              0.0
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": null
+          }
+        }
+      },
+      "samples": 27,
+      "peak_mesh_motion_mm": 38.058072328567505,
+      "max_path_fixation_error_deg": null,
+      "surface": {
+        "joint.left_eye": {
+          "forward_excursion_mm": -2.9802322387695312e-05,
+          "mesh_displacement_mm": 9.771574020385742,
+          "eye_rim_overlap_candidates": 79
+        },
+        "joint.right_eye": {
+          "forward_excursion_mm": 0.0,
+          "mesh_displacement_mm": 0.0,
+          "eye_rim_overlap_candidates": 20
+        }
+      }
+    },
+    "right-closed": {
+      "end": {
+        "schema": "mk37.ues2.ocular_feedback/1",
+        "revision": 378,
+        "point_m": null,
+        "sides": {
+          "left": {
+            "angles_deg": [
+              0.0,
+              0.0
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": null
+          },
+          "right": {
+            "angles_deg": [
+              0.0,
+              0.0
+            ],
+            "closure": 1.0,
+            "fixation_error_deg": null
+          }
+        }
+      },
+      "samples": 27,
+      "peak_mesh_motion_mm": 38.058072328567505,
+      "max_path_fixation_error_deg": null,
+      "surface": {
+        "joint.left_eye": {
+          "forward_excursion_mm": 0.0,
+          "mesh_displacement_mm": 0.0,
+          "eye_rim_overlap_candidates": 20
+        },
+        "joint.right_eye": {
+          "forward_excursion_mm": -2.9802322387695312e-05,
+          "mesh_displacement_mm": 9.771574020385742,
+          "eye_rim_overlap_candidates": 71
+        }
+      }
+    },
+    "near": {
+      "end": {
+        "schema": "mk37.ues2.ocular_feedback/1",
+        "revision": 406,
+        "point_m": [
+          -1.887907295772262e-10,
+          -0.2993438874436103,
+          1.5543617502152947
+        ],
+        "sides": {
+          "left": {
+            "angles_deg": [
+              -6.854142891849564,
+              -4.547266298103117e-13
+            ],
+            "closure": 6.568273541704502e-15,
+            "fixation_error_deg": 0.0
+          },
+          "right": {
+            "angles_deg": [
+              6.854142891849589,
+              4.547266418564555e-13
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": 0.0
+          }
+        }
+      },
+      "samples": 27,
+      "peak_mesh_motion_mm": 4.712067544460297,
+      "max_path_fixation_error_deg": 2.294060105970895,
+      "surface": {
+        "joint.left_eye": {
+          "forward_excursion_mm": 2.7505903244018555,
+          "mesh_displacement_mm": 4.712067604064941,
+          "eye_rim_overlap_candidates": 58
+        },
+        "joint.right_eye": {
+          "forward_excursion_mm": 2.8155670166015625,
+          "mesh_displacement_mm": 4.712059497833252,
+          "eye_rim_overlap_candidates": 73
+        }
+      }
+    },
+    "far": {
+      "end": {
+        "schema": "mk37.ues2.ocular_feedback/1",
+        "revision": 428,
+        "point_m": [
+          0.06280952622341386,
+          -1.8479733943634784,
+          1.585776081802405
+        ],
+        "sides": {
+          "left": {
+            "angles_deg": [
+              1.0434369663168606,
+              1.0004435299232288
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": 0.0
+          },
+          "right": {
+            "angles_deg": [
+              2.955449067520231,
+              0.9992788071162803
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": 0.0
+          }
+        }
+      },
+      "samples": 22,
+      "peak_mesh_motion_mm": 4.694152157753706,
+      "max_path_fixation_error_deg": 0.0,
+      "surface": {
+        "joint.left_eye": {
+          "forward_excursion_mm": 0.16435980796813965,
+          "mesh_displacement_mm": 1.0540838241577148,
+          "eye_rim_overlap_candidates": 16
+        },
+        "joint.right_eye": {
+          "forward_excursion_mm": 1.2811646461486816,
+          "mesh_displacement_mm": 2.092111825942993,
+          "eye_rim_overlap_candidates": 21
+        }
+      }
+    },
+    "pursuit": {
+      "end": {
+        "schema": "mk37.ues2.ocular_feedback/1",
+        "revision": 446,
+        "point_m": [
+          -0.08037661238281299,
+          -0.8140762694532491,
+          1.5946604365223613
+        ],
+        "sides": {
+          "left": {
+            "angles_deg": [
+              -8.21668401100218,
+              2.985585364975208
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": 0.0
+          },
+          "right": {
+            "angles_deg": [
+              -3.7651499059153126,
+              3.009995571599883
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": 0.0
+          }
+        }
+      },
+      "samples": 18,
+      "peak_mesh_motion_mm": 5.802887957543135,
+      "max_path_fixation_error_deg": 1.2074182697257333e-06,
+      "surface": {
+        "joint.left_eye": {
+          "forward_excursion_mm": 3.2943115234375,
+          "mesh_displacement_mm": 5.802887916564941,
+          "eye_rim_overlap_candidates": 59
+        },
+        "joint.right_eye": {
+          "forward_excursion_mm": 0.45133382081985474,
+          "mesh_displacement_mm": 3.5071942806243896,
+          "eye_rim_overlap_candidates": 18
+        }
+      }
+    },
+    "head-changes-under-fixation": {
+      "end": {
+        "schema": "mk37.ues2.ocular_feedback/1",
+        "revision": 464,
+        "point_m": [
+          -0.08037661238281299,
+          -0.8140762694532491,
+          1.5946604365223613
+        ],
+        "sides": {
+          "left": {
+            "angles_deg": [
+              -6.002072961696672,
+              1.0918272997995375
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": 0.0
+          },
+          "right": {
+            "angles_deg": [
+              -1.562534921332522,
+              1.097435972761425
+            ],
+            "closure": 0.0,
+            "fixation_error_deg": 0.0
+          }
+        }
+      },
+      "samples": 18,
+      "peak_mesh_motion_mm": 12.677793391048908,
+      "max_path_fixation_error_deg": 8.537736462515939e-07,
+      "surface": {
+        "joint.left_eye": {
+          "forward_excursion_mm": -0.07050484418869019,
+          "mesh_displacement_mm": 10.714853286743164,
+          "eye_rim_overlap_candidates": 49
+        },
+        "joint.right_eye": {
+          "forward_excursion_mm": -4.692532062530518,
+          "mesh_displacement_mm": 9.712470054626465,
+          "eye_rim_overlap_candidates": 16
+        }
+      }
+    }
+  },
+  "samples": 449,
+  "neutral_surface": {
+    "joint.left_eye": {
+      "forward_excursion_mm": 0.0,
+      "mesh_displacement_mm": 0.0,
+      "eye_rim_overlap_candidates": 20
+    },
+    "joint.right_eye": {
+      "forward_excursion_mm": 0.0,
+      "mesh_displacement_mm": 0.0,
+      "eye_rim_overlap_candidates": 20
+    }
+  },
+  "neutral_reset_m": 0.0,
+  "lid_support": {
+    "left": 521,
+    "right": 521
+  },
+  "timing_ms": {
+    "median": 6.336800001008669,
+    "p95": 8.242980000795793,
+    "max": 18.341499999223743
+  }
+}

@@ -1,0 +1,3585 @@
+{
+  "articulation": "PASS",
+  "contact": "NOT_QUALIFIED",
+  "owner": "NOT_TESTED",
+  "master_sha256": "bdb655639f4514927a978b94711f48c469ff0434c6cd743868a4ea064b5bda74",
+  "blender": "5.3.0",
+  "isolated_sweeps": {
+    "opening:+1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 828,
+        "p90_mm": 2.9996166229248047,
+        "max_mm": 3.6842525005340576,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 838,
+        "p90_mm": 5.864350318908691,
+        "max_mm": 7.287357330322266,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 838,
+        "p90_mm": 8.652660369873047,
+        "max_mm": 10.835968971252441,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 767,
+        "p90_mm": 11.385950088500977,
+        "max_mm": 14.334022521972656,
+        "ticks": 13
+      }
+    ],
+    "glide:+1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 730,
+        "p90_mm": 1.0000020265579224,
+        "max_mm": 1.0000020265579224,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 732,
+        "p90_mm": 1.9999966621398926,
+        "max_mm": 2.000000238418579,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 732,
+        "p90_mm": 2.9999985694885254,
+        "max_mm": 2.9999985694885254,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 732,
+        "p90_mm": 4.000000476837158,
+        "max_mm": 4.000000476837158,
+        "ticks": 13
+      }
+    ],
+    "glide:-1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 730,
+        "p90_mm": 1.0000020265579224,
+        "max_mm": 1.0000020265579224,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 732,
+        "p90_mm": 1.9999966621398926,
+        "max_mm": 2.000000238418579,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 732,
+        "p90_mm": 2.9999985694885254,
+        "max_mm": 2.9999985694885254,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 732,
+        "p90_mm": 4.000000476837158,
+        "max_mm": 4.000000476837158,
+        "ticks": 13
+      }
+    ],
+    "lateral:+1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 717,
+        "p90_mm": 0.3731955289840698,
+        "max_mm": 0.6369848847389221,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 721,
+        "p90_mm": 0.7472341656684875,
+        "max_mm": 1.2757821083068848,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 725,
+        "p90_mm": 1.1235498189926147,
+        "max_mm": 1.9163997173309326,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 729,
+        "p90_mm": 1.4952973127365112,
+        "max_mm": 2.558847427368164,
+        "ticks": 13
+      }
+    ],
+    "lateral:-1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 717,
+        "p90_mm": 0.3731955289840698,
+        "max_mm": 0.6369848847389221,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 721,
+        "p90_mm": 0.7472341656684875,
+        "max_mm": 1.2757821083068848,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 725,
+        "p90_mm": 1.123549222946167,
+        "max_mm": 1.9163997173309326,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 729,
+        "p90_mm": 1.4952811002731323,
+        "max_mm": 2.558847427368164,
+        "ticks": 13
+      }
+    ],
+    "upper_lift:+1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 159,
+        "p90_mm": 0.003719178494066,
+        "max_mm": 1.1750459671020508,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 161,
+        "p90_mm": 0.007366834208369255,
+        "max_mm": 2.349972724914551,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 161,
+        "p90_mm": 0.011086013168096542,
+        "max_mm": 3.5250186920166016,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 161,
+        "p90_mm": 0.014805191196501255,
+        "max_mm": 4.699945449829102,
+        "ticks": 13
+      }
+    ],
+    "upper_lift:-1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 159,
+        "p90_mm": 0.003719178494066,
+        "max_mm": 1.1750459671020508,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 161,
+        "p90_mm": 0.007366834208369255,
+        "max_mm": 2.349972724914551,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 161,
+        "p90_mm": 0.011086013168096542,
+        "max_mm": 3.5250186920166016,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 161,
+        "p90_mm": 0.014805191196501255,
+        "max_mm": 4.699945449829102,
+        "ticks": 13
+      }
+    ],
+    "lower_drop:+1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 152,
+        "p90_mm": 0.006079673767089844,
+        "max_mm": 1.1750459671020508,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 166,
+        "p90_mm": 0.012159347534179688,
+        "max_mm": 2.349972724914551,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 166,
+        "p90_mm": 0.01823902130126953,
+        "max_mm": 3.5250186920166016,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 167,
+        "p90_mm": 0.024318695068359375,
+        "max_mm": 4.699945449829102,
+        "ticks": 13
+      }
+    ],
+    "lower_drop:-1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 152,
+        "p90_mm": 0.006079673767089844,
+        "max_mm": 1.1750459671020508,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 166,
+        "p90_mm": 0.012159347534179688,
+        "max_mm": 2.349972724914551,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 166,
+        "p90_mm": 0.01823902130126953,
+        "max_mm": 3.5250186920166016,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 167,
+        "p90_mm": 0.024318695068359375,
+        "max_mm": 4.699945449829102,
+        "ticks": 13
+      }
+    ],
+    "seal:+1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 379,
+        "p90_mm": 0.42811480164527893,
+        "max_mm": 1.143849492073059,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 387,
+        "p90_mm": 0.8455029726028442,
+        "max_mm": 2.012021064758301,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 388,
+        "p90_mm": 1.2341452836990356,
+        "max_mm": 2.6072375774383545,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 392,
+        "p90_mm": 1.4509835243225098,
+        "max_mm": 2.967087745666504,
+        "ticks": 13
+      }
+    ],
+    "rounding:+1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 300,
+        "p90_mm": 1.0756350755691528,
+        "max_mm": 1.8289909362792969,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 306,
+        "p90_mm": 2.1512701511383057,
+        "max_mm": 3.6579840183258057,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 306,
+        "p90_mm": 3.226900339126587,
+        "max_mm": 5.486975193023682,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 306,
+        "p90_mm": 4.302535057067871,
+        "max_mm": 7.315968036651611,
+        "ticks": 13
+      }
+    ],
+    "spread:+1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 276,
+        "p90_mm": 0.38952940702438354,
+        "max_mm": 1.1392775774002075,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 280,
+        "p90_mm": 0.7790597081184387,
+        "max_mm": 2.278557062149048,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 280,
+        "p90_mm": 1.1685891151428223,
+        "max_mm": 3.417834758758545,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 280,
+        "p90_mm": 1.558118462562561,
+        "max_mm": 4.557114124298096,
+        "ticks": 13
+      }
+    ],
+    "lip_reach:+1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 298,
+        "p90_mm": 0.9859427809715271,
+        "max_mm": 1.0000020265579224,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 306,
+        "p90_mm": 1.9718855619430542,
+        "max_mm": 1.9999966621398926,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 306,
+        "p90_mm": 2.9578282833099365,
+        "max_mm": 2.9999985694885254,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 306,
+        "p90_mm": 3.9437711238861084,
+        "max_mm": 4.000000476837158,
+        "ticks": 13
+      }
+    ],
+    "lip_reach:-1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 298,
+        "p90_mm": 0.9859427809715271,
+        "max_mm": 1.0000020265579224,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 306,
+        "p90_mm": 1.9718855619430542,
+        "max_mm": 1.9999966621398926,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 306,
+        "p90_mm": 2.9578282833099365,
+        "max_mm": 2.9999985694885254,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 306,
+        "p90_mm": 3.9437711238861084,
+        "max_mm": 4.000000476837158,
+        "ticks": 13
+      }
+    ],
+    "left_corner:+1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 92,
+        "p90_mm": 0.0,
+        "max_mm": 1.0499954223632812,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 95,
+        "p90_mm": 0.0,
+        "max_mm": 2.0999908447265625,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 96,
+        "p90_mm": 0.0,
+        "max_mm": 3.1499862670898438,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 96,
+        "p90_mm": 0.0,
+        "max_mm": 4.199981689453125,
+        "ticks": 13
+      }
+    ],
+    "left_corner:-1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 92,
+        "p90_mm": 0.0,
+        "max_mm": 1.0499954223632812,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 95,
+        "p90_mm": 0.0,
+        "max_mm": 2.0999908447265625,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 96,
+        "p90_mm": 0.0,
+        "max_mm": 3.1499862670898438,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 96,
+        "p90_mm": 0.0,
+        "max_mm": 4.199981689453125,
+        "ticks": 13
+      }
+    ],
+    "right_corner:+1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 92,
+        "p90_mm": 0.0,
+        "max_mm": 1.0499954223632812,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 95,
+        "p90_mm": 0.0,
+        "max_mm": 2.0999908447265625,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 96,
+        "p90_mm": 0.0,
+        "max_mm": 3.1499862670898438,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 96,
+        "p90_mm": 0.0,
+        "max_mm": 4.199981689453125,
+        "ticks": 13
+      }
+    ],
+    "right_corner:-1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 92,
+        "p90_mm": 0.0,
+        "max_mm": 1.0499954223632812,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 95,
+        "p90_mm": 0.0,
+        "max_mm": 2.0999908447265625,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 96,
+        "p90_mm": 0.0,
+        "max_mm": 3.1499862670898438,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 96,
+        "p90_mm": 0.0,
+        "max_mm": 4.199981689453125,
+        "ticks": 13
+      }
+    ],
+    "press:+1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 294,
+        "p90_mm": 0.3038712441921234,
+        "max_mm": 0.42570817470550537,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 298,
+        "p90_mm": 0.6078020334243774,
+        "max_mm": 0.8515073657035828,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 298,
+        "p90_mm": 0.9116731882095337,
+        "max_mm": 1.277215600013733,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 302,
+        "p90_mm": 1.2155646085739136,
+        "max_mm": 1.7029237747192383,
+        "ticks": 13
+      }
+    ],
+    "extension:+1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 136,
+        "p90_mm": 5.417064666748047,
+        "max_mm": 5.62710428237915,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 136,
+        "p90_mm": 10.766634941101074,
+        "max_mm": 11.254227638244629,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 136,
+        "p90_mm": 16.13669776916504,
+        "max_mm": 16.881351470947266,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 136,
+        "p90_mm": 21.5551700592041,
+        "max_mm": 22.508455276489258,
+        "ticks": 13
+      }
+    ],
+    "extension:-1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 127,
+        "p90_mm": 0.9174537062644958,
+        "max_mm": 0.9999985098838806,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 129,
+        "p90_mm": 1.8349000215530396,
+        "max_mm": 2.000004529953003,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 129,
+        "p90_mm": 2.7523698806762695,
+        "max_mm": 3.0000030994415283,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 133,
+        "p90_mm": 3.669816255569458,
+        "max_mm": 4.000009059906006,
+        "ticks": 13
+      }
+    ],
+    "tip:+1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 0.8416591882705688,
+        "max_mm": 1.000048279762268,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 1.6834375858306885,
+        "max_mm": 2.000096559524536,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 2.5250978469848633,
+        "max_mm": 3.0000264644622803,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 3.3668761253356934,
+        "max_mm": 4.000074863433838,
+        "ticks": 13
+      }
+    ],
+    "tip:-1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 0.8417783379554749,
+        "max_mm": 0.9999300837516785,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 1.6835566759109497,
+        "max_mm": 1.9999772310256958,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 2.525216817855835,
+        "max_mm": 2.9999072551727295,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 3.366995334625244,
+        "max_mm": 3.999955415725708,
+        "ticks": 13
+      }
+    ],
+    "tongue_side:+1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 0.841726541519165,
+        "max_mm": 1.0,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 1.6834535598754883,
+        "max_mm": 2.0,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 2.5251801013946533,
+        "max_mm": 3.0,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 3.3669066429138184,
+        "max_mm": 4.0,
+        "ticks": 13
+      }
+    ],
+    "tongue_side:-1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 0.841726541519165,
+        "max_mm": 1.0,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 1.6834535598754883,
+        "max_mm": 2.0,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 2.5251801013946533,
+        "max_mm": 3.0,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 3.3669066429138184,
+        "max_mm": 4.0,
+        "ticks": 13
+      }
+    ],
+    "body:+1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 128,
+        "p90_mm": 0.7220215201377869,
+        "max_mm": 0.7299672365188599,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 132,
+        "p90_mm": 1.4439259767532349,
+        "max_mm": 1.460052728652954,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 132,
+        "p90_mm": 2.1659483909606934,
+        "max_mm": 2.190020799636841,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 132,
+        "p90_mm": 2.887852907180786,
+        "max_mm": 2.919987916946411,
+        "ticks": 13
+      }
+    ],
+    "body:-1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 128,
+        "p90_mm": 0.7219045162200928,
+        "max_mm": 0.729968249797821,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 132,
+        "p90_mm": 1.4439270496368408,
+        "max_mm": 1.4599355459213257,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 132,
+        "p90_mm": 2.1658315658569336,
+        "max_mm": 2.1899027824401855,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 132,
+        "p90_mm": 2.8878540992736816,
+        "max_mm": 2.9199891090393066,
+        "ticks": 13
+      }
+    ],
+    "curl:+1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 0.5270446538925171,
+        "max_mm": 0.7500661611557007,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 1.0540902614593506,
+        "max_mm": 1.5000132322311401,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 1.581135869026184,
+        "max_mm": 2.25007963180542,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 2.1082987785339355,
+        "max_mm": 3.0000264644622803,
+        "ticks": 13
+      }
+    ],
+    "curl:-1": [
+      {
+        "level": 0.25,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 0.5271637439727783,
+        "max_mm": 0.7499470710754395,
+        "ticks": 13
+      },
+      {
+        "level": 0.5,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 1.0542094707489014,
+        "max_mm": 1.5000122785568237,
+        "ticks": 13
+      },
+      {
+        "level": 0.75,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 1.5812549591064453,
+        "max_mm": 2.249960422515869,
+        "ticks": 13
+      },
+      {
+        "level": 1.0,
+        "moving_vertices_above_point_01_mm": 114,
+        "p90_mm": 2.1084177494049072,
+        "max_mm": 2.9999072551727295,
+        "ticks": 13
+      }
+    ]
+  },
+  "cases": {
+    "neutral": {
+      "triangle_overlap_candidates": {
+        "upper_lip/upper_teeth": 0,
+        "lower_lip/lower_teeth": 0,
+        "tongue/upper_teeth": 0,
+        "tongue/lower_teeth": 36,
+        "tongue/cavity": 0
+      },
+      "directional_mesh_travel": {
+        "centre_lip_gap_mm": 0.6509636044502258,
+        "seam_max_mm": 0.6524936556816101,
+        "seam_pair_count": 12,
+        "upper_teeth_xyz_mm": [
+          6.979077278239895e-20,
+          0.0,
+          0.0
+        ],
+        "lower_teeth_xyz_mm": [
+          6.942056422184172e-20,
+          0.0,
+          0.0
+        ],
+        "upper_lip_xyz_mm": [
+          7.994003332918024e-20,
+          0.0,
+          0.0
+        ],
+        "lower_lip_xyz_mm": [
+          5.952120269293093e-20,
+          0.0,
+          0.0
+        ],
+        "tongue_xyz_mm": [
+          1.8626230728679454e-19,
+          0.0,
+          0.0
+        ],
+        "tongue_front_y_mm": -92.74078369140625,
+        "cavity_boundary_edges": 32
+      },
+      "regional_triangle_quality": {
+        "samples": 2828,
+        "area_ratio_p05": 1.0,
+        "area_ratio_p95": 1.0,
+        "reversed_bind_normal_count": 0
+      }
+    },
+    "opening": [
+      {
+        "triangle_overlap_candidates": {
+          "upper_lip/upper_teeth": 0,
+          "lower_lip/lower_teeth": 0,
+          "tongue/upper_teeth": 0,
+          "tongue/lower_teeth": 36,
+          "tongue/cavity": 0
+        },
+        "directional_mesh_travel": {
+          "centre_lip_gap_mm": 22.345346450805664,
+          "seam_max_mm": 22.345346450805664,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            6.979077278239895e-20,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            6.886973301971529e-20,
+            3.631823778152466,
+            -10.05397891998291
+          ],
+          "upper_lip_xyz_mm": [
+            6.127122365029436e-09,
+            1.3864080905914307,
+            4.054248809814453
+          ],
+          "lower_lip_xyz_mm": [
+            -4.3826943851854594e-08,
+            5.586113929748535,
+            -8.907027244567871
+          ],
+          "tongue_xyz_mm": [
+            1.8504763133135163e-19,
+            2.9501404762268066,
+            -8.728055000305176
+          ],
+          "tongue_front_y_mm": -88.64261627197266,
+          "cavity_boundary_edges": 32
+        },
+        "regional_triangle_quality": {
+          "samples": 2828,
+          "area_ratio_p05": 0.6836967468261719,
+          "area_ratio_p95": 1.3515939712524414,
+          "reversed_bind_normal_count": 8
+        },
+        "ticks": 26,
+        "local_shape_metrics": {
+          "centre_lip_gap_mm": 22.345346450805664,
+          "seam_max_mm": 22.345346450805664,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            0.0,
+            3.631823778152466,
+            -10.05397891998291
+          ],
+          "upper_lip_xyz_mm": [
+            6.127122365029436e-09,
+            1.3864080905914307,
+            4.054248809814453
+          ],
+          "lower_lip_xyz_mm": [
+            -4.3826943851854594e-08,
+            5.586113929748535,
+            -8.907027244567871
+          ],
+          "tongue_xyz_mm": [
+            0.0,
+            2.9501404762268066,
+            -8.728055000305176
+          ],
+          "tongue_front_y_mm": -88.64261627197266,
+          "cavity_boundary_edges": 32
+        },
+        "feedback": {
+          "schema": "mk37.ues2.oral_feedback/1",
+          "revision": 1879,
+          "requested": {
+            "opening": 1.0,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          },
+          "effective": {
+            "opening": 1.0,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          }
+        }
+      },
+      {
+        "triangle_overlap_candidates": {
+          "upper_lip/upper_teeth": 0,
+          "lower_lip/lower_teeth": 0,
+          "tongue/upper_teeth": 0,
+          "tongue/lower_teeth": 36,
+          "tongue/cavity": 0
+        },
+        "directional_mesh_travel": {
+          "centre_lip_gap_mm": 0.0,
+          "seam_max_mm": 0.0,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            6.979077278239895e-20,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            6.927632460252778e-20,
+            1.0430924892425537,
+            -2.640624523162842
+          ],
+          "upper_lip_xyz_mm": [
+            0.0,
+            0.02498854137957096,
+            0.0010854318970814347
+          ],
+          "lower_lip_xyz_mm": [
+            3.1226699093167554e-07,
+            -0.03848452493548393,
+            0.003936711233109236
+          ],
+          "tongue_xyz_mm": [
+            1.8594348085944363e-19,
+            0.8989577293395996,
+            -2.296205759048462
+          ],
+          "tongue_front_y_mm": -91.61399841308594,
+          "cavity_boundary_edges": 32
+        },
+        "regional_triangle_quality": {
+          "samples": 2828,
+          "area_ratio_p05": 0.9789304733276367,
+          "area_ratio_p95": 1.044498085975647,
+          "reversed_bind_normal_count": 0
+        },
+        "ticks": 26,
+        "local_shape_metrics": {
+          "centre_lip_gap_mm": 0.0,
+          "seam_max_mm": 0.0,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            0.0,
+            1.0430924892425537,
+            -2.640624523162842
+          ],
+          "upper_lip_xyz_mm": [
+            0.0,
+            0.02498854137957096,
+            0.0010854318970814347
+          ],
+          "lower_lip_xyz_mm": [
+            3.1226699093167554e-07,
+            -0.03848452493548393,
+            0.003936711233109236
+          ],
+          "tongue_xyz_mm": [
+            0.0,
+            0.8989577293395996,
+            -2.296205759048462
+          ],
+          "tongue_front_y_mm": -91.61399841308594,
+          "cavity_boundary_edges": 32
+        },
+        "feedback": {
+          "schema": "mk37.ues2.oral_feedback/1",
+          "revision": 1905,
+          "requested": {
+            "opening": 0.25,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 1.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          },
+          "effective": {
+            "opening": 0.25,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 1.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          }
+        }
+      }
+    ],
+    "jaw": [
+      {
+        "triangle_overlap_candidates": {
+          "upper_lip/upper_teeth": 0,
+          "lower_lip/lower_teeth": 0,
+          "tongue/upper_teeth": 0,
+          "tongue/lower_teeth": 37,
+          "tongue/cavity": 0
+        },
+        "directional_mesh_travel": {
+          "centre_lip_gap_mm": 3.7260239124298096,
+          "seam_max_mm": 3.7260239124298096,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            6.979077278239895e-20,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            6.932204571841694e-20,
+            -2.922701358795166,
+            -1.8040674924850464
+          ],
+          "upper_lip_xyz_mm": [
+            0.0,
+            -1.5299898386001587,
+            0.643023669719696
+          ],
+          "lower_lip_xyz_mm": [
+            1.6435105720802312e-08,
+            -1.1231268644332886,
+            -1.5704801082611084
+          ],
+          "tongue_xyz_mm": [
+            1.8604450029175167e-19,
+            -3.0187535285949707,
+            -1.5690361261367798
+          ],
+          "tongue_front_y_mm": -95.60966491699219,
+          "cavity_boundary_edges": 32
+        },
+        "regional_triangle_quality": {
+          "samples": 2828,
+          "area_ratio_p05": 0.9165753722190857,
+          "area_ratio_p95": 1.0841279029846191,
+          "reversed_bind_normal_count": 2
+        },
+        "ticks": 26,
+        "local_shape_metrics": {
+          "centre_lip_gap_mm": 3.7260239124298096,
+          "seam_max_mm": 3.7260239124298096,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            0.0,
+            -2.922701358795166,
+            -1.8040674924850464
+          ],
+          "upper_lip_xyz_mm": [
+            0.0,
+            -1.5299898386001587,
+            0.643023669719696
+          ],
+          "lower_lip_xyz_mm": [
+            1.6435105720802312e-08,
+            -1.1231268644332886,
+            -1.5704801082611084
+          ],
+          "tongue_xyz_mm": [
+            0.0,
+            -3.0187535285949707,
+            -1.5690361261367798
+          ],
+          "tongue_front_y_mm": -95.60966491699219,
+          "cavity_boundary_edges": 32
+        },
+        "feedback": {
+          "schema": "mk37.ues2.oral_feedback/1",
+          "revision": 1932,
+          "requested": {
+            "opening": 0.17,
+            "glide": 1.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          },
+          "effective": {
+            "opening": 0.17,
+            "glide": 0.915,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          }
+        }
+      },
+      {
+        "triangle_overlap_candidates": {
+          "upper_lip/upper_teeth": 0,
+          "lower_lip/lower_teeth": 0,
+          "tongue/upper_teeth": 0,
+          "tongue/lower_teeth": 36,
+          "tongue/cavity": 0
+        },
+        "directional_mesh_travel": {
+          "centre_lip_gap_mm": 3.6478545665740967,
+          "seam_max_mm": 3.6478545665740967,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            6.979077278239895e-20,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            6.932204571841694e-20,
+            4.397299289703369,
+            -1.8040674924850464
+          ],
+          "upper_lip_xyz_mm": [
+            0.0,
+            2.0682895183563232,
+            0.643023669719696
+          ],
+          "lower_lip_xyz_mm": [
+            1.6435105720802312e-08,
+            3.1146655082702637,
+            -1.5704801082611084
+          ],
+          "tongue_xyz_mm": [
+            1.8604450029175167e-19,
+            4.301248073577881,
+            -1.5690361261367798
+          ],
+          "tongue_front_y_mm": -88.28966522216797,
+          "cavity_boundary_edges": 32
+        },
+        "regional_triangle_quality": {
+          "samples": 2828,
+          "area_ratio_p05": 0.9364244937896729,
+          "area_ratio_p95": 1.0992344617843628,
+          "reversed_bind_normal_count": 2
+        },
+        "ticks": 43,
+        "local_shape_metrics": {
+          "centre_lip_gap_mm": 3.6478545665740967,
+          "seam_max_mm": 3.6478545665740967,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            0.0,
+            4.397299289703369,
+            -1.8040674924850464
+          ],
+          "upper_lip_xyz_mm": [
+            0.0,
+            2.0682895183563232,
+            0.643023669719696
+          ],
+          "lower_lip_xyz_mm": [
+            1.6435105720802312e-08,
+            3.1146655082702637,
+            -1.5704801082611084
+          ],
+          "tongue_xyz_mm": [
+            0.0,
+            4.301248073577881,
+            -1.5690361261367798
+          ],
+          "tongue_front_y_mm": -88.28966522216797,
+          "cavity_boundary_edges": 32
+        },
+        "feedback": {
+          "schema": "mk37.ues2.oral_feedback/1",
+          "revision": 1975,
+          "requested": {
+            "opening": 0.17,
+            "glide": -1.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          },
+          "effective": {
+            "opening": 0.17,
+            "glide": -0.915,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          }
+        }
+      },
+      {
+        "triangle_overlap_candidates": {
+          "upper_lip/upper_teeth": 0,
+          "lower_lip/lower_teeth": 0,
+          "tongue/upper_teeth": 0,
+          "tongue/lower_teeth": 36,
+          "tongue/cavity": 0
+        },
+        "directional_mesh_travel": {
+          "centre_lip_gap_mm": 3.907674551010132,
+          "seam_max_mm": 3.907674551010132,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            6.979077278239895e-20,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            -1.044448733329773,
+            0.8032536506652832,
+            -1.9090739488601685
+          ],
+          "upper_lip_xyz_mm": [
+            -0.23309607803821564,
+            0.3011857271194458,
+            0.6813752055168152
+          ],
+          "lower_lip_xyz_mm": [
+            -0.3476595878601074,
+            1.0720970630645752,
+            -1.6622207164764404
+          ],
+          "tongue_xyz_mm": [
+            -1.2675520181655884,
+            0.6974888443946838,
+            -1.660331130027771
+          ],
+          "tongue_front_y_mm": -91.8741226196289,
+          "cavity_boundary_edges": 32
+        },
+        "regional_triangle_quality": {
+          "samples": 2828,
+          "area_ratio_p05": 0.9427897334098816,
+          "area_ratio_p95": 1.0586857795715332,
+          "reversed_bind_normal_count": 2
+        },
+        "ticks": 30,
+        "local_shape_metrics": {
+          "centre_lip_gap_mm": 3.907674551010132,
+          "seam_max_mm": 3.907674551010132,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            -1.044448733329773,
+            0.8032536506652832,
+            -1.9090739488601685
+          ],
+          "upper_lip_xyz_mm": [
+            -0.23309607803821564,
+            0.3011857271194458,
+            0.6813752055168152
+          ],
+          "lower_lip_xyz_mm": [
+            -0.3476595878601074,
+            1.0720970630645752,
+            -1.6622207164764404
+          ],
+          "tongue_xyz_mm": [
+            -1.2675520181655884,
+            0.6974888443946838,
+            -1.660331130027771
+          ],
+          "tongue_front_y_mm": -91.8741226196289,
+          "cavity_boundary_edges": 32
+        },
+        "feedback": {
+          "schema": "mk37.ues2.oral_feedback/1",
+          "revision": 2005,
+          "requested": {
+            "opening": 0.18000000000000002,
+            "glide": 0.0,
+            "lateral": -1.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          },
+          "effective": {
+            "opening": 0.18000000000000002,
+            "glide": 0.0,
+            "lateral": -0.874,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          }
+        }
+      },
+      {
+        "triangle_overlap_candidates": {
+          "upper_lip/upper_teeth": 0,
+          "lower_lip/lower_teeth": 0,
+          "tongue/upper_teeth": 0,
+          "tongue/lower_teeth": 36,
+          "tongue/cavity": 0
+        },
+        "directional_mesh_travel": {
+          "centre_lip_gap_mm": 3.907674551010132,
+          "seam_max_mm": 3.907674551010132,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            6.979077278239895e-20,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            1.0444488525390625,
+            0.8032538890838623,
+            -1.9090739488601685
+          ],
+          "upper_lip_xyz_mm": [
+            0.2330961525440216,
+            0.3011859655380249,
+            0.6813752055168152
+          ],
+          "lower_lip_xyz_mm": [
+            0.3476596176624298,
+            1.072096824645996,
+            -1.6622207164764404
+          ],
+          "tongue_xyz_mm": [
+            1.2675517797470093,
+            0.6974888443946838,
+            -1.660331130027771
+          ],
+          "tongue_front_y_mm": -91.8741226196289,
+          "cavity_boundary_edges": 32
+        },
+        "regional_triangle_quality": {
+          "samples": 2828,
+          "area_ratio_p05": 0.94279944896698,
+          "area_ratio_p95": 1.058685541152954,
+          "reversed_bind_normal_count": 2
+        },
+        "ticks": 43,
+        "local_shape_metrics": {
+          "centre_lip_gap_mm": 3.907674551010132,
+          "seam_max_mm": 3.907674551010132,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            1.0444488525390625,
+            0.8032538890838623,
+            -1.9090739488601685
+          ],
+          "upper_lip_xyz_mm": [
+            0.2330961525440216,
+            0.3011859655380249,
+            0.6813752055168152
+          ],
+          "lower_lip_xyz_mm": [
+            0.3476596176624298,
+            1.072096824645996,
+            -1.6622207164764404
+          ],
+          "tongue_xyz_mm": [
+            1.2675517797470093,
+            0.6974888443946838,
+            -1.660331130027771
+          ],
+          "tongue_front_y_mm": -91.8741226196289,
+          "cavity_boundary_edges": 32
+        },
+        "feedback": {
+          "schema": "mk37.ues2.oral_feedback/1",
+          "revision": 2048,
+          "requested": {
+            "opening": 0.18000000000000002,
+            "glide": 0.0,
+            "lateral": 1.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          },
+          "effective": {
+            "opening": 0.18000000000000002,
+            "glide": 0.0,
+            "lateral": 0.874,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          }
+        }
+      }
+    ],
+    "lips": [
+      {
+        "triangle_overlap_candidates": {
+          "upper_lip/upper_teeth": 0,
+          "lower_lip/lower_teeth": 0,
+          "tongue/upper_teeth": 0,
+          "tongue/lower_teeth": 36,
+          "tongue/cavity": 0
+        },
+        "directional_mesh_travel": {
+          "centre_lip_gap_mm": 3.5898303985595703,
+          "seam_max_mm": 4.322164535522461,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            6.979077278239895e-20,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            6.93335551611588e-20,
+            0.6583002805709839,
+            -1.5936591625213623
+          ],
+          "upper_lip_xyz_mm": [
+            -1.4705093143163595e-08,
+            0.24074982106685638,
+            2.9296109676361084
+          ],
+          "lower_lip_xyz_mm": [
+            0.0,
+            0.882606565952301,
+            -1.3867813348770142
+          ],
+          "tongue_xyz_mm": [
+            1.8606991024619353e-19,
+            0.5739827156066895,
+            -1.3860981464385986
+          ],
+          "tongue_front_y_mm": -92.03567504882812,
+          "cavity_boundary_edges": 32
+        },
+        "regional_triangle_quality": {
+          "samples": 2828,
+          "area_ratio_p05": 0.9498931169509888,
+          "area_ratio_p95": 1.2605648040771484,
+          "reversed_bind_normal_count": 2
+        },
+        "ticks": 26,
+        "local_shape_metrics": {
+          "centre_lip_gap_mm": 3.5898303985595703,
+          "seam_max_mm": 4.322164535522461,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            0.0,
+            0.6583002805709839,
+            -1.5936591625213623
+          ],
+          "upper_lip_xyz_mm": [
+            -1.4705093143163595e-08,
+            0.24074982106685638,
+            2.9296109676361084
+          ],
+          "lower_lip_xyz_mm": [
+            0.0,
+            0.882606565952301,
+            -1.3867813348770142
+          ],
+          "tongue_xyz_mm": [
+            0.0,
+            0.5739827156066895,
+            -1.3860981464385986
+          ],
+          "tongue_front_y_mm": -92.03567504882812,
+          "cavity_boundary_edges": 32
+        },
+        "feedback": {
+          "schema": "mk37.ues2.oral_feedback/1",
+          "revision": 2075,
+          "requested": {
+            "opening": 0.15,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 1.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          },
+          "effective": {
+            "opening": 0.15,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 1.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          }
+        }
+      },
+      {
+        "triangle_overlap_candidates": {
+          "upper_lip/upper_teeth": 0,
+          "lower_lip/lower_teeth": 0,
+          "tongue/upper_teeth": 0,
+          "tongue/lower_teeth": 36,
+          "tongue/cavity": 0
+        },
+        "directional_mesh_travel": {
+          "centre_lip_gap_mm": 5.652266502380371,
+          "seam_max_mm": 5.652266502380371,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            6.979077278239895e-20,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            6.93335551611588e-20,
+            0.6583002805709839,
+            -1.5936591625213623
+          ],
+          "upper_lip_xyz_mm": [
+            -1.4705093143163595e-08,
+            0.24074982106685638,
+            0.5665138959884644
+          ],
+          "lower_lip_xyz_mm": [
+            0.0,
+            0.882606565952301,
+            -3.0706207752227783
+          ],
+          "tongue_xyz_mm": [
+            1.8606991024619353e-19,
+            0.5739827156066895,
+            -1.3860981464385986
+          ],
+          "tongue_front_y_mm": -92.03567504882812,
+          "cavity_boundary_edges": 32
+        },
+        "regional_triangle_quality": {
+          "samples": 2828,
+          "area_ratio_p05": 0.9554014801979065,
+          "area_ratio_p95": 1.1312092542648315,
+          "reversed_bind_normal_count": 2
+        },
+        "ticks": 30,
+        "local_shape_metrics": {
+          "centre_lip_gap_mm": 5.652266502380371,
+          "seam_max_mm": 5.652266502380371,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            0.0,
+            0.6583002805709839,
+            -1.5936591625213623
+          ],
+          "upper_lip_xyz_mm": [
+            -1.4705093143163595e-08,
+            0.24074982106685638,
+            0.5665138959884644
+          ],
+          "lower_lip_xyz_mm": [
+            0.0,
+            0.882606565952301,
+            -3.0706207752227783
+          ],
+          "tongue_xyz_mm": [
+            0.0,
+            0.5739827156066895,
+            -1.3860981464385986
+          ],
+          "tongue_front_y_mm": -92.03567504882812,
+          "cavity_boundary_edges": 32
+        },
+        "feedback": {
+          "schema": "mk37.ues2.oral_feedback/1",
+          "revision": 2105,
+          "requested": {
+            "opening": 0.15,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 1.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          },
+          "effective": {
+            "opening": 0.15,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 1.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          }
+        }
+      }
+    ],
+    "shape": [
+      {
+        "triangle_overlap_candidates": {
+          "upper_lip/upper_teeth": 0,
+          "lower_lip/lower_teeth": 0,
+          "tongue/upper_teeth": 0,
+          "tongue/lower_teeth": 36,
+          "tongue/cavity": 0
+        },
+        "directional_mesh_travel": {
+          "centre_lip_gap_mm": 3.908151865005493,
+          "seam_max_mm": 3.908151865005493,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            6.979077278239895e-20,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            6.931631361526589e-20,
+            0.7763640880584717,
+            -1.9090739488601685
+          ],
+          "upper_lip_xyz_mm": [
+            8.45542871275029e-08,
+            -5.245242595672607,
+            0.6813752055168152
+          ],
+          "lower_lip_xyz_mm": [
+            -8.765388770370919e-08,
+            -4.272057056427002,
+            -1.6622207164764404
+          ],
+          "tongue_xyz_mm": [
+            1.8603182116392488e-19,
+            0.6744028329849243,
+            -1.660331130027771
+          ],
+          "tongue_front_y_mm": -91.90702819824219,
+          "cavity_boundary_edges": 32
+        },
+        "regional_triangle_quality": {
+          "samples": 2828,
+          "area_ratio_p05": 0.7902809977531433,
+          "area_ratio_p95": 1.0744322538375854,
+          "reversed_bind_normal_count": 2
+        },
+        "ticks": 27,
+        "local_shape_metrics": {
+          "centre_lip_gap_mm": 3.908151865005493,
+          "seam_max_mm": 3.908151865005493,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            0.0,
+            0.7763640880584717,
+            -1.9090739488601685
+          ],
+          "upper_lip_xyz_mm": [
+            8.45542871275029e-08,
+            -5.245242595672607,
+            0.6813752055168152
+          ],
+          "lower_lip_xyz_mm": [
+            -8.765388770370919e-08,
+            -4.272057056427002,
+            -1.6622207164764404
+          ],
+          "tongue_xyz_mm": [
+            0.0,
+            0.6744028329849243,
+            -1.660331130027771
+          ],
+          "tongue_front_y_mm": -91.90702819824219,
+          "cavity_boundary_edges": 32
+        },
+        "feedback": {
+          "schema": "mk37.ues2.oral_feedback/1",
+          "revision": 2133,
+          "requested": {
+            "opening": 0.18000000000000002,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.94,
+            "spread": 0.0,
+            "lip_reach": 0.4799999999999999,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          },
+          "effective": {
+            "opening": 0.18000000000000002,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.94,
+            "spread": 0.0,
+            "lip_reach": 0.4799999999999999,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          }
+        }
+      },
+      {
+        "triangle_overlap_candidates": {
+          "upper_lip/upper_teeth": 0,
+          "lower_lip/lower_teeth": 0,
+          "tongue/upper_teeth": 0,
+          "tongue/lower_teeth": 36,
+          "tongue/cavity": 0
+        },
+        "directional_mesh_travel": {
+          "centre_lip_gap_mm": 3.9081549644470215,
+          "seam_max_mm": 3.9081549644470215,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            6.979077278239895e-20,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            6.931631361526589e-20,
+            0.7763640880584717,
+            -1.9090739488601685
+          ],
+          "upper_lip_xyz_mm": [
+            1.3969838619232178e-07,
+            0.2831900417804718,
+            0.6813752055168152
+          ],
+          "lower_lip_xyz_mm": [
+            -6.574042288320925e-08,
+            1.0521498918533325,
+            -1.6622207164764404
+          ],
+          "tongue_xyz_mm": [
+            1.8603182116392488e-19,
+            0.6744028329849243,
+            -1.660331130027771
+          ],
+          "tongue_front_y_mm": -91.90702819824219,
+          "cavity_boundary_edges": 32
+        },
+        "regional_triangle_quality": {
+          "samples": 2828,
+          "area_ratio_p05": 0.9772771596908569,
+          "area_ratio_p95": 1.2058141231536865,
+          "reversed_bind_normal_count": 2
+        },
+        "ticks": 31,
+        "local_shape_metrics": {
+          "centre_lip_gap_mm": 3.9081549644470215,
+          "seam_max_mm": 3.9081549644470215,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            0.0,
+            0.7763640880584717,
+            -1.9090739488601685
+          ],
+          "upper_lip_xyz_mm": [
+            1.3969838619232178e-07,
+            0.2831900417804718,
+            0.6813752055168152
+          ],
+          "lower_lip_xyz_mm": [
+            -6.574042288320925e-08,
+            1.0521498918533325,
+            -1.6622207164764404
+          ],
+          "tongue_xyz_mm": [
+            0.0,
+            0.6744028329849243,
+            -1.660331130027771
+          ],
+          "tongue_front_y_mm": -91.90702819824219,
+          "cavity_boundary_edges": 32
+        },
+        "feedback": {
+          "schema": "mk37.ues2.oral_feedback/1",
+          "revision": 2164,
+          "requested": {
+            "opening": 0.18000000000000002,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 1.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          },
+          "effective": {
+            "opening": 0.18000000000000002,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 1.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          }
+        }
+      },
+      {
+        "triangle_overlap_candidates": {
+          "upper_lip/upper_teeth": 0,
+          "lower_lip/lower_teeth": 0,
+          "tongue/upper_teeth": 0,
+          "tongue/lower_teeth": 36,
+          "tongue/cavity": 0
+        },
+        "directional_mesh_travel": {
+          "centre_lip_gap_mm": 1.1806340217590332,
+          "seam_max_mm": 1.216088056564331,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            6.979077278239895e-20,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            6.942056422184172e-20,
+            0.0,
+            0.0
+          ],
+          "upper_lip_xyz_mm": [
+            7.992683721347061e-20,
+            2.2726902961730957,
+            -0.555573046207428
+          ],
+          "lower_lip_xyz_mm": [
+            5.954896494223974e-20,
+            2.188735008239746,
+            0.39588281512260437
+          ],
+          "tongue_xyz_mm": [
+            1.8626230728679454e-19,
+            0.0,
+            0.0
+          ],
+          "tongue_front_y_mm": -92.74078369140625,
+          "cavity_boundary_edges": 32
+        },
+        "regional_triangle_quality": {
+          "samples": 2828,
+          "area_ratio_p05": 0.8969132304191589,
+          "area_ratio_p95": 1.0,
+          "reversed_bind_normal_count": 0
+        },
+        "ticks": 27,
+        "local_shape_metrics": {
+          "centre_lip_gap_mm": 1.1806340217590332,
+          "seam_max_mm": 1.216088056564331,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "upper_lip_xyz_mm": [
+            0.0,
+            2.2726902961730957,
+            -0.555573046207428
+          ],
+          "lower_lip_xyz_mm": [
+            0.0,
+            2.188735008239746,
+            0.39588281512260437
+          ],
+          "tongue_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tongue_front_y_mm": -92.74078369140625,
+          "cavity_boundary_edges": 32
+        },
+        "feedback": {
+          "schema": "mk37.ues2.oral_feedback/1",
+          "revision": 2191,
+          "requested": {
+            "opening": 0.0,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": -0.35,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.85,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          },
+          "effective": {
+            "opening": 0.0,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": -0.35,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.85,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          }
+        }
+      }
+    ],
+    "corners": [
+      {
+        "triangle_overlap_candidates": {
+          "upper_lip/upper_teeth": 0,
+          "lower_lip/lower_teeth": 0,
+          "tongue/upper_teeth": 0,
+          "tongue/lower_teeth": 36,
+          "tongue/cavity": 0
+        },
+        "directional_mesh_travel": {
+          "centre_lip_gap_mm": 0.6509636044502258,
+          "seam_max_mm": 0.6524936556816101,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            6.979077278239895e-20,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            6.942056422184172e-20,
+            0.0,
+            0.0
+          ],
+          "upper_lip_xyz_mm": [
+            7.994003332918024e-20,
+            0.0,
+            0.48738279938697815
+          ],
+          "lower_lip_xyz_mm": [
+            5.952120269293093e-20,
+            0.0,
+            0.5903917551040649
+          ],
+          "tongue_xyz_mm": [
+            1.8626230728679454e-19,
+            0.0,
+            0.0
+          ],
+          "tongue_front_y_mm": -92.74078369140625,
+          "cavity_boundary_edges": 32
+        },
+        "regional_triangle_quality": {
+          "samples": 2828,
+          "area_ratio_p05": 0.9971562027931213,
+          "area_ratio_p95": 1.0109394788742065,
+          "reversed_bind_normal_count": 0
+        },
+        "ticks": 26,
+        "local_shape_metrics": {
+          "centre_lip_gap_mm": 0.6509636044502258,
+          "seam_max_mm": 0.6524936556816101,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "upper_lip_xyz_mm": [
+            0.0,
+            0.0,
+            0.48738279938697815
+          ],
+          "lower_lip_xyz_mm": [
+            0.0,
+            0.0,
+            0.5903917551040649
+          ],
+          "tongue_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tongue_front_y_mm": -92.74078369140625,
+          "cavity_boundary_edges": 32
+        },
+        "feedback": {
+          "schema": "mk37.ues2.oral_feedback/1",
+          "revision": 2218,
+          "requested": {
+            "opening": 0.0,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 1.0,
+            "right_corner": -0.2,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          },
+          "effective": {
+            "opening": 0.0,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 1.0,
+            "right_corner": -0.2,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          }
+        }
+      },
+      {
+        "triangle_overlap_candidates": {
+          "upper_lip/upper_teeth": 0,
+          "lower_lip/lower_teeth": 0,
+          "tongue/upper_teeth": 0,
+          "tongue/lower_teeth": 36,
+          "tongue/cavity": 0
+        },
+        "directional_mesh_travel": {
+          "centre_lip_gap_mm": 0.6509636044502258,
+          "seam_max_mm": 0.6524936556816101,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            6.979077278239895e-20,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            6.942056422184172e-20,
+            0.0,
+            0.0
+          ],
+          "upper_lip_xyz_mm": [
+            7.994003332918024e-20,
+            0.0,
+            0.48738279938697815
+          ],
+          "lower_lip_xyz_mm": [
+            5.952120269293093e-20,
+            0.0,
+            0.5903917551040649
+          ],
+          "tongue_xyz_mm": [
+            1.8626230728679454e-19,
+            0.0,
+            0.0
+          ],
+          "tongue_front_y_mm": -92.74078369140625,
+          "cavity_boundary_edges": 32
+        },
+        "regional_triangle_quality": {
+          "samples": 2828,
+          "area_ratio_p05": 0.9971562623977661,
+          "area_ratio_p95": 1.0109400749206543,
+          "reversed_bind_normal_count": 0
+        },
+        "ticks": 36,
+        "local_shape_metrics": {
+          "centre_lip_gap_mm": 0.6509636044502258,
+          "seam_max_mm": 0.6524936556816101,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "upper_lip_xyz_mm": [
+            0.0,
+            0.0,
+            0.48738279938697815
+          ],
+          "lower_lip_xyz_mm": [
+            0.0,
+            0.0,
+            0.5903917551040649
+          ],
+          "tongue_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tongue_front_y_mm": -92.74078369140625,
+          "cavity_boundary_edges": 32
+        },
+        "feedback": {
+          "schema": "mk37.ues2.oral_feedback/1",
+          "revision": 2254,
+          "requested": {
+            "opening": 0.0,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": -0.2,
+            "right_corner": 1.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          },
+          "effective": {
+            "opening": 0.0,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": -0.2,
+            "right_corner": 1.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          }
+        }
+      }
+    ],
+    "tongue": [
+      {
+        "triangle_overlap_candidates": {
+          "upper_lip/upper_teeth": 0,
+          "lower_lip/lower_teeth": 0,
+          "tongue/upper_teeth": 0,
+          "tongue/lower_teeth": 0,
+          "tongue/cavity": 0
+        },
+        "directional_mesh_travel": {
+          "centre_lip_gap_mm": 15.58552074432373,
+          "seam_max_mm": 15.58552074432373,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            6.979077278239895e-20,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            6.902731092640664e-20,
+            2.6198689937591553,
+            -7.186588287353516
+          ],
+          "upper_lip_xyz_mm": [
+            -2.4508490792385373e-09,
+            0.9707132577896118,
+            2.764099597930908
+          ],
+          "lower_lip_xyz_mm": [
+            -2.739183990740912e-08,
+            3.920652389526367,
+            -6.324344158172607
+          ],
+          "tongue_xyz_mm": [
+            1.8560924819318392e-19,
+            3.8599977493286133,
+            -4.9327569007873535
+          ],
+          "tongue_front_y_mm": -87.00043487548828,
+          "cavity_boundary_edges": 32
+        },
+        "regional_triangle_quality": {
+          "samples": 2828,
+          "area_ratio_p05": 0.7894861102104187,
+          "area_ratio_p95": 1.246405005455017,
+          "reversed_bind_normal_count": 4
+        },
+        "ticks": 26,
+        "local_shape_metrics": {
+          "centre_lip_gap_mm": 15.58552074432373,
+          "seam_max_mm": 15.58552074432373,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            0.0,
+            2.6198689937591553,
+            -7.186588287353516
+          ],
+          "upper_lip_xyz_mm": [
+            -2.4508490792385373e-09,
+            0.9707132577896118,
+            2.764099597930908
+          ],
+          "lower_lip_xyz_mm": [
+            -2.739183990740912e-08,
+            3.920652389526367,
+            -6.324344158172607
+          ],
+          "tongue_xyz_mm": [
+            0.0,
+            3.8599977493286133,
+            -4.9327569007873535
+          ],
+          "tongue_front_y_mm": -87.00043487548828,
+          "cavity_boundary_edges": 32
+        },
+        "feedback": {
+          "schema": "mk37.ues2.oral_feedback/1",
+          "revision": 2281,
+          "requested": {
+            "opening": 0.7,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": -0.7999999999999999,
+            "tip": 0.5999999999999999,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          },
+          "effective": {
+            "opening": 0.7,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": -0.7999999999999999,
+            "tip": 0.5999999999999999,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          }
+        }
+      },
+      {
+        "triangle_overlap_candidates": {
+          "upper_lip/upper_teeth": 0,
+          "lower_lip/lower_teeth": 0,
+          "tongue/upper_teeth": 0,
+          "tongue/lower_teeth": 82,
+          "tongue/cavity": 4
+        },
+        "directional_mesh_travel": {
+          "centre_lip_gap_mm": 17.162151336669922,
+          "seam_max_mm": 17.162151336669922,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            6.979077278239895e-20,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            6.898990685308276e-20,
+            2.856396436691284,
+            -7.86787748336792
+          ],
+          "upper_lip_xyz_mm": [
+            -3.6762732857908986e-09,
+            1.0650057792663574,
+            3.0589141845703125
+          ],
+          "lower_lip_xyz_mm": [
+            2.739183990740912e-09,
+            4.306858062744141,
+            -6.934440612792969
+          ],
+          "tongue_xyz_mm": [
+            -1.0495741367340088,
+            -15.225249290466309,
+            -5.585488796234131
+          ],
+          "tongue_front_y_mm": -104.48587036132812,
+          "cavity_boundary_edges": 32
+        },
+        "regional_triangle_quality": {
+          "samples": 2828,
+          "area_ratio_p05": 0.6946173310279846,
+          "area_ratio_p95": 1.2749544382095337,
+          "reversed_bind_normal_count": 6
+        },
+        "ticks": 40,
+        "local_shape_metrics": {
+          "centre_lip_gap_mm": 17.162151336669922,
+          "seam_max_mm": 17.162151336669922,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            0.0,
+            2.856396436691284,
+            -7.86787748336792
+          ],
+          "upper_lip_xyz_mm": [
+            -3.6762732857908986e-09,
+            1.0650057792663574,
+            3.0589141845703125
+          ],
+          "lower_lip_xyz_mm": [
+            2.739183990740912e-09,
+            4.306858062744141,
+            -6.934440612792969
+          ],
+          "tongue_xyz_mm": [
+            -1.0495741367340088,
+            -15.225249290466309,
+            -5.585488796234131
+          ],
+          "tongue_front_y_mm": -104.48587036132812,
+          "cavity_boundary_edges": 32
+        },
+        "feedback": {
+          "schema": "mk37.ues2.oral_feedback/1",
+          "revision": 2321,
+          "requested": {
+            "opening": 0.77,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.9,
+            "tip": 0.15,
+            "tongue_side": -0.6,
+            "body": 0.3000000000000001,
+            "curl": 0.24000000000000005
+          },
+          "effective": {
+            "opening": 0.77,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.9,
+            "tip": 0.15,
+            "tongue_side": -0.6,
+            "body": 0.3000000000000001,
+            "curl": 0.24000000000000005
+          }
+        }
+      }
+    ],
+    "speech": [
+      {
+        "triangle_overlap_candidates": {
+          "upper_lip/upper_teeth": 0,
+          "lower_lip/lower_teeth": 0,
+          "tongue/upper_teeth": 0,
+          "tongue/lower_teeth": 36,
+          "tongue/cavity": 0
+        },
+        "directional_mesh_travel": {
+          "centre_lip_gap_mm": 15.070080757141113,
+          "seam_max_mm": 15.070080757141113,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            6.979077278239895e-20,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            6.905425245745144e-20,
+            2.450348138809204,
+            -6.6955156326293945
+          ],
+          "upper_lip_xyz_mm": [
+            -9.80339631695415e-09,
+            0.904163658618927,
+            2.555757999420166
+          ],
+          "lower_lip_xyz_mm": [
+            -1.9174288823364805e-08,
+            3.645441770553589,
+            -6.306850433349609
+          ],
+          "tongue_xyz_mm": [
+            1.854536736145386e-19,
+            2.038698434829712,
+            -5.817085266113281
+          ],
+          "tongue_front_y_mm": -90.0141372680664,
+          "cavity_boundary_edges": 32
+        },
+        "regional_triangle_quality": {
+          "samples": 2828,
+          "area_ratio_p05": 0.8101702928543091,
+          "area_ratio_p95": 1.2326269149780273,
+          "reversed_bind_normal_count": 4
+        },
+        "ticks": 20,
+        "local_shape_metrics": {
+          "centre_lip_gap_mm": 15.070080757141113,
+          "seam_max_mm": 15.070080757141113,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            0.0,
+            2.450348138809204,
+            -6.6955156326293945
+          ],
+          "upper_lip_xyz_mm": [
+            -9.80339631695415e-09,
+            0.904163658618927,
+            2.555757999420166
+          ],
+          "lower_lip_xyz_mm": [
+            -1.9174288823364805e-08,
+            3.645441770553589,
+            -6.306850433349609
+          ],
+          "tongue_xyz_mm": [
+            0.0,
+            2.038698434829712,
+            -5.817085266113281
+          ],
+          "tongue_front_y_mm": -90.0141372680664,
+          "cavity_boundary_edges": 32
+        },
+        "feedback": {
+          "schema": "mk37.ues2.oral_feedback/1",
+          "revision": 2342,
+          "requested": {
+            "opening": 0.65,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.25,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          },
+          "effective": {
+            "opening": 0.65,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.25,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          }
+        }
+      },
+      {
+        "triangle_overlap_candidates": {
+          "upper_lip/upper_teeth": 0,
+          "lower_lip/lower_teeth": 0,
+          "tongue/upper_teeth": 0,
+          "tongue/lower_teeth": 36,
+          "tongue/cavity": 0
+        },
+        "directional_mesh_travel": {
+          "centre_lip_gap_mm": 5.580475807189941,
+          "seam_max_mm": 5.580475807189941,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            6.979077278239895e-20,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            6.927632460252778e-20,
+            1.0430924892425537,
+            -2.640624523162842
+          ],
+          "upper_lip_xyz_mm": [
+            -3.4311884888893474e-08,
+            0.3791760504245758,
+            1.6840471029281616
+          ],
+          "lower_lip_xyz_mm": [
+            5.478367981481824e-09,
+            1.4438406229019165,
+            -2.3023183345794678
+          ],
+          "tongue_xyz_mm": [
+            1.8594348085944363e-19,
+            0.8989577293395996,
+            -2.296205759048462
+          ],
+          "tongue_front_y_mm": -91.61399841308594,
+          "cavity_boundary_edges": 32
+        },
+        "regional_triangle_quality": {
+          "samples": 2828,
+          "area_ratio_p05": 0.9479532837867737,
+          "area_ratio_p95": 1.2133249044418335,
+          "reversed_bind_normal_count": 2
+        },
+        "ticks": 20,
+        "local_shape_metrics": {
+          "centre_lip_gap_mm": 5.580475807189941,
+          "seam_max_mm": 5.580475807189941,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            0.0,
+            1.0430924892425537,
+            -2.640624523162842
+          ],
+          "upper_lip_xyz_mm": [
+            -3.4311884888893474e-08,
+            0.3791760504245758,
+            1.6840471029281616
+          ],
+          "lower_lip_xyz_mm": [
+            5.478367981481824e-09,
+            1.4438406229019165,
+            -2.3023183345794678
+          ],
+          "tongue_xyz_mm": [
+            0.0,
+            0.8989577293395996,
+            -2.296205759048462
+          ],
+          "tongue_front_y_mm": -91.61399841308594,
+          "cavity_boundary_edges": 32
+        },
+        "feedback": {
+          "schema": "mk37.ues2.oral_feedback/1",
+          "revision": 2362,
+          "requested": {
+            "opening": 0.25,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.3100000000000001,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.65,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          },
+          "effective": {
+            "opening": 0.25,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.3100000000000001,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.65,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          }
+        }
+      },
+      {
+        "triangle_overlap_candidates": {
+          "upper_lip/upper_teeth": 0,
+          "lower_lip/lower_teeth": 0,
+          "tongue/upper_teeth": 0,
+          "tongue/lower_teeth": 36,
+          "tongue/cavity": 0
+        },
+        "directional_mesh_travel": {
+          "centre_lip_gap_mm": 6.814495086669922,
+          "seam_max_mm": 6.814495086669922,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            6.979077278239895e-20,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            6.924230679983654e-20,
+            1.2643043994903564,
+            -3.2626559734344482
+          ],
+          "upper_lip_xyz_mm": [
+            -1.1273904476638563e-07,
+            -4.018038749694824,
+            1.1854058504104614
+          ],
+          "lower_lip_xyz_mm": [
+            -9.039307258262852e-08,
+            -2.5352842807769775,
+            -2.848043203353882
+          ],
+          "tongue_xyz_mm": [
+            1.8586837544476323e-19,
+            1.082909345626831,
+            -2.836728811264038
+          ],
+          "tongue_front_y_mm": -91.36848449707031,
+          "cavity_boundary_edges": 32
+        },
+        "regional_triangle_quality": {
+          "samples": 2828,
+          "area_ratio_p05": 0.8120787739753723,
+          "area_ratio_p95": 1.0907752513885498,
+          "reversed_bind_normal_count": 4
+        },
+        "ticks": 23,
+        "local_shape_metrics": {
+          "centre_lip_gap_mm": 6.814495086669922,
+          "seam_max_mm": 6.814495086669922,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            0.0,
+            1.2643043994903564,
+            -3.2626559734344482
+          ],
+          "upper_lip_xyz_mm": [
+            -1.1273904476638563e-07,
+            -4.018038749694824,
+            1.1854058504104614
+          ],
+          "lower_lip_xyz_mm": [
+            -9.039307258262852e-08,
+            -2.5352842807769775,
+            -2.848043203353882
+          ],
+          "tongue_xyz_mm": [
+            0.0,
+            1.082909345626831,
+            -2.836728811264038
+          ],
+          "tongue_front_y_mm": -91.36848449707031,
+          "cavity_boundary_edges": 32
+        },
+        "feedback": {
+          "schema": "mk37.ues2.oral_feedback/1",
+          "revision": 2385,
+          "requested": {
+            "opening": 0.3100000000000001,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.8,
+            "spread": 0.0,
+            "lip_reach": 0.3499999999999999,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          },
+          "effective": {
+            "opening": 0.3100000000000001,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.8,
+            "spread": 0.0,
+            "lip_reach": 0.3499999999999999,
+            "left_corner": 0.0,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          }
+        }
+      }
+    ],
+    "face": [
+      {
+        "triangle_overlap_candidates": {
+          "upper_lip/upper_teeth": 0,
+          "lower_lip/lower_teeth": 0,
+          "tongue/upper_teeth": 0,
+          "tongue/lower_teeth": 36,
+          "tongue/cavity": 0
+        },
+        "directional_mesh_travel": {
+          "centre_lip_gap_mm": 8.835256576538086,
+          "seam_max_mm": 8.835256576538086,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            6.979077278239895e-20,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            6.919172599784863e-20,
+            1.587007999420166,
+            -4.18678617477417
+          ],
+          "upper_lip_xyz_mm": [
+            -2.083221595228224e-08,
+            -0.5907484292984009,
+            1.9061026573181152
+          ],
+          "lower_lip_xyz_mm": [
+            -3.834857764672961e-08,
+            1.1477954387664795,
+            -3.2185850143432617
+          ],
+          "tongue_xyz_mm": [
+            1.8575677068555392e-19,
+            1.3478081226348877,
+            -3.639493942260742
+          ],
+          "tongue_front_y_mm": -91.00627136230469,
+          "cavity_boundary_edges": 32
+        },
+        "regional_triangle_quality": {
+          "samples": 2828,
+          "area_ratio_p05": 0.7945061326026917,
+          "area_ratio_p95": 1.2677769660949707,
+          "reversed_bind_normal_count": 4
+        },
+        "ticks": 23,
+        "local_shape_metrics": {
+          "centre_lip_gap_mm": 8.835162866457889,
+          "seam_max_mm": 8.835162866457889,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            0.0,
+            1.5870083686318992,
+            -4.186789164025865
+          ],
+          "upper_lip_xyz_mm": [
+            -5.959228005521453e-09,
+            -0.590748544224606,
+            1.9061066352061256
+          ],
+          "lower_lip_xyz_mm": [
+            -2.682738995208747e-08,
+            1.1477957932332115,
+            -3.2185855558757384
+          ],
+          "tongue_xyz_mm": [
+            0.0,
+            1.3478079458989036,
+            -3.639503029683533
+          ],
+          "tongue_front_y_mm": -91.0062750667457,
+          "cavity_boundary_edges": 32
+        },
+        "feedback": {
+          "schema": "mk37.ues2.oral_feedback/1",
+          "revision": 2409,
+          "requested": {
+            "opening": 0.4,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.3000000000000001,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.6,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          },
+          "effective": {
+            "opening": 0.4,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.3000000000000001,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.6,
+            "right_corner": 0.0,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          }
+        }
+      }
+    ],
+    "head": [
+      {
+        "triangle_overlap_candidates": {
+          "upper_lip/upper_teeth": 0,
+          "lower_lip/lower_teeth": 0,
+          "tongue/upper_teeth": 0,
+          "tongue/lower_teeth": 37,
+          "tongue/cavity": 0
+        },
+        "directional_mesh_travel": {
+          "centre_lip_gap_mm": 9.284655570983887,
+          "seam_max_mm": 9.284655570983887,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            21.1258487701416,
+            6.649012565612793,
+            8.500670433044434
+          ],
+          "lower_teeth_xyz_mm": [
+            20.407806396484375,
+            6.885200023651123,
+            3.833753824234009
+          ],
+          "upper_lip_xyz_mm": [
+            24.750341415405273,
+            7.4877519607543945,
+            12.157800674438477
+          ],
+          "lower_lip_xyz_mm": [
+            23.36646270751953,
+            8.287348747253418,
+            6.199285507202148
+          ],
+          "tongue_xyz_mm": [
+            18.753490447998047,
+            6.74075984954834,
+            3.6661088466644287
+          ],
+          "tongue_front_y_mm": -85.54840850830078,
+          "cavity_boundary_edges": 32
+        },
+        "regional_triangle_quality": {
+          "samples": 2828,
+          "area_ratio_p05": 0.8711706399917603,
+          "area_ratio_p95": 1.142516016960144,
+          "reversed_bind_normal_count": 3
+        },
+        "ticks": 26,
+        "local_shape_metrics": {
+          "centre_lip_gap_mm": 9.284659385681152,
+          "seam_max_mm": 9.284659385681152,
+          "seam_pair_count": 12,
+          "upper_teeth_xyz_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "lower_teeth_xyz_mm": [
+            0.0,
+            1.6575673818588257,
+            -4.390686511993408
+          ],
+          "upper_lip_xyz_mm": [
+            -2.941018628632719e-08,
+            0.6032872796058655,
+            2.0466692447662354
+          ],
+          "lower_lip_xyz_mm": [
+            -2.739183990740912e-09,
+            2.382559061050415,
+            -3.324655771255493
+          ],
+          "tongue_xyz_mm": [
+            0.0,
+            1.4052131175994873,
+            -3.816567897796631
+          ],
+          "tongue_front_y_mm": -90.92643737792969,
+          "cavity_boundary_edges": 32
+        },
+        "feedback": {
+          "schema": "mk37.ues2.oral_feedback/1",
+          "revision": 2436,
+          "requested": {
+            "opening": 0.4200000000000001,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.7,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          },
+          "effective": {
+            "opening": 0.4200000000000001,
+            "glide": 0.0,
+            "lateral": 0.0,
+            "upper_lift": 0.0,
+            "lower_drop": 0.0,
+            "seal": 0.0,
+            "rounding": 0.0,
+            "spread": 0.0,
+            "lip_reach": 0.0,
+            "left_corner": 0.0,
+            "right_corner": 0.7,
+            "press": 0.0,
+            "extension": 0.0,
+            "tip": 0.0,
+            "tongue_side": 0.0,
+            "body": 0.0,
+            "curl": 0.0
+          }
+        }
+      }
+    ],
+    "mixed-1": {
+      "triangle_overlap_candidates": {
+        "upper_lip/upper_teeth": 0,
+        "lower_lip/lower_teeth": 0,
+        "tongue/upper_teeth": 0,
+        "tongue/lower_teeth": 88,
+        "tongue/cavity": 0
+      },
+      "directional_mesh_travel": {
+        "centre_lip_gap_mm": 15.77375316619873,
+        "seam_max_mm": 15.77375316619873,
+        "seam_pair_count": 12,
+        "upper_teeth_xyz_mm": [
+          6.979077278239895e-20,
+          0.0,
+          0.0
+        ],
+        "lower_teeth_xyz_mm": [
+          -0.30655041337013245,
+          2.0240237712860107,
+          -7.2041015625
+        ],
+        "upper_lip_xyz_mm": [
+          -0.07655365020036697,
+          -1.9847601652145386,
+          3.430955171585083
+        ],
+        "lower_lip_xyz_mm": [
+          -0.11006257683038712,
+          1.0183783769607544,
+          -6.665677070617676
+        ],
+        "tongue_xyz_mm": [
+          0.17669951915740967,
+          0.3346611559391022,
+          -6.985419750213623
+        ],
+        "tongue_front_y_mm": -91.29036712646484,
+        "cavity_boundary_edges": 32
+      },
+      "regional_triangle_quality": {
+        "samples": 2828,
+        "area_ratio_p05": 0.7304238080978394,
+        "area_ratio_p95": 1.1986443996429443,
+        "reversed_bind_normal_count": 8
+      }
+    },
+    "mixed-2": {
+      "triangle_overlap_candidates": {
+        "upper_lip/upper_teeth": 0,
+        "lower_lip/lower_teeth": 0,
+        "tongue/upper_teeth": 0,
+        "tongue/lower_teeth": 94,
+        "tongue/cavity": 0
+      },
+      "directional_mesh_travel": {
+        "centre_lip_gap_mm": 15.741430282592773,
+        "seam_max_mm": 15.741430282592773,
+        "seam_pair_count": 12,
+        "upper_teeth_xyz_mm": [
+          6.979077278239895e-20,
+          0.0,
+          0.0
+        ],
+        "lower_teeth_xyz_mm": [
+          -0.2626752257347107,
+          1.089613676071167,
+          -7.205322265625
+        ],
+        "upper_lip_xyz_mm": [
+          -0.06559804081916809,
+          -2.4394493103027344,
+          3.426464080810547
+        ],
+        "lower_lip_xyz_mm": [
+          -0.09431109577417374,
+          0.48237529397010803,
+          -6.340869903564453
+        ],
+        "tongue_xyz_mm": [
+          0.05460601672530174,
+          -2.6265225410461426,
+          -5.953437328338623
+        ],
+        "tongue_front_y_mm": -94.21312713623047,
+        "cavity_boundary_edges": 32
+      },
+      "regional_triangle_quality": {
+        "samples": 2828,
+        "area_ratio_p05": 0.7325376868247986,
+        "area_ratio_p95": 1.2023600339889526,
+        "reversed_bind_normal_count": 7
+      }
+    },
+    "mixed-3": {
+      "triangle_overlap_candidates": {
+        "upper_lip/upper_teeth": 0,
+        "lower_lip/lower_teeth": 0,
+        "tongue/upper_teeth": 0,
+        "tongue/lower_teeth": 100,
+        "tongue/cavity": 29
+      },
+      "directional_mesh_travel": {
+        "centre_lip_gap_mm": 6.877867698669434,
+        "seam_max_mm": 6.877867698669434,
+        "seam_pair_count": 12,
+        "upper_teeth_xyz_mm": [
+          6.979077278239895e-20,
+          0.0,
+          0.0
+        ],
+        "lower_teeth_xyz_mm": [
+          -0.010043672285974026,
+          1.4705243110656738,
+          -3.316826820373535
+        ],
+        "upper_lip_xyz_mm": [
+          -0.002307906746864319,
+          -1.943905234336853,
+          0.2767236828804016
+        ],
+        "lower_lip_xyz_mm": [
+          -0.0034092816058546305,
+          -0.49569910764694214,
+          -3.6008260250091553
+        ],
+        "tongue_xyz_mm": [
+          -0.48217758536338806,
+          -7.470393180847168,
+          -3.237748861312866
+        ],
+        "tongue_front_y_mm": -98.31948852539062,
+        "cavity_boundary_edges": 32
+      },
+      "regional_triangle_quality": {
+        "samples": 2828,
+        "area_ratio_p05": 0.8090560436248779,
+        "area_ratio_p95": 1.0862685441970825,
+        "reversed_bind_normal_count": 4
+      }
+    },
+    "mixed-4": {
+      "triangle_overlap_candidates": {
+        "upper_lip/upper_teeth": 0,
+        "lower_lip/lower_teeth": 0,
+        "tongue/upper_teeth": 0,
+        "tongue/lower_teeth": 101,
+        "tongue/cavity": 0
+      },
+      "directional_mesh_travel": {
+        "centre_lip_gap_mm": 9.548150062561035,
+        "seam_max_mm": 9.548150062561035,
+        "seam_pair_count": 12,
+        "upper_teeth_xyz_mm": [
+          6.979077278239895e-20,
+          0.0,
+          0.0
+        ],
+        "lower_teeth_xyz_mm": [
+          -0.5395420789718628,
+          1.9116312265396118,
+          -4.562524795532227
+        ],
+        "upper_lip_xyz_mm": [
+          -0.12733252346515656,
+          -1.083187222480774,
+          1.4834579229354858
+        ],
+        "lower_lip_xyz_mm": [
+          -0.18645204603672028,
+          0.8505164980888367,
+          -3.3326919078826904
+        ],
+        "tongue_xyz_mm": [
+          0.24044305086135864,
+          -3.3860347270965576,
+          -3.8419768810272217
+        ],
+        "tongue_front_y_mm": -94.8189697265625,
+        "cavity_boundary_edges": 32
+      },
+      "regional_triangle_quality": {
+        "samples": 2828,
+        "area_ratio_p05": 0.8311752676963806,
+        "area_ratio_p95": 1.1216273307800293,
+        "reversed_bind_normal_count": 4
+      }
+    }
+  },
+  "timing_ms_motor_and_native_update": {
+    "p50": 8.704049996595131,
+    "p95": 11.210524998023175,
+    "max": 39.72049999720184
+  },
+  "ticks": 2614,
+  "inherited_composition_exact": [
+    "face",
+    "head"
+  ],
+  "exact_neutral_reset": true
+}

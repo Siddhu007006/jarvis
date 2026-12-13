@@ -1,0 +1,2287 @@
+{
+  "findings": {
+    "collision": 48,
+    "deformation": 189,
+    "target/contact": 16
+  },
+  "supporting_arm_flags": 116,
+  "failures": [
+    {
+      "id": "shoulders.L.depression",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 17.3 mm",
+      "witness_frame": 47,
+      "witness_joint": "left arm/clothing",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "shoulders.L.flexion",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 5.4 mm",
+      "witness_frame": 143,
+      "witness_joint": "left arm/body",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "shoulders.L.adduction",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 20.7 mm",
+      "witness_frame": 239,
+      "witness_joint": "left arm/clothing",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "shoulders.L.internal_rotation",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 271,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "shoulders.L.external_rotation",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 303,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "shoulders.L.overhead_reach",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 15.6 mm",
+      "witness_frame": 399,
+      "witness_joint": "left arm/body",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "shoulders.L.across-body_reach",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 3.4 mm",
+      "witness_frame": 527,
+      "witness_joint": "left arm/clothing",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "shoulders.L.behind-torso_reach",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 18.2 mm",
+      "witness_frame": 559,
+      "witness_joint": "left arm/clothing",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "shoulders.R.depression",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 8.0 mm",
+      "witness_frame": 695,
+      "witness_joint": "right arm/clothing",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "shoulders.R.flexion",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 5.4 mm",
+      "witness_frame": 791,
+      "witness_joint": "right arm/body",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "shoulders.R.adduction",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 17.1 mm",
+      "witness_frame": 887,
+      "witness_joint": "right arm/body",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "shoulders.R.internal_rotation",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 919,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "shoulders.R.external_rotation",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 951,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "shoulders.R.overhead_reach",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 15.6 mm",
+      "witness_frame": 1047,
+      "witness_joint": "right arm/body",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "shoulders.R.across-body_reach",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 3.3 mm",
+      "witness_frame": 1175,
+      "witness_joint": "right arm/clothing",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "shoulders.R.behind-torso_reach",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 10.2 mm",
+      "witness_frame": 1207,
+      "witness_joint": "right arm/body",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "shoulders.B.bilateral_overhead",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 12.9 mm",
+      "witness_frame": 1311,
+      "witness_joint": "right arm/clothing",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "forearms.L.elbow_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 1391,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "forearms.L.pronation_at_elbow_95_degrees",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 1743,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "forearms.L.supination_at_elbow_95_degrees",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 1791,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "forearms.L.pronation_at_elbow_120_degrees",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 1839,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "forearms.L.supination_at_elbow_120_degrees",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 1887,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "forearms.L.distributed_twist_helper",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 1935,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "forearms.L.shoulder_elbow_and_forearm_combination",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 1983,
+      "witness_joint": "arm_Lower_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "forearms.R.elbow_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 2031,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "forearms.R.pronation_at_elbow_95_degrees",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 2383,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "forearms.R.supination_at_elbow_95_degrees",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 2431,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "forearms.R.pronation_at_elbow_120_degrees",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 2479,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "forearms.R.supination_at_elbow_120_degrees",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 2527,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "forearms.R.distributed_twist_helper",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 2575,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "forearms.R.shoulder_elbow_and_forearm_combination",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 2623,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "wrists.L.wrist_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 2655,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "wrists.L.wrist_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 2687,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "wrists.L.radial_deviation",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 2719,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "wrists.L.ulnar_deviation",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 2751,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "wrists.L.wrist_with_curled_fingers",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 2783,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "wrists.L.wrist_with_partly_curled_fingers",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 2815,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "wrists.L.wrist_with_extended_fingers",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 2847,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "wrists.L.wrist_with_forearm_rotation",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 2879,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "wrists.L.wrist_circumduction",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 2975,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "wrists.R.wrist_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3007,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "wrists.R.wrist_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3039,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "wrists.R.radial_deviation",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3071,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "wrists.R.ulnar_deviation",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3103,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "wrists.R.wrist_with_curled_fingers",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3135,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "wrists.R.wrist_with_partly_curled_fingers",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3167,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "wrists.R.wrist_with_extended_fingers",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3199,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "wrists.R.wrist_with_forearm_rotation",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3231,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "wrists.R.wrist_circumduction",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3327,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.thumb_cmc_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3367,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.thumb_cmc_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3407,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.thumb_mcp_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3447,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.thumb_mcp_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3487,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.thumb_ip_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3527,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "left_fingers.L.thumb_ip_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3567,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.thumb_curl_and_straighten",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3607,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.thumb_spread_and_close",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3663,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.index_mcp_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3703,
+      "witness_joint": "index1_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "left_fingers.L.index_mcp_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3743,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.index_pip_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3783,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.index_pip_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3823,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.index_dip_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3863,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.index_dip_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3903,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.index_curl_and_straighten",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3943,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.index_spread_and_close",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 3999,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.middle_mcp_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 4039,
+      "witness_joint": "ring1_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "left_fingers.L.middle_mcp_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 4079,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.middle_pip_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 4119,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.middle_pip_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 4159,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.middle_dip_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 4199,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.middle_dip_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 4239,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.middle_curl_and_straighten",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 4279,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "left_fingers.L.middle_spread_and_close",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 4335,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.ring_mcp_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 4375,
+      "witness_joint": "ring1_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.ring_mcp_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 4415,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.ring_pip_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 4455,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.ring_pip_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 4495,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.ring_dip_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 4535,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.ring_dip_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 4575,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.ring_curl_and_straighten",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 4615,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.ring_spread_and_close",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 4671,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.little_mcp_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 4711,
+      "witness_joint": "little1_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "left_fingers.L.little_mcp_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 4751,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.little_pip_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 4791,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.little_pip_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 4831,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.little_dip_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 4871,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.little_dip_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 4911,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.little_curl_and_straighten",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 4951,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.little_spread_and_close",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 5007,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.sequential_curling",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 5063,
+      "witness_joint": "middle1_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "left_fingers.L.simultaneous_curling",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 3.5 mm",
+      "witness_frame": 5111,
+      "witness_joint": "L index / middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "left_fingers.L.tendon-coupled_ring_and_little_curl",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 5159,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.thumb_opposition_and_reposition",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 5207,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.thumb_circumduction",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 5271,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.palm_cup_via_mcps",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 5351,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "left_fingers.L.thumb_contact_with_index",
+      "finding": "target/contact",
+      "reason": "Endpoint pad gap 21.4 mm exceeds 5 mm diagnostic proximity",
+      "witness_frame": 5383,
+      "witness_joint": "L:thumb:index",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "left_fingers.L.thumb_contact_with_middle",
+      "finding": "target/contact",
+      "reason": "Endpoint pad gap 33.9 mm exceeds 5 mm diagnostic proximity",
+      "witness_frame": 5415,
+      "witness_joint": "L:thumb:middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "left_fingers.L.thumb_contact_with_ring",
+      "finding": "target/contact",
+      "reason": "Endpoint pad gap 43.1 mm exceeds 5 mm diagnostic proximity",
+      "witness_frame": 5447,
+      "witness_joint": "L:thumb:ring",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "left_fingers.L.thumb_contact_with_little",
+      "finding": "target/contact",
+      "reason": "Endpoint pad gap 56.7 mm exceeds 5 mm diagnostic proximity",
+      "witness_frame": 5479,
+      "witness_joint": "L:thumb:little",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "left_fingers.L.independent_wrist_and_partial_finger_curl",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 5519,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.thumb_cmc_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 5559,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.thumb_cmc_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 5599,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.thumb_mcp_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 5639,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.thumb_mcp_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 5679,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.thumb_ip_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 5719,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "right_fingers.R.thumb_ip_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 5759,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.thumb_curl_and_straighten",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 5799,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.thumb_spread_and_close",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 5855,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.index_mcp_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 5895,
+      "witness_joint": "index1_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "right_fingers.R.index_mcp_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 5935,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.index_pip_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 5975,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.index_pip_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6015,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.index_dip_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6055,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.index_dip_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6095,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.index_curl_and_straighten",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6135,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.index_spread_and_close",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6191,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.middle_mcp_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6231,
+      "witness_joint": "ring1_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "right_fingers.R.middle_mcp_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6271,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.middle_pip_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6311,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.middle_pip_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6351,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.middle_dip_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6391,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.middle_dip_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6431,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.middle_curl_and_straighten",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6471,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "right_fingers.R.middle_spread_and_close",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6527,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.ring_mcp_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6567,
+      "witness_joint": "ring1_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.ring_mcp_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6607,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.ring_pip_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6647,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.ring_pip_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6687,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.ring_dip_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6727,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.ring_dip_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6767,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.ring_curl_and_straighten",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6807,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.ring_spread_and_close",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6863,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.little_mcp_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6903,
+      "witness_joint": "little1_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "right_fingers.R.little_mcp_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6943,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.little_pip_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 6983,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.little_pip_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 7023,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.little_dip_flexion",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 7063,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.little_dip_extension",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 7103,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.little_curl_and_straighten",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 7143,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.little_spread_and_close",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 7199,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.sequential_curling",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 7255,
+      "witness_joint": "middle1_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "right_fingers.R.simultaneous_curling",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 3.5 mm",
+      "witness_frame": 7303,
+      "witness_joint": "R index / middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "right_fingers.R.tendon-coupled_ring_and_little_curl",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 7351,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.thumb_opposition_and_reposition",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 7399,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.thumb_circumduction",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 7463,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.palm_cup_via_mcps",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 7543,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "right_fingers.R.thumb_contact_with_index",
+      "finding": "target/contact",
+      "reason": "Endpoint pad gap 21.4 mm exceeds 5 mm diagnostic proximity",
+      "witness_frame": 7575,
+      "witness_joint": "R:thumb:index",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "right_fingers.R.thumb_contact_with_middle",
+      "finding": "target/contact",
+      "reason": "Endpoint pad gap 33.9 mm exceeds 5 mm diagnostic proximity",
+      "witness_frame": 7607,
+      "witness_joint": "R:thumb:middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "right_fingers.R.thumb_contact_with_ring",
+      "finding": "target/contact",
+      "reason": "Endpoint pad gap 43.1 mm exceeds 5 mm diagnostic proximity",
+      "witness_frame": 7639,
+      "witness_joint": "R:thumb:ring",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "right_fingers.R.thumb_contact_with_little",
+      "finding": "target/contact",
+      "reason": "Endpoint pad gap 56.7 mm exceeds 5 mm diagnostic proximity",
+      "witness_frame": 7671,
+      "witness_joint": "R:thumb:little",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "right_fingers.R.independent_wrist_and_partial_finger_curl",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 7711,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "gestures.L.relaxed_hand",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 7743,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "gestures.L.open_palm",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 7775,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "gestures.L.full_fist",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 3.6 mm",
+      "witness_frame": 7807,
+      "witness_joint": "L index / middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.L.hook_fist",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 7839,
+      "witness_joint": "middle2_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.L.straight_fist",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 3.8 mm",
+      "witness_frame": 7871,
+      "witness_joint": "L index / middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.L.tabletop",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 3.8 mm",
+      "witness_frame": 7903,
+      "witness_joint": "L index / middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.L.thumbs_up",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 3.6 mm",
+      "witness_frame": 7935,
+      "witness_joint": "L index / middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.L.thumbs_down",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 3.6 mm",
+      "witness_frame": 7967,
+      "witness_joint": "L index / middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.L.victory",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 5.1 mm",
+      "witness_frame": 7999,
+      "witness_joint": "L middle / ring",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.L.ok_sign",
+      "finding": "target/contact",
+      "reason": "Endpoint pad gap 17.4 mm exceeds 5 mm diagnostic proximity",
+      "witness_frame": 8031,
+      "witness_joint": "L:thumb:index",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.L.finger_heart",
+      "finding": "target/contact",
+      "reason": "Endpoint pad gap 25.4 mm exceeds 5 mm diagnostic proximity",
+      "witness_frame": 8063,
+      "witness_joint": "L:thumb:index",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.L.crossed_fingers",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 6.0 mm",
+      "witness_frame": 8095,
+      "witness_joint": "L index / middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.L.precision_pinch",
+      "finding": "target/contact",
+      "reason": "Endpoint pad gap 17.4 mm exceeds 5 mm diagnostic proximity",
+      "witness_frame": 8159,
+      "witness_joint": "L:thumb:index",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.L.tripod_grip",
+      "finding": "target/contact",
+      "reason": "Endpoint pad gap 37.1 mm exceeds 5 mm diagnostic proximity",
+      "witness_frame": 8191,
+      "witness_joint": "L:thumb:middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.L.power_grip",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 3.2 mm",
+      "witness_frame": 8223,
+      "witness_joint": "L index / middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.L.spherical_grip",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 8255,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "gestures.L.cylindrical_grip",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 8287,
+      "witness_joint": "middle1_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.L.point_with_thumb",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 3.5 mm",
+      "witness_frame": 8319,
+      "witness_joint": "L index / middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.L.point_with_index",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 8351,
+      "witness_joint": "middle1_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.L.point_with_middle",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 8383,
+      "witness_joint": "index1_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.L.point_with_ring",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 3.5 mm",
+      "witness_frame": 8415,
+      "witness_joint": "L index / middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.L.point_with_little",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 3.5 mm",
+      "witness_frame": 8447,
+      "witness_joint": "L index / middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.L.count_0",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 3.5 mm",
+      "witness_frame": 8479,
+      "witness_joint": "L index / middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.L.count_1",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 8511,
+      "witness_joint": "middle1_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.L.count_2",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 8543,
+      "witness_joint": "ring1_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.L.count_3",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 8575,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "gestures.L.count_4",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 8607,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "gestures.L.count_5",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 8639,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "gestures.L.beckoning",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 8695,
+      "witness_joint": "index1_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "gestures.L.snapping",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 8743,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.L.tapping",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 8799,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "gestures.L.keyboard_typing",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 8863,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "gestures.R.relaxed_hand",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 8895,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "gestures.R.open_palm",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 8927,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "gestures.R.full_fist",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 3.6 mm",
+      "witness_frame": 8959,
+      "witness_joint": "R index / middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.R.hook_fist",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 8991,
+      "witness_joint": "middle2_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.R.straight_fist",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 3.8 mm",
+      "witness_frame": 9023,
+      "witness_joint": "R index / middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.R.tabletop",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 3.8 mm",
+      "witness_frame": 9055,
+      "witness_joint": "R index / middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.R.thumbs_up",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 3.6 mm",
+      "witness_frame": 9087,
+      "witness_joint": "R index / middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.R.thumbs_down",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 3.6 mm",
+      "witness_frame": 9119,
+      "witness_joint": "R index / middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.R.victory",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 5.1 mm",
+      "witness_frame": 9151,
+      "witness_joint": "R middle / ring",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.R.ok_sign",
+      "finding": "target/contact",
+      "reason": "Endpoint pad gap 17.4 mm exceeds 5 mm diagnostic proximity",
+      "witness_frame": 9183,
+      "witness_joint": "R:thumb:index",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.R.finger_heart",
+      "finding": "target/contact",
+      "reason": "Endpoint pad gap 25.4 mm exceeds 5 mm diagnostic proximity",
+      "witness_frame": 9215,
+      "witness_joint": "R:thumb:index",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.R.crossed_fingers",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 6.0 mm",
+      "witness_frame": 9247,
+      "witness_joint": "R index / middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.R.precision_pinch",
+      "finding": "target/contact",
+      "reason": "Endpoint pad gap 17.4 mm exceeds 5 mm diagnostic proximity",
+      "witness_frame": 9311,
+      "witness_joint": "R:thumb:index",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.R.tripod_grip",
+      "finding": "target/contact",
+      "reason": "Endpoint pad gap 37.1 mm exceeds 5 mm diagnostic proximity",
+      "witness_frame": 9343,
+      "witness_joint": "R:thumb:middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.R.power_grip",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 9375,
+      "witness_joint": "middle1_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.R.spherical_grip",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 9407,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "gestures.R.cylindrical_grip",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 9439,
+      "witness_joint": "middle1_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.R.point_with_thumb",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 3.5 mm",
+      "witness_frame": 9471,
+      "witness_joint": "R index / middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.R.point_with_index",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 9503,
+      "witness_joint": "middle1_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.R.point_with_middle",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 9535,
+      "witness_joint": "index1_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.R.point_with_ring",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 3.5 mm",
+      "witness_frame": 9567,
+      "witness_joint": "R index / middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.R.point_with_little",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 3.5 mm",
+      "witness_frame": 9599,
+      "witness_joint": "R index / middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.R.count_0",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 3.5 mm",
+      "witness_frame": 9631,
+      "witness_joint": "R index / middle",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.R.count_1",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 9663,
+      "witness_joint": "middle1_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.R.count_2",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 9695,
+      "witness_joint": "ring1_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.R.count_3",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 9727,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "gestures.R.count_4",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 9759,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "gestures.R.count_5",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 9791,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "gestures.R.beckoning",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 9847,
+      "witness_joint": "index1_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "gestures.R.snapping",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 9895,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "gestures.R.tapping",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 9951,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "gestures.R.keyboard_typing",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 10015,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": true,
+      "interpretation": "Supporting-arm witness, investigate validation attribution"
+    },
+    {
+      "id": "bilateral.B.chest-level_clap",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 10094,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "bilateral.B.prayer",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 10126,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "bilateral.B.absolute_cinema",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 10180,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "bilateral.B.simultaneous_waves",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 10392,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "bilateral.B.hands_on_hips",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 13.6 mm",
+      "witness_frame": 10424,
+      "witness_joint": "right arm/clothing",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "bilateral.B.crossed_arms",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 21.7 mm",
+      "witness_frame": 10456,
+      "witness_joint": "left arm/body",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "bilateral.B.hands_behind_back",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 7.5 mm",
+      "witness_frame": 10488,
+      "witness_joint": "left arm/body",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "bilateral.B.hands_on_head",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 8.2 mm",
+      "witness_frame": 10520,
+      "witness_joint": "right arm/clothing",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "bilateral.B.facepalm",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 21.3 mm",
+      "witness_frame": 10552,
+      "witness_joint": "left arm/body",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "bilateral.B.two-hand_heart",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 18.1 mm",
+      "witness_frame": 10584,
+      "witness_joint": "left arm/clothing",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "bilateral.B.interlocked_fingers",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 21.6 mm",
+      "witness_frame": 10616,
+      "witness_joint": "left arm/clothing",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "bilateral.B.clasped_hands",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 20.4 mm",
+      "witness_frame": 10648,
+      "witness_joint": "left arm/body",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "bilateral.B.holding",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 10680,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "bilateral.B.independent_asymmetric_joints",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 10712,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "bilateral.B.pulling",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 10792,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "bilateral.B.lifting",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 10840,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "bilateral.B.conversational_gestures",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 10888,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "bilateral.B.explanatory_gestures",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 10936,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "stress.B.deterministic_mixed_sample_01",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 10968,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "stress.B.deterministic_mixed_sample_02",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 11000,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "stress.B.deterministic_mixed_sample_03",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 11032,
+      "witness_joint": "arm_Lower_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "stress.B.deterministic_mixed_sample_04",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 11064,
+      "witness_joint": "middle1_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "stress.B.deterministic_mixed_sample_05",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 11096,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "stress.B.deterministic_mixed_sample_06",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 11128,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "stress.B.deterministic_mixed_sample_07",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 11160,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "stress.B.deterministic_mixed_sample_08",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 11192,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "stress.B.deterministic_mixed_sample_09",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 11224,
+      "witness_joint": "arm_Lower_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "stress.B.deterministic_mixed_sample_10",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 11256,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "stress.B.deterministic_mixed_sample_11",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 11288,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "stress.B.deterministic_mixed_sample_12",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 7.6 mm",
+      "witness_frame": 11320,
+      "witness_joint": "right arm/clothing",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "stress.B.deterministic_mixed_sample_13",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 11352,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "stress.B.deterministic_mixed_sample_14",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 11384,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "stress.B.deterministic_mixed_sample_15",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 11416,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "stress.B.deterministic_mixed_sample_16",
+      "finding": "collision",
+      "reason": "Endpoint mesh intrusion sample 6.2 mm",
+      "witness_frame": 11448,
+      "witness_joint": "left arm/body",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "stress.B.deterministic_mixed_sample_17",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 11480,
+      "witness_joint": "middle1_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "stress.B.deterministic_mixed_sample_18",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 11512,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "stress.B.deterministic_mixed_sample_19",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 11544,
+      "witness_joint": "arm_UpperS_R",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    },
+    {
+      "id": "stress.B.deterministic_mixed_sample_20",
+      "finding": "deformation",
+      "reason": "Multiple incident edges exceed the local stretch/compression bounds",
+      "witness_frame": 11576,
+      "witness_joint": "arm_UpperS_L",
+      "supporting_arm_flag": false,
+      "interpretation": "First observed failing gate; causal diagnosis may have other factors"
+    }
+  ]
+}

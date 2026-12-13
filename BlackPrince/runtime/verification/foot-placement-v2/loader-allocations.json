@@ -1,0 +1,14 @@
+{
+  "interpreter": "project Windows .venv",
+  "asset": "resources/avatar/black-prince-live-v2.vrm",
+  "asset_bytes": 8920380,
+  "measurement": "Python tracemalloc peak bytes, restarted for each call; PIL.Image and NumPy imported before tracing. Includes policy validation. Staged mode includes bounded copy, hashing and mapping; neither mode includes Qt or drawing.",
+  "trials": [
+    {"mode": "whole", "milliseconds": 182.69, "peak_bytes": 25175467},
+    {"mode": "stage", "milliseconds": 66.99, "peak_bytes": 1965356},
+    {"mode": "whole", "milliseconds": 59.64, "peak_bytes": 25175467},
+    {"mode": "stage", "milliseconds": 64.94, "peak_bytes": 1965212},
+    {"mode": "whole", "milliseconds": 65.26, "peak_bytes": 25175467},
+    {"mode": "stage", "milliseconds": 57.25, "peak_bytes": 1965204}
+  ]
+}

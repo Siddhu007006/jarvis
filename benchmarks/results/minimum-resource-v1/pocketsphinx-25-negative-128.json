@@ -1,0 +1,157 @@
+{
+  "status": "MEASURED",
+  "engine": "pocketsphinx-25",
+  "pid": 24052,
+  "init_ms": 237.45,
+  "cpu_seconds": 20.0625,
+  "memory": {
+    "before": {
+      "rss_bytes": 26947584,
+      "private_bytes": 15863808,
+      "threads": 4
+    },
+    "loaded": {
+      "rss_bytes": 54800384,
+      "private_bytes": 41201664,
+      "threads": 4
+    },
+    "after_release": {
+      "rss_bytes": 29577216,
+      "private_bytes": 18350080,
+      "threads": 4
+    }
+  },
+  "rows": [
+    {
+      "file": "negative-000.pcm",
+      "wake": false,
+      "variant": "indian-english",
+      "sha256": "0015a1d9d4e2ff8a6222264ccf93c6a91cd89f096107923d3bfebfa408fb170e",
+      "seconds": 148.3,
+      "activation": true,
+      "activation_times_s": [
+        16.9,
+        28.3,
+        132.8
+      ],
+      "audio_time_s": 16.9,
+      "decode_ms": 5543.037,
+      "rss_bytes": 61628416,
+      "private_bytes": 45965312,
+      "threads": 4
+    },
+    {
+      "file": "negative-001.pcm",
+      "wake": false,
+      "variant": "conversation",
+      "sha256": "c9c467289442daf7241e275378ae81de2ade9f32fdeaf29a5864ca5b2af9a24e",
+      "seconds": 89.1,
+      "activation": true,
+      "activation_times_s": [
+        36.8,
+        55.3
+      ],
+      "audio_time_s": 36.8,
+      "decode_ms": 3166.273,
+      "rss_bytes": 59736064,
+      "private_bytes": 44068864,
+      "threads": 4
+    },
+    {
+      "file": "negative-002.pcm",
+      "wake": false,
+      "variant": "gaming",
+      "sha256": "396201f5b3e29ced27358628fcd8e3599534f477ee06e20eba1904e1180fa74d",
+      "seconds": 99.0,
+      "activation": true,
+      "activation_times_s": [
+        27.9
+      ],
+      "audio_time_s": 27.9,
+      "decode_ms": 3787.784,
+      "rss_bytes": 60051456,
+      "private_bytes": 44388352,
+      "threads": 4
+    },
+    {
+      "file": "negative-003.pcm",
+      "wake": false,
+      "variant": "media",
+      "sha256": "fdf6cc4c0d66739903e81f4bb77a872649cc0bfa926fefe9eccc9022e272edaf",
+      "seconds": 180.0,
+      "activation": false,
+      "activation_times_s": [],
+      "audio_time_s": null,
+      "decode_ms": 7012.448,
+      "rss_bytes": 62644224,
+      "private_bytes": 46977024,
+      "threads": 4
+    },
+    {
+      "file": "negative-004.pcm",
+      "wake": false,
+      "variant": "self-tts",
+      "sha256": "dbe77e896fb7987b8d5a6501ec86e0558fa92904c0abafd3cc0d6eeea6cbf3bb",
+      "seconds": 45.2,
+      "activation": true,
+      "activation_times_s": [
+        6.6,
+        16.8
+      ],
+      "audio_time_s": 6.6,
+      "decode_ms": 1195.058,
+      "rss_bytes": 58331136,
+      "private_bytes": 42668032,
+      "threads": 4
+    }
+  ],
+  "containment": {
+    "mode": "job_list",
+    "commit_cap_bytes": 134217728,
+    "verified_worker": true,
+    "native_peak_job_commit_bytes": 54763520,
+    "all_owned_processes_exited": true
+  },
+  "starting_headroom": {
+    "available_mib": 1786.640625,
+    "commit_headroom_bytes": 5186027520
+  },
+  "summary": {
+    "detected": 0,
+    "positive_clips": 0,
+    "false_activations": 4,
+    "negative_clips": 5,
+    "negative_audio_seconds": 561.6,
+    "median_detection_from_clip_start_s": null,
+    "median_decode_ms": 3787.784,
+    "peak_private_bytes": 46977024,
+    "peak_rss_bytes": 62644224
+  },
+  "continuous_negatives": {
+    "conversation": {
+      "audio_seconds": 89.1,
+      "false_activations": 2,
+      "observed_false_activations_per_hour": 80.80808080808082
+    },
+    "gaming": {
+      "audio_seconds": 99.0,
+      "false_activations": 1,
+      "observed_false_activations_per_hour": 36.36363636363637
+    },
+    "indian-english": {
+      "audio_seconds": 148.3,
+      "false_activations": 3,
+      "observed_false_activations_per_hour": 72.82535401213755
+    },
+    "media": {
+      "audio_seconds": 180.0,
+      "false_activations": 0,
+      "observed_false_activations_per_hour": 0.0
+    },
+    "self-tts": {
+      "audio_seconds": 45.2,
+      "false_activations": 2,
+      "observed_false_activations_per_hour": 159.29203539823007
+    }
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "run_id": "20261201T174402Z-smoke-85113256",
+  "mode": "smoke",
+  "executable": "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "windows": 26300,
+  "argv": [
+    "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\.venv\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "C:\\Users\\Siddharth Reddy\\projects\\jarvis\\benchmarks\\stt_characterization\\run_smoke.py",
+    "--mode",
+    "smoke",
+    "--confirm-jarvis-stopped"
+  ],
+  "cwd": "C:\\Users\\Siddharth Reddy\\projects\\jarvis",
+  "request": {
+    "fingerprint": "d0ca8339767018ead20bb5798a6f43f0d59d0994204c05a23f20665dcc8711a1",
+    "data": {
+      "schema": "mk37-b2b-1b-request-v1",
+      "repository": "Systran/faster-whisper-base",
+      "revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "assets": {
+        "config.json": {
+          "bytes": 2309,
+          "sha256": "56a6d8110d311f19c8f0471e562832c7527f146b567275bfca59fcf7c184da9a"
+        },
+        "model.bin": {
+          "bytes": 145217532,
+          "sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9"
+        },
+        "tokenizer.json": {
+          "bytes": 2203239,
+          "sha256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab"
+        },
+        "vocabulary.txt": {
+          "bytes": 459861,
+          "sha256": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913"
+        }
+      },
+      "preprocessor_config": "absent_use_package_defaults",
+      "python": "3.12.10",
+      "architecture": "AMD64",
+      "packages": {
+        "faster-whisper": "1.2.1",
+        "ctranslate2": "4.9.1",
+        "tokenizers": "0.21.4",
+        "numpy": "2.5.5",
+        "av": "18.1.0",
+        "huggingface-hub": "0.36.2"
+      },
+      "model": {
+        "device": "cpu",
+        "compute_type": "int8",
+        "device_index": 0,
+        "cpu_threads": 1,
+        "num_workers": 1,
+        "local_files_only": true,
+        "use_auth_token": false,
+        "max_queued_batches": 1
+      },
+      "decode": {
+        "language": "en",
+        "task": "transcribe",
+        "beam_size": 1,
+        "temperature": 0.0,
+        "vad_filter": false,
+        "condition_on_previous_text": false,
+        "max_new_tokens": 64,
+        "without_timestamps": true,
+        "word_timestamps": false
+      },
+      "fixture": {
+        "sha256": "b4af0220a249766db1d9efffc4d131e8738b826eee4fd839d6854f9c589d961d",
+        "encoding": "pcm_s16le",
+        "rate_hz": 16000,
+        "channels": 1
+      }
+    },
+    "asset_identities": {
+      "config.json": [
+        17623177212320158888,
+        1688849862312868,
+        2309,
+        1779630156268088100,
+        1779630156388065300,
+        17623177212320158888,
+        "a4431f00000006000000000000000000"
+      ],
+      "model.bin": [
+        17623177212320158888,
+        1688849862312870,
+        145217532,
+        1779630171783511200,
+        1779630171921391700,
+        17623177212320158888,
+        "a6431f00000006000000000000000000"
+      ],
+      "tokenizer.json": [
+        17623177212320158888,
+        1688849862312876,
+        2203239,
+        1779630156720377600,
+        1779630156737352900,
+        17623177212320158888,
+        "ac431f00000006000000000000000000"
+      ],
+      "vocabulary.txt": [
+        17623177212320158888,
+        1688849862312872,
+        459861,
+        1779630156636266500,
+        1779630156642797800,
+        17623177212320158888,
+        "a8431f00000006000000000000000000"
+      ]
+    }
+  },
+  "snapshot_path": "C:\\Users\\Siddharth Reddy\\.cache\\huggingface\\hub\\models--Systran--faster-whisper-base\\snapshots\\ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+  "baseline": [
+    {
+      "monotonic": 42225.578,
+      "available_bytes": 1256132608,
+      "commit_headroom_bytes": 8183963648,
+      "pressure": "high"
+    },
+    {
+      "monotonic": 42225.859,
+      "available_bytes": 1083584512,
+      "commit_headroom_bytes": 7959244800,
+      "pressure": "high"
+    },
+    {
+      "monotonic": 42226.109,
+      "available_bytes": 911577088,
+      "commit_headroom_bytes": 7759204352,
+      "pressure": "high"
+    },
+    {
+      "monotonic": 42226.375,
+      "available_bytes": 745713664,
+      "commit_headroom_bytes": 7556857856,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42226.64,
+      "available_bytes": 820121600,
+      "commit_headroom_bytes": 7628746752,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42226.906,
+      "available_bytes": 781639680,
+      "commit_headroom_bytes": 7541112832,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42227.156,
+      "available_bytes": 719802368,
+      "commit_headroom_bytes": 7491203072,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42227.421,
+      "available_bytes": 764485632,
+      "commit_headroom_bytes": 7426646016,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42227.687,
+      "available_bytes": 862175232,
+      "commit_headroom_bytes": 7461711872,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42227.953,
+      "available_bytes": 928083968,
+      "commit_headroom_bytes": 7452372992,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42228.203,
+      "available_bytes": 964599808,
+      "commit_headroom_bytes": 7455264768,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42228.468,
+      "available_bytes": 1013452800,
+      "commit_headroom_bytes": 7444828160,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42228.734,
+      "available_bytes": 1066659840,
+      "commit_headroom_bytes": 7458045952,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42228.984,
+      "available_bytes": 1069965312,
+      "commit_headroom_bytes": 7458181120,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42229.234,
+      "available_bytes": 1030238208,
+      "commit_headroom_bytes": 7424573440,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42229.484,
+      "available_bytes": 967168000,
+      "commit_headroom_bytes": 7347224576,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42229.75,
+      "available_bytes": 894738432,
+      "commit_headroom_bytes": 7201398784,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42230.015,
+      "available_bytes": 678469632,
+      "commit_headroom_bytes": 7197376512,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42230.265,
+      "available_bytes": 807047168,
+      "commit_headroom_bytes": 7183298560,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42230.531,
+      "available_bytes": 838529024,
+      "commit_headroom_bytes": 7170310144,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42230.796,
+      "available_bytes": 823275520,
+      "commit_headroom_bytes": 7172214784,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42231.046,
+      "available_bytes": 1019953152,
+      "commit_headroom_bytes": 7291088896,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42231.312,
+      "available_bytes": 1159127040,
+      "commit_headroom_bytes": 7416655872,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42231.578,
+      "available_bytes": 1243344896,
+      "commit_headroom_bytes": 7425806336,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42231.843,
+      "available_bytes": 1258266624,
+      "commit_headroom_bytes": 7451955200,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42232.109,
+      "available_bytes": 1320771584,
+      "commit_headroom_bytes": 7540862976,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42232.359,
+      "available_bytes": 1329258496,
+      "commit_headroom_bytes": 7549771776,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42232.625,
+      "available_bytes": 1309691904,
+      "commit_headroom_bytes": 7540158464,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42232.89,
+      "available_bytes": 1447165952,
+      "commit_headroom_bytes": 7669653504,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42233.156,
+      "available_bytes": 1483104256,
+      "commit_headroom_bytes": 7696125952,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42233.421,
+      "available_bytes": 1502593024,
+      "commit_headroom_bytes": 7717523456,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42233.671,
+      "available_bytes": 1506861056,
+      "commit_headroom_bytes": 7723208704,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42233.937,
+      "available_bytes": 1656561664,
+      "commit_headroom_bytes": 7890370560,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42234.203,
+      "available_bytes": 1610694656,
+      "commit_headroom_bytes": 7865245696,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42234.453,
+      "available_bytes": 1617563648,
+      "commit_headroom_bytes": 7889395712,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42234.718,
+      "available_bytes": 1579442176,
+      "commit_headroom_bytes": 7931777024,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42234.984,
+      "available_bytes": 1621544960,
+      "commit_headroom_bytes": 7971807232,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42235.234,
+      "available_bytes": 1609850880,
+      "commit_headroom_bytes": 7944839168,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42235.5,
+      "available_bytes": 1463922688,
+      "commit_headroom_bytes": 7792754688,
+      "pressure": "critical"
+    },
+    {
+      "monotonic": 42235.781,
+      "available_bytes": 1363722240,
+      "commit_headroom_bytes": 7624798208,
+      "pressure": "critical"
+    }
+  ],
+  "admission": {
+    "reason": "BLOCKED_INSUFFICIENT_HEADROOM",
+    "max_commit_bytes": 2147483648,
+    "page_size": 4096
+  },
+  "required_cleanup_verified": true,
+  "observation": {
+    "samples": 10,
+    "error": null,
+    "collector_joined": true
+  },
+  "classification": "BLOCKED",
+  "reason": "BLOCKED_INSUFFICIENT_HEADROOM",
+  "exit_code": 2
+}

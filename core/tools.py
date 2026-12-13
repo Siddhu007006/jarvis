@@ -42,7 +42,7 @@ TOOL_DECLARATIONS = [
         "name": "system_control",
         "description": (
             "Controls system settings: volume, brightness, battery status, "
-            "WiFi, screenshot, shutdown, restart, sleep (PUTS THE COMPUTER TO SLEEP, do NOT use this if the user wants Jarvis to sleep/stop listening), lock screen."
+            "WiFi, screenshot, shutdown, restart, sleep (PUTS THE COMPUTER TO SLEEP, do NOT use this if the user wants the assistant to sleep/stop listening), lock screen."
         ),
         "parameters": {
             "type": "OBJECT",
@@ -67,7 +67,7 @@ TOOL_DECLARATIONS = [
     {
         "name": "sleep_jarvis",
         "description": (
-            "Puts the AI assistant (Jarvis) into sleep/mute mode. "
+            "Puts the AI assistant into sleep/mute mode. "
             "Use this ONLY when the user says 'jarvis sleep', 'stop listening', or 'go to sleep'."
         ),
         "parameters": {

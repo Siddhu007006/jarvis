@@ -1,0 +1,781 @@
+{
+  "schema": "mk37.ues2.cervical_owner/1",
+  "publication_sha256": "5e137f4af7e8ad9408371594f52816c1f356a87df3df55353f8ceb5e4590c207",
+  "observations": [
+    {
+      "case": "pitch",
+      "verdict": "PASS",
+      "note": "Automated native smoke only",
+      "recorded_utc": "2026-12-09T16:04:57.271102+00:00",
+      "view": "quarter",
+      "skin_only": false,
+      "cervical_corrective_enabled": true,
+      "trace": {
+        "case": "pitch",
+        "segments": [
+          {
+            "objective_deg": {
+              "neck_deg": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "head_deg": [
+                21.16,
+                0.0,
+                0.0
+              ],
+              "chest_deg": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "speed": 0.5
+            },
+            "target_rig_m": null,
+            "with_both_arms": false,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "609f5b824e4a4cdbbe3a403f3bfa5149",
+              "status": "reached",
+              "pose_revision": 34,
+              "timestamp_ns": 14596124495300,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "aim_error_deg": null
+          },
+          {
+            "objective_deg": {
+              "neck_deg": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "head_deg": [
+                -21.16,
+                -0.0,
+                -0.0
+              ],
+              "chest_deg": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "speed": 0.5
+            },
+            "target_rig_m": null,
+            "with_both_arms": false,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "f4f373f1843049c4a3eeab3cd33aa944",
+              "status": "reached",
+              "pose_revision": 98,
+              "timestamp_ns": 14598667697200,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "aim_error_deg": null
+          }
+        ],
+        "revision": 98
+      }
+    },
+    {
+      "case": "turn",
+      "verdict": "FAIL",
+      "note": "Automated native smoke only",
+      "recorded_utc": "2026-12-09T16:05:01.360112+00:00",
+      "view": "quarter",
+      "skin_only": false,
+      "cervical_corrective_enabled": true,
+      "trace": {
+        "case": "turn",
+        "segments": [
+          {
+            "objective_deg": {
+              "neck_deg": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "head_deg": [
+                0.0,
+                32.2,
+                0.0
+              ],
+              "chest_deg": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "speed": 0.5
+            },
+            "target_rig_m": null,
+            "with_both_arms": false,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "4b735464a83040d49d05483c43498b2b",
+              "status": "reached",
+              "pose_revision": 134,
+              "timestamp_ns": 14600143258300,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "aim_error_deg": null
+          },
+          {
+            "objective_deg": {
+              "neck_deg": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "head_deg": [
+                -0.0,
+                -32.2,
+                -0.0
+              ],
+              "chest_deg": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "speed": 0.5
+            },
+            "target_rig_m": null,
+            "with_both_arms": false,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "4f83e5365a6b4c039d53fba73b5af7db",
+              "status": "reached",
+              "pose_revision": 198,
+              "timestamp_ns": 14602778077700,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "aim_error_deg": null
+          }
+        ],
+        "revision": 198
+      }
+    },
+    {
+      "case": "tilt",
+      "verdict": "PASS",
+      "note": "Automated native smoke only",
+      "recorded_utc": "2026-12-09T16:05:05.655638+00:00",
+      "view": "quarter",
+      "skin_only": false,
+      "cervical_corrective_enabled": true,
+      "trace": {
+        "case": "tilt",
+        "segments": [
+          {
+            "objective_deg": {
+              "neck_deg": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "head_deg": [
+                0.0,
+                0.0,
+                11.96
+              ],
+              "chest_deg": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "speed": 0.5
+            },
+            "target_rig_m": null,
+            "with_both_arms": false,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "32b287c627e34460920830f8726f4e50",
+              "status": "reached",
+              "pose_revision": 227,
+              "timestamp_ns": 14604414828900,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "aim_error_deg": null
+          },
+          {
+            "objective_deg": {
+              "neck_deg": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "head_deg": [
+                -0.0,
+                -0.0,
+                -11.96
+              ],
+              "chest_deg": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "speed": 0.5
+            },
+            "target_rig_m": null,
+            "with_both_arms": false,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "18c7e02f9a1d433091e1896426336807",
+              "status": "reached",
+              "pose_revision": 292,
+              "timestamp_ns": 14606994750300,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "aim_error_deg": null
+          }
+        ],
+        "revision": 292
+      }
+    },
+    {
+      "case": "neck",
+      "verdict": "FAIL",
+      "note": "Automated native smoke only",
+      "recorded_utc": "2026-12-09T16:05:09.201136+00:00",
+      "view": "quarter",
+      "skin_only": false,
+      "cervical_corrective_enabled": true,
+      "trace": {
+        "case": "neck",
+        "segments": [
+          {
+            "objective_deg": {
+              "neck_deg": [
+                17.0,
+                6.0,
+                -4.0
+              ],
+              "head_deg": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "chest_deg": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "speed": 0.5
+            },
+            "target_rig_m": null,
+            "with_both_arms": false,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "d9142d7f991848ed94d53fb92d08df97",
+              "status": "reached",
+              "pose_revision": 325,
+              "timestamp_ns": 14608387103900,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "aim_error_deg": null
+          },
+          {
+            "objective_deg": {
+              "neck_deg": [
+                -15.0,
+                -7.0,
+                5.0
+              ],
+              "head_deg": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "chest_deg": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "speed": 0.5
+            },
+            "target_rig_m": null,
+            "with_both_arms": false,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "922882833c9e4c28ad54bed26383a350",
+              "status": "reached",
+              "pose_revision": 386,
+              "timestamp_ns": 14610608848900,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "aim_error_deg": null
+          }
+        ],
+        "revision": 386
+      }
+    },
+    {
+      "case": "combined",
+      "verdict": "PASS",
+      "note": "Automated native smoke only",
+      "recorded_utc": "2026-12-09T16:05:12.305972+00:00",
+      "view": "quarter",
+      "skin_only": false,
+      "cervical_corrective_enabled": true,
+      "trace": {
+        "case": "combined",
+        "segments": [
+          {
+            "objective_deg": {
+              "neck_deg": [
+                15.0,
+                6.0,
+                -4.0
+              ],
+              "head_deg": [
+                11.0,
+                17.0,
+                4.0
+              ],
+              "chest_deg": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "speed": 0.5
+            },
+            "target_rig_m": null,
+            "with_both_arms": false,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "0742923d38ed49c2af5bbbbcf00f8acf",
+              "status": "reached",
+              "pose_revision": 411,
+              "timestamp_ns": 14611921735800,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "aim_error_deg": null
+          },
+          {
+            "objective_deg": {
+              "neck_deg": [
+                -6.0,
+                10.0,
+                6.0
+              ],
+              "head_deg": [
+                -6.0,
+                22.0,
+                -5.0
+              ],
+              "chest_deg": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "speed": 0.5
+            },
+            "target_rig_m": null,
+            "with_both_arms": false,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "82c12784db9a4119b7668ec39e0f7c3e",
+              "status": "reached",
+              "pose_revision": 446,
+              "timestamp_ns": 14613441854700,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "aim_error_deg": null
+          }
+        ],
+        "revision": 446
+      }
+    },
+    {
+      "case": "aim",
+      "verdict": "FAIL",
+      "note": "Automated native smoke only",
+      "recorded_utc": "2026-12-09T16:05:15.545227+00:00",
+      "view": "quarter",
+      "skin_only": false,
+      "cervical_corrective_enabled": true,
+      "trace": {
+        "case": "aim",
+        "segments": [
+          {
+            "objective_deg": {
+              "neck_deg": [
+                7.891678554538962,
+                10.209647955666028,
+                0.0
+              ],
+              "head_deg": [
+                6.45682790825915,
+                17.38399516775567,
+                0.0
+              ],
+              "chest_deg": null,
+              "speed": 0.5
+            },
+            "target_rig_m": [
+              0.3512175997719991,
+              -0.6653154832482204,
+              1.726709234276214
+            ],
+            "with_both_arms": false,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "e6b168313b62469f81b0027ed8b0ec21",
+              "status": "reached",
+              "pose_revision": 469,
+              "timestamp_ns": 14614802569400,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "aim_error_deg": 0.00343789597227924
+          },
+          {
+            "objective_deg": {
+              "neck_deg": [
+                -6.832608140396993,
+                -9.619862262254811,
+                0.0
+              ],
+              "head_deg": [
+                -5.590315751233903,
+                -16.379765473569,
+                0.0
+              ],
+              "chest_deg": null,
+              "speed": 0.5
+            },
+            "target_rig_m": [
+              -0.3330522885571346,
+              -0.6853540811724924,
+              1.376661182336004
+            ],
+            "with_both_arms": false,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "d6fd60603e1d41338bdc5213d745e562",
+              "status": "reached",
+              "pose_revision": 510,
+              "timestamp_ns": 14616848080100,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "aim_error_deg": 0.0011159912400068213
+          }
+        ],
+        "revision": 510
+      }
+    },
+    {
+      "case": "thorax",
+      "verdict": "PASS",
+      "note": "Automated native smoke only",
+      "recorded_utc": "2026-12-09T16:05:17.303606+00:00",
+      "view": "quarter",
+      "skin_only": false,
+      "cervical_corrective_enabled": true,
+      "trace": {
+        "case": "thorax",
+        "segments": [
+          {
+            "objective_deg": {
+              "neck_deg": [
+                9.0,
+                9.0,
+                2.0
+              ],
+              "head_deg": [
+                -9.0,
+                -13.0,
+                3.0
+              ],
+              "chest_deg": [
+                2.0,
+                7.0,
+                1.0
+              ],
+              "speed": 0.5
+            },
+            "target_rig_m": null,
+            "with_both_arms": true,
+            "motor": {
+              "schema": "mk37.ues.motion_feedback/1",
+              "command_id": "1b509d11acba4d3c8d77d42b3b5a0105",
+              "status": "reached",
+              "pose_revision": 538,
+              "timestamp_ns": 14618705097700,
+              "progress": 1.0,
+              "residuals": [
+                {
+                  "segment": "joint.neck",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.head",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.chest",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_lower_arm",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_upper_arm",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.left_shoulder",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.right_lower_arm",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.right_upper_arm",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                },
+                {
+                  "segment": "joint.right_shoulder",
+                  "position_m": null,
+                  "orientation_rad": 0.0
+                }
+              ],
+              "clearance": [],
+              "reason": ""
+            },
+            "aim_error_deg": null
+          }
+        ],
+        "revision": 538
+      }
+    }
+  ]
+}
